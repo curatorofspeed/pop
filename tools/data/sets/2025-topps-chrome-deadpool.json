@@ -1,0 +1,6769 @@
+{
+ "name": "2025 Topps Chrome Deadpool",
+ "short": "Chrome Deadpool",
+ "maker": "Topps",
+ "release": "2026-04-01",
+ "page": "https://launches.topps.com/en-US/launch/2025-topps-chrome-deadpool-hobbybox",
+ "checklist": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025_Topps_Chrome_Deadpool_Checklist.pdf?v=1772559492",
+ "odds": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025_Topps_Chrome_Deadpool_Odds.pdf?v=1773762703",
+ "about": "A 100-card Chrome base set split into Comic Accurate, Characters and Multiverse & More, with comic-art inserts (Comic Book Gold, Cover Stars, Topps Originals), Deadpool & Wolverine film sets like Best Bubs and The Void, and autographs from Ryan Reynolds, Hugh Jackman and Marvel comic artists.",
+ "checklistNote": "",
+ "oddsNote": "",
+ "slug": "2025-topps-chrome-deadpool",
+ "franchises": [
+  "marvel"
+ ],
+ "franchise": "marvel",
+ "channels": [
+  "Hobby",
+  "Value SE",
+  "Value Box EA",
+  "Value Box CEE"
+ ],
+ "sections": [
+  {
+   "key": "COMIC ACCURATE",
+   "name": "Comic Accurate",
+   "kind": "base",
+   "cards": [
+    {
+     "no": "1",
+     "name": "Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "2",
+     "name": "Old Man Logan",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "3",
+     "name": "Cable",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "4",
+     "name": "Domino",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "5",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "6",
+     "name": "Colossus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "7",
+     "name": "Sabretooth",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "8",
+     "name": "Psylocke",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "9",
+     "name": "Juggernaut",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "10",
+     "name": "Gambit",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "11",
+     "name": "Pyro",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "12",
+     "name": "Toad",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "13",
+     "name": "Lady Deathstrike",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "14",
+     "name": "Blob",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "15",
+     "name": "X-23",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "16",
+     "name": "Weapon X",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "17",
+     "name": "Elektra",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "18",
+     "name": "Blade",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "19",
+     "name": "Bullseye",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "20",
+     "name": "Patch",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:1",
+      "Value SE": "1:1",
+      "Value Box EA": "1:1",
+      "Value Box CEE": "1:1"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Refractor",
+     "odds": {
+      "Hobby": "1:2",
+      "Value SE": "1:4",
+      "Value Box EA": "1:4",
+      "Value Box CEE": "1:4"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Prism Refractor",
+     "odds": {
+      "Hobby": "1:3",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Mini Diamonds",
+     "odds": {
+      "Hobby": "-",
+      "Value SE": "1:4",
+      "Value Box EA": "1:4",
+      "Value Box CEE": "1:4"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Yellow Wave",
+     "odds": {
+      "Hobby": "1:16",
+      "Value SE": "1:73",
+      "Value Box EA": "1:73",
+      "Value Box CEE": "1:73"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Pink Shimmer",
+     "odds": {
+      "Hobby": "1:20",
+      "Value SE": "1:108",
+      "Value Box EA": "1:108",
+      "Value Box CEE": "1:108"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Purple Wave",
+     "odds": {
+      "Hobby": "1:22",
+      "Value SE": "1:148",
+      "Value Box EA": "1:148",
+      "Value Box CEE": "1:148"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Aqua Refractor",
+     "odds": {
+      "Hobby": "1:26",
+      "Value SE": "1:195",
+      "Value Box EA": "1:195",
+      "Value Box CEE": "1:195"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Green/Aqua RayWave Refractor",
+     "odds": {
+      "Hobby": "1:33",
+      "Value SE": "1:274",
+      "Value Box EA": "1:274",
+      "Value Box CEE": "1:274"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Green Refractor",
+     "odds": {
+      "Hobby": "1:60",
+      "Value SE": "1:328",
+      "Value Box EA": "1:328",
+      "Value Box CEE": "1:328"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Green Lava",
+     "odds": {
+      "Hobby": "1:32",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Dogpool Refractor",
+     "odds": {
+      "Hobby": "1:50",
+      "Value SE": "1:1,253",
+      "Value Box EA": "1:1,253",
+      "Value Box CEE": "1:1,253"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Gold RayWave",
+     "odds": {
+      "Hobby": "1:75",
+      "Value SE": "1:1,879",
+      "Value Box EA": "1:1,879",
+      "Value Box CEE": "1:1,879"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "TVA Takeover Refractor",
+     "odds": {
+      "Hobby": "1:78",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Human Torch Lava (Red & Orange)",
+     "odds": {
+      "Hobby": "1:99",
+      "Value SE": "1:2,011",
+      "Value Box EA": "1:2,011",
+      "Value Box CEE": "1:2,011"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Shimmer",
+     "odds": {
+      "Hobby": "1:149",
+      "Value SE": "1:3,762",
+      "Value Box EA": "1:3,762",
+      "Value Box CEE": "1:3,762"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Wolverine Yellow & Blue X-Fractor",
+     "odds": {
+      "Hobby": "1:270",
+      "Value SE": "1:4,384",
+      "Value Box EA": "1:4,384",
+      "Value Box CEE": "1:4,384"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:371",
+      "Value SE": "1:9,418",
+      "Value Box EA": "1:9,418",
+      "Value Box CEE": "1:9,418"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Lava",
+     "odds": {
+      "Hobby": "1:311",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Deadpool Red & Black Wave",
+     "odds": {
+      "Hobby": "1:660",
+      "Value SE": "1:54,061",
+      "Value Box EA": "1:54,061",
+      "Value Box CEE": "1:54,061"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:660",
+      "Value SE": "1:54,061",
+      "Value Box EA": "1:54,061",
+      "Value Box CEE": "1:54,061"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:3,710",
+      "Value SE": "1:97,310",
+      "Value Box EA": "1:97,310",
+      "Value Box CEE": "1:97,310"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": true
+    },
+    {
+     "name": "Purple Mini Diamonds",
+     "odds": {
+      "Hobby": "-",
+      "Value SE": "1:62",
+      "Value Box EA": "1:62",
+      "Value Box CEE": "1:62"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Blue Mini Diamonds",
+     "odds": {
+      "Hobby": "-",
+      "Value SE": "1:123",
+      "Value Box EA": "1:123",
+      "Value Box CEE": "1:123"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Gold Lava",
+     "odds": {
+      "Hobby": "1:63",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    }
+   ]
+  },
+  {
+   "key": "CHARACTERS",
+   "name": "Characters",
+   "kind": "base",
+   "cards": [
+    {
+     "no": "21",
+     "name": "Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "22",
+     "name": "Mr. Paradox",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "23",
+     "name": "Peter",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "24",
+     "name": "Headpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "25",
+     "name": "Pyro",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "26",
+     "name": "Negasonic Teenage Warhead",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "27",
+     "name": "Ladypool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "28",
+     "name": "Dogpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "29",
+     "name": "Happy Hogan",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "30",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "31",
+     "name": "Wade Wilson",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "32",
+     "name": "Blind Al",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "33",
+     "name": "Juggernaut",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "34",
+     "name": "Russian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "35",
+     "name": "B-15",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "36",
+     "name": "Cowboypool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "37",
+     "name": "Welshpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "38",
+     "name": "Kidpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "39",
+     "name": "Babypool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "40",
+     "name": "Toad",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "41",
+     "name": "Sabretooth",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "42",
+     "name": "X-23",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "43",
+     "name": "Dopinder",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "44",
+     "name": "Shatterstar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "45",
+     "name": "Quill",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "46",
+     "name": "Cassandra Nova",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:1",
+      "Value SE": "1:1",
+      "Value Box EA": "1:1",
+      "Value Box CEE": "1:1"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Refractor",
+     "odds": {
+      "Hobby": "1:2",
+      "Value SE": "1:4",
+      "Value Box EA": "1:4",
+      "Value Box CEE": "1:4"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Prism Refractor",
+     "odds": {
+      "Hobby": "1:3",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Mini Diamonds",
+     "odds": {
+      "Hobby": "-",
+      "Value SE": "1:4",
+      "Value Box EA": "1:4",
+      "Value Box CEE": "1:4"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Yellow Wave",
+     "odds": {
+      "Hobby": "1:16",
+      "Value SE": "1:73",
+      "Value Box EA": "1:73",
+      "Value Box CEE": "1:73"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Pink Shimmer",
+     "odds": {
+      "Hobby": "1:20",
+      "Value SE": "1:108",
+      "Value Box EA": "1:108",
+      "Value Box CEE": "1:108"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Purple Wave",
+     "odds": {
+      "Hobby": "1:22",
+      "Value SE": "1:148",
+      "Value Box EA": "1:148",
+      "Value Box CEE": "1:148"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Aqua Refractor",
+     "odds": {
+      "Hobby": "1:26",
+      "Value SE": "1:195",
+      "Value Box EA": "1:195",
+      "Value Box CEE": "1:195"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Green/Aqua RayWave Refractor",
+     "odds": {
+      "Hobby": "1:33",
+      "Value SE": "1:274",
+      "Value Box EA": "1:274",
+      "Value Box CEE": "1:274"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Green Refractor",
+     "odds": {
+      "Hobby": "1:60",
+      "Value SE": "1:328",
+      "Value Box EA": "1:328",
+      "Value Box CEE": "1:328"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Green Lava",
+     "odds": {
+      "Hobby": "1:32",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Dogpool Refractor",
+     "odds": {
+      "Hobby": "1:50",
+      "Value SE": "1:1,253",
+      "Value Box EA": "1:1,253",
+      "Value Box CEE": "1:1,253"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Gold RayWave",
+     "odds": {
+      "Hobby": "1:75",
+      "Value SE": "1:1,879",
+      "Value Box EA": "1:1,879",
+      "Value Box CEE": "1:1,879"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "TVA Takeover Refractor",
+     "odds": {
+      "Hobby": "1:78",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Human Torch Lava (Red & Orange)",
+     "odds": {
+      "Hobby": "1:99",
+      "Value SE": "1:2,011",
+      "Value Box EA": "1:2,011",
+      "Value Box CEE": "1:2,011"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Shimmer",
+     "odds": {
+      "Hobby": "1:149",
+      "Value SE": "1:3,762",
+      "Value Box EA": "1:3,762",
+      "Value Box CEE": "1:3,762"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Wolverine Yellow & Blue X-Fractor",
+     "odds": {
+      "Hobby": "1:270",
+      "Value SE": "1:4,384",
+      "Value Box EA": "1:4,384",
+      "Value Box CEE": "1:4,384"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:371",
+      "Value SE": "1:9,418",
+      "Value Box EA": "1:9,418",
+      "Value Box CEE": "1:9,418"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Lava",
+     "odds": {
+      "Hobby": "1:311",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Deadpool Red & Black Wave",
+     "odds": {
+      "Hobby": "1:660",
+      "Value SE": "1:54,061",
+      "Value Box EA": "1:54,061",
+      "Value Box CEE": "1:54,061"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:660",
+      "Value SE": "1:54,061",
+      "Value Box EA": "1:54,061",
+      "Value Box CEE": "1:54,061"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:3,710",
+      "Value SE": "1:97,310",
+      "Value Box EA": "1:97,310",
+      "Value Box CEE": "1:97,310"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": true
+    },
+    {
+     "name": "Purple Mini Diamonds",
+     "odds": {
+      "Hobby": "-",
+      "Value SE": "1:62",
+      "Value Box EA": "1:62",
+      "Value Box CEE": "1:62"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Blue Mini Diamonds",
+     "odds": {
+      "Hobby": "-",
+      "Value SE": "1:123",
+      "Value Box EA": "1:123",
+      "Value Box CEE": "1:123"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Gold Lava",
+     "odds": {
+      "Hobby": "1:63",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    }
+   ]
+  },
+  {
+   "key": "MULTIVERSE AND MORE",
+   "name": "Multiverse and More",
+   "kind": "base",
+   "cards": [
+    {
+     "no": "47",
+     "name": "The Adventure Begins",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "48",
+     "name": "Searching for Logan",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "49",
+     "name": "Minutemen In Pursuit",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "50",
+     "name": "Hiding From The TVA",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "51",
+     "name": "Deadpool Strikes Back",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "52",
+     "name": "An All-Out Brawl",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "53",
+     "name": "Taking Matters Into His Own Hands",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "54",
+     "name": "Advanced Weaponry",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "55",
+     "name": "Wade's Big Interview",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "56",
+     "name": "The Scheming Mr. Paradox",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "57",
+     "name": "The TVA Office",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "58",
+     "name": "Fashion and Function",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "59",
+     "name": "Enjoying His New Threads",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "60",
+     "name": "Face-To-Face With The Hulk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "61",
+     "name": "Finding The Cavillrine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "62",
+     "name": "Deadpool Finds His Logan",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "63",
+     "name": "Fleeing The TVA",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "64",
+     "name": "First Tango With Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "65",
+     "name": "Patrolling The Void",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "66",
+     "name": "The FantastiCar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "67",
+     "name": "A Fiery Entrance",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "68",
+     "name": "Pyro's Fury",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "69",
+     "name": "Fighting Fire With Fire",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "70",
+     "name": "Magnet Trap",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "71",
+     "name": "The Nefarious Cassandra Nova",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "72",
+     "name": "Deadpool's Baby Knife",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "73",
+     "name": "Dogpool Taking A Stroll",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "74",
+     "name": "A Pool's Best Friend",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "75",
+     "name": "Ready For Round 2",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "76",
+     "name": "Aftermath",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "77",
+     "name": "Waking Up In A Den of Rebels",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "78",
+     "name": "A Reminder Of What You Are",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "79",
+     "name": "Fracas In The Fortress",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "80",
+     "name": "All Or Nothing",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "81",
+     "name": "Unstoppable",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "82",
+     "name": "Battle Prowess",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "83",
+     "name": "Special Delivery",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "84",
+     "name": "Caught In The Action",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "85",
+     "name": "Subdued by Cassandra",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "86",
+     "name": "The Coup Gone Wrong",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "87",
+     "name": "Cassandra's Wrath",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "88",
+     "name": "Into Logan's Mind",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "89",
+     "name": "A Way Back",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "90",
+     "name": "A Daring Escape",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "91",
+     "name": "Cassandra Exits The Void",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "92",
+     "name": "A Dire Situation",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "93",
+     "name": "Standoff with Cowboypool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "94",
+     "name": "Mercenary Melee",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "95",
+     "name": "Variant Madness",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "96",
+     "name": "A Momentary Pause In Chaos",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "97",
+     "name": "An Army of Two",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "98",
+     "name": "Accessing The Time Ripper",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "99",
+     "name": "Destroying All Timelines",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "100",
+     "name": "Disrupting Cassandra's Plot",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:1",
+      "Value SE": "1:1",
+      "Value Box EA": "1:1",
+      "Value Box CEE": "1:1"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Refractor",
+     "odds": {
+      "Hobby": "1:2",
+      "Value SE": "1:4",
+      "Value Box EA": "1:4",
+      "Value Box CEE": "1:4"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Prism Refractor",
+     "odds": {
+      "Hobby": "1:3",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Mini Diamonds",
+     "odds": {
+      "Hobby": "-",
+      "Value SE": "1:4",
+      "Value Box EA": "1:4",
+      "Value Box CEE": "1:4"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Yellow Wave",
+     "odds": {
+      "Hobby": "1:16",
+      "Value SE": "1:73",
+      "Value Box EA": "1:73",
+      "Value Box CEE": "1:73"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Pink Shimmer",
+     "odds": {
+      "Hobby": "1:20",
+      "Value SE": "1:108",
+      "Value Box EA": "1:108",
+      "Value Box CEE": "1:108"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Purple Wave",
+     "odds": {
+      "Hobby": "1:22",
+      "Value SE": "1:148",
+      "Value Box EA": "1:148",
+      "Value Box CEE": "1:148"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Aqua Refractor",
+     "odds": {
+      "Hobby": "1:26",
+      "Value SE": "1:195",
+      "Value Box EA": "1:195",
+      "Value Box CEE": "1:195"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Green/Aqua RayWave Refractor",
+     "odds": {
+      "Hobby": "1:33",
+      "Value SE": "1:274",
+      "Value Box EA": "1:274",
+      "Value Box CEE": "1:274"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Green Refractor",
+     "odds": {
+      "Hobby": "1:60",
+      "Value SE": "1:328",
+      "Value Box EA": "1:328",
+      "Value Box CEE": "1:328"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Green Lava",
+     "odds": {
+      "Hobby": "1:32",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Dogpool Refractor",
+     "odds": {
+      "Hobby": "1:50",
+      "Value SE": "1:1,253",
+      "Value Box EA": "1:1,253",
+      "Value Box CEE": "1:1,253"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Gold RayWave",
+     "odds": {
+      "Hobby": "1:75",
+      "Value SE": "1:1,879",
+      "Value Box EA": "1:1,879",
+      "Value Box CEE": "1:1,879"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "TVA Takeover Refractor",
+     "odds": {
+      "Hobby": "1:78",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Human Torch Lava (Red & Orange)",
+     "odds": {
+      "Hobby": "1:99",
+      "Value SE": "1:2,011",
+      "Value Box EA": "1:2,011",
+      "Value Box CEE": "1:2,011"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Shimmer",
+     "odds": {
+      "Hobby": "1:149",
+      "Value SE": "1:3,762",
+      "Value Box EA": "1:3,762",
+      "Value Box CEE": "1:3,762"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Wolverine Yellow & Blue X-Fractor",
+     "odds": {
+      "Hobby": "1:270",
+      "Value SE": "1:4,384",
+      "Value Box EA": "1:4,384",
+      "Value Box CEE": "1:4,384"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:371",
+      "Value SE": "1:9,418",
+      "Value Box EA": "1:9,418",
+      "Value Box CEE": "1:9,418"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Lava",
+     "odds": {
+      "Hobby": "1:311",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Deadpool Red & Black Wave",
+     "odds": {
+      "Hobby": "1:660",
+      "Value SE": "1:54,061",
+      "Value Box EA": "1:54,061",
+      "Value Box CEE": "1:54,061"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:660",
+      "Value SE": "1:54,061",
+      "Value Box EA": "1:54,061",
+      "Value Box CEE": "1:54,061"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:3,710",
+      "Value SE": "1:97,310",
+      "Value Box EA": "1:97,310",
+      "Value Box CEE": "1:97,310"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": true
+    },
+    {
+     "name": "Purple Mini Diamonds",
+     "odds": {
+      "Hobby": "-",
+      "Value SE": "1:62",
+      "Value Box EA": "1:62",
+      "Value Box CEE": "1:62"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Blue Mini Diamonds",
+     "odds": {
+      "Hobby": "-",
+      "Value SE": "1:123",
+      "Value Box EA": "1:123",
+      "Value Box CEE": "1:123"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Gold Lava",
+     "odds": {
+      "Hobby": "1:63",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    }
+   ]
+  },
+  {
+   "key": "COMIC BOOK GOLD",
+   "name": "Comic Book Gold",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "CB-1",
+     "name": "Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-2",
+     "name": "Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-3",
+     "name": "Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-4",
+     "name": "Wade Wilson",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-5",
+     "name": "Wild Thing",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-6",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-7",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-8",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-9",
+     "name": "Old Man Logan",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-10",
+     "name": "Weapon X",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-11",
+     "name": "Ultimate Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-12",
+     "name": "Patch",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-13",
+     "name": "Cable",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-14",
+     "name": "Evil Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-15",
+     "name": "Archangel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-16",
+     "name": "Colossus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-17",
+     "name": "Domino",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-18",
+     "name": "X-23",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-19",
+     "name": "Professor X",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-20",
+     "name": "Lady Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-21",
+     "name": "Headpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-22",
+     "name": "Kidpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-23",
+     "name": "King Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-24",
+     "name": "Zenpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-25",
+     "name": "Deadpool 2099",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-26",
+     "name": "Ultimate Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-27",
+     "name": "Fantomex",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-28",
+     "name": "Dreadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-29",
+     "name": "Psylocke",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CB-30",
+     "name": "Nightcrawler",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:3",
+      "Value SE": "1:7",
+      "Value Box EA": "1:7",
+      "Value Box CEE": "1:7"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Shimmer",
+     "odds": {
+      "Hobby": "1:528",
+      "Value SE": "1:9,471",
+      "Value Box EA": "1:9,471",
+      "Value Box CEE": "1:9,471"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Wolverine Yellow & Blue X-Fractor",
+     "odds": {
+      "Hobby": "1:990",
+      "Value SE": "1:11,218",
+      "Value Box EA": "1:11,218",
+      "Value Box CEE": "1:11,218"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:1,319",
+      "Value SE": "1:23,734",
+      "Value Box EA": "1:23,734",
+      "Value Box CEE": "1:23,734"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Deadpool Red & Black Wave",
+     "odds": {
+      "Hobby": "1:3,166",
+      "Value SE": "1:29,488",
+      "Value Box EA": "1:29,488",
+      "Value Box CEE": "1:29,488"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:3,166",
+      "Value SE": "1:29,488",
+      "Value Box EA": "1:29,488",
+      "Value Box CEE": "1:29,488"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:13,190",
+      "Value SE": "1:228,964",
+      "Value Box EA": "1:228,964",
+      "Value Box CEE": "1:228,964"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": true
+    },
+    {
+     "name": "Gold Refractor",
+     "odds": {
+      "Hobby": "1:264",
+      "Value SE": "1:4,736",
+      "Value Box EA": "1:4,736",
+      "Value Box CEE": "1:4,736"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ]
+  },
+  {
+   "key": "COVER STARS",
+   "name": "Cover Stars",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "CS-1",
+     "name": "Deadpool / Wolverine #2",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-2",
+     "name": "Deadpool #27",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-3",
+     "name": "Deadpool & Wolverine: WWIII #3",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-4",
+     "name": "Deadpool & Wolverine: WWIII #1",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-5",
+     "name": "Deadpool #1",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-6",
+     "name": "Deadpool #4",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-7",
+     "name": "Wolverine: Deep Cut #1",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-8",
+     "name": "The Avengers #16",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-9",
+     "name": "X-Men: Heir of Apocalypse #3",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-10",
+     "name": "X-Men: Blood Hunt - Laura Kinney The Wolverine #1",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-11",
+     "name": "Hellverine #3",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-12",
+     "name": "Wolverine #20",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-13",
+     "name": "The Immortal Thor #13",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-14",
+     "name": "The Avengers #17",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-15",
+     "name": "Captain America #11",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-16",
+     "name": "Fantastic Four #22",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-17",
+     "name": "The Spectacular Spider-Men #6",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-18",
+     "name": "Spider-Gwen: The Ghost-Spider #3",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-19",
+     "name": "X-Men #2",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-20",
+     "name": "Deadpool Vs. Wolverine: Slash 'Em Up Infinity Comic #1",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-21",
+     "name": "Deadpool #1",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-22",
+     "name": "Deadpool Vs. Wolverine: Slash 'Em Up Infinity Comic #3",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-23",
+     "name": "Deadpool / Wolverine #7",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-24",
+     "name": "Deadpool / Wolverine #1",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-25",
+     "name": "Wolverine: Origins #25",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-26",
+     "name": "Wolverines & Deadpools #1",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-27",
+     "name": "Wolverines & Deadpools #1",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-28",
+     "name": "Wolverines & Deadpools #2",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-29",
+     "name": "The New Mutants #98",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CS-30",
+     "name": "The Incredible Hulk #181",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:3",
+      "Value SE": "1:7",
+      "Value Box EA": "1:7",
+      "Value Box CEE": "1:7"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Shimmer",
+     "odds": {
+      "Hobby": "1:528",
+      "Value SE": "1:9,471",
+      "Value Box EA": "1:9,471",
+      "Value Box CEE": "1:9,471"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Wolverine Yellow & Blue X-Fractor",
+     "odds": {
+      "Hobby": "1:990",
+      "Value SE": "1:11,218",
+      "Value Box EA": "1:11,218",
+      "Value Box CEE": "1:11,218"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:1,319",
+      "Value SE": "1:23,734",
+      "Value Box EA": "1:23,734",
+      "Value Box CEE": "1:23,734"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Deadpool Red & Black Wave",
+     "odds": {
+      "Hobby": "1:3,166",
+      "Value SE": "1:29,488",
+      "Value Box EA": "1:29,488",
+      "Value Box CEE": "1:29,488"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:3,166",
+      "Value SE": "1:29,488",
+      "Value Box EA": "1:29,488",
+      "Value Box CEE": "1:29,488"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:13,190",
+      "Value SE": "1:228,964",
+      "Value Box EA": "1:228,964",
+      "Value Box CEE": "1:228,964"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": true
+    },
+    {
+     "name": "Gold Refractor",
+     "odds": {
+      "Hobby": "1:264",
+      "Value SE": "1:4,736",
+      "Value Box EA": "1:4,736",
+      "Value Box CEE": "1:4,736"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ]
+  },
+  {
+   "key": "WELL YOU GOT NOTHING TO SAY MOUTH",
+   "name": "Well You Got Nothing to Say Mouth",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "WM-01",
+     "name": "Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "WM-02",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "WM-03",
+     "name": "Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "WM-04",
+     "name": "Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "WM-05",
+     "name": "Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "WM-06",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "WM-07",
+     "name": "Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "WM-08",
+     "name": "Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "WM-09",
+     "name": "Cassandra Nova",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "WM-10",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:8",
+      "Value SE": "1:19",
+      "Value Box EA": "1:19",
+      "Value Box CEE": "1:19"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Shimmer",
+     "odds": {
+      "Hobby": "1:1,583",
+      "Value SE": "1:28,412",
+      "Value Box EA": "1:28,412",
+      "Value Box CEE": "1:28,412"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Wolverine Yellow & Blue X-Fractor",
+     "odds": {
+      "Hobby": "1:2,968",
+      "Value SE": "1:33,652",
+      "Value Box EA": "1:33,652",
+      "Value Box CEE": "1:33,652"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:3,957",
+      "Value SE": "1:71,202",
+      "Value Box EA": "1:71,202",
+      "Value Box CEE": "1:71,202"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Deadpool Red & Black Wave",
+     "odds": {
+      "Hobby": "1:9,497",
+      "Value SE": "1:88,464",
+      "Value Box EA": "1:88,464",
+      "Value Box CEE": "1:88,464"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:9,497",
+      "Value SE": "1:88,464",
+      "Value Box EA": "1:88,464",
+      "Value Box CEE": "1:88,464"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:39,568",
+      "Value SE": "1:686,890",
+      "Value Box EA": "1:686,890",
+      "Value Box CEE": "1:686,890"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": true
+    },
+    {
+     "name": "Gold Refractor",
+     "odds": {
+      "Hobby": "1:792",
+      "Value SE": "1:14,206",
+      "Value Box EA": "1:14,206",
+      "Value Box CEE": "1:14,206"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ]
+  },
+  {
+   "key": "FUTURE STARS",
+   "name": "Future Stars",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "FS-1",
+     "name": "Cowboypool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-2",
+     "name": "Welshpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-3",
+     "name": "Babypool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-4",
+     "name": "Golden Age Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-5",
+     "name": "Deadpool 2099",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-6",
+     "name": "Headpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-7",
+     "name": "Kidpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-8",
+     "name": "Dogpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-9",
+     "name": "Ladypool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-10",
+     "name": "Zenpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:8",
+      "Value SE": "1:19",
+      "Value Box EA": "1:19",
+      "Value Box CEE": "1:19"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Shimmer",
+     "odds": {
+      "Hobby": "1:1,583",
+      "Value SE": "1:28,412",
+      "Value Box EA": "1:28,412",
+      "Value Box CEE": "1:28,412"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Wolverine Yellow & Blue X-Fractor",
+     "odds": {
+      "Hobby": "1:2,968",
+      "Value SE": "1:33,652",
+      "Value Box EA": "1:33,652",
+      "Value Box CEE": "1:33,652"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:3,957",
+      "Value SE": "1:71,202",
+      "Value Box EA": "1:71,202",
+      "Value Box CEE": "1:71,202"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Deadpool Red & Black Wave",
+     "odds": {
+      "Hobby": "1:9,497",
+      "Value SE": "1:88,464",
+      "Value Box EA": "1:88,464",
+      "Value Box CEE": "1:88,464"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:9,497",
+      "Value SE": "1:88,464",
+      "Value Box EA": "1:88,464",
+      "Value Box CEE": "1:88,464"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:39,568",
+      "Value SE": "1:686,890",
+      "Value Box EA": "1:686,890",
+      "Value Box CEE": "1:686,890"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": true
+    },
+    {
+     "name": "Gold Refractor",
+     "odds": {
+      "Hobby": "1:792",
+      "Value SE": "1:14,206",
+      "Value Box EA": "1:14,206",
+      "Value Box CEE": "1:14,206"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ]
+  },
+  {
+   "key": "TOPPS ORIGINALS",
+   "name": "Topps Originals",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "TO-1",
+     "name": "Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TO-2",
+     "name": "Psylocke",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TO-3",
+     "name": "Lady Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TO-4",
+     "name": "Juggernaut",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TO-5",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TO-6",
+     "name": "Cable",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TO-7",
+     "name": "Colossus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TO-8",
+     "name": "Gambit",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TO-9",
+     "name": "X-23",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TO-10",
+     "name": "Sabretooth",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:475",
+      "Value SE": "1:11,805",
+      "Value Box EA": "1:11,805",
+      "Value Box CEE": "1:11,805"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Shimmer",
+     "odds": {
+      "Hobby": "1:1,349",
+      "Value SE": "1:78,120",
+      "Value Box EA": "1:78,120",
+      "Value Box CEE": "1:78,120"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Wolverine Yellow & Blue X-Fractor",
+     "odds": {
+      "Hobby": "1:2,283",
+      "Value SE": "1:140,280",
+      "Value Box EA": "1:140,280",
+      "Value Box CEE": "1:140,280"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:3,710",
+      "Value SE": "1:112,140",
+      "Value Box EA": "1:112,140",
+      "Value Box CEE": "1:112,140"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Deadpool Red & Black Wave",
+     "odds": {
+      "Hobby": "1:7,810",
+      "Value SE": "1:140,280",
+      "Value Box EA": "1:140,280",
+      "Value Box CEE": "1:140,280"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:8,021",
+      "Value SE": "1:156,240",
+      "Value Box EA": "1:156,240",
+      "Value Box CEE": "1:156,240"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:37,095",
+      "Value SE": "1:1,093,680",
+      "Value Box EA": "1:1,093,680",
+      "Value Box CEE": "1:1,093,680"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "10005 FIRE",
+   "name": "10005 Fire",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "FO-1",
+     "name": "Pyro",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FO-2",
+     "name": "Cassandra Nova",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FO-3",
+     "name": "X-23",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FO-4",
+     "name": "Juggernaut",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FO-5",
+     "name": "Colossus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FO-6",
+     "name": "Sabretooth",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FO-7",
+     "name": "Peter",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FO-9",
+     "name": "Negasonic Teenage Warhead",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FO-10",
+     "name": "Mr. Paradox",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Unnumbered Refractor",
+     "odds": {
+      "Hobby": "1:1,017",
+      "Value SE": "1:22,428",
+      "Value Box EA": "1:22,428",
+      "Value Box CEE": "1:22,428"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Wolverine Yellow & Blue X-Fractor",
+     "odds": {
+      "Hobby": "1:2,723",
+      "Value SE": "1:72,982",
+      "Value Box EA": "1:72,982",
+      "Value Box CEE": "1:72,982"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:3,905",
+      "Value SE": "1:145,964",
+      "Value Box EA": "1:145,964",
+      "Value Box CEE": "1:145,964"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Deadpool Red & Black Wave",
+     "odds": {
+      "Hobby": "1:7,610",
+      "Value SE": "1:291,928",
+      "Value Box EA": "1:291,928",
+      "Value Box CEE": "1:291,928"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:7,610",
+      "Value SE": "1:291,928",
+      "Value Box EA": "1:291,928",
+      "Value Box CEE": "1:291,928"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:37,095",
+      "Value SE": "1:1,459,640",
+      "Value Box EA": "1:1,459,640",
+      "Value Box CEE": "1:1,459,640"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "BEST BUBS",
+   "name": "Best Bubs",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "NC-1",
+     "name": "Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "NC-2",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "NC-3",
+     "name": "Blind Al",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "NC-4",
+     "name": "Dogpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "NC-5",
+     "name": "Vanessa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "NC-6",
+     "name": "Peter",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "NC-8",
+     "name": "Negasonic Teenage Warhead",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "NC-9",
+     "name": "X-23",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "NC-10",
+     "name": "Johnny Storm",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Unnumbered Refractor",
+     "odds": {
+      "Hobby": "1:1,017",
+      "Value SE": "1:22,428",
+      "Value Box EA": "1:22,428",
+      "Value Box CEE": "1:22,428"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Wolverine Yellow & Blue X-Fractor",
+     "odds": {
+      "Hobby": "1:2,723",
+      "Value SE": "1:72,982",
+      "Value Box EA": "1:72,982",
+      "Value Box CEE": "1:72,982"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:3,905",
+      "Value SE": "1:145,964",
+      "Value Box EA": "1:145,964",
+      "Value Box CEE": "1:145,964"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Deadpool Red & Black Wave",
+     "odds": {
+      "Hobby": "1:7,610",
+      "Value SE": "1:291,928",
+      "Value Box EA": "1:291,928",
+      "Value Box CEE": "1:291,928"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:7,610",
+      "Value SE": "1:291,928",
+      "Value Box EA": "1:291,928",
+      "Value Box CEE": "1:291,928"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:37,095",
+      "Value SE": "1:1,459,640",
+      "Value Box EA": "1:1,459,640",
+      "Value Box CEE": "1:1,459,640"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "LOOKING FOR LOGAN",
+   "name": "Looking For Logan",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "LL-1",
+     "name": "Classic Brown-and-Tan Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "LL-2",
+     "name": "The Cavillrine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "LL-3",
+     "name": "Short King Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "LL-4",
+     "name": "Fever Dream Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "LL-5",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Unnumbered Refractor",
+     "odds": {
+      "Hobby": "1:5,936",
+      "Value SE": "1:28,782",
+      "Value Box EA": "1:28,782",
+      "Value Box CEE": "1:28,782"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Wolverine Yellow & Blue X-Fractor",
+     "odds": {
+      "Hobby": "1:4,430",
+      "Value SE": "1:291,928",
+      "Value Box EA": "1:291,928",
+      "Value Box CEE": "1:291,928"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:6,745",
+      "Value SE": "1:364,910",
+      "Value Box EA": "1:364,910",
+      "Value Box CEE": "1:364,910"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Deadpool Red & Black Wave",
+     "odds": {
+      "Hobby": "1:13,490",
+      "Value SE": "1:729,820",
+      "Value Box EA": "1:729,820",
+      "Value Box CEE": "1:729,820"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:13,490",
+      "Value SE": "1:729,820",
+      "Value Box EA": "1:729,820",
+      "Value Box CEE": "1:729,820"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:74,190",
+      "Value SE": "1:1,459,640",
+      "Value Box EA": "1:1,459,640",
+      "Value Box CEE": "1:1,459,640"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "INDESTRUCTIBLE",
+   "name": "Indestructible",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "I-1",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "I-2",
+     "name": "Dogpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "I-3",
+     "name": "X-23",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "I-4",
+     "name": "Juggernaut",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "I-5",
+     "name": "Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Black Lazer",
+     "odds": {
+      "Hobby": "1:6,183",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Lazer",
+     "odds": {
+      "Hobby": "1:12,365",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:59,352",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "DEADPOOL REFLECTIONS",
+   "name": "Deadpool Reflections",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "DE-1",
+     "name": "Psylocke & Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DE-2",
+     "name": "Wolverine & Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DE-3",
+     "name": "Cable & Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DE-4",
+     "name": "Deadpool & Colossus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DE-5",
+     "name": "Wolverine & Gambit",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Unnumbered Refractor",
+     "odds": {
+      "Hobby": "1:1,188",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Kaleidoscope",
+     "odds": {
+      "Hobby": "1:2,494",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Shimmer",
+     "odds": {
+      "Hobby": "1:6,183",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "RayWave",
+     "odds": {
+      "Hobby": "1:12,365",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:59,352",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "HIDDEN GEMS",
+   "name": "Hidden Gems",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "HG-1",
+     "name": "Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HG-2",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HG-3",
+     "name": "Cassandra Nova",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HG-4",
+     "name": "X-23",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HG-5",
+     "name": "Pyro",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Emerald",
+     "odds": {
+      "Hobby": "1:1,484",
+      "Value SE": "1:29,559",
+      "Value Box EA": "1:29,559",
+      "Value Box CEE": "1:29,559"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Alexandrite",
+     "odds": {
+      "Hobby": "1:14,838",
+      "Value SE": "1:364,910",
+      "Value Box EA": "1:364,910",
+      "Value Box CEE": "1:364,910"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Citrine",
+     "odds": {
+      "Hobby": "1:6,902",
+      "Value SE": "1:291,928",
+      "Value Box EA": "1:291,928",
+      "Value Box CEE": "1:291,928"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Painite",
+     "odds": {
+      "Hobby": "1:74,190",
+      "Value SE": "1:1,459,640",
+      "Value Box EA": "1:1,459,640",
+      "Value Box CEE": "1:1,459,640"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ]
+  },
+  {
+   "key": "THE VOID",
+   "name": "The Void",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "TV-1",
+     "name": "Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TV-2",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TV-3",
+     "name": "Cassandra Nova",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TV-4",
+     "name": "Pyro",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TV-5",
+     "name": "Juggernaut",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TV-6",
+     "name": "X-23",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TV-7",
+     "name": "Sabretooth",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TV-8",
+     "name": "Toad",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TV-9",
+     "name": "Azazel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TV-10",
+     "name": "Russian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Lava Refractor",
+     "odds": {
+      "Hobby": "1:1,484",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Wolverine Yellow & Blue X-Fractor",
+     "odds": {
+      "Hobby": "1:2,076",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:3,124",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Deadpool Red & Black Wave",
+     "odds": {
+      "Hobby": "1:6,183",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:6,183",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:29,676",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "DEADPOOL ICONS",
+   "name": "Deadpool Icons",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "DI-1",
+     "name": "Deadpool",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-2",
+     "name": "Cable",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-3",
+     "name": "Domino",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-4",
+     "name": "Gambit",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-5",
+     "name": "X-23",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-6",
+     "name": "Nightcrawler",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-7",
+     "name": "Elektra",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-8",
+     "name": "Blade",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-9",
+     "name": "Rogue",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-10",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Refractor",
+     "odds": {
+      "Hobby": "-",
+      "Value SE": "1:4",
+      "Value Box EA": "1:4",
+      "Value Box CEE": "1:4"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Shimmer",
+     "odds": {
+      "Hobby": "-",
+      "Value SE": "1:6,082",
+      "Value Box EA": "1:6,082",
+      "Value Box CEE": "1:6,082"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Wolverine Yellow & Blue X-Fractor",
+     "odds": {
+      "Hobby": "-",
+      "Value SE": "1:10,137",
+      "Value Box EA": "1:10,137",
+      "Value Box CEE": "1:10,137"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "-",
+      "Value SE": "1:15,205",
+      "Value Box EA": "1:15,205",
+      "Value Box CEE": "1:15,205"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Deadpool Red & Black Wave",
+     "odds": {
+      "Hobby": "-",
+      "Value SE": "1:31,057",
+      "Value Box EA": "1:31,057",
+      "Value Box CEE": "1:31,057"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "-",
+      "Value SE": "1:31,057",
+      "Value Box EA": "1:31,057",
+      "Value Box CEE": "1:31,057"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "-",
+      "Value SE": "1:208,520",
+      "Value Box EA": "1:208,520",
+      "Value Box CEE": "1:208,520"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": true
+    },
+    {
+     "name": "Gold Refractor",
+     "odds": {
+      "Hobby": "-",
+      "Value SE": "1:3,061",
+      "Value Box EA": "1:3,061",
+      "Value Box CEE": "1:3,061"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ]
+  },
+  {
+   "key": "TOPPS CHROME AUTOGRAPH CARDS",
+   "name": "Topps Chrome Autograph Cards",
+   "kind": "auto",
+   "cards": [
+    {
+     "no": "TC-AR",
+     "name": "Aaron W. Reed",
+     "sub": "Juggernaut",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Aaron W. Reed",
+       "character": "Juggernaut",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-AS",
+     "name": "Aaron Stanford",
+     "sub": "Pyro",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Aaron Stanford",
+       "character": "Pyro",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-BC",
+     "name": "Billy Clements",
+     "sub": "Russian",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Billy Clements",
+       "character": "Russian",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-BH",
+     "name": "Brianna Hildebrand",
+     "sub": "Negasonic Teenage Warhead",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Brianna Hildebrand",
+       "character": "Negasonic Teenage Warhead",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-CS",
+     "name": "Curtis Small",
+     "sub": "Bullseye",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Curtis Small",
+       "character": "Bullseye",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-DK",
+     "name": "Dafne Keen",
+     "sub": "X-23",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Dafne Keen",
+       "character": "X-23",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-DR",
+     "name": "Daniel Medina Ramos",
+     "sub": "Toad",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Daniel Medina Ramos",
+       "character": "Toad",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-EC",
+     "name": "Emma Corrin",
+     "sub": "Cassandra Nova",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Emma Corrin",
+       "character": "Cassandra Nova",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-EM",
+     "name": "Eduardo Gago Muñoz",
+     "sub": "Azazel",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Eduardo Gago Muñoz",
+       "character": "Azazel",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-HC",
+     "name": "Henry Cavill",
+     "sub": "The Cavillrine",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Henry Cavill",
+       "character": "The Cavillrine",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-HJ",
+     "name": "Hugh Jackman",
+     "sub": "Wolverine",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Hugh Jackman",
+       "character": "Wolverine",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-JB",
+     "name": "Josh Brolin",
+     "sub": "Cable",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Josh Brolin",
+       "character": "Cable",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-JD",
+     "name": "James Dryden",
+     "sub": "TVA Tech",
+     "extra": "",
+     "signers": [
+      {
+       "name": "James Dryden",
+       "character": "TVA Tech",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-JL",
+     "name": "Jade Lye",
+     "sub": "Lady Deathstrike",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Jade Lye",
+       "character": "Lady Deathstrike",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-KS",
+     "name": "Karan Soni",
+     "sub": "Dopinder",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Karan Soni",
+       "character": "Dopinder",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-LT",
+     "name": "Lewis Tan",
+     "sub": "Shatterstar",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Lewis Tan",
+       "character": "Shatterstar",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-LU",
+     "name": "Leslie Uggams",
+     "sub": "Blind Al",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Leslie Uggams",
+       "character": "Blind Al",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-NC",
+     "name": "Nilly Cetin",
+     "sub": "Quill",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Nilly Cetin",
+       "character": "Quill",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-NF",
+     "name": "Nathan Fillion",
+     "sub": "Headpool",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Nathan Fillion",
+       "character": "Headpool",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-PM",
+     "name": "Paul Mullin",
+     "sub": "Welshpool",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Paul Mullin",
+       "character": "Welshpool",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-RB",
+     "name": "Rob Delaney",
+     "sub": "Peter",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Rob Delaney",
+       "character": "Peter",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-RR",
+     "name": "Ryan Reynolds",
+     "sub": "Deadpool",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ryan Reynolds",
+       "character": "Deadpool",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-SZ",
+     "name": "Stefan Kapičić",
+     "sub": "Colossus",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Stefan Kapičić",
+       "character": "Colossus",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-TC",
+     "name": "Terry Crews",
+     "sub": "Bedlam",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Terry Crews",
+       "character": "Bedlam",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-TM",
+     "name": "Tyler Mane",
+     "sub": "Sabretooth",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Tyler Mane",
+       "character": "Sabretooth",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TC-WB",
+     "name": "Wunmi Mosaku",
+     "sub": "B-15",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Wunmi Mosaku",
+       "character": "B-15",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Refractor",
+     "odds": {
+      "Hobby": "1:46",
+      "Value SE": "1:2,243",
+      "Value Box EA": "1:2,243",
+      "Value Box CEE": "1:2,243"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Aqua Refractor",
+     "odds": {
+      "Hobby": "1:130",
+      "Value SE": "1:1,226",
+      "Value Box EA": "1:1,226",
+      "Value Box CEE": "1:1,226"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Green/Aqua RayWave Refractor",
+     "odds": {
+      "Hobby": "1:138",
+      "Value SE": "1:1,632",
+      "Value Box EA": "1:1,632",
+      "Value Box CEE": "1:1,632"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Green Refractor",
+     "odds": {
+      "Hobby": "1:184",
+      "Value SE": "1:2,465",
+      "Value Box EA": "1:2,465",
+      "Value Box CEE": "1:2,465"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Dogpool Refractor",
+     "odds": {
+      "Hobby": "1:243",
+      "Value SE": "1:3,263",
+      "Value Box EA": "1:3,263",
+      "Value Box CEE": "1:3,263"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Gold RayWave",
+     "odds": {
+      "Hobby": "1:322",
+      "Value SE": "1:6,100",
+      "Value Box EA": "1:6,100",
+      "Value Box CEE": "1:6,100"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Human Torch Lava (Red & Orange)",
+     "odds": {
+      "Hobby": "1:416",
+      "Value SE": "1:7,491",
+      "Value Box EA": "1:7,491",
+      "Value Box CEE": "1:7,491"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Shimmer",
+     "odds": {
+      "Hobby": "1:586",
+      "Value SE": "1:12,019",
+      "Value Box EA": "1:12,019",
+      "Value Box CEE": "1:12,019"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Wolverine Yellow & Blue X-Fractor",
+     "odds": {
+      "Hobby": "1:983",
+      "Value SE": "1:20,040",
+      "Value Box EA": "1:20,040",
+      "Value Box CEE": "1:20,040"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:1,470",
+      "Value SE": "1:28,782",
+      "Value Box EA": "1:28,782",
+      "Value Box CEE": "1:28,782"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Deadpool Red & Black Wave",
+     "odds": {
+      "Hobby": "1:2,968",
+      "Value SE": "1:56,070",
+      "Value Box EA": "1:56,070",
+      "Value Box CEE": "1:56,070"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:2,939",
+      "Value SE": "1:56,070",
+      "Value Box EA": "1:56,070",
+      "Value Box CEE": "1:56,070"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:15,619",
+      "Value SE": "1:273,420",
+      "Value Box EA": "1:273,420",
+      "Value Box CEE": "1:273,420"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "BEST BUBS AUTOGRAPH CARDS",
+   "name": "Best Bubs Autograph Cards",
+   "kind": "auto",
+   "cards": [
+    {
+     "no": "NA-AS",
+     "name": "Aaron Stanford",
+     "sub": "Pyro",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Aaron Stanford",
+       "character": "Pyro",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "NA-BH",
+     "name": "Brianna Hildebrand",
+     "sub": "Negasonic Teenage Warhead",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Brianna Hildebrand",
+       "character": "Negasonic Teenage Warhead",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "NA-CE",
+     "name": "Chris Evans",
+     "sub": "Johnny Storm",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Chris Evans",
+       "character": "Johnny Storm",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "NA-DK",
+     "name": "Dafne Keen",
+     "sub": "X-23",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Dafne Keen",
+       "character": "X-23",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "NA-EC",
+     "name": "Emma Corrin",
+     "sub": "Cassandra Nova",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Emma Corrin",
+       "character": "Cassandra Nova",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "NA-HC",
+     "name": "Henry Cavill",
+     "sub": "The Cavillrine",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Henry Cavill",
+       "character": "The Cavillrine",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "NA-HJ",
+     "name": "Hugh Jackman",
+     "sub": "Wolverine",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Hugh Jackman",
+       "character": "Wolverine",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "NA-KS",
+     "name": "Karan Soni",
+     "sub": "Dopinder",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Karan Soni",
+       "character": "Dopinder",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "NA-LU",
+     "name": "Leslie Uggams",
+     "sub": "Blind Al",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Leslie Uggams",
+       "character": "Blind Al",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "NA-NF",
+     "name": "Nathan Fillion",
+     "sub": "Headpool",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Nathan Fillion",
+       "character": "Headpool",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "NA-PM",
+     "name": "Paul Mullin",
+     "sub": "Welshpool",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Paul Mullin",
+       "character": "Welshpool",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "NA-RD",
+     "name": "Rob Delaney",
+     "sub": "Peter",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Rob Delaney",
+       "character": "Peter",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "NA-RR",
+     "name": "Ryan Reynolds",
+     "sub": "Deadpool",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ryan Reynolds",
+       "character": "Deadpool",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Refractor",
+     "odds": {
+      "Hobby": "1:171",
+      "Value SE": "1:2,004",
+      "Value Box EA": "1:2,004",
+      "Value Box CEE": "1:2,004"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Shimmer",
+     "odds": {
+      "Hobby": "1:1,331",
+      "Value SE": "1:15,866",
+      "Value Box EA": "1:15,866",
+      "Value Box CEE": "1:15,866"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Wolverine Yellow & Blue X-Fractor",
+     "odds": {
+      "Hobby": "1:1,879",
+      "Value SE": "1:45,614",
+      "Value Box EA": "1:45,614",
+      "Value Box CEE": "1:45,614"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:2,800",
+      "Value SE": "1:72,982",
+      "Value Box EA": "1:72,982",
+      "Value Box CEE": "1:72,982"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Deadpool Red & Black Wave",
+     "odds": {
+      "Hobby": "1:5,936",
+      "Value SE": "1:104,260",
+      "Value Box EA": "1:104,260",
+      "Value Box CEE": "1:104,260"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:5,936",
+      "Value SE": "1:104,260",
+      "Value Box EA": "1:104,260",
+      "Value Box CEE": "1:104,260"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:26,979",
+      "Value SE": "1:486,547",
+      "Value Box EA": "1:486,547",
+      "Value Box CEE": "1:486,547"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "ON CARD DUAL INSCRIPTIONS BOOK CARD",
+   "name": "On Card Dual Inscriptions Book Card",
+   "kind": "auto",
+   "cards": [
+    {
+     "no": "OC-RH",
+     "name": "Hugh Jackman / Ryan Reynolds",
+     "sub": "Wolverine / Deadpool",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Hugh Jackman",
+       "character": "Wolverine",
+       "extra": ""
+      },
+      {
+       "name": "Ryan Reynolds",
+       "character": "Deadpool",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Refractor",
+     "odds": {
+      "Hobby": "1:17,457",
+      "Value SE": "1:364,560",
+      "Value Box EA": "1:364,560",
+      "Value Box CEE": "1:364,560"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black \"Takeover\"",
+     "odds": {
+      "Hobby": "1:32,974",
+      "Value SE": "1:1,093,680",
+      "Value Box EA": "1:1,093,680",
+      "Value Box CEE": "1:1,093,680"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red \"Takeover\"",
+     "odds": {
+      "Hobby": "1:74,190",
+      "Value SE": "1:1,093,680",
+      "Value Box EA": "1:1,093,680",
+      "Value Box CEE": "1:1,093,680"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:296,760",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "TOPPS CHROME DUAL AUTOGRAPHS",
+   "name": "Topps Chrome Dual Autographs",
+   "kind": "auto",
+   "cards": [
+    {
+     "no": "TD-AD",
+     "name": "Daniel Medina Ramos / Aaron Stanford",
+     "sub": "Toad / Pyro",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Daniel Medina Ramos",
+       "character": "Toad",
+       "extra": ""
+      },
+      {
+       "name": "Aaron Stanford",
+       "character": "Pyro",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TD-AE",
+     "name": "Emma Corrin / Aaron Stanford",
+     "sub": "Cassandra Nova / Pyro",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Emma Corrin",
+       "character": "Cassandra Nova",
+       "extra": ""
+      },
+      {
+       "name": "Aaron Stanford",
+       "character": "Pyro",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TD-HD",
+     "name": "Hugh Jackman / Dafne Keen",
+     "sub": "Wolverine / X-23",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Hugh Jackman",
+       "character": "Wolverine",
+       "extra": ""
+      },
+      {
+       "name": "Dafne Keen",
+       "character": "X-23",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TD-HH",
+     "name": "Henry Cavill / Hugh Jackman",
+     "sub": "The Cavillrine / Wolverine",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Henry Cavill",
+       "character": "The Cavillrine",
+       "extra": ""
+      },
+      {
+       "name": "Hugh Jackman",
+       "character": "Wolverine",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TD-LK",
+     "name": "Karan Soni / Leslie Uggams",
+     "sub": "Dopinder / Blind Al",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Karan Soni",
+       "character": "Dopinder",
+       "extra": ""
+      },
+      {
+       "name": "Leslie Uggams",
+       "character": "Blind Al",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TD-LR",
+     "name": "Leslie Uggams / Rob Delaney",
+     "sub": "Blind Al / Peter",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Leslie Uggams",
+       "character": "Blind Al",
+       "extra": ""
+      },
+      {
+       "name": "Rob Delaney",
+       "character": "Peter",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TD-RC",
+     "name": "Ryan Reynolds / Henry Cavill",
+     "sub": "Deadpool / The Cavillrine",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ryan Reynolds",
+       "character": "Deadpool",
+       "extra": ""
+      },
+      {
+       "name": "Henry Cavill",
+       "character": "The Cavillrine",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TD-RH",
+     "name": "Ryan Reynolds / Hugh Jackman",
+     "sub": "Deadpool / Wolverine",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ryan Reynolds",
+       "character": "Deadpool",
+       "extra": ""
+      },
+      {
+       "name": "Hugh Jackman",
+       "character": "Wolverine",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TH-TA",
+     "name": "Aaron Stanford / Tyler Mane",
+     "sub": "Pyro / Sabretooth",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Aaron Stanford",
+       "character": "Pyro",
+       "extra": ""
+      },
+      {
+       "name": "Tyler Mane",
+       "character": "Sabretooth",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Refractor",
+     "odds": {
+      "Hobby": "1:2,283",
+      "Value SE": "1:21,033",
+      "Value Box EA": "1:21,033",
+      "Value Box CEE": "1:21,033"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Gold RayWave",
+     "odds": {
+      "Hobby": "1:1,492",
+      "Value SE": "1:33,946",
+      "Value Box EA": "1:33,946",
+      "Value Box CEE": "1:33,946"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Human Torch Lava (Red & Orange)",
+     "odds": {
+      "Hobby": "1:931",
+      "Value SE": "1:69,507",
+      "Value Box EA": "1:69,507",
+      "Value Box CEE": "1:69,507"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Shimmer",
+     "odds": {
+      "Hobby": "1:1,515",
+      "Value SE": "1:66,348",
+      "Value Box EA": "1:66,348",
+      "Value Box CEE": "1:66,348"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Wolverine Yellow & Blue X-Fractor",
+     "odds": {
+      "Hobby": "1:2,413",
+      "Value SE": "1:182,455",
+      "Value Box EA": "1:182,455",
+      "Value Box CEE": "1:182,455"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:3,576",
+      "Value SE": "1:291,928",
+      "Value Box EA": "1:291,928",
+      "Value Box CEE": "1:291,928"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Deadpool Red & Black Wave",
+     "odds": {
+      "Hobby": "1:7,419",
+      "Value SE": "1:364,910",
+      "Value Box EA": "1:364,910",
+      "Value Box CEE": "1:364,910"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:7,419",
+      "Value SE": "1:364,910",
+      "Value Box EA": "1:364,910",
+      "Value Box CEE": "1:364,910"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:32,974",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "MARVEL COMIC BOOK ARTIST AUTOGRAPHS",
+   "name": "Marvel Comic Book Artist Autographs",
+   "kind": "auto",
+   "cards": [
+    {
+     "no": "MCBA-CB",
+     "name": "Carlo Barberi",
+     "sub": "",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Carlo Barberi",
+       "character": "",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "MCBA-EMC",
+     "name": "Ed McGuinness",
+     "sub": "",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ed McGuinness",
+       "character": "",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "MCBA-MB",
+     "name": "Mark Brooks",
+     "sub": "",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Mark Brooks",
+       "character": "",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "MCBA-MM",
+     "name": "Mike McKone",
+     "sub": "",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Mike McKone",
+       "character": "",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "MCBA-PM",
+     "name": "Paco Medina",
+     "sub": "",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Paco Medina",
+       "character": "",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "MCBA-RB",
+     "name": "Ryan Brown",
+     "sub": "",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ryan Brown",
+       "character": "",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Refractor",
+     "odds": {
+      "Hobby": "1:201",
+      "Value SE": "1:5,612",
+      "Value Box EA": "1:5,612",
+      "Value Box CEE": "1:5,613"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Gold RayWave",
+     "odds": {
+      "Hobby": "1:1,202",
+      "Value SE": "1:35,070",
+      "Value Box EA": "1:35,070",
+      "Value Box CEE": "1:35,070"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Human Torch Lava (Red & Orange)",
+     "odds": {
+      "Hobby": "1:1,448",
+      "Value SE": "1:74,760",
+      "Value Box EA": "1:74,760",
+      "Value Box CEE": "1:74,760"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Shimmer",
+     "odds": {
+      "Hobby": "1:2,394",
+      "Value SE": "1:66,348",
+      "Value Box EA": "1:66,348",
+      "Value Box CEE": "1:66,348"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Wolverine Yellow & Blue X-Fractor",
+     "odds": {
+      "Hobby": "1:3,710",
+      "Value SE": "1:182,455",
+      "Value Box EA": "1:182,455",
+      "Value Box CEE": "1:182,455"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:5,496",
+      "Value SE": "1:291,928",
+      "Value Box EA": "1:291,928",
+      "Value Box CEE": "1:291,928"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Deadpool Red & Black Wave",
+     "odds": {
+      "Hobby": "1:11,871",
+      "Value SE": "1:364,910",
+      "Value Box EA": "1:364,910",
+      "Value Box CEE": "1:364,910"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:11,871",
+      "Value SE": "1:364,910",
+      "Value Box EA": "1:364,910",
+      "Value Box CEE": "1:364,910"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:49,460",
+      "Value SE": "-",
+      "Value Box EA": "-",
+      "Value Box CEE": "-"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": true
+    },
+    {
+     "name": "Green Refractor",
+     "odds": {
+      "Hobby": "1:592",
+      "Value SE": "1:19,462",
+      "Value Box EA": "1:19,462",
+      "Value Box CEE": "1:19,462"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ]
+  },
+  {
+   "key": "DEADPOOL AUTOGRAPHS",
+   "name": "Deadpool Autographs",
+   "kind": "auto",
+   "cards": [
+    {
+     "no": "TC-D",
+     "name": "Peggy the Dog",
+     "sub": "Dogpool",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Peggy the Dog",
+       "character": "Dogpool",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:990",
+      "Value SE": "1:17,535",
+      "Value Box EA": "1:17,535",
+      "Value Box CEE": "1:17,535"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Gold",
+     "odds": {
+      "Hobby": "1:7,419",
+      "Value SE": "1:224,280",
+      "Value Box EA": "1:224,280",
+      "Value Box CEE": "1:224,280"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange",
+     "odds": {
+      "Hobby": "1:14,838",
+      "Value SE": "1:364,560",
+      "Value Box EA": "1:364,560",
+      "Value Box CEE": "1:364,560"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black",
+     "odds": {
+      "Hobby": "1:32,974",
+      "Value SE": "1:1,093,680",
+      "Value Box EA": "1:1,093,680",
+      "Value Box CEE": "1:1,093,680"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red",
+     "odds": {
+      "Hobby": "1:74,190",
+      "Value SE": "1:1,093,680",
+      "Value Box EA": "1:1,093,680",
+      "Value Box CEE": "1:1,093,680"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ]
+  }
+ ],
+ "sketch": {
+  "artists": 148,
+  "odds": [
+   {
+    "name": "Sketch Card",
+    "odds": {
+     "Hobby": "1:75",
+     "Value SE": "-",
+     "Value Box EA": "-",
+     "Value Box CEE": "-"
+    },
+    "only": "Hobby",
+    "run": null,
+    "oneOfOne": false
+   },
+   {
+    "name": "Silver Foil",
+    "odds": {
+     "Hobby": "1:160",
+     "Value SE": "-",
+     "Value Box EA": "-",
+     "Value Box CEE": "-"
+    },
+    "only": "Hobby",
+    "run": null,
+    "oneOfOne": false
+   },
+   {
+    "name": "Gold Foil",
+    "odds": {
+     "Hobby": "1:673",
+     "Value SE": "-",
+     "Value Box EA": "-",
+     "Value Box CEE": "-"
+    },
+    "only": "Hobby",
+    "run": null,
+    "oneOfOne": false
+   },
+   {
+    "name": "Black Foil",
+    "odds": {
+     "Hobby": "1:1,492",
+     "Value SE": "-",
+     "Value Box EA": "-",
+     "Value Box CEE": "-"
+    },
+    "only": "Hobby",
+    "run": null,
+    "oneOfOne": false
+   }
+  ]
+ },
+ "oddsTable": [
+  {
+   "name": "Base Cards",
+   "odds": {
+    "Hobby": "1:1",
+    "Value SE": "1:1",
+    "Value Box EA": "1:1",
+    "Value Box CEE": "1:1"
+   }
+  },
+  {
+   "name": "Base Cards Refractor Parallel",
+   "odds": {
+    "Hobby": "1:2",
+    "Value SE": "1:4",
+    "Value Box EA": "1:4",
+    "Value Box CEE": "1:4"
+   }
+  },
+  {
+   "name": "Base Cards Prism Refractor Parallel",
+   "odds": {
+    "Hobby": "1:3",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Base Cards Mini Diamonds Parallel",
+   "odds": {
+    "Hobby": "-",
+    "Value SE": "1:4",
+    "Value Box EA": "1:4",
+    "Value Box CEE": "1:4"
+   }
+  },
+  {
+   "name": "Base Cards Yellow Wave Parallel",
+   "odds": {
+    "Hobby": "1:16",
+    "Value SE": "1:73",
+    "Value Box EA": "1:73",
+    "Value Box CEE": "1:73"
+   }
+  },
+  {
+   "name": "Base Cards Pink Shimmer Parallel",
+   "odds": {
+    "Hobby": "1:20",
+    "Value SE": "1:108",
+    "Value Box EA": "1:108",
+    "Value Box CEE": "1:108"
+   }
+  },
+  {
+   "name": "Base Cards Purple Wave Parallel",
+   "odds": {
+    "Hobby": "1:22",
+    "Value SE": "1:148",
+    "Value Box EA": "1:148",
+    "Value Box CEE": "1:148"
+   }
+  },
+  {
+   "name": "Base Cards Aqua Refractor Parallel",
+   "odds": {
+    "Hobby": "1:26",
+    "Value SE": "1:195",
+    "Value Box EA": "1:195",
+    "Value Box CEE": "1:195"
+   }
+  },
+  {
+   "name": "Base Cards Green/Aqua Raywave Refractor Parallel",
+   "odds": {
+    "Hobby": "1:33",
+    "Value SE": "1:274",
+    "Value Box EA": "1:274",
+    "Value Box CEE": "1:274"
+   }
+  },
+  {
+   "name": "Base Cards Green Refractor Parallel",
+   "odds": {
+    "Hobby": "1:60",
+    "Value SE": "1:328",
+    "Value Box EA": "1:328",
+    "Value Box CEE": "1:328"
+   }
+  },
+  {
+   "name": "Base Cards Green Lava Parallel",
+   "odds": {
+    "Hobby": "1:32",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Base Cards Dogpool Refractor Parallel",
+   "odds": {
+    "Hobby": "1:50",
+    "Value SE": "1:1,253",
+    "Value Box EA": "1:1,253",
+    "Value Box CEE": "1:1,253"
+   }
+  },
+  {
+   "name": "Base Cards Gold Raywave Parallel",
+   "odds": {
+    "Hobby": "1:75",
+    "Value SE": "1:1,879",
+    "Value Box EA": "1:1,879",
+    "Value Box CEE": "1:1,879"
+   }
+  },
+  {
+   "name": "Base Cards TVA Takeover Refractor Parallel",
+   "odds": {
+    "Hobby": "1:78",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Base Cards Human Torch Lava Parallel (Red & Orange)",
+   "odds": {
+    "Hobby": "1:99",
+    "Value SE": "1:2,011",
+    "Value Box EA": "1:2,011",
+    "Value Box CEE": "1:2,011"
+   }
+  },
+  {
+   "name": "Base Cards Orange Shimmer Parallel",
+   "odds": {
+    "Hobby": "1:149",
+    "Value SE": "1:3,762",
+    "Value Box EA": "1:3,762",
+    "Value Box CEE": "1:3,762"
+   }
+  },
+  {
+   "name": "Base Cards Wolverine Yellow & Blue X-Fractor Parallel",
+   "odds": {
+    "Hobby": "1:270",
+    "Value SE": "1:4,384",
+    "Value Box EA": "1:4,384",
+    "Value Box CEE": "1:4,384"
+   }
+  },
+  {
+   "name": "Base Cards Black Refractor Parallel",
+   "odds": {
+    "Hobby": "1:371",
+    "Value SE": "1:9,418",
+    "Value Box EA": "1:9,418",
+    "Value Box CEE": "1:9,418"
+   }
+  },
+  {
+   "name": "Base Cards Black Lava Parallel",
+   "odds": {
+    "Hobby": "1:311",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Base Cards Deadpool Red & Black Wave Parallel",
+   "odds": {
+    "Hobby": "1:660",
+    "Value SE": "1:54,061",
+    "Value Box EA": "1:54,061",
+    "Value Box CEE": "1:54,061"
+   }
+  },
+  {
+   "name": "Base Cards Red Refractor Parallel",
+   "odds": {
+    "Hobby": "1:660",
+    "Value SE": "1:54,061",
+    "Value Box EA": "1:54,061",
+    "Value Box CEE": "1:54,061"
+   }
+  },
+  {
+   "name": "Base Cards Superfractor Parallel",
+   "odds": {
+    "Hobby": "1:3,710",
+    "Value SE": "1:97,310",
+    "Value Box EA": "1:97,310",
+    "Value Box CEE": "1:97,310"
+   }
+  },
+  {
+   "name": "Base Cards Purple Mini Diamonds",
+   "odds": {
+    "Hobby": "-",
+    "Value SE": "1:62",
+    "Value Box EA": "1:62",
+    "Value Box CEE": "1:62"
+   }
+  },
+  {
+   "name": "Base Cards Blue Mini Diamonds",
+   "odds": {
+    "Hobby": "-",
+    "Value SE": "1:123",
+    "Value Box EA": "1:123",
+    "Value Box CEE": "1:123"
+   }
+  },
+  {
+   "name": "Base Cards Gold Lava Parallel",
+   "odds": {
+    "Hobby": "1:63",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Comic Book Gold",
+   "odds": {
+    "Hobby": "1:3",
+    "Value SE": "1:7",
+    "Value Box EA": "1:7",
+    "Value Box CEE": "1:7"
+   }
+  },
+  {
+   "name": "Comic Book Gold Orange Shimmer Parallel",
+   "odds": {
+    "Hobby": "1:528",
+    "Value SE": "1:9,471",
+    "Value Box EA": "1:9,471",
+    "Value Box CEE": "1:9,471"
+   }
+  },
+  {
+   "name": "Comic Book Gold Wolverine Yellow & Blue X-Fractor Parallel",
+   "odds": {
+    "Hobby": "1:990",
+    "Value SE": "1:11,218",
+    "Value Box EA": "1:11,218",
+    "Value Box CEE": "1:11,218"
+   }
+  },
+  {
+   "name": "Comic Book Gold Black Refractor Parallel",
+   "odds": {
+    "Hobby": "1:1,319",
+    "Value SE": "1:23,734",
+    "Value Box EA": "1:23,734",
+    "Value Box CEE": "1:23,734"
+   }
+  },
+  {
+   "name": "Comic Book Gold Deadpool Red & Black Wave Parallel",
+   "odds": {
+    "Hobby": "1:3,166",
+    "Value SE": "1:29,488",
+    "Value Box EA": "1:29,488",
+    "Value Box CEE": "1:29,488"
+   }
+  },
+  {
+   "name": "Comic Book Gold Red Refractor Parallel",
+   "odds": {
+    "Hobby": "1:3,166",
+    "Value SE": "1:29,488",
+    "Value Box EA": "1:29,488",
+    "Value Box CEE": "1:29,488"
+   }
+  },
+  {
+   "name": "Comic Book Gold Superfractor Parallel",
+   "odds": {
+    "Hobby": "1:13,190",
+    "Value SE": "1:228,964",
+    "Value Box EA": "1:228,964",
+    "Value Box CEE": "1:228,964"
+   }
+  },
+  {
+   "name": "Comic Book Gold Gold Refractor Parallel",
+   "odds": {
+    "Hobby": "1:264",
+    "Value SE": "1:4,736",
+    "Value Box EA": "1:4,736",
+    "Value Box CEE": "1:4,736"
+   }
+  },
+  {
+   "name": "Cover Stars",
+   "odds": {
+    "Hobby": "1:3",
+    "Value SE": "1:7",
+    "Value Box EA": "1:7",
+    "Value Box CEE": "1:7"
+   }
+  },
+  {
+   "name": "Cover Stars Orange Shimmer Parallel",
+   "odds": {
+    "Hobby": "1:528",
+    "Value SE": "1:9,471",
+    "Value Box EA": "1:9,471",
+    "Value Box CEE": "1:9,471"
+   }
+  },
+  {
+   "name": "Cover Stars Wolverine Yellow & Blue X-Fractor Parallel",
+   "odds": {
+    "Hobby": "1:990",
+    "Value SE": "1:11,218",
+    "Value Box EA": "1:11,218",
+    "Value Box CEE": "1:11,218"
+   }
+  },
+  {
+   "name": "Cover Stars Black Refractor Parallel",
+   "odds": {
+    "Hobby": "1:1,319",
+    "Value SE": "1:23,734",
+    "Value Box EA": "1:23,734",
+    "Value Box CEE": "1:23,734"
+   }
+  },
+  {
+   "name": "Cover Stars Deadpool Red & Black Wave Parallel",
+   "odds": {
+    "Hobby": "1:3,166",
+    "Value SE": "1:29,488",
+    "Value Box EA": "1:29,488",
+    "Value Box CEE": "1:29,488"
+   }
+  },
+  {
+   "name": "Cover Stars Red Refractor Parallel",
+   "odds": {
+    "Hobby": "1:3,166",
+    "Value SE": "1:29,488",
+    "Value Box EA": "1:29,488",
+    "Value Box CEE": "1:29,488"
+   }
+  },
+  {
+   "name": "Cover Stars Superfractor Parallel",
+   "odds": {
+    "Hobby": "1:13,190",
+    "Value SE": "1:228,964",
+    "Value Box EA": "1:228,964",
+    "Value Box CEE": "1:228,964"
+   }
+  },
+  {
+   "name": "Cover Stars Gold Refractor Parallel",
+   "odds": {
+    "Hobby": "1:264",
+    "Value SE": "1:4,736",
+    "Value Box EA": "1:4,736",
+    "Value Box CEE": "1:4,736"
+   }
+  },
+  {
+   "name": "Future Stars",
+   "odds": {
+    "Hobby": "1:8",
+    "Value SE": "1:19",
+    "Value Box EA": "1:19",
+    "Value Box CEE": "1:19"
+   }
+  },
+  {
+   "name": "Future Stars Orange Shimmer Parallel",
+   "odds": {
+    "Hobby": "1:1,583",
+    "Value SE": "1:28,412",
+    "Value Box EA": "1:28,412",
+    "Value Box CEE": "1:28,412"
+   }
+  },
+  {
+   "name": "Future Stars Wolverine Yellow & Blue X-Fractor Parallel",
+   "odds": {
+    "Hobby": "1:2,968",
+    "Value SE": "1:33,652",
+    "Value Box EA": "1:33,652",
+    "Value Box CEE": "1:33,652"
+   }
+  },
+  {
+   "name": "Future Stars Black Refractor Parallel",
+   "odds": {
+    "Hobby": "1:3,957",
+    "Value SE": "1:71,202",
+    "Value Box EA": "1:71,202",
+    "Value Box CEE": "1:71,202"
+   }
+  },
+  {
+   "name": "Future Stars Deadpool Red & Black Wave Parallel",
+   "odds": {
+    "Hobby": "1:9,497",
+    "Value SE": "1:88,464",
+    "Value Box EA": "1:88,464",
+    "Value Box CEE": "1:88,464"
+   }
+  },
+  {
+   "name": "Future Stars Red Refractor Parallel",
+   "odds": {
+    "Hobby": "1:9,497",
+    "Value SE": "1:88,464",
+    "Value Box EA": "1:88,464",
+    "Value Box CEE": "1:88,464"
+   }
+  },
+  {
+   "name": "Future Stars Superfractor Parallel",
+   "odds": {
+    "Hobby": "1:39,568",
+    "Value SE": "1:686,890",
+    "Value Box EA": "1:686,890",
+    "Value Box CEE": "1:686,890"
+   }
+  },
+  {
+   "name": "Future Stars Gold Refractor Parallel",
+   "odds": {
+    "Hobby": "1:792",
+    "Value SE": "1:14,206",
+    "Value Box EA": "1:14,206",
+    "Value Box CEE": "1:14,206"
+   }
+  },
+  {
+   "name": "Well, You Got Nothing to Say, Mouth",
+   "odds": {
+    "Hobby": "1:8",
+    "Value SE": "1:19",
+    "Value Box EA": "1:19",
+    "Value Box CEE": "1:19"
+   }
+  },
+  {
+   "name": "Well, You Got Nothing to Say, Mouth Orange Shimmer Parallel",
+   "odds": {
+    "Hobby": "1:1,583",
+    "Value SE": "1:28,412",
+    "Value Box EA": "1:28,412",
+    "Value Box CEE": "1:28,412"
+   }
+  },
+  {
+   "name": "Well, You Got Nothing to Say, Mouth Wolverine Yellow & Blue X-Fractor Parallel",
+   "odds": {
+    "Hobby": "1:2,968",
+    "Value SE": "1:33,652",
+    "Value Box EA": "1:33,652",
+    "Value Box CEE": "1:33,652"
+   }
+  },
+  {
+   "name": "Well, You Got Nothing to Say, Mouth Black Refractor Parallel",
+   "odds": {
+    "Hobby": "1:3,957",
+    "Value SE": "1:71,202",
+    "Value Box EA": "1:71,202",
+    "Value Box CEE": "1:71,202"
+   }
+  },
+  {
+   "name": "Well, You Got Nothing to Say, Mouth Deadpool Red & Black Wave Parallel",
+   "odds": {
+    "Hobby": "1:9,497",
+    "Value SE": "1:88,464",
+    "Value Box EA": "1:88,464",
+    "Value Box CEE": "1:88,464"
+   }
+  },
+  {
+   "name": "Well, You Got Nothing to Say, Mouth Red Refractor Parallel",
+   "odds": {
+    "Hobby": "1:9,497",
+    "Value SE": "1:88,464",
+    "Value Box EA": "1:88,464",
+    "Value Box CEE": "1:88,464"
+   }
+  },
+  {
+   "name": "Well, You Got Nothing to Say, Mouth Superfractor Parallel",
+   "odds": {
+    "Hobby": "1:39,568",
+    "Value SE": "1:686,890",
+    "Value Box EA": "1:686,890",
+    "Value Box CEE": "1:686,890"
+   }
+  },
+  {
+   "name": "Well, You Got Nothing to Say, Mouth Gold Refractor Parallel",
+   "odds": {
+    "Hobby": "1:792",
+    "Value SE": "1:14,206",
+    "Value Box EA": "1:14,206",
+    "Value Box CEE": "1:14,206"
+   }
+  },
+  {
+   "name": "10005-Fire Unnumbered Refractor",
+   "odds": {
+    "Hobby": "1:1,017",
+    "Value SE": "1:22,428",
+    "Value Box EA": "1:22,428",
+    "Value Box CEE": "1:22,428"
+   }
+  },
+  {
+   "name": "10005-Fire Wolverine Yellow & Blue X-Fractor Parallel",
+   "odds": {
+    "Hobby": "1:2,723",
+    "Value SE": "1:72,982",
+    "Value Box EA": "1:72,982",
+    "Value Box CEE": "1:72,982"
+   }
+  },
+  {
+   "name": "10005-Fire Black Refractor Parallel",
+   "odds": {
+    "Hobby": "1:3,905",
+    "Value SE": "1:145,964",
+    "Value Box EA": "1:145,964",
+    "Value Box CEE": "1:145,964"
+   }
+  },
+  {
+   "name": "10005-Fire Deadpool Red & Black Wave Parallel",
+   "odds": {
+    "Hobby": "1:7,610",
+    "Value SE": "1:291,928",
+    "Value Box EA": "1:291,928",
+    "Value Box CEE": "1:291,928"
+   }
+  },
+  {
+   "name": "10005-Fire Red Refractor Parallel",
+   "odds": {
+    "Hobby": "1:7,610",
+    "Value SE": "1:291,928",
+    "Value Box EA": "1:291,928",
+    "Value Box CEE": "1:291,928"
+   }
+  },
+  {
+   "name": "10005-Fire Superfractor Parallel",
+   "odds": {
+    "Hobby": "1:37,095",
+    "Value SE": "1:1,459,640",
+    "Value Box EA": "1:1,459,640",
+    "Value Box CEE": "1:1,459,640"
+   }
+  },
+  {
+   "name": "Best Bubs Unnumbered Refractor",
+   "odds": {
+    "Hobby": "1:1,017",
+    "Value SE": "1:22,428",
+    "Value Box EA": "1:22,428",
+    "Value Box CEE": "1:22,428"
+   }
+  },
+  {
+   "name": "Best Bubs Wolverine Yellow & Blue X-Fractor Parallel",
+   "odds": {
+    "Hobby": "1:2,723",
+    "Value SE": "1:72,982",
+    "Value Box EA": "1:72,982",
+    "Value Box CEE": "1:72,982"
+   }
+  },
+  {
+   "name": "Best Bubs Black Refractor Parallel",
+   "odds": {
+    "Hobby": "1:3,905",
+    "Value SE": "1:145,964",
+    "Value Box EA": "1:145,964",
+    "Value Box CEE": "1:145,964"
+   }
+  },
+  {
+   "name": "Best Bubs Deadpool Red & Black Wave Parallel",
+   "odds": {
+    "Hobby": "1:7,610",
+    "Value SE": "1:291,928",
+    "Value Box EA": "1:291,928",
+    "Value Box CEE": "1:291,928"
+   }
+  },
+  {
+   "name": "Best Bubs Red Refractor Parallel",
+   "odds": {
+    "Hobby": "1:7,610",
+    "Value SE": "1:291,928",
+    "Value Box EA": "1:291,928",
+    "Value Box CEE": "1:291,928"
+   }
+  },
+  {
+   "name": "Best Bubs Superfractor Parallel",
+   "odds": {
+    "Hobby": "1:37,095",
+    "Value SE": "1:1,459,640",
+    "Value Box EA": "1:1,459,640",
+    "Value Box CEE": "1:1,459,640"
+   }
+  },
+  {
+   "name": "Looking For Logan Unnumbered Refractor",
+   "odds": {
+    "Hobby": "1:5,936",
+    "Value SE": "1:28,782",
+    "Value Box EA": "1:28,782",
+    "Value Box CEE": "1:28,782"
+   }
+  },
+  {
+   "name": "Looking For Logan Wolverine Yellow & Blue X-Fractor Parallel",
+   "odds": {
+    "Hobby": "1:4,430",
+    "Value SE": "1:291,928",
+    "Value Box EA": "1:291,928",
+    "Value Box CEE": "1:291,928"
+   }
+  },
+  {
+   "name": "Looking For Logan Black Refractor Parallel",
+   "odds": {
+    "Hobby": "1:6,745",
+    "Value SE": "1:364,910",
+    "Value Box EA": "1:364,910",
+    "Value Box CEE": "1:364,910"
+   }
+  },
+  {
+   "name": "Looking For Logan Deadpool Red & Black Wave Parallel",
+   "odds": {
+    "Hobby": "1:13,490",
+    "Value SE": "1:729,820",
+    "Value Box EA": "1:729,820",
+    "Value Box CEE": "1:729,820"
+   }
+  },
+  {
+   "name": "Looking For Logan Red Refractor Parallel",
+   "odds": {
+    "Hobby": "1:13,490",
+    "Value SE": "1:729,820",
+    "Value Box EA": "1:729,820",
+    "Value Box CEE": "1:729,820"
+   }
+  },
+  {
+   "name": "Looking For Logan Superfractor Parallel",
+   "odds": {
+    "Hobby": "1:74,190",
+    "Value SE": "1:1,459,640",
+    "Value Box EA": "1:1,459,640",
+    "Value Box CEE": "1:1,459,640"
+   }
+  },
+  {
+   "name": "Indestructible Black Lazer",
+   "odds": {
+    "Hobby": "1:6,183",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Indestructible Red Lazer Parallel",
+   "odds": {
+    "Hobby": "1:12,365",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Indestructible Superfractor Parallel",
+   "odds": {
+    "Hobby": "1:59,352",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Deadpool Reflections Unnumbered Refractor",
+   "odds": {
+    "Hobby": "1:1,188",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Deadpool Reflections Kaleidoscope Parallel",
+   "odds": {
+    "Hobby": "1:2,494",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Deadpool Reflections Shimmer Parallel",
+   "odds": {
+    "Hobby": "1:6,183",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Deadpool Reflections Raywave Parallel",
+   "odds": {
+    "Hobby": "1:12,365",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Hidden Gems Emerald",
+   "odds": {
+    "Hobby": "1:1,484",
+    "Value SE": "1:29,559",
+    "Value Box EA": "1:29,559",
+    "Value Box CEE": "1:29,559"
+   }
+  },
+  {
+   "name": "Hidden Gems Alexandrite",
+   "odds": {
+    "Hobby": "1:14,838",
+    "Value SE": "1:364,910",
+    "Value Box EA": "1:364,910",
+    "Value Box CEE": "1:364,910"
+   }
+  },
+  {
+   "name": "Hidden Gems Citrine",
+   "odds": {
+    "Hobby": "1:6,902",
+    "Value SE": "1:291,928",
+    "Value Box EA": "1:291,928",
+    "Value Box CEE": "1:291,928"
+   }
+  },
+  {
+   "name": "Hidden Gems Painite",
+   "odds": {
+    "Hobby": "1:74,190",
+    "Value SE": "1:1,459,640",
+    "Value Box EA": "1:1,459,640",
+    "Value Box CEE": "1:1,459,640"
+   }
+  },
+  {
+   "name": "The Void Lava Refractor Parallel",
+   "odds": {
+    "Hobby": "1:1,484",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "The Void Wolverine Yellow & Blue X-Fractor Parallel",
+   "odds": {
+    "Hobby": "1:2,076",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "The Void Black Refractor Parallel",
+   "odds": {
+    "Hobby": "1:3,124",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "The Void Deadpool Red & Black Wave Parallel",
+   "odds": {
+    "Hobby": "1:6,183",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "The Void Red Refractor Parallel",
+   "odds": {
+    "Hobby": "1:6,183",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "The Void Superfractor Parallel",
+   "odds": {
+    "Hobby": "1:29,676",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Deadpool Sketch Cards",
+   "odds": {
+    "Hobby": "1:75",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Deadpool Sketch Cards Silver Foil Parallel",
+   "odds": {
+    "Hobby": "1:160",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Deadpool Sketch Cards Gold Foil Parallel",
+   "odds": {
+    "Hobby": "1:673",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Deadpool Sketch Cards Black Foil Parallel",
+   "odds": {
+    "Hobby": "1:1,492",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Marvel Comic Artist Sketch Cards Black Foil Parallel",
+   "odds": {
+    "Hobby": "1:3,013",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Best Bubs Autograph Cards Refractor Parallel",
+   "odds": {
+    "Hobby": "1:171",
+    "Value SE": "1:2,004",
+    "Value Box EA": "1:2,004",
+    "Value Box CEE": "1:2,004"
+   }
+  },
+  {
+   "name": "Best Bubs Autograph Cards Orange Shimmer Parallel",
+   "odds": {
+    "Hobby": "1:1,331",
+    "Value SE": "1:15,866",
+    "Value Box EA": "1:15,866",
+    "Value Box CEE": "1:15,866"
+   }
+  },
+  {
+   "name": "Best Bubs Autograph Cards Wolverine Yellow & Blue X-Fractor Parallel",
+   "odds": {
+    "Hobby": "1:1,879",
+    "Value SE": "1:45,614",
+    "Value Box EA": "1:45,614",
+    "Value Box CEE": "1:45,614"
+   }
+  },
+  {
+   "name": "Best Bubs Autograph Cards Black Refractor Parallel",
+   "odds": {
+    "Hobby": "1:2,800",
+    "Value SE": "1:72,982",
+    "Value Box EA": "1:72,982",
+    "Value Box CEE": "1:72,982"
+   }
+  },
+  {
+   "name": "Best Bubs Autograph Cards Deadpool Red & Black Wave Parallel",
+   "odds": {
+    "Hobby": "1:5,936",
+    "Value SE": "1:104,260",
+    "Value Box EA": "1:104,260",
+    "Value Box CEE": "1:104,260"
+   }
+  },
+  {
+   "name": "Best Bubs Autograph Cards Red Refractor Parallel",
+   "odds": {
+    "Hobby": "1:5,936",
+    "Value SE": "1:104,260",
+    "Value Box EA": "1:104,260",
+    "Value Box CEE": "1:104,260"
+   }
+  },
+  {
+   "name": "Best Bubs Autograph Cards Superfractor Parallel",
+   "odds": {
+    "Hobby": "1:26,979",
+    "Value SE": "1:486,547",
+    "Value Box EA": "1:486,547",
+    "Value Box CEE": "1:486,547"
+   }
+  },
+  {
+   "name": "Topps Chrome Autographs Refractor Parallel",
+   "odds": {
+    "Hobby": "1:46",
+    "Value SE": "1:2,243",
+    "Value Box EA": "1:2,243",
+    "Value Box CEE": "1:2,243"
+   }
+  },
+  {
+   "name": "Topps Chrome Autographs Aqua Refractor",
+   "odds": {
+    "Hobby": "1:130",
+    "Value SE": "1:1,226",
+    "Value Box EA": "1:1,226",
+    "Value Box CEE": "1:1,226"
+   }
+  },
+  {
+   "name": "Topps Chrome Autographs Green/Aqua Raywave Refractor Parallel",
+   "odds": {
+    "Hobby": "1:138",
+    "Value SE": "1:1,632",
+    "Value Box EA": "1:1,632",
+    "Value Box CEE": "1:1,632"
+   }
+  },
+  {
+   "name": "Topps Chrome Autographs Green Refractor Parallel",
+   "odds": {
+    "Hobby": "1:184",
+    "Value SE": "1:2,465",
+    "Value Box EA": "1:2,465",
+    "Value Box CEE": "1:2,465"
+   }
+  },
+  {
+   "name": "Topps Chrome Autographs Dogpool Refractor Parallel",
+   "odds": {
+    "Hobby": "1:243",
+    "Value SE": "1:3,263",
+    "Value Box EA": "1:3,263",
+    "Value Box CEE": "1:3,263"
+   }
+  },
+  {
+   "name": "Topps Chrome Autographs Gold Raywave Parallel",
+   "odds": {
+    "Hobby": "1:322",
+    "Value SE": "1:6,100",
+    "Value Box EA": "1:6,100",
+    "Value Box CEE": "1:6,100"
+   }
+  },
+  {
+   "name": "Topps Chrome Autographs Human Torch Lava Parallel (Red & Orange)",
+   "odds": {
+    "Hobby": "1:416",
+    "Value SE": "1:7,491",
+    "Value Box EA": "1:7,491",
+    "Value Box CEE": "1:7,491"
+   }
+  },
+  {
+   "name": "Topps Chrome Autographs Orange Shimmer Parallel",
+   "odds": {
+    "Hobby": "1:586",
+    "Value SE": "1:12,019",
+    "Value Box EA": "1:12,019",
+    "Value Box CEE": "1:12,019"
+   }
+  },
+  {
+   "name": "Topps Chrome Autographs Wolverine Yellow & Blue X-Fractor Parallel",
+   "odds": {
+    "Hobby": "1:983",
+    "Value SE": "1:20,040",
+    "Value Box EA": "1:20,040",
+    "Value Box CEE": "1:20,040"
+   }
+  },
+  {
+   "name": "Topps Chrome Autographs Black Refractor Parallel",
+   "odds": {
+    "Hobby": "1:1,470",
+    "Value SE": "1:28,782",
+    "Value Box EA": "1:28,782",
+    "Value Box CEE": "1:28,782"
+   }
+  },
+  {
+   "name": "Topps Chrome Autographs Deadpool Red & Black Wave Parallel",
+   "odds": {
+    "Hobby": "1:2,968",
+    "Value SE": "1:56,070",
+    "Value Box EA": "1:56,070",
+    "Value Box CEE": "1:56,070"
+   }
+  },
+  {
+   "name": "Topps Chrome Autographs Red Refractor Parallel",
+   "odds": {
+    "Hobby": "1:2,939",
+    "Value SE": "1:56,070",
+    "Value Box EA": "1:56,070",
+    "Value Box CEE": "1:56,070"
+   }
+  },
+  {
+   "name": "Topps Chrome Autographs Superfractor Parallel",
+   "odds": {
+    "Hobby": "1:15,619",
+    "Value SE": "1:273,420",
+    "Value Box EA": "1:273,420",
+    "Value Box CEE": "1:273,420"
+   }
+  },
+  {
+   "name": "On-Card Dual Inscriptions Book Card Refractor Parallel",
+   "odds": {
+    "Hobby": "1:17,457",
+    "Value SE": "1:364,560",
+    "Value Box EA": "1:364,560",
+    "Value Box CEE": "1:364,560"
+   }
+  },
+  {
+   "name": "On-Card Dual Inscriptions Book Card Black \"Takeover\" Parallel",
+   "odds": {
+    "Hobby": "1:32,974",
+    "Value SE": "1:1,093,680",
+    "Value Box EA": "1:1,093,680",
+    "Value Box CEE": "1:1,093,680"
+   }
+  },
+  {
+   "name": "On-Card Dual Inscriptions Book Card Red \"Takeover\" Parallel",
+   "odds": {
+    "Hobby": "1:74,190",
+    "Value SE": "1:1,093,680",
+    "Value Box EA": "1:1,093,680",
+    "Value Box CEE": "1:1,093,680"
+   }
+  },
+  {
+   "name": "On-Card Dual Inscriptions Book Card Superfractor Parallel",
+   "odds": {
+    "Hobby": "1:296,760",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Marvel Comic Book Artist Autographs Refractor Parallel",
+   "odds": {
+    "Hobby": "1:201",
+    "Value SE": "1:5,612",
+    "Value Box EA": "1:5,612",
+    "Value Box CEE": "1:5,613"
+   }
+  },
+  {
+   "name": "Marvel Comic Book Artist Autographs Gold Raywave Parallel",
+   "odds": {
+    "Hobby": "1:1,202",
+    "Value SE": "1:35,070",
+    "Value Box EA": "1:35,070",
+    "Value Box CEE": "1:35,070"
+   }
+  },
+  {
+   "name": "Marvel Comic Book Artist Autographs Human Torch Lava Parallel (Red & Orange)",
+   "odds": {
+    "Hobby": "1:1,448",
+    "Value SE": "1:74,760",
+    "Value Box EA": "1:74,760",
+    "Value Box CEE": "1:74,760"
+   }
+  },
+  {
+   "name": "Marvel Comic Book Artist Autographs Orange Shimmer Parallel",
+   "odds": {
+    "Hobby": "1:2,394",
+    "Value SE": "1:66,348",
+    "Value Box EA": "1:66,348",
+    "Value Box CEE": "1:66,348"
+   }
+  },
+  {
+   "name": "Marvel Comic Book Artist Autographs Wolverine Yellow & Blue X-Fractor Parallel",
+   "odds": {
+    "Hobby": "1:3,710",
+    "Value SE": "1:182,455",
+    "Value Box EA": "1:182,455",
+    "Value Box CEE": "1:182,455"
+   }
+  },
+  {
+   "name": "Marvel Comic Book Artist Autographs Black Refractor Parallel",
+   "odds": {
+    "Hobby": "1:5,496",
+    "Value SE": "1:291,928",
+    "Value Box EA": "1:291,928",
+    "Value Box CEE": "1:291,928"
+   }
+  },
+  {
+   "name": "Marvel Comic Book Artist Autographs Deadpool Red & Black Wave Parallel",
+   "odds": {
+    "Hobby": "1:11,871",
+    "Value SE": "1:364,910",
+    "Value Box EA": "1:364,910",
+    "Value Box CEE": "1:364,910"
+   }
+  },
+  {
+   "name": "Marvel Comic Book Artist Autographs Red Refractor Parallel",
+   "odds": {
+    "Hobby": "1:11,871",
+    "Value SE": "1:364,910",
+    "Value Box EA": "1:364,910",
+    "Value Box CEE": "1:364,910"
+   }
+  },
+  {
+   "name": "Marvel Comic Book Artist Autographs Superfractor Parallel",
+   "odds": {
+    "Hobby": "1:49,460",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Marvel Comic Book Artist Autographs Green Refractor Parallel",
+   "odds": {
+    "Hobby": "1:592",
+    "Value SE": "1:19,462",
+    "Value Box EA": "1:19,462",
+    "Value Box CEE": "1:19,462"
+   }
+  },
+  {
+   "name": "Deadpool Icons Refractor Parallel",
+   "odds": {
+    "Hobby": "-",
+    "Value SE": "1:4",
+    "Value Box EA": "1:4",
+    "Value Box CEE": "1:4"
+   }
+  },
+  {
+   "name": "Deadpool Icons Orange Shimmer Parallel",
+   "odds": {
+    "Hobby": "-",
+    "Value SE": "1:6,082",
+    "Value Box EA": "1:6,082",
+    "Value Box CEE": "1:6,082"
+   }
+  },
+  {
+   "name": "Deadpool Icons Wolverine Yellow & Blue X-Fractor Parallel",
+   "odds": {
+    "Hobby": "-",
+    "Value SE": "1:10,137",
+    "Value Box EA": "1:10,137",
+    "Value Box CEE": "1:10,137"
+   }
+  },
+  {
+   "name": "Deadpool Icons Black Refractor Parallel",
+   "odds": {
+    "Hobby": "-",
+    "Value SE": "1:15,205",
+    "Value Box EA": "1:15,205",
+    "Value Box CEE": "1:15,205"
+   }
+  },
+  {
+   "name": "Deadpool Icons Deadpool Red & Black Wave Parallel",
+   "odds": {
+    "Hobby": "-",
+    "Value SE": "1:31,057",
+    "Value Box EA": "1:31,057",
+    "Value Box CEE": "1:31,057"
+   }
+  },
+  {
+   "name": "Deadpool Icons Red Refractor Parallel",
+   "odds": {
+    "Hobby": "-",
+    "Value SE": "1:31,057",
+    "Value Box EA": "1:31,057",
+    "Value Box CEE": "1:31,057"
+   }
+  },
+  {
+   "name": "Deadpool Icons Superfractor Parallel",
+   "odds": {
+    "Hobby": "-",
+    "Value SE": "1:208,520",
+    "Value Box EA": "1:208,520",
+    "Value Box CEE": "1:208,520"
+   }
+  },
+  {
+   "name": "Deadpool Icons Gold Refractor Parallel",
+   "odds": {
+    "Hobby": "-",
+    "Value SE": "1:3,061",
+    "Value Box EA": "1:3,061",
+    "Value Box CEE": "1:3,061"
+   }
+  },
+  {
+   "name": "Topps Originals",
+   "odds": {
+    "Hobby": "1:475",
+    "Value SE": "1:11,805",
+    "Value Box EA": "1:11,805",
+    "Value Box CEE": "1:11,805"
+   }
+  },
+  {
+   "name": "Topps Originals Orange Shimmer Parallel",
+   "odds": {
+    "Hobby": "1:1,349",
+    "Value SE": "1:78,120",
+    "Value Box EA": "1:78,120",
+    "Value Box CEE": "1:78,120"
+   }
+  },
+  {
+   "name": "Topps Originals Wolverine Yellow & Blue X-Fractor Parallel",
+   "odds": {
+    "Hobby": "1:2,283",
+    "Value SE": "1:140,280",
+    "Value Box EA": "1:140,280",
+    "Value Box CEE": "1:140,280"
+   }
+  },
+  {
+   "name": "Topps Originals Black Refractor Parallel",
+   "odds": {
+    "Hobby": "1:3,710",
+    "Value SE": "1:112,140",
+    "Value Box EA": "1:112,140",
+    "Value Box CEE": "1:112,140"
+   }
+  },
+  {
+   "name": "Topps Originals Deadpool Red & Black Wave Parallel",
+   "odds": {
+    "Hobby": "1:7,810",
+    "Value SE": "1:140,280",
+    "Value Box EA": "1:140,280",
+    "Value Box CEE": "1:140,280"
+   }
+  },
+  {
+   "name": "Topps Originals Red Refractor Parallel",
+   "odds": {
+    "Hobby": "1:8,021",
+    "Value SE": "1:156,240",
+    "Value Box EA": "1:156,240",
+    "Value Box CEE": "1:156,240"
+   }
+  },
+  {
+   "name": "Topps Originals Superfractor Parallel",
+   "odds": {
+    "Hobby": "1:37,095",
+    "Value SE": "1:1,093,680",
+    "Value Box EA": "1:1,093,680",
+    "Value Box CEE": "1:1,093,680"
+   }
+  },
+  {
+   "name": "Topps Chrome Dual Autographs Refractor Parallel",
+   "odds": {
+    "Hobby": "1:2,283",
+    "Value SE": "1:21,033",
+    "Value Box EA": "1:21,033",
+    "Value Box CEE": "1:21,033"
+   }
+  },
+  {
+   "name": "Topps Chrome Dual Autographs Gold Raywave Parallel",
+   "odds": {
+    "Hobby": "1:1,492",
+    "Value SE": "1:33,946",
+    "Value Box EA": "1:33,946",
+    "Value Box CEE": "1:33,946"
+   }
+  },
+  {
+   "name": "Topps Chrome Dual Autographs Human Torch Lava Parallel (Red & Orange)",
+   "odds": {
+    "Hobby": "1:931",
+    "Value SE": "1:69,507",
+    "Value Box EA": "1:69,507",
+    "Value Box CEE": "1:69,507"
+   }
+  },
+  {
+   "name": "Topps Chrome Dual Autographs Orange Shimmer Parallel",
+   "odds": {
+    "Hobby": "1:1,515",
+    "Value SE": "1:66,348",
+    "Value Box EA": "1:66,348",
+    "Value Box CEE": "1:66,348"
+   }
+  },
+  {
+   "name": "Topps Chrome Dual Autographs Wolverine Yellow & Blue X-Fractor Parallel",
+   "odds": {
+    "Hobby": "1:2,413",
+    "Value SE": "1:182,455",
+    "Value Box EA": "1:182,455",
+    "Value Box CEE": "1:182,455"
+   }
+  },
+  {
+   "name": "Topps Chrome Dual Autographs Black Refractor Parallel",
+   "odds": {
+    "Hobby": "1:3,576",
+    "Value SE": "1:291,928",
+    "Value Box EA": "1:291,928",
+    "Value Box CEE": "1:291,928"
+   }
+  },
+  {
+   "name": "Topps Chrome Dual Autographs Deadpool Red & Black Wave Parallel",
+   "odds": {
+    "Hobby": "1:7,419",
+    "Value SE": "1:364,910",
+    "Value Box EA": "1:364,910",
+    "Value Box CEE": "1:364,910"
+   }
+  },
+  {
+   "name": "Topps Chrome Dual Autographs Red Refractor Parallel",
+   "odds": {
+    "Hobby": "1:7,419",
+    "Value SE": "1:364,910",
+    "Value Box EA": "1:364,910",
+    "Value Box CEE": "1:364,910"
+   }
+  },
+  {
+   "name": "Topps Chrome Dual Autographs Superfractor Parallel",
+   "odds": {
+    "Hobby": "1:32,974",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Deadpool Reflections Superfractor",
+   "odds": {
+    "Hobby": "1:59,352",
+    "Value SE": "-",
+    "Value Box EA": "-",
+    "Value Box CEE": "-"
+   }
+  },
+  {
+   "name": "Deadpool Autographs",
+   "odds": {
+    "Hobby": "1:990",
+    "Value SE": "1:17,535",
+    "Value Box EA": "1:17,535",
+    "Value Box CEE": "1:17,535"
+   }
+  },
+  {
+   "name": "Deadpool Autographs Gold Parallel",
+   "odds": {
+    "Hobby": "1:7,419",
+    "Value SE": "1:224,280",
+    "Value Box EA": "1:224,280",
+    "Value Box CEE": "1:224,280"
+   }
+  },
+  {
+   "name": "Deadpool Autographs Orange Parallel",
+   "odds": {
+    "Hobby": "1:14,838",
+    "Value SE": "1:364,560",
+    "Value Box EA": "1:364,560",
+    "Value Box CEE": "1:364,560"
+   }
+  },
+  {
+   "name": "Deadpool Autographs Black Parallel",
+   "odds": {
+    "Hobby": "1:32,974",
+    "Value SE": "1:1,093,680",
+    "Value Box EA": "1:1,093,680",
+    "Value Box CEE": "1:1,093,680"
+   }
+  },
+  {
+   "name": "Deadpool Autographs Red Parallel",
+   "odds": {
+    "Hobby": "1:74,190",
+    "Value SE": "1:1,093,680",
+    "Value Box EA": "1:1,093,680",
+    "Value Box CEE": "1:1,093,680"
+   }
+  }
+ ]
+}

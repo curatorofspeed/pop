@@ -1,0 +1,1826 @@
+{
+ "slug": "disney-lorcana-whispers-in-the-well",
+ "name": "Disney Lorcana — Whispers in the Well",
+ "short": "Lorcana Whispers in the Well",
+ "maker": "Ravensburger",
+ "franchise": "lorcana",
+ "franchises": [
+  "lorcana"
+ ],
+ "release": "2025-11-07",
+ "page": "https://lorcast.com/sets/10",
+ "pageLabel": "Card images on Lorcast",
+ "checklist": "",
+ "odds": "",
+ "channels": [
+  "Booster"
+ ],
+ "about": "The tenth main Disney Lorcana set: 242 cards — 72 Commons, 54 Uncommons, 48 Rares, 18 Super Rares, 12 Legendaries, 18 Epics, 18 Enchanted, 2 Iconic.",
+ "sourceNote": "Card list from Lorcast (lorcast.com), a community database of the official Disney Lorcana card data; Ravensburger does not publish a checklist file. Every Common to Legendary card also has a Cold Foil version; Epic, Enchanted and Iconic cards are foil-only alternate arts.",
+ "sections": [
+  {
+   "key": "Common",
+   "name": "Commons",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "4",
+     "name": "Headless Manhorse — Manny",
+     "sub": "Amber · Character",
+     "extra": "Gabriel Quinn / Jules Dubost",
+     "debut": false
+    },
+    {
+     "no": "5",
+     "name": "Higgins — Undercover Officer",
+     "sub": "Amber · Character",
+     "extra": "Narges Jafari",
+     "debut": false
+    },
+    {
+     "no": "6",
+     "name": "Rajah — Devoted Protector",
+     "sub": "Amber · Character",
+     "extra": "Andrea Femerstrand",
+     "debut": false
+    },
+    {
+     "no": "7",
+     "name": "Eilonwy — Princess of Llyr",
+     "sub": "Amber · Character",
+     "extra": "Pix Smith",
+     "debut": false
+    },
+    {
+     "no": "10",
+     "name": "Gurgi — Apple Lover",
+     "sub": "Amber · Character",
+     "extra": "McKay Anderson",
+     "debut": false
+    },
+    {
+     "no": "11",
+     "name": "Mrs. Beakley — Former S.H.U.S.H. Agent",
+     "sub": "Amber · Character",
+     "extra": "Rosa la Barbera / Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "13",
+     "name": "Shanti — Village Girl",
+     "sub": "Amber · Character",
+     "extra": "Casey Robin",
+     "debut": false
+    },
+    {
+     "no": "14",
+     "name": "Flash — Records Specialist",
+     "sub": "Amber · Character",
+     "extra": "Sergio Mancinelli",
+     "debut": false
+    },
+    {
+     "no": "21",
+     "name": "Goofy — Ghost Hunter",
+     "sub": "Amber · Character",
+     "extra": "Janel Reh",
+     "debut": false
+    },
+    {
+     "no": "22",
+     "name": "Della Duck — Returning Mother",
+     "sub": "Amber · Character",
+     "extra": "Jiahui Eva Gao",
+     "debut": false
+    },
+    {
+     "no": "28",
+     "name": "Della's Moon Lullaby",
+     "sub": "Amber · Action/Song",
+     "extra": "Beatrice Blue / Otto Paredes",
+     "debut": false
+    },
+    {
+     "no": "33",
+     "name": "Munchings and Crunchings",
+     "sub": "Amber · Item",
+     "extra": "Marco Giorgianni",
+     "debut": false
+    },
+    {
+     "no": "38",
+     "name": "The Horned King — Heartless Devil",
+     "sub": "Amethyst · Character",
+     "extra": "Kevin Sidharta",
+     "debut": false
+    },
+    {
+     "no": "39",
+     "name": "Cauldron Born — Mindless Horde",
+     "sub": "Amethyst · Character",
+     "extra": "Kendall Hale",
+     "debut": false
+    },
+    {
+     "no": "40",
+     "name": "Demona — Betrayer of the Clan",
+     "sub": "Amethyst · Character",
+     "extra": "Alice Pisoni",
+     "debut": false
+    },
+    {
+     "no": "41",
+     "name": "Magica De Spell — Shadowy and Sinister",
+     "sub": "Amethyst · Character",
+     "extra": "Brian Kesinger",
+     "debut": false
+    },
+    {
+     "no": "42",
+     "name": "Lena Sabrewing — Mysterious Duck",
+     "sub": "Amethyst · Character",
+     "extra": "Mara Tango",
+     "debut": false
+    },
+    {
+     "no": "44",
+     "name": "Violet Sabrewing — Senior Junior Woodchuck",
+     "sub": "Amethyst · Character",
+     "extra": "Lauren Levering",
+     "debut": false
+    },
+    {
+     "no": "45",
+     "name": "Elsa — Exploring the Unknown",
+     "sub": "Amethyst · Character",
+     "extra": "Clio Wolfensberger",
+     "debut": false
+    },
+    {
+     "no": "46",
+     "name": "Mushu — Braggin' Dragon",
+     "sub": "Amethyst · Character",
+     "extra": "Giorgio Di Santo",
+     "debut": false
+    },
+    {
+     "no": "61",
+     "name": "Begone!",
+     "sub": "Amethyst · Action",
+     "extra": "Agathe Molin",
+     "debut": false
+    },
+    {
+     "no": "63",
+     "name": "Swooping Strike",
+     "sub": "Amethyst · Action",
+     "extra": "Gabriel Nascimento",
+     "debut": false
+    },
+    {
+     "no": "65",
+     "name": "Fragile as a Flower",
+     "sub": "Amethyst · Action/Song",
+     "extra": "Janel Reh",
+     "debut": false
+    },
+    {
+     "no": "66",
+     "name": "Junior Woodchuck Guidebook",
+     "sub": "Amethyst · Item",
+     "extra": "Francesca Risoldi",
+     "debut": false
+    },
+    {
+     "no": "69",
+     "name": "Baloo — Laid-Back Bear",
+     "sub": "Emerald · Character",
+     "extra": "Laura Pauselli",
+     "debut": false
+    },
+    {
+     "no": "70",
+     "name": "Big Nose — Lovesick Poet",
+     "sub": "Emerald · Character",
+     "extra": "Jochem van Gool",
+     "debut": false
+    },
+    {
+     "no": "71",
+     "name": "Flotsam — Slippery as an Eel",
+     "sub": "Emerald · Character",
+     "extra": "Ricardo Caria",
+     "debut": false
+    },
+    {
+     "no": "72",
+     "name": "Kaa — Suspicious Serpent",
+     "sub": "Emerald · Character",
+     "extra": "Sergio Mancinelli",
+     "debut": false
+    },
+    {
+     "no": "73",
+     "name": "Webby Vanderquack — Mystery Enthusiast",
+     "sub": "Emerald · Character",
+     "extra": "Rosa la Barbera / Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "74",
+     "name": "Finnick — Tiny Terror",
+     "sub": "Emerald · Character",
+     "extra": "Mario Oscar Gabriele",
+     "debut": false
+    },
+    {
+     "no": "75",
+     "name": "Vladimir — Ceramic Unicorn Fan",
+     "sub": "Emerald · Character",
+     "extra": "Jochem van Gool",
+     "debut": false
+    },
+    {
+     "no": "77",
+     "name": "Jetsam — Opportunistic Eel",
+     "sub": "Emerald · Character",
+     "extra": "Ricardo Caria",
+     "debut": false
+    },
+    {
+     "no": "83",
+     "name": "Launchpad — Exceptional Pilot",
+     "sub": "Emerald · Character",
+     "extra": "Aristeidis Zentelis",
+     "debut": false
+    },
+    {
+     "no": "90",
+     "name": "Akela — Forest Runner",
+     "sub": "Emerald · Character",
+     "extra": "Shavrin Ivan",
+     "debut": false
+    },
+    {
+     "no": "94",
+     "name": "So Be It!",
+     "sub": "Emerald · Action",
+     "extra": "Valentina Graziuso",
+     "debut": false
+    },
+    {
+     "no": "96",
+     "name": "Chomp!",
+     "sub": "Emerald · Action",
+     "extra": "Grace Tran",
+     "debut": false
+    },
+    {
+     "no": "105",
+     "name": "Peter Pan — High Flyer",
+     "sub": "Ruby · Character",
+     "extra": "Marcel Berg",
+     "debut": false
+    },
+    {
+     "no": "106",
+     "name": "Tinker Bell — Fancy Footwork",
+     "sub": "Ruby · Character",
+     "extra": "Devin Elle Kurtz",
+     "debut": false
+    },
+    {
+     "no": "107",
+     "name": "Raksha — Fearless Mother",
+     "sub": "Ruby · Character",
+     "extra": "Shavrin Ivan / Jaime Puga",
+     "debut": false
+    },
+    {
+     "no": "108",
+     "name": "Shere Khan — Keen-Eyed Hunter",
+     "sub": "Ruby · Character",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "109",
+     "name": "Rama — Vigilant Father",
+     "sub": "Ruby · Character",
+     "extra": "Shavrin Ivan",
+     "debut": false
+    },
+    {
+     "no": "110",
+     "name": "Mother Gothel — Underhanded Schemer",
+     "sub": "Ruby · Character",
+     "extra": "Malia Ewart",
+     "debut": false
+    },
+    {
+     "no": "112",
+     "name": "Hermes — Harried Messenger",
+     "sub": "Ruby · Character",
+     "extra": "Rodrigo Camilo",
+     "debut": false
+    },
+    {
+     "no": "114",
+     "name": "Bronx — Ferocious Beast",
+     "sub": "Ruby · Character",
+     "extra": "Michaela Martin / Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "120",
+     "name": "Brooklyn — Second in Command",
+     "sub": "Ruby · Character",
+     "extra": "Cam Kendell",
+     "debut": false
+    },
+    {
+     "no": "127",
+     "name": "Brom Bones — Burly Bully",
+     "sub": "Ruby · Character",
+     "extra": "Aisha Durmagambetova",
+     "debut": false
+    },
+    {
+     "no": "132",
+     "name": "Ghostly Tale",
+     "sub": "Ruby · Action",
+     "extra": "Sara Storino",
+     "debut": false
+    },
+    {
+     "no": "133",
+     "name": "Dragon Fire",
+     "sub": "Ruby · Action",
+     "extra": "David Otalora / Xavi Planas",
+     "debut": false
+    },
+    {
+     "no": "138",
+     "name": "Hen Wen — Prophetic Pig",
+     "sub": "Sapphire · Character",
+     "extra": "Kapik",
+     "debut": false
+    },
+    {
+     "no": "139",
+     "name": "Anna — Making Snow Plans",
+     "sub": "Sapphire · Character",
+     "extra": "Pauline Voss",
+     "debut": false
+    },
+    {
+     "no": "141",
+     "name": "Daisy Duck — Ghost Finder",
+     "sub": "Sapphire · Character",
+     "extra": "Alan Batson",
+     "debut": false
+    },
+    {
+     "no": "142",
+     "name": "Cri-Kee — Good Luck Charm",
+     "sub": "Sapphire · Character",
+     "extra": "Kapik",
+     "debut": false
+    },
+    {
+     "no": "143",
+     "name": "Rapunzel — Creative Captor",
+     "sub": "Sapphire · Character",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "144",
+     "name": "Fergus McDuck — Scrooge's Father",
+     "sub": "Sapphire · Character",
+     "extra": "Kenneth Anderson",
+     "debut": false
+    },
+    {
+     "no": "145",
+     "name": "Li Shang — Seasoned Strategist",
+     "sub": "Sapphire · Character",
+     "extra": "Kasia Brzezinska",
+     "debut": false
+    },
+    {
+     "no": "146",
+     "name": "Genie — Investigative Mind",
+     "sub": "Sapphire · Character",
+     "extra": "Veronica Di Lorenzo / Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "160",
+     "name": "Mickey Mouse — Detective",
+     "sub": "Sapphire · Character",
+     "extra": "Victor \"Yano\" Covarrubias / Bryan Turner",
+     "debut": false
+    },
+    {
+     "no": "161",
+     "name": "Hen Wen's Visions",
+     "sub": "Sapphire · Action",
+     "extra": "Victor \"Yano\" Covarrubias",
+     "debut": false
+    },
+    {
+     "no": "162",
+     "name": "Promising Lead",
+     "sub": "Sapphire · Action",
+     "extra": "Greez",
+     "debut": false
+    },
+    {
+     "no": "166",
+     "name": "Detective's Badge",
+     "sub": "Sapphire · Item",
+     "extra": "Svetlozara Nikolova",
+     "debut": false
+    },
+    {
+     "no": "172",
+     "name": "Donald Duck — Ghost Hunter",
+     "sub": "Steel · Character",
+     "extra": "Carmine Cassese",
+     "debut": false
+    },
+    {
+     "no": "175",
+     "name": "Clawhauser — Donut Detective",
+     "sub": "Steel · Character",
+     "extra": "SGeer",
+     "debut": false
+    },
+    {
+     "no": "176",
+     "name": "Francine — Eyeing the Evidence",
+     "sub": "Steel · Character",
+     "extra": "Sandra Rios",
+     "debut": false
+    },
+    {
+     "no": "177",
+     "name": "Inspector Tezuka — Resolute Officer",
+     "sub": "Steel · Character",
+     "extra": "SOWSOW",
+     "debut": false
+    },
+    {
+     "no": "178",
+     "name": "Nick Wilde — Sly Fox Sleuth",
+     "sub": "Steel · Character",
+     "extra": "Marta Andreeva",
+     "debut": false
+    },
+    {
+     "no": "179",
+     "name": "Basil — Tenacious Mouse",
+     "sub": "Steel · Character",
+     "extra": "Federico Maria Cugliari",
+     "debut": false
+    },
+    {
+     "no": "180",
+     "name": "Hudson — Determined Reader",
+     "sub": "Steel · Character",
+     "extra": "Leonardo Giammichele",
+     "debut": false
+    },
+    {
+     "no": "181",
+     "name": "Minnie Mouse — Ghost Hunter",
+     "sub": "Steel · Character",
+     "extra": "Brianna Garcia",
+     "debut": false
+    },
+    {
+     "no": "186",
+     "name": "The Twins — Lost Boys",
+     "sub": "Steel · Character",
+     "extra": "Hana Augustine",
+     "debut": false
+    },
+    {
+     "no": "194",
+     "name": "The Headless Horseman — Relentless Spirit",
+     "sub": "Steel · Character",
+     "extra": "Cristian Romero",
+     "debut": false
+    },
+    {
+     "no": "195",
+     "name": "But I'm Much Faster",
+     "sub": "Steel · Action/Song",
+     "extra": "Carlos Luzzi",
+     "debut": false
+    },
+    {
+     "no": "196",
+     "name": "Putting It All Together",
+     "sub": "Steel · Action",
+     "extra": "Kevin Sidharta",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Uncommon",
+   "name": "Uncommons",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "2",
+     "name": "Gaston — Frightful Bully",
+     "sub": "Amber · Character",
+     "extra": "Nicholas Kole",
+     "debut": false
+    },
+    {
+     "no": "8",
+     "name": "Scrooge McDuck — On the Right Track",
+     "sub": "Amber · Character",
+     "extra": "Adam Fenton",
+     "debut": false
+    },
+    {
+     "no": "9",
+     "name": "Webby Vanderquack — Knowledge Seeker",
+     "sub": "Amber · Character",
+     "extra": "Lauren Levering / Patri Balanovsky",
+     "debut": false
+    },
+    {
+     "no": "12",
+     "name": "Bagheera — Cautious Explorer",
+     "sub": "Amber · Character",
+     "extra": "Brian Weisz",
+     "debut": false
+    },
+    {
+     "no": "15",
+     "name": "Taran — Pig Keeper",
+     "sub": "Amber · Character",
+     "extra": "Alejandro Hernandez",
+     "debut": false
+    },
+    {
+     "no": "26",
+     "name": "Search for Clues",
+     "sub": "Amber · Action",
+     "extra": "Rubin Chung",
+     "debut": false
+    },
+    {
+     "no": "27",
+     "name": "Or Rewrite History!",
+     "sub": "Amber · Action/Song",
+     "extra": "Carlos Gomes Cabral",
+     "debut": false
+    },
+    {
+     "no": "30",
+     "name": "Recovered Page",
+     "sub": "Amber · Item",
+     "extra": "Kasia Brzezinska",
+     "debut": false
+    },
+    {
+     "no": "31",
+     "name": "Webby's Diary",
+     "sub": "Amber · Item",
+     "extra": "Julie Vu",
+     "debut": false
+    },
+    {
+     "no": "37",
+     "name": "Gwythaint — Savage Hunter",
+     "sub": "Amethyst · Character",
+     "extra": "João Moura",
+     "debut": false
+    },
+    {
+     "no": "43",
+     "name": "Iago — Stompin' Mad",
+     "sub": "Amethyst · Character",
+     "extra": "Renée Chio",
+     "debut": false
+    },
+    {
+     "no": "47",
+     "name": "Duckworth — Ghost Butler",
+     "sub": "Amethyst · Character",
+     "extra": "Brian Kesinger",
+     "debut": false
+    },
+    {
+     "no": "48",
+     "name": "Nibs — Lost Boy",
+     "sub": "Amethyst · Character",
+     "extra": "Isabella Ceravolo",
+     "debut": false
+    },
+    {
+     "no": "53",
+     "name": "Nana — Canine Caregiver",
+     "sub": "Amethyst · Character",
+     "extra": "Rosa la Barbera / Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "57",
+     "name": "Olaf — Helping Hand",
+     "sub": "Amethyst · Character",
+     "extra": "Matteo Marzocco",
+     "debut": false
+    },
+    {
+     "no": "58",
+     "name": "Merlin — Completing His Research",
+     "sub": "Amethyst · Character",
+     "extra": "Gaku Kumatori",
+     "debut": false
+    },
+    {
+     "no": "64",
+     "name": "Performance Review",
+     "sub": "Amethyst · Action",
+     "extra": "Patri Balanovsky",
+     "debut": false
+    },
+    {
+     "no": "68",
+     "name": "The Great Illuminary — Abandoned Laboratory",
+     "sub": "Amethyst · Location",
+     "extra": "Priya Kakati",
+     "debut": false
+    },
+    {
+     "no": "76",
+     "name": "Flintheart Glomgold — Scheming Billionaire",
+     "sub": "Emerald · Character",
+     "extra": "Mike Parker",
+     "debut": false
+    },
+    {
+     "no": "78",
+     "name": "Hook Hand — Unexpectedly Friendly",
+     "sub": "Emerald · Character",
+     "extra": "Jochem van Gool",
+     "debut": false
+    },
+    {
+     "no": "79",
+     "name": "Kaa — Secretive Snake",
+     "sub": "Emerald · Character",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "80",
+     "name": "Emily Quackfaster — Level-Headed Librarian",
+     "sub": "Emerald · Character",
+     "extra": "Mario Oscar Gabriele",
+     "debut": false
+    },
+    {
+     "no": "81",
+     "name": "Flynn Rider — Spectral Scoundrel",
+     "sub": "Emerald · Character",
+     "extra": "Gaku Kumatori",
+     "debut": false
+    },
+    {
+     "no": "82",
+     "name": "Bellwether — Master Manipulator",
+     "sub": "Emerald · Character",
+     "extra": "Kenneth Anderson",
+     "debut": false
+    },
+    {
+     "no": "97",
+     "name": "Malicious, Mean, and Scary",
+     "sub": "Emerald · Action/Song",
+     "extra": "Marcelo Vignali",
+     "debut": false
+    },
+    {
+     "no": "99",
+     "name": "Inscrutable Map",
+     "sub": "Emerald · Item",
+     "extra": "Jessen Cao",
+     "debut": false
+    },
+    {
+     "no": "101",
+     "name": "Blessed Bagpipes",
+     "sub": "Emerald · Item",
+     "extra": "Simone Buonfantino",
+     "debut": false
+    },
+    {
+     "no": "104",
+     "name": "Ares — God of War",
+     "sub": "Ruby · Character",
+     "extra": "Kiersten Hale",
+     "debut": false
+    },
+    {
+     "no": "111",
+     "name": "Katrina Van Tassel — Rosy-Cheeked Lass",
+     "sub": "Ruby · Character",
+     "extra": "Celeste Jamneck",
+     "debut": false
+    },
+    {
+     "no": "113",
+     "name": "Beast — Aggressive Lord",
+     "sub": "Ruby · Character",
+     "extra": "Juan Diego León",
+     "debut": false
+    },
+    {
+     "no": "115",
+     "name": "Tinker Bell — Temperamental Fairy",
+     "sub": "Ruby · Character",
+     "extra": "Malia Ewart",
+     "debut": false
+    },
+    {
+     "no": "119",
+     "name": "Goliath — Guardian of Castle Wyvern",
+     "sub": "Ruby · Character",
+     "extra": "Max Grecke",
+     "debut": false
+    },
+    {
+     "no": "126",
+     "name": "Mulan — Standing Her Ground",
+     "sub": "Ruby · Character",
+     "extra": "Nicoletta Baldari / Raquel Vilanueva",
+     "debut": false
+    },
+    {
+     "no": "131",
+     "name": "Time to Go!",
+     "sub": "Ruby · Action",
+     "extra": "Matthew Robert Davies",
+     "debut": false
+    },
+    {
+     "no": "134",
+     "name": "Mushu's Rocket",
+     "sub": "Ruby · Item",
+     "extra": "Brookes Eggleston",
+     "debut": false
+    },
+    {
+     "no": "136",
+     "name": "Sleepy Hollow — The Bridge",
+     "sub": "Ruby · Location",
+     "extra": "Jimmy Lo",
+     "debut": false
+    },
+    {
+     "no": "137",
+     "name": "Judy Hopps — On the Case",
+     "sub": "Sapphire · Character",
+     "extra": "Andrew Chesworth",
+     "debut": false
+    },
+    {
+     "no": "140",
+     "name": "Chef Louis — In Over His Head",
+     "sub": "Sapphire · Character",
+     "extra": "Alibeth Zermeno",
+     "debut": false
+    },
+    {
+     "no": "147",
+     "name": "Scuttle — Birdbrained",
+     "sub": "Sapphire · Character",
+     "extra": "Kendall Hale",
+     "debut": false
+    },
+    {
+     "no": "149",
+     "name": "Jasmine — Soothing Princess",
+     "sub": "Sapphire · Character",
+     "extra": "Shannon Hallstein",
+     "debut": false
+    },
+    {
+     "no": "152",
+     "name": "Ichabod Crane — Scared Out of His Mind",
+     "sub": "Sapphire · Character",
+     "extra": "Laura Galiano",
+     "debut": false
+    },
+    {
+     "no": "157",
+     "name": "Pluto — Clever Cluefinder",
+     "sub": "Sapphire · Character",
+     "extra": "Liz Richards",
+     "debut": false
+    },
+    {
+     "no": "163",
+     "name": "Might Solve a Mystery",
+     "sub": "Sapphire · Action/Song",
+     "extra": "Rachel Elese",
+     "debut": false
+    },
+    {
+     "no": "164",
+     "name": "Sudden Scare",
+     "sub": "Sapphire · Action",
+     "extra": "Federico Maria Cugliari",
+     "debut": false
+    },
+    {
+     "no": "169",
+     "name": "Inkrunner",
+     "sub": "Sapphire · Item",
+     "extra": "Jeremy Adams",
+     "debut": false
+    },
+    {
+     "no": "182",
+     "name": "Black Heron — Real Bad Egg",
+     "sub": "Steel · Character",
+     "extra": "Mara Tango",
+     "debut": false
+    },
+    {
+     "no": "183",
+     "name": "Lexington — Small in Stature",
+     "sub": "Steel · Character",
+     "extra": "Leonardo Giammichele",
+     "debut": false
+    },
+    {
+     "no": "184",
+     "name": "David Xanatos — Steel Clan Leader",
+     "sub": "Steel · Character",
+     "extra": "Renato Roldan / Amanda Duarte",
+     "debut": false
+    },
+    {
+     "no": "190",
+     "name": "Broadway — Sturdy and Strong",
+     "sub": "Steel · Character",
+     "extra": "Kuya Jaypi",
+     "debut": false
+    },
+    {
+     "no": "193",
+     "name": "Zeus — Missing His Spark",
+     "sub": "Steel · Character",
+     "extra": "Otto Paredes",
+     "debut": false
+    },
+    {
+     "no": "197",
+     "name": "He Hurled His Thunderbolt",
+     "sub": "Steel · Action/Song",
+     "extra": "Carlos Luzzi",
+     "debut": false
+    },
+    {
+     "no": "198",
+     "name": "The Game's Afoot!",
+     "sub": "Steel · Action",
+     "extra": "Kevin Slawinski",
+     "debut": false
+    },
+    {
+     "no": "199",
+     "name": "The Robot Queen",
+     "sub": "Steel · Item",
+     "extra": "Anne Neyens",
+     "debut": false
+    },
+    {
+     "no": "203",
+     "name": "Zootopia — Police Headquarters",
+     "sub": "Steel · Location",
+     "extra": "Kaitlin Cuthbertson",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Rare",
+   "name": "Rares",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "1",
+     "name": "Baloo — Friend and Guardian",
+     "sub": "Amber · Character",
+     "extra": "Amanda Duarte / Julio Cesar",
+     "debut": false
+    },
+    {
+     "no": "16",
+     "name": "Sebastian — Loyal Crab",
+     "sub": "Amber · Character",
+     "extra": "Laura De Pascale",
+     "debut": false
+    },
+    {
+     "no": "17",
+     "name": "Ariel — Ethereal Voice",
+     "sub": "Amber · Character",
+     "extra": "Clio Wolfensberger",
+     "debut": false
+    },
+    {
+     "no": "18",
+     "name": "Scrooge McDuck — Cavern Prospector",
+     "sub": "Amber · Character",
+     "extra": "Giulia Riva",
+     "debut": false
+    },
+    {
+     "no": "23",
+     "name": "Mickey Mouse — Amber Champion",
+     "sub": "Amber · Character",
+     "extra": "Lisa Parfenova",
+     "debut": false
+    },
+    {
+     "no": "25",
+     "name": "Gazelle — Ballad Singer",
+     "sub": "Amber · Character",
+     "extra": "Celeste Jamneck",
+     "debut": false
+    },
+    {
+     "no": "29",
+     "name": "The Horseman Strikes!",
+     "sub": "Amber · Action",
+     "extra": "Jaime Puga",
+     "debut": false
+    },
+    {
+     "no": "34",
+     "name": "Duckburg — Funso's Funzone",
+     "sub": "Amber · Location",
+     "extra": "Nevena Nikolcheva",
+     "debut": false
+    },
+    {
+     "no": "35",
+     "name": "Minnie Mouse — Amethyst Champion",
+     "sub": "Amethyst · Character",
+     "extra": "Lisa Parfenova",
+     "debut": false
+    },
+    {
+     "no": "49",
+     "name": "The Horned King — Triumphant Ghoul",
+     "sub": "Amethyst · Character",
+     "extra": "Dev Madan",
+     "debut": false
+    },
+    {
+     "no": "50",
+     "name": "Creeper — Loyal Lackey",
+     "sub": "Amethyst · Character",
+     "extra": "Alejandro Hernandez",
+     "debut": false
+    },
+    {
+     "no": "51",
+     "name": "Coldstone — Reincarnated Cyborg",
+     "sub": "Amethyst · Character",
+     "extra": "Cam Kendell / Alejandro Hernandez",
+     "debut": false
+    },
+    {
+     "no": "52",
+     "name": "Magica De Spell — Spiteful Sorceress",
+     "sub": "Amethyst · Character",
+     "extra": "Matteo Marzocco",
+     "debut": false
+    },
+    {
+     "no": "59",
+     "name": "Ursula — Whisper of Vanessa",
+     "sub": "Amethyst · Character",
+     "extra": "Angelina \"Spikie\" Ricardo",
+     "debut": false
+    },
+    {
+     "no": "62",
+     "name": "Can't Hold It Back Anymore",
+     "sub": "Amethyst · Action/Song",
+     "extra": "E. Melaranci / Mario O. Gabriele",
+     "debut": false
+    },
+    {
+     "no": "67",
+     "name": "Grimorum Arcanorum",
+     "sub": "Amethyst · Item",
+     "extra": "Irish Chua",
+     "debut": false
+    },
+    {
+     "no": "84",
+     "name": "Penumbra — Moon Alien",
+     "sub": "Emerald · Character",
+     "extra": "Mike Parker",
+     "debut": false
+    },
+    {
+     "no": "85",
+     "name": "Baloo — Carefree Bear",
+     "sub": "Emerald · Character",
+     "extra": "Luis Huerta",
+     "debut": false
+    },
+    {
+     "no": "86",
+     "name": "Megara — Secret Keeper",
+     "sub": "Emerald · Character",
+     "extra": "Pauline Voss",
+     "debut": false
+    },
+    {
+     "no": "87",
+     "name": "Goldie O'Gilt — Cunning Prospector",
+     "sub": "Emerald · Character",
+     "extra": "Jiahui Eva Gao",
+     "debut": false
+    },
+    {
+     "no": "91",
+     "name": "Goofy — Emerald Champion",
+     "sub": "Emerald · Character",
+     "extra": "Lisa Parfenova",
+     "debut": false
+    },
+    {
+     "no": "95",
+     "name": "Trust In Me",
+     "sub": "Emerald · Action/Song",
+     "extra": "Hadjie Joos",
+     "debut": false
+    },
+    {
+     "no": "100",
+     "name": "Enigmatic Inkcaster",
+     "sub": "Emerald · Item",
+     "extra": "Rizal Badar",
+     "debut": false
+    },
+    {
+     "no": "102",
+     "name": "White Agony Plains — Golden Lagoon",
+     "sub": "Emerald · Location",
+     "extra": "Maximillien Borie",
+     "debut": false
+    },
+    {
+     "no": "103",
+     "name": "Diablo — Watchful Raven",
+     "sub": "Ruby · Character",
+     "extra": "Giulia Iacopini / Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "121",
+     "name": "Donald Duck — Ruby Champion",
+     "sub": "Ruby · Character",
+     "extra": "Lisa Parfenova",
+     "debut": false
+    },
+    {
+     "no": "122",
+     "name": "Elisa Maza — Intrepid Investigator",
+     "sub": "Ruby · Character",
+     "extra": "Paloma Sauvage",
+     "debut": false
+    },
+    {
+     "no": "123",
+     "name": "Aladdin — Barreling Through",
+     "sub": "Ruby · Character",
+     "extra": "E. Melaranci / Mario O. Gabriele",
+     "debut": false
+    },
+    {
+     "no": "128",
+     "name": "Shere Khan — Fierce and Furious",
+     "sub": "Ruby · Character",
+     "extra": "Roger Pérez",
+     "debut": false
+    },
+    {
+     "no": "129",
+     "name": "Next Stop, Olympus",
+     "sub": "Ruby · Action",
+     "extra": "Simone Buonfantino",
+     "debut": false
+    },
+    {
+     "no": "130",
+     "name": "Get to Safety!",
+     "sub": "Ruby · Action",
+     "extra": "Sebastian Pinson",
+     "debut": false
+    },
+    {
+     "no": "135",
+     "name": "The Bitterwood — Underground Forest",
+     "sub": "Ruby · Location",
+     "extra": "Maximillien Borie",
+     "debut": false
+    },
+    {
+     "no": "148",
+     "name": "Ichabod Crane — Bookish Schoolmaster",
+     "sub": "Sapphire · Character",
+     "extra": "Ismael González-Granero / Casey Jo Ocean",
+     "debut": false
+    },
+    {
+     "no": "150",
+     "name": "Judy Hopps — Lead Detective",
+     "sub": "Sapphire · Character",
+     "extra": "Kurokuma",
+     "debut": false
+    },
+    {
+     "no": "151",
+     "name": "The Sultan — Playful Monarch",
+     "sub": "Sapphire · Character",
+     "extra": "Victor \"Yano\" Covarrubias",
+     "debut": false
+    },
+    {
+     "no": "158",
+     "name": "Daisy Duck — Sapphire Champion",
+     "sub": "Sapphire · Character",
+     "extra": "Lisa Parfenova",
+     "debut": false
+    },
+    {
+     "no": "159",
+     "name": "Kristoff — Mining the Ruins",
+     "sub": "Sapphire · Character",
+     "extra": "Alejandro Hernandez",
+     "debut": false
+    },
+    {
+     "no": "165",
+     "name": "Spooky Sight",
+     "sub": "Sapphire · Action",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "167",
+     "name": "Ink Amplifier",
+     "sub": "Sapphire · Item",
+     "extra": "Pany Bubble",
+     "debut": false
+    },
+    {
+     "no": "170",
+     "name": "Castle of the Horned King — Bastion of Evil",
+     "sub": "Sapphire · Location",
+     "extra": "Alyssa Lee",
+     "debut": false
+    },
+    {
+     "no": "171",
+     "name": "Robin Hood — Ephemeral Archer",
+     "sub": "Steel · Character",
+     "extra": "Stefano Spagnuolo",
+     "debut": false
+    },
+    {
+     "no": "185",
+     "name": "Chief Bogo — Calling the Shots",
+     "sub": "Steel · Character",
+     "extra": "Marco Guadalupi",
+     "debut": false
+    },
+    {
+     "no": "187",
+     "name": "Nick Wilde — Persistent Investigator",
+     "sub": "Steel · Character",
+     "extra": "César Vergara / Alex Accorsi",
+     "debut": false
+    },
+    {
+     "no": "188",
+     "name": "Mayor Winddancer — Actor-Turned-Politician",
+     "sub": "Steel · Character",
+     "extra": "Simone Giovanardi",
+     "debut": false
+    },
+    {
+     "no": "191",
+     "name": "Pluto — Steel Champion",
+     "sub": "Steel · Character",
+     "extra": "Lisa Parfenova",
+     "debut": false
+    },
+    {
+     "no": "200",
+     "name": "The Sword of Hercules",
+     "sub": "Steel · Item",
+     "extra": "Kamil Murzyn",
+     "debut": false
+    },
+    {
+     "no": "201",
+     "name": "Ingenious Device",
+     "sub": "Steel · Item",
+     "extra": "Kaitlin Cuthbertson",
+     "debut": false
+    },
+    {
+     "no": "204",
+     "name": "Castle Wyvern — Above the Clouds",
+     "sub": "Steel · Location",
+     "extra": "Etienne Savoie",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Super_rare",
+   "name": "Super Rares",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "19",
+     "name": "Mowgli — Man Cub",
+     "sub": "Amber · Character",
+     "extra": "Casey Robin",
+     "debut": false
+    },
+    {
+     "no": "20",
+     "name": "Simba — King in the Making",
+     "sub": "Amber · Character",
+     "extra": "Koni",
+     "debut": false
+    },
+    {
+     "no": "24",
+     "name": "Goofy — Galumphing Gumshoe",
+     "sub": "Amber · Character",
+     "extra": "Giacomo Boni",
+     "debut": false
+    },
+    {
+     "no": "36",
+     "name": "The Horned King — Wicked Ruler",
+     "sub": "Amethyst · Character",
+     "extra": "Julian del Rey",
+     "debut": false
+    },
+    {
+     "no": "54",
+     "name": "Magica De Spell — Conniving Sorceress",
+     "sub": "Amethyst · Character",
+     "extra": "Rebecka Helmersson",
+     "debut": false
+    },
+    {
+     "no": "60",
+     "name": "Cheshire Cat — Inexplicable",
+     "sub": "Amethyst · Character",
+     "extra": "Alice Pisoni",
+     "debut": false
+    },
+    {
+     "no": "89",
+     "name": "Scrooge McDuck — S.H.U.S.H. Agent",
+     "sub": "Emerald · Character",
+     "extra": "Federico Maria Cugliari",
+     "debut": false
+    },
+    {
+     "no": "92",
+     "name": "Little John — Impermanent Outlaw",
+     "sub": "Emerald · Character",
+     "extra": "Nicholas Kole",
+     "debut": false
+    },
+    {
+     "no": "98",
+     "name": "Potion of Malice",
+     "sub": "Emerald · Item",
+     "extra": "Nicolas Ky",
+     "debut": false
+    },
+    {
+     "no": "116",
+     "name": "David Xanatos — Charismatic Leader",
+     "sub": "Ruby · Character",
+     "extra": "Randy Bishop",
+     "debut": false
+    },
+    {
+     "no": "117",
+     "name": "Hans — Brazen Manipulator",
+     "sub": "Ruby · Character",
+     "extra": "Josh Black / Alejandro Hernandez",
+     "debut": false
+    },
+    {
+     "no": "124",
+     "name": "Lady Tremaine — Sinister Socialite",
+     "sub": "Ruby · Character",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "153",
+     "name": "Scar — Eerily Prepared",
+     "sub": "Sapphire · Character",
+     "extra": "Lisanne Koeteeuw",
+     "debut": false
+    },
+    {
+     "no": "156",
+     "name": "Judy Hopps — Uncovering Clues",
+     "sub": "Sapphire · Character",
+     "extra": "Jennifer Park",
+     "debut": false
+    },
+    {
+     "no": "168",
+     "name": "Fairy Godmother's Wand",
+     "sub": "Sapphire · Item",
+     "extra": "Aurélie Lise-Anne",
+     "debut": false
+    },
+    {
+     "no": "174",
+     "name": "The Headless Horseman — Cursed Rider",
+     "sub": "Steel · Character",
+     "extra": "Marcel Berg",
+     "debut": false
+    },
+    {
+     "no": "192",
+     "name": "Fairy Godmother — Magical Benefactor",
+     "sub": "Steel · Character",
+     "extra": "Tania Soler",
+     "debut": false
+    },
+    {
+     "no": "202",
+     "name": "Illuminary Tunnels — Linked Caverns",
+     "sub": "Steel · Location",
+     "extra": "Dave Mitcheson / Paul Hogg",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Legendary",
+   "name": "Legendaries",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "3",
+     "name": "Rapunzel — Ready for Adventure",
+     "sub": "Amber · Character",
+     "extra": "Jackie Droujko",
+     "debut": false
+    },
+    {
+     "no": "32",
+     "name": "The Black Cauldron",
+     "sub": "Amber · Item",
+     "extra": "Kaitlin Cuthbertson",
+     "debut": false
+    },
+    {
+     "no": "55",
+     "name": "Demona — Scourge of the Wyvern Clan",
+     "sub": "Amethyst · Character",
+     "extra": "Leonardo Giammichele",
+     "debut": false
+    },
+    {
+     "no": "56",
+     "name": "Hades — Looking for a Deal",
+     "sub": "Amethyst · Character",
+     "extra": "Javi Salas",
+     "debut": false
+    },
+    {
+     "no": "88",
+     "name": "Shere Khan — Fearsome Tiger",
+     "sub": "Emerald · Character",
+     "extra": "Luis Huerta",
+     "debut": false
+    },
+    {
+     "no": "93",
+     "name": "Webby Vanderquack — Junior Prospector",
+     "sub": "Emerald · Character",
+     "extra": "Jon Densk / Hayley Evans",
+     "debut": false
+    },
+    {
+     "no": "118",
+     "name": "Hercules — Mighty Leader",
+     "sub": "Ruby · Character",
+     "extra": "Amanda MacFarlane",
+     "debut": false
+    },
+    {
+     "no": "125",
+     "name": "The Headless Horseman — Terror of Sleepy Hollow",
+     "sub": "Ruby · Character",
+     "extra": "Andrew Chesworth",
+     "debut": false
+    },
+    {
+     "no": "154",
+     "name": "Daisy Duck — Paranormal Investigator",
+     "sub": "Sapphire · Character",
+     "extra": "Grace Tran",
+     "debut": false
+    },
+    {
+     "no": "155",
+     "name": "Cinderella — Dream Come True",
+     "sub": "Sapphire · Character",
+     "extra": "Brittney Hackett",
+     "debut": false
+    },
+    {
+     "no": "173",
+     "name": "Goliath — Clan Leader",
+     "sub": "Steel · Character",
+     "extra": "Valerio Buonfantino",
+     "debut": false
+    },
+    {
+     "no": "189",
+     "name": "Prince Charming — Protector of the Realm",
+     "sub": "Steel · Character",
+     "extra": "Sara Storino",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Epic",
+   "name": "Epics",
+   "kind": "base",
+   "parallels": [],
+   "cards": [
+    {
+     "no": "205",
+     "name": "Goofy — Ghost Hunter",
+     "sub": "Amber · Character",
+     "extra": "Janel Reh",
+     "debut": false
+    },
+    {
+     "no": "206",
+     "name": "Gaston — Frightful Bully",
+     "sub": "Amber · Character",
+     "extra": "Nicholas Kole",
+     "debut": false
+    },
+    {
+     "no": "207",
+     "name": "The Horseman Strikes!",
+     "sub": "Amber · Action",
+     "extra": "Jaime Puga",
+     "debut": false
+    },
+    {
+     "no": "208",
+     "name": "Elsa — Exploring the Unknown",
+     "sub": "Amethyst · Character",
+     "extra": "Clio Wolfensberger",
+     "debut": false
+    },
+    {
+     "no": "209",
+     "name": "Merlin — Completing His Research",
+     "sub": "Amethyst · Character",
+     "extra": "Gaku Kumatori",
+     "debut": false
+    },
+    {
+     "no": "210",
+     "name": "The Horned King — Triumphant Ghoul",
+     "sub": "Amethyst · Character",
+     "extra": "Dev Madan",
+     "debut": false
+    },
+    {
+     "no": "211",
+     "name": "Webby Vanderquack — Mystery Enthusiast",
+     "sub": "Emerald · Character",
+     "extra": "Rosa la Barbera / Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "212",
+     "name": "Kaa — Secretive Snake",
+     "sub": "Emerald · Character",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "213",
+     "name": "Megara — Secret Keeper",
+     "sub": "Emerald · Character",
+     "extra": "Pauline Voss",
+     "debut": false
+    },
+    {
+     "no": "214",
+     "name": "Tinker Bell — Fancy Footwork",
+     "sub": "Ruby · Character",
+     "extra": "Devin Elle Kurtz",
+     "debut": false
+    },
+    {
+     "no": "215",
+     "name": "Mulan — Standing Her Ground",
+     "sub": "Ruby · Character",
+     "extra": "Nicoletta Baldari / Raquel Vilanueva",
+     "debut": false
+    },
+    {
+     "no": "216",
+     "name": "Aladdin — Barreling Through",
+     "sub": "Ruby · Character",
+     "extra": "E. Melaranci / Mario O. Gabriele",
+     "debut": false
+    },
+    {
+     "no": "217",
+     "name": "Daisy Duck — Ghost Finder",
+     "sub": "Sapphire · Character",
+     "extra": "Alan Batson",
+     "debut": false
+    },
+    {
+     "no": "218",
+     "name": "Kristoff — Mining the Ruins",
+     "sub": "Sapphire · Character",
+     "extra": "Alejandro Hernandez",
+     "debut": false
+    },
+    {
+     "no": "219",
+     "name": "Sudden Scare",
+     "sub": "Sapphire · Action",
+     "extra": "Federico Maria Cugliari",
+     "debut": false
+    },
+    {
+     "no": "220",
+     "name": "Minnie Mouse — Ghost Hunter",
+     "sub": "Steel · Character",
+     "extra": "Brianna Garcia",
+     "debut": false
+    },
+    {
+     "no": "221",
+     "name": "Robin Hood — Ephemeral Archer",
+     "sub": "Steel · Character",
+     "extra": "Stefano Spagnuolo",
+     "debut": false
+    },
+    {
+     "no": "222",
+     "name": "He Hurled His Thunderbolt",
+     "sub": "Steel · Action/Song",
+     "extra": "Carlos Luzzi",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Enchanted",
+   "name": "Enchanted",
+   "kind": "base",
+   "parallels": [],
+   "cards": [
+    {
+     "no": "223",
+     "name": "Goofy — Galumphing Gumshoe",
+     "sub": "Amber · Character",
+     "extra": "Federico Maria Cugliari",
+     "debut": false
+    },
+    {
+     "no": "224",
+     "name": "Simba — King in the Making",
+     "sub": "Amber · Character",
+     "extra": "noc4urne / Alice Pisoni",
+     "debut": false
+    },
+    {
+     "no": "225",
+     "name": "The Black Cauldron",
+     "sub": "Amber · Item",
+     "extra": "Marcin Panasiuk",
+     "debut": false
+    },
+    {
+     "no": "226",
+     "name": "The Horned King — Wicked Ruler",
+     "sub": "Amethyst · Character",
+     "extra": "Alberto Dal Lago",
+     "debut": false
+    },
+    {
+     "no": "227",
+     "name": "Demona — Scourge of the Wyvern Clan",
+     "sub": "Amethyst · Character",
+     "extra": "Sara Leal (Loyal)",
+     "debut": false
+    },
+    {
+     "no": "228",
+     "name": "Can't Hold it Back Anymore",
+     "sub": "Amethyst · Action/Song",
+     "extra": "Monika Pałosz",
+     "debut": false
+    },
+    {
+     "no": "229",
+     "name": "Webby Vanderquack — Junior Prospector",
+     "sub": "Emerald · Character",
+     "extra": "Iwo Widuliński",
+     "debut": false
+    },
+    {
+     "no": "230",
+     "name": "Baloo — Carefree Bear",
+     "sub": "Emerald · Character",
+     "extra": "Lisanne Koeteeuw",
+     "debut": false
+    },
+    {
+     "no": "231",
+     "name": "Malicious, Mean, and Scary",
+     "sub": "Emerald · Action/Song",
+     "extra": "Marco Wulfr",
+     "debut": false
+    },
+    {
+     "no": "232",
+     "name": "The Headless Horseman — Terror of Sleepy Hollow",
+     "sub": "Ruby · Character",
+     "extra": "Rubin Chung",
+     "debut": false
+    },
+    {
+     "no": "233",
+     "name": "Lady Tremaine — Sinister Socialite",
+     "sub": "Ruby · Character",
+     "extra": "Javi Salas",
+     "debut": false
+    },
+    {
+     "no": "234",
+     "name": "Next Stop, Olympus",
+     "sub": "Ruby · Action",
+     "extra": "Tomek Pietrzyk",
+     "debut": false
+    },
+    {
+     "no": "235",
+     "name": "Judy Hopps — Lead Detective",
+     "sub": "Sapphire · Character",
+     "extra": "Slawomir Maniak",
+     "debut": false
+    },
+    {
+     "no": "236",
+     "name": "Cinderella — Dream Come True",
+     "sub": "Sapphire · Character",
+     "extra": "LadyShalirin",
+     "debut": false
+    },
+    {
+     "no": "237",
+     "name": "Spooky Sight",
+     "sub": "Sapphire · Action",
+     "extra": "Grzegorz Krysiński",
+     "debut": false
+    },
+    {
+     "no": "238",
+     "name": "Goliath — Clan Leader",
+     "sub": "Steel · Character",
+     "extra": "Mariana \"mu\" Galiano",
+     "debut": false
+    },
+    {
+     "no": "239",
+     "name": "Nick Wilde — Persistent Investigator",
+     "sub": "Steel · Character",
+     "extra": "Slawomir Maniak",
+     "debut": false
+    },
+    {
+     "no": "240",
+     "name": "The Sword of Hercules",
+     "sub": "Steel · Item",
+     "extra": "Alberto Dal Lago",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Iconic",
+   "name": "Iconic",
+   "kind": "base",
+   "parallels": [],
+   "cards": [
+    {
+     "no": "241",
+     "name": "Ariel — Ethereal Voice",
+     "sub": "Amber · Character",
+     "extra": "Aristeidis Zentelis",
+     "debut": false
+    },
+    {
+     "no": "242",
+     "name": "Hades — Looking for a Deal",
+     "sub": "Amethyst · Character",
+     "extra": "Marcel Berg",
+     "debut": false
+    }
+   ]
+  }
+ ],
+ "sketch": {
+  "artists": 0,
+  "odds": []
+ },
+ "oddsTable": [],
+ "matchExact": true
+}

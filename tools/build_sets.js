@@ -27,6 +27,9 @@ const TODAY = new Date().toISOString().slice(0, 10);
    characters signed for on autographs — never the film title, or every "Deadpool & Wolverine"
    cast autograph would land on both boards */
 const ALIASES = { spiderman: ['Peter Parker'], wolverine: ['Logan'] };
+/* a different person under the character's name: not their card */
+const EXCLUDE = { spiderman: /Spider-Man 2099/i, venom: /Anti-Venom|She-Venom|Kid Venom|Agent Venom/i, wolverine: /Laura Kinney|X-23/i,
+  deadpool: /Lady Deadpool|Deadpool 2099/i };
 function matcher(d) {
   const words = [baseName(d.name)].concat(ALIASES[d.id] || []);
   return new RegExp('\\b(?:' + words.map(w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')\\b', 'i');
@@ -36,10 +39,16 @@ function cardFields(c) {
 }
 function charactersIn(set) {
   const out = [];
+  const fr = set.franchises || [set.franchise];
   for (const d of D.drivers) {
-    if (d.tier !== set.franchise) continue;
+    if (!fr.includes(d.tier)) continue;
     const re = matcher(d), cards = [];
-    set.sections.forEach(sec => sec.cards.forEach(c => { if (cardFields(c).some(f => re.test(f || ''))) cards.push({ sec, c }); }));
+    const ex = EXCLUDE[d.id];
+    /* Lorcana characters on the Index are single cards ("Stitch \u2014 Rock Star"): only that exact card counts */
+    const exact = set.matchExact ? String(d.name).toLowerCase().replace(/\s+[\u2014\u2013-]\s+/, ' \u2014 ') : null;
+    if (exact) { set.sections.forEach(sec => sec.cards.forEach(c => { if (String(c.name).toLowerCase() === exact) cards.push({ sec, c }); }));
+      if (cards.length) out.push({ d, cards }); continue; }
+    set.sections.forEach(sec => sec.cards.forEach(c => { if (cardFields(c).some(f => re.test(f || '') && !(ex && ex.test(f)))) cards.push({ sec, c }); }));
     if (cards.length) out.push({ d, cards });
   }
   return out;
@@ -109,13 +118,14 @@ function checklistSection(set, cards) {
       const label = rowLabel(sec, c, p), k = set.name + '|' + label, sw = swatch(p.name);
       const kind = sec.kind === 'base' ? (p.name === 'Base' ? 'base' : 'parallel') : sec.kind === 'relic' ? 'insert' : sec.kind;
       const ex = sec.kind === 'base' ? '' : '<span class="ex">' + (sec.kind === 'relic' ? 'relic' : sec.kind) + '</span>';
-      const pr = p.oneOfOne ? '1/1' : '\u2014';
+      const pr = p.oneOfOne ? '1/1' : p.run ? '/' + p.run : '\u2014';
+      const grail = p.oneOfOne || (p.run && p.run <= 5);
       const txt = [label, sec.name, set.name, c.sub, c.extra].filter(Boolean).join(' ').toLowerCase();
       bows.push('<i style="background:' + sw + '"></i>');
       rows.push('<div class="row" data-k="' + esc(k) + '" data-kind="' + kind + '" data-txt="' + esc(txt) + '"><span class="tick">\u25cb</span><i class="sw" style="background:' + sw + '"></i>' +
         '<span class="nm">' + esc(label) + ex + '</span><span class="pr">' + pr + '</span></div>');
       spec.push('<i data-k="' + esc(k) + '" style="background:' + sw + '"></i>');
-      if (p.oneOfOne) grails.push('<div class="gr" data-k="' + esc(k) + '"><i class="sw" style="background:' + sw + '"></i><span class="t"><b>' + esc(label) + '</b><span>' + esc(set.name) + ' \u00b7 1/1</span></span><span class="st">MISSING</span></div>');
+      if (grail) grails.push('<div class="gr" data-k="' + esc(k) + '"><i class="sw" style="background:' + sw + '"></i><span class="t"><b>' + esc(label) + '</b><span>' + esc(set.name) + ' \u00b7 ' + pr + '</span></span><span class="st">MISSING</span></div>');
       n++;
     }
     blocks.push('<div class="card"><div class="rainbow">' + bows.join('') + '</div><div class="rows">' + rows.join('') + '</div></div>');
@@ -269,7 +279,7 @@ ${body}
 function parChip(p, channels) {
   const odds = channels.map(c => p.odds[c] && p.odds[c] !== '-' ? (channels.length > 1 ? c + ' ' : '') + p.odds[c] : '').filter(Boolean);
   return '<span class="par" title="' + esc(p.name + (odds.length ? ' \u2014 ' + odds.join(', ') : '')) + '"><i style="background:' + swatch(p.name) + '"></i>' + esc(verLabel(p)) +
-    (p.oneOfOne ? '<span class="oo">1/1</span>' : '') + (odds[0] ? '<em>' + esc(odds[0].replace(/^Hobby /, '')) + '</em>' : '') + '</span>';
+    (p.oneOfOne ? '<span class="oo">1/1</span>' : p.run ? '<span class="oo">/' + p.run + '</span>' : '') + (odds[0] ? '<em>' + esc(odds[0].replace(/^Hobby /, '')) + '</em>' : '') + '</span>';
 }
 function setPage(set) {
   const chars = charactersIn(set);
@@ -278,6 +288,7 @@ function setPage(set) {
   const count = k => set.sections.filter(s => s.kind === k).reduce((a, s) => a + s.cards.length, 0);
   const released = set.release <= TODAY;
   const nPar = set.sections.reduce((a, s) => a + s.parallels.length, 0);
+  const hasRuns = set.sections.some(s => s.parallels.some(p => p.run && p.run > 1));
   const kpis = [['Base cards', count('base')], ['Insert cards', count('insert')], ['Autographs', count('auto')], ['Relics', count('relic')],
     ['Parallels', nPar], ['Sketch artists', set.sketch.artists]].filter(x => x[1]);
   const secId = s => 's-' + slugify(s.name);
@@ -314,7 +325,7 @@ function setPage(set) {
 <p class="lede">${esc(set.about)}</p>
 <p class="when"><i></i>${released ? 'Released' : 'Releases'} ${esc(fmtDate(set.release))}</p>
 <div class="kpis">${kpis.map(([l, v]) => '<div class="card kpi"><div class="l">' + l + '</div><b>' + v.toLocaleString('en-US') + '</b></div>').join('')}</div>
-<div class="btns"><a class="btn" href="${esc(ebay(set.name, set.slug))}" target="_blank" rel="noopener sponsored">Shop ${esc(set.short)} on eBay &nearr;</a><a class="btn ghost" href="${esc(set.checklist)}" target="_blank" rel="noopener">Topps checklist (PDF) &nearr;</a><a class="btn ghost" href="${esc(set.odds)}" target="_blank" rel="noopener">Odds (PDF) &nearr;</a><a class="btn ghost" href="${esc(set.page)}" target="_blank" rel="noopener">Topps release page &nearr;</a></div>
+<div class="btns"><a class="btn" href="${esc(ebay(set.name, set.slug))}" target="_blank" rel="noopener sponsored">Shop ${esc(set.short)} on eBay &nearr;</a>${set.checklist ? `<a class="btn ghost" href="${esc(set.checklist)}" target="_blank" rel="noopener">${esc(set.checklistLabel || set.maker + ' checklist (PDF)')} &nearr;</a>` : ''}${set.odds ? `<a class="btn ghost" href="${esc(set.odds)}" target="_blank" rel="noopener">Odds (PDF) &nearr;</a>` : ''}${set.page ? `<a class="btn ghost" href="${esc(set.page)}" target="_blank" rel="noopener">${esc(set.pageLabel || set.maker + ' release page')} &nearr;</a>` : ''}</div>
 ${chars.length ? `<section class="sec" aria-labelledby="h-chars"><div class="sec-h"><h2 id="h-chars">Characters on the Index</h2><span class="l">Their cards are highlighted below and on their checklists</span></div><div class="chars">${charCards}</div></section>` : ''}
 <section class="sec" aria-labelledby="h-all"><div class="sec-h"><h2 id="h-all">The checklist</h2><span class="l">${total.toLocaleString('en-US')} cards \u00b7 ${set.sections.length} sets</span></div>
 <nav class="jump" aria-label="Jump to a set">${set.sections.map(s => '<a href="#' + secId(s) + '">' + esc(s.name) + '<b>' + s.cards.length + '</b></a>').join('')}${sketch ? '<a href="#s-sketch-cards">Sketch cards</a>' : ''}</nav>
@@ -322,17 +333,19 @@ ${chars.length ? `<section class="sec" aria-labelledby="h-chars"><div class="sec
 <p class="count" id="ccount" aria-live="polite">${total.toLocaleString('en-US')} cards</p>
 ${sections}${sketch}
 </section>
-<section class="sec" aria-labelledby="h-odds"><div class="sec-h"><h2 id="h-odds">Odds</h2><span class="l">Per pack \u00b7 ${set.channels.join(', ')}</span></div>
-<p class="note">Odds are Topps\u2019 published pack odds. Topps doesn\u2019t publish print runs for this release, so only SuperFractors, printing plates and the one-of-ones Topps names are marked 1/1. Topps notes that actual contents and odds may vary from the sheet.</p>
-${oddsTable}</section>`;
+${set.oddsTable.length ? `<section class="sec" aria-labelledby="h-odds"><div class="sec-h"><h2 id="h-odds">Odds</h2><span class="l">Per pack \u00b7 ${set.channels.join(', ')}</span></div>
+<p class="note">Odds are ${esc(set.maker)}\u2019s published pack odds. ${hasRuns ? 'Print runs are shown where the odds sheet prints them; ' : esc(set.maker) + ' doesn\u2019t publish print runs for this release, so '}only SuperFractors, printing plates and the one-of-ones ${esc(set.maker)} names are marked 1/1${hasRuns ? ' when no number is printed' : ''}. ${esc(set.maker)} notes that actual contents and odds may vary from the sheet.${set.oddsNote ? ' ' + esc(set.oddsNote) : ''}</p>
+${oddsTable}</section>` : ''}
+<section class="sec" aria-labelledby="h-src"><div class="sec-h"><h2 id="h-src">Source</h2></div>
+<p class="note">${esc(set.sourceNote || ('Card list from ' + (set.checklistNote || set.maker + '\u2019s official checklist') + '.' + (set.oddsTable.length ? '' : ' No odds sheet is available to us for this release, so parallels aren\u2019t listed.')))}</p></section>`;
   const script = `
 (function(){var q=document.getElementById('cq'),o=document.getElementById('cours'),n=document.getElementById('ccount'),rows=[].slice.call(document.querySelectorAll('tr[data-txt]')),secs=[].slice.call(document.querySelectorAll('.ss[id^="s-"]'));
 function go(){var v=q.value.trim().toLowerCase(),only=o.checked,c=0;rows.forEach(function(r){var ok=(!v||r.dataset.txt.indexOf(v)>=0)&&(!only||r.classList.contains('ours'));r.hidden=!ok;if(ok)c++;});
 secs.forEach(function(s){var t=s.querySelectorAll('tr[data-txt]');if(!t.length)return;s.hidden=![].some.call(t,function(r){return !r.hidden});});n.textContent=c.toLocaleString('en-US')+' card'+(c===1?'':'s')+(v||only?' match':'');}
 q.addEventListener('input',go);o.addEventListener('change',go);})();`;
-  const desc = `${set.name} checklist: all ${total} cards, every parallel with odds, autographs and relics` + (chars.length ? `, plus ${chars.map(x => baseName(x.d.name)).join(', ')} cards to chase.` : '.');
+  const desc = `${set.name} checklist: all ${total} cards` + (set.oddsTable.length ? ', every parallel with odds' : '') + (chars.length ? `, plus ${chars.map(x => baseName(x.d.name)).join(', ')} cards to chase.` : '.');
   return page({
-    title: `${set.name} Checklist — Every Card, Parallel & Odds | Pop Card Index`, desc, canonical: '/sets/' + set.slug,
+    title: `${set.name} Checklist — Every Card${nPar ? (set.oddsTable.length ? ', Parallel & Odds' : ' & Parallel') : ''} | Pop Card Index`, desc, canonical: '/sets/' + set.slug,
     crumb: '<a href="/">The Index</a> &nbsp;/&nbsp; <a href="/sets">Set checklists</a> &nbsp;/&nbsp; <b>' + esc(set.short) + '</b>', body, script
   });
 }

@@ -109,7 +109,8 @@ CODE = re.compile(r"^(\d{1,3}|[A-Z0-9]+(?:-[A-Z0-9&'.]+)+)$")
 ODDS = re.compile(r'^(?:\d[\d,]*:\d[\d,]*|-)$')
 SMALL = {'of', 'and', 'the', 'to', 'on', 'from', 'a', 'in', 'vs.'}
 SPECIAL = {'SUPERFRACTOR': 'SuperFractor', 'RAYWAVE': 'RayWave', 'DR.': 'Dr.', 'S2': 'S2', 'SP': 'SP', 'SSP': 'SSP',
-           'X-MEN': 'X-Men', 'SHIELD-TEK': 'Shield-Tek', 'AT-AT': 'AT-AT', 'II': 'II', 'I': 'I'}
+           'X-MEN': 'X-Men', 'SHIELD-TEK': 'Shield-Tek', 'AT-AT': 'AT-AT', 'II': 'II', 'I': 'I', 'III': 'III', 'IV': 'IV',
+           'TVA': 'TVA', 'MLB': 'MLB', 'AOA': 'AOA', 'SW': 'SW', 'X-FRACTOR': 'X-Fractor'}
 
 
 def title(s):
@@ -118,8 +119,10 @@ def title(s):
     for i, w in enumerate(s.split()):
         if w in SPECIAL: out.append(SPECIAL[w])
         elif i and w.lower() in SMALL: out.append(w.lower())
-        else: out.append('-'.join(p[:1].upper() + p[1:].lower() for p in w.split('-')))
-    return ' '.join(out).replace("\u2019S ", "\u2019s ").replace("'S ", "'s ")
+        else:   # capitalise each part: "GREEN/AQUA" -> "Green/Aqua", "(RED" -> "(Red", "X-23" stays
+            out.append(re.sub(r'[A-Za-z][^-/("\s]*', lambda m: m.group(0)[:1].upper() + m.group(0)[1:].lower(), w))
+    out = ' '.join(out).replace("\u2019S ", "\u2019s ").replace("'S ", "'s ")
+    return re.sub(r'(\d)(ST|ND|RD|TH)\b', lambda m: m.group(1) + m.group(2).lower(), out, flags=re.I)   # 95TH -> 95th
 
 
 def layout_lines(pdf):

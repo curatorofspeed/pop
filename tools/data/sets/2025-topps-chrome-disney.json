@@ -1,0 +1,6979 @@
+{
+ "name": "2025 Topps Chrome Disney",
+ "short": "Chrome Disney 2025",
+ "maker": "Topps",
+ "release": "2025-09-24",
+ "page": "https://launchesuk.topps.com/en-GB/launch/2025-topps-chromer-disney-hobby-box",
+ "checklist": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025_Disney_Chrome_Checklist.pdf?v=1758722240",
+ "odds": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025_Topps_Disney_Chrome_Odds.pdf?v=1756917127",
+ "about": "A 200-card Chrome base set across Disney and Pixar — with live-action characters on base cards for the first time — plus anniversary inserts (Pluto, The Emperor’s New Groove, Pocahontas, Lady and the Tramp), Hobby-only chases like Magical Mickey and Air Disney, facsimile and authentic autographs, and sketch cards.",
+ "checklistNote": "",
+ "oddsNote": "",
+ "slug": "2025-topps-chrome-disney",
+ "franchises": [
+  "disney",
+  "pixar"
+ ],
+ "franchise": "disney",
+ "channels": [
+  "Hobby",
+  "Value Box",
+  "Mega Box"
+ ],
+ "sections": [
+  {
+   "key": "BASE",
+   "name": "Base",
+   "kind": "base",
+   "cards": [
+    {
+     "no": "1",
+     "name": "Mickey Mouse",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "2",
+     "name": "William Turner",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "3",
+     "name": "Jack Sparrow",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "4",
+     "name": "Elizabeth Swann",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "5",
+     "name": "Sulley",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "6",
+     "name": "Mike Wazowski",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "7",
+     "name": "Bambi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "8",
+     "name": "Baymax",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "9",
+     "name": "Hiro Hamada",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "10",
+     "name": "Moana",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "11",
+     "name": "Simea",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "12",
+     "name": "Loto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "13",
+     "name": "Kele",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "14",
+     "name": "Moni",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "15",
+     "name": "Maui",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "16",
+     "name": "Gramma Tala",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "17",
+     "name": "Chief Tui",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "18",
+     "name": "Tamatoa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "19",
+     "name": "Heihei",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "20",
+     "name": "Chicken Little",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "21",
+     "name": "Pacha",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "22",
+     "name": "Kronk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "23",
+     "name": "Bucky the Squirrel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "24",
+     "name": "Yzma",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "25",
+     "name": "Emperor Kuzco",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "26",
+     "name": "Chip",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "27",
+     "name": "Dale",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "28",
+     "name": "Minnie Mouse",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "29",
+     "name": "Izzy Hawthorne",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "30",
+     "name": "Pocahontas",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "31",
+     "name": "Dr. Facilier",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "32",
+     "name": "Goofy",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "33",
+     "name": "Max Goof",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "34",
+     "name": "Donald Duck",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "35",
+     "name": "Powerline",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "36",
+     "name": "Joe Gardner",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "37",
+     "name": "22",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "38",
+     "name": "Moonwind",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "39",
+     "name": "Terry",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "40",
+     "name": "Daisy Duck",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "41",
+     "name": "Li Shang",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "42",
+     "name": "Shan-Yu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "43",
+     "name": "Nemo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "44",
+     "name": "Hercules",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "45",
+     "name": "Megara",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "46",
+     "name": "Philoctetes",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "47",
+     "name": "Pain and Panic",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "48",
+     "name": "The Muses",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "49",
+     "name": "Zeus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "50",
+     "name": "Lightning McQueen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "51",
+     "name": "Cruz Ramirez",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "52",
+     "name": "Ramone",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "53",
+     "name": "Flo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "54",
+     "name": "Doc Hudson",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "55",
+     "name": "Sarge",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "56",
+     "name": "Tow Mater",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "57",
+     "name": "Strip \"The King\" Weathers",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "58",
+     "name": "Ariel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "59",
+     "name": "Sebastian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "60",
+     "name": "Flounder",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "61",
+     "name": "King Triton",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "62",
+     "name": "Ursula",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "63",
+     "name": "Ariel (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "64",
+     "name": "Sebastian (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "65",
+     "name": "Wreck-It Ralph",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "66",
+     "name": "Fix-It Felix",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "67",
+     "name": "Vanellope von Schweetz",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "68",
+     "name": "WALL-E",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "69",
+     "name": "EVE",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "70",
+     "name": "Lady",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "71",
+     "name": "Tramp",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "72",
+     "name": "Miguel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "73",
+     "name": "Ernesto De La Cruz",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "74",
+     "name": "Pepita",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "75",
+     "name": "Cinderella",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "76",
+     "name": "Prince Charming",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "77",
+     "name": "Lady Tremaine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "78",
+     "name": "Flik",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "79",
+     "name": "Princess Atta",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "80",
+     "name": "P.T. Flea",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "81",
+     "name": "Joy",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "82",
+     "name": "Riley",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "83",
+     "name": "Sadness",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "84",
+     "name": "Anxiety",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "85",
+     "name": "Pinocchio",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "86",
+     "name": "Jiminy Cricket",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "87",
+     "name": "Figaro",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "88",
+     "name": "Dumbo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "89",
+     "name": "Woody",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "90",
+     "name": "Buzz Lightyear",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "91",
+     "name": "Slinky Dog",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "92",
+     "name": "Rex",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "93",
+     "name": "Hamm",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "94",
+     "name": "Jessie",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "95",
+     "name": "Pluto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "96",
+     "name": "Mufasa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "97",
+     "name": "Nala",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "98",
+     "name": "Timon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "99",
+     "name": "Pumbaa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "100",
+     "name": "Simba",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "101",
+     "name": "Pongo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "102",
+     "name": "Perdita",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "103",
+     "name": "Cruella de Vil",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "104",
+     "name": "Mowgli (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "105",
+     "name": "Mowgli",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "106",
+     "name": "Baloo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "107",
+     "name": "Bagheera",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "108",
+     "name": "King Louie",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "109",
+     "name": "Kaa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "110",
+     "name": "Colonel Hathi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "111",
+     "name": "Elsa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "112",
+     "name": "Sven",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "113",
+     "name": "Olaf",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "114",
+     "name": "Oaken",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "115",
+     "name": "Marshmallow",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "116",
+     "name": "Rapunzel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "117",
+     "name": "Remy",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "118",
+     "name": "Chef Gusteau",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "119",
+     "name": "Maleficent",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "120",
+     "name": "Princess Aurora",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "121",
+     "name": "Prince Phillip",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "122",
+     "name": "Kermit the Frog",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "123",
+     "name": "Miss Piggy",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "124",
+     "name": "Animal",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "125",
+     "name": "Belle",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "126",
+     "name": "Beast",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "127",
+     "name": "Gaston",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "128",
+     "name": "LeFou",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "129",
+     "name": "Belle (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "130",
+     "name": "Beast (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "131",
+     "name": "Gaston (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "132",
+     "name": "LeFou (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "133",
+     "name": "Elio Solís",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "134",
+     "name": "Ambassador Questa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "135",
+     "name": "Lord Grigon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "136",
+     "name": "Major Olga Solís",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "137",
+     "name": "Ambassador",
+     "sub": "Turais",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "138",
+     "name": "Ambassador Tegmen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "139",
+     "name": "Ambassador Helix",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "140",
+     "name": "Glordon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "141",
+     "name": "Winnie the Pooh",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "142",
+     "name": "Tigger",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "143",
+     "name": "Eeyore",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "144",
+     "name": "Piglet",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "145",
+     "name": "Rabbit",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "146",
+     "name": "Kanga and Roo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "147",
+     "name": "Christopher Robin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "148",
+     "name": "Frozone",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "149",
+     "name": "Elastigirl",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "150",
+     "name": "Mr. Incredible",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "151",
+     "name": "Dash Parr",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "152",
+     "name": "Violet Parr",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "153",
+     "name": "Jack-Jack Parr",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "154",
+     "name": "Edna Mode",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "155",
+     "name": "Peter Pan (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "156",
+     "name": "Wendy Darling (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "157",
+     "name": "Peter Pan",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "158",
+     "name": "Wendy Darling",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "159",
+     "name": "Tinker Bell",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "160",
+     "name": "Captain Hook",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "161",
+     "name": "Mr. Smee",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "162",
+     "name": "Mirabel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "163",
+     "name": "Luisa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "164",
+     "name": "Mei Lee",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "165",
+     "name": "Clarabelle Cow",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "166",
+     "name": "Horace Horsecollar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "167",
+     "name": "Nick Wilde",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "168",
+     "name": "Judy Hopps",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "169",
+     "name": "Benjamin Clawhauser",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "170",
+     "name": "Mayor Lionheart",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "171",
+     "name": "Flash",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "172",
+     "name": "Gazelle",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "173",
+     "name": "Carl Fredricksen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "174",
+     "name": "Russell",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "175",
+     "name": "Alice (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "176",
+     "name": "Alice",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "177",
+     "name": "Mad Hatter",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "178",
+     "name": "Cheshire Cat",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "179",
+     "name": "Tweedledum and Tweedledee",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "180",
+     "name": "The White Rabbit",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "181",
+     "name": "Luca Paguro",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "182",
+     "name": "Alberto Scorfano",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "183",
+     "name": "Genie",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "184",
+     "name": "Aladdin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "185",
+     "name": "Princess Jasmine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "186",
+     "name": "Genie (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "187",
+     "name": "Aladdin (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "188",
+     "name": "Princess Jasmine (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "189",
+     "name": "Magic Broom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "190",
+     "name": "Sorcerer's Apprentice Mickey",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "191",
+     "name": "Yen Sid",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "192",
+     "name": "Raya",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "193",
+     "name": "Sisu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "194",
+     "name": "Quasimodo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "195",
+     "name": "Simba (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "196",
+     "name": "Rafiki (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "197",
+     "name": "Taka (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "198",
+     "name": "Mufasa (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "199",
+     "name": "Lilo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "200",
+     "name": "Stitch (Live Action)",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Refractors",
+     "odds": {
+      "Hobby": "6 PER BOX",
+      "Value Box": "2 PER BOX",
+      "Mega Box": "3 PER BOX"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Prism Refractors",
+     "odds": {
+      "Hobby": "4 PER BOX",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Yellow Mini Diamonds",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "2 PER BOX",
+      "Mega Box": "n/a"
+     },
+     "only": "Value Box",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Mini Diamonds",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "n/a",
+      "Mega Box": "4 PER BOX"
+     },
+     "only": "Mega Box",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Teal Refractor",
+     "odds": {
+      "Hobby": "1:27",
+      "Value Box": "1:88",
+      "Mega Box": "1:113"
+     },
+     "only": "",
+     "run": 299,
+     "oneOfOne": false
+    },
+    {
+     "name": "Yellow Refractor",
+     "odds": {
+      "Hobby": "1:27",
+      "Value Box": "1:106",
+      "Mega Box": "1:128"
+     },
+     "only": "",
+     "run": 275,
+     "oneOfOne": false
+    },
+    {
+     "name": "Pink Refractor",
+     "odds": {
+      "Hobby": "1:30",
+      "Value Box": "1:116",
+      "Mega Box": "1:141"
+     },
+     "only": "",
+     "run": 250,
+     "oneOfOne": false
+    },
+    {
+     "name": "Aqua Refractor",
+     "odds": {
+      "Hobby": "1:30",
+      "Value Box": "1:198",
+      "Mega Box": "1:235"
+     },
+     "only": "",
+     "run": 199,
+     "oneOfOne": false
+    },
+    {
+     "name": "Aqua Mini Diamonds",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "n/a",
+      "Mega Box": "1:37"
+     },
+     "only": "Mega Box",
+     "run": 199,
+     "oneOfOne": false
+    },
+    {
+     "name": "Blue Refractor",
+     "odds": {
+      "Hobby": "1:32",
+      "Value Box": "1:436",
+      "Mega Box": "1:641"
+     },
+     "only": "",
+     "run": 150,
+     "oneOfOne": false
+    },
+    {
+     "name": "Blue Mini Diamonds",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "1:52",
+      "Mega Box": "n/a"
+     },
+     "only": "Value Box",
+     "run": 150,
+     "oneOfOne": false
+    },
+    {
+     "name": "Mickey Mouse Black and White Shimmer",
+     "odds": {
+      "Hobby": "1:53",
+      "Value Box": "1:463",
+      "Mega Box": "1:671"
+     },
+     "only": "",
+     "run": 101,
+     "oneOfOne": false
+    },
+    {
+     "name": "Green Refractor",
+     "odds": {
+      "Hobby": "1:53",
+      "Value Box": "1:494",
+      "Mega Box": "1:705"
+     },
+     "only": "",
+     "run": 99,
+     "oneOfOne": false
+    },
+    {
+     "name": "Green Wave",
+     "odds": {
+      "Hobby": "1:40",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 99,
+     "oneOfOne": false
+    },
+    {
+     "name": "Purple Refractor",
+     "odds": {
+      "Hobby": "1:64",
+      "Value Box": "1:1058",
+      "Mega Box": "1:1007"
+     },
+     "only": "",
+     "run": 75,
+     "oneOfOne": false
+    },
+    {
+     "name": "Purple Wave",
+     "odds": {
+      "Hobby": "1:52",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 75,
+     "oneOfOne": false
+    },
+    {
+     "name": "Gold Refractor",
+     "odds": {
+      "Hobby": "1:103",
+      "Value Box": "1:1235",
+      "Mega Box": "1:1175"
+     },
+     "only": "",
+     "run": 50,
+     "oneOfOne": false
+    },
+    {
+     "name": "Gold Wave",
+     "odds": {
+      "Hobby": "1:77",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 50,
+     "oneOfOne": false
+    },
+    {
+     "name": "Gold Mini Diamonds",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "1:155",
+      "Mega Box": "n/a"
+     },
+     "only": "Value Box",
+     "run": 50,
+     "oneOfOne": false
+    },
+    {
+     "name": "White Refractor",
+     "odds": {
+      "Hobby": "1:209",
+      "Value Box": "1:1347",
+      "Mega Box": "1:1282"
+     },
+     "only": "",
+     "run": 30,
+     "oneOfOne": false
+    },
+    {
+     "name": "Mickey Mouse Red and Black Refractor",
+     "odds": {
+      "Hobby": "1:227",
+      "Value Box": "1:1411",
+      "Mega Box": "1:1343"
+     },
+     "only": "",
+     "run": 28,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Refractor",
+     "odds": {
+      "Hobby": "1:266",
+      "Value Box": "1:1482",
+      "Mega Box": "1:1410"
+     },
+     "only": "",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Wave",
+     "odds": {
+      "Hobby": "1:155",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Toy Story 3 15th Anniversary Red and Orange Incinerator Lava",
+     "odds": {
+      "Hobby": "1:258",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 15,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:435",
+      "Value Box": "1:16283",
+      "Mega Box": "1:11752"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Wave",
+     "odds": {
+      "Hobby": "1:387",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Mini Diamonds",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "n/a",
+      "Mega Box": "1:738"
+     },
+     "only": "Mega Box",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:835",
+      "Value Box": "1:74088",
+      "Mega Box": "1:28206"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Wave",
+     "odds": {
+      "Hobby": "1:774",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:4105",
+      "Value Box": "1:370440",
+      "Mega Box": "1:201471"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "DISNEY ICONS",
+   "name": "Disney Icons",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "DI-1",
+     "name": "Mickey Mouse",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-2",
+     "name": "Peter Pan",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-3",
+     "name": "Kuzco",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-4",
+     "name": "Bambi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-5",
+     "name": "Lightning McQueen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-6",
+     "name": "Frozone",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-7",
+     "name": "Elastigirl",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-8",
+     "name": "Nemo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-9",
+     "name": "Remy",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-10",
+     "name": "Snow White",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-11",
+     "name": "Cinderella",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-12",
+     "name": "Princess Aurora",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-13",
+     "name": "Belle",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-14",
+     "name": "Ralph",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-15",
+     "name": "Mowgli",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-16",
+     "name": "Pinocchio",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-17",
+     "name": "Alice",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-18",
+     "name": "Stitch",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-19",
+     "name": "Winnie the Pooh",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-20",
+     "name": "Sulley",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-21",
+     "name": "Mike Wazowski",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-22",
+     "name": "Moana",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-23",
+     "name": "Kermit",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-24",
+     "name": "Elsa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-25",
+     "name": "Woody",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-26",
+     "name": "Forky",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-27",
+     "name": "Simba",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-28",
+     "name": "Ariel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-29",
+     "name": "Ursula",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-30",
+     "name": "Genie",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-31",
+     "name": "Aladdin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-32",
+     "name": "Jasmine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-33",
+     "name": "Daisy Duck",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-34",
+     "name": "Pluto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-35",
+     "name": "Donald Duck",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-36",
+     "name": "Minnie Mouse",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-37",
+     "name": "Joy",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-38",
+     "name": "Anxiety",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-39",
+     "name": "Dumbo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DI-40",
+     "name": "WALL-E",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Mickey Mouse Red and Black Refractor",
+     "odds": {
+      "Hobby": "1:1192",
+      "Value Box": "1:6735",
+      "Mega Box": "1:6131"
+     },
+     "only": "",
+     "run": 28,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Refractor",
+     "odds": {
+      "Hobby": "1:1199",
+      "Value Box": "1:10584",
+      "Mega Box": "1:7086"
+     },
+     "only": "",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:2955",
+      "Value Box": "1:24696",
+      "Mega Box": "1:19587"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:6157",
+      "Value Box": "1:47798",
+      "Mega Box": "1:35257"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:23089",
+      "Value Box": "1:740880",
+      "Mega Box": "1:282060"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "ICONIC MOMENTS",
+   "name": "Iconic Moments",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "IM-1",
+     "name": "Hakuna Matata",
+     "sub": "The Lion King",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-2",
+     "name": "It's Dinner Time!",
+     "sub": "The Emperor's New Groove",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-3",
+     "name": "Pink Elephants on Parade",
+     "sub": "Dumbo",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-4",
+     "name": "Vanellope's Driving Lesson",
+     "sub": "Wreck-It Ralph",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-5",
+     "name": "Pongo and Perdita Meet",
+     "sub": "101 Dalmatians",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-6",
+     "name": "Joe Gets in the Zone",
+     "sub": "Soul",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-7",
+     "name": "We Were Voyagers!",
+     "sub": "Moana",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-8",
+     "name": "Once Upon a Dream",
+     "sub": "Sleeping Beauty",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-9",
+     "name": "Mad Tea Party",
+     "sub": "Alice in Wonderland",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-10",
+     "name": "Arthur Pulls Excalibur",
+     "sub": "Sword and the Stone",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-11",
+     "name": "The Bare Necessities",
+     "sub": "The Jungle Book",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-12",
+     "name": "Navigating the DMV",
+     "sub": "Zootopia",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-13",
+     "name": "WALL-E and EVE's Space Walk",
+     "sub": "WALL-E",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-14",
+     "name": "Pocahontas Visits Grandmother Willow",
+     "sub": "Pocahontas",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-15",
+     "name": "Zero to Hero",
+     "sub": "Hercules",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-16",
+     "name": "Bella Notte Spaghetti",
+     "sub": "Lady and the Tramp",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-17",
+     "name": "Only Un Poco Loco",
+     "sub": "Coco",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-18",
+     "name": "Mother Knows Best",
+     "sub": "Tangled",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-19",
+     "name": "Baymax Wanders Through San Fransokyo",
+     "sub": "Big Hero 6",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "IM-20",
+     "name": "Woody Introduces Forky to the Gang",
+     "sub": "Toy Story 4",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Mickey Mouse Red and Black Refractor",
+     "odds": {
+      "Hobby": "1:2212",
+      "Value Box": "1:18552",
+      "Mega Box": "1:11752"
+     },
+     "only": "",
+     "run": 28,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Refractor",
+     "odds": {
+      "Hobby": "1:1959",
+      "Value Box": "1:49392",
+      "Mega Box": "1:20147"
+     },
+     "only": "",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:4618",
+      "Value Box": "1:148176",
+      "Mega Box": "1:67157"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:9353",
+      "Value Box": "1:296352",
+      "Mega Box": "1:128209"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:46179",
+      "Value Box": "1:1481760",
+      "Mega Box": "1:705150"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "FUTURE STARS",
+   "name": "Future Stars",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "FS-1",
+     "name": "Elio Solís",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-2",
+     "name": "22",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-3",
+     "name": "Wade",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-4",
+     "name": "Loto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-5",
+     "name": "Destiny",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-6",
+     "name": "Piglet",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-7",
+     "name": "Dot",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-8",
+     "name": "Forky",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-9",
+     "name": "M-O",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FS-10",
+     "name": "Izzy Hawthorne",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Mickey Mouse Red and Black Refractor",
+     "odds": {
+      "Hobby": "1:3823",
+      "Value Box": "1:49392",
+      "Mega Box": "1:31340"
+     },
+     "only": "",
+     "run": 28,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Refractor",
+     "odds": {
+      "Hobby": "1:4015",
+      "Value Box": "1:74088",
+      "Mega Box": "1:40294"
+     },
+     "only": "",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:10865",
+      "Value Box": "1:148176",
+      "Mega Box": "1:82958"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:20524",
+      "Value Box": "1:296352",
+      "Mega Box": "1:201471"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:92358",
+      "Value Box": "1:1481760",
+      "Mega Box": "1:1410300"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "PLUTO 95TH ANNIVERSARY",
+   "name": "Pluto 95th Anniversary",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "PL-1",
+     "name": "Pluto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "PL-2",
+     "name": "Pluto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "PL-3",
+     "name": "Pluto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "PL-4",
+     "name": "Pluto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "PL-5",
+     "name": "Pluto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "PL-6",
+     "name": "Pluto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "PL-7",
+     "name": "Pluto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "PL-8",
+     "name": "Pluto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "PL-9",
+     "name": "Pluto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "PL-10",
+     "name": "Pluto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Mickey Mouse Red and Black Refractor",
+     "odds": {
+      "Hobby": "1:3828",
+      "Value Box": "1:49392",
+      "Mega Box": "1:28206"
+     },
+     "only": "",
+     "run": 28,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Refractor",
+     "odds": {
+      "Hobby": "1:3909",
+      "Value Box": "1:74088",
+      "Mega Box": "1:40294"
+     },
+     "only": "",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:10865",
+      "Value Box": "1:148176",
+      "Mega Box": "1:82958"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:20524",
+      "Value Box": "1:296352",
+      "Mega Box": "1:201471"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:92358",
+      "Value Box": "1:1481760",
+      "Mega Box": "1:1410300"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "THE EMPEROR'S NEW GROOVE 25TH ANNIVERSARY",
+   "name": "The Emperor's New Groove 25th Anniversary",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "EMP-1",
+     "name": "Emperor Kuzco",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "EMP-2",
+     "name": "Yzma",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "EMP-3",
+     "name": "Kronk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "EMP-4",
+     "name": "Pacha",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "EMP-5",
+     "name": "Kuzco",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "EMP-6",
+     "name": "Theme Song Guy",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "EMP-7",
+     "name": "Waitress",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "EMP-8",
+     "name": "Rudy",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "EMP-9",
+     "name": "Chicha",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "EMP-10",
+     "name": "Bucky the Squirrel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Mickey Mouse Red and Black Refractor",
+     "odds": {
+      "Hobby": "1:4104",
+      "Value Box": "1:59270",
+      "Mega Box": "1:24315"
+     },
+     "only": "",
+     "run": 28,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Refractor",
+     "odds": {
+      "Hobby": "1:4174",
+      "Value Box": "1:98784",
+      "Mega Box": "1:33578"
+     },
+     "only": "",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:9596",
+      "Value Box": "1:148176",
+      "Mega Box": "1:117525"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:20524",
+      "Value Box": "1:296352",
+      "Mega Box": "1:201471"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:92358",
+      "Value Box": "1:1481760",
+      "Mega Box": "1:1410300"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "POCAHONTAS 30TH ANNIVERSARY",
+   "name": "Pocahontas 30th Anniversary",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "PH-1",
+     "name": "Pocahontas",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "PH-2",
+     "name": "Meeko",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "PH-3",
+     "name": "Flit",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "PH-4",
+     "name": "Chief Powhatan",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "PH-5",
+     "name": "John Smith",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "PH-6",
+     "name": "Governor Ratcliffe",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "PH-7",
+     "name": "Nakoma",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "PH-8",
+     "name": "Grandmother Willow",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Mickey Mouse Red and Black Refractor",
+     "odds": {
+      "Hobby": "1:5316",
+      "Value Box": "1:49392",
+      "Mega Box": "1:31340"
+     },
+     "only": "",
+     "run": 28,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Refractor",
+     "odds": {
+      "Hobby": "1:4926",
+      "Value Box": "1:74088",
+      "Mega Box": "1:67157"
+     },
+     "only": "",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:14777",
+      "Value Box": "1:246960",
+      "Mega Box": "1:82958"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:27365",
+      "Value Box": "1:296352",
+      "Mega Box": "1:201471"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:123144",
+      "Value Box": "1:1481760",
+      "Mega Box": "1:1410300"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "CHICKEN LITTLE 20TH ANNIVERSARY (VALUE BOX EXCLUSIVE)",
+   "name": "Chicken Little 20th Anniversary (Value Box Exclusive)",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "CL-1",
+     "name": "Chicken Little",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CL-2",
+     "name": "Abby Mallard",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CL-3",
+     "name": "Runt of the Litter",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CL-4",
+     "name": "Fish Out of Water",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CL-5",
+     "name": "Kirby",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CL-6",
+     "name": "Buck Cluck",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CL-7",
+     "name": "Foxy Loxy",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CL-8",
+     "name": "Goosey Loosey",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CL-9",
+     "name": "Mayor Turkey Lurkey",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CL-10",
+     "name": "Melvin and Tina",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "1 PER BOX",
+      "Mega Box": "n/a"
+     },
+     "only": "Value Box",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Mickey Mouse Red and Black Refractor",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "1:5528",
+      "Mega Box": "n/a"
+     },
+     "only": "Value Box",
+     "run": 28,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Refractor",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "1:6199",
+      "Mega Box": "n/a"
+     },
+     "only": "Value Box",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "1:15597",
+      "Mega Box": "n/a"
+     },
+     "only": "Value Box",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "1:30870",
+      "Mega Box": "n/a"
+     },
+     "only": "Value Box",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "1:148176",
+      "Mega Box": "n/a"
+     },
+     "only": "Value Box",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "ZOOTOPIA ICONS (MEGA BOX EXCLUSIVE)",
+   "name": "Zootopia Icons (Mega Box Exclusive)",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "ZI-1",
+     "name": "Judy Hopps",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "ZI-2",
+     "name": "Chief Bogo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "ZI-3",
+     "name": "Officer Benjamin Clawhauser",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "ZI-4",
+     "name": "Mayor Lionheart",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "ZI-5",
+     "name": "Nick Wilde",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "ZI-6",
+     "name": "Flash",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "ZI-7",
+     "name": "Duke Weaselton",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "ZI-8",
+     "name": "Gazelle",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "n/a",
+      "Mega Box": "2 PER BOX"
+     },
+     "only": "Mega Box",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Mickey Mouse Red and Black Refractor",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "n/a",
+      "Mega Box": "1:6590"
+     },
+     "only": "Mega Box",
+     "run": 28,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Refractor",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "n/a",
+      "Mega Box": "1:7383"
+     },
+     "only": "Mega Box",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "n/a",
+      "Mega Box": "1:18315"
+     },
+     "only": "Mega Box",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "n/a",
+      "Mega Box": "1:36161"
+     },
+     "only": "Mega Box",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "n/a",
+      "Value Box": "n/a",
+      "Mega Box": "1:176287"
+     },
+     "only": "Mega Box",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "LADY AND THE TRAMP 70TH ANNIVERSARY",
+   "name": "Lady and the Tramp 70th Anniversary",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "LT-1",
+     "name": "Lady",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "LT-2",
+     "name": "Si and Am",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "LT-3",
+     "name": "Annette, Collette and Danielle",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "LT-4",
+     "name": "Trusty",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "LT-5",
+     "name": "Tramp",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "LT-6",
+     "name": "Jock",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "LT-7",
+     "name": "Peg",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "LT-8",
+     "name": "Bull",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "LT-9",
+     "name": "Tony and Joe",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "LT-10",
+     "name": "Scamp",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:72",
+      "Value Box": "1:336",
+      "Mega Box": "1:360"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Spaghetti-Fractor",
+     "odds": {
+      "Hobby": "1:1620",
+      "Value Box": "1:21168",
+      "Mega Box": "1:9931"
+     },
+     "only": "",
+     "run": 70,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Spaghetti-Fractor",
+     "odds": {
+      "Hobby": "1:4127",
+      "Value Box": "1:74088",
+      "Mega Box": "1:35257"
+     },
+     "only": "",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Spaghetti-Fractor",
+     "odds": {
+      "Hobby": "1:9352",
+      "Value Box": "1:296352",
+      "Mega Box": "1:128209"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Spaghetti-Fractor",
+     "odds": {
+      "Hobby": "1:18945",
+      "Value Box": "1:493920",
+      "Mega Box": "1:235050"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:105552",
+      "Value Box": "1:1481760",
+      "Mega Box": "1:705150"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "BASE CARD IMAGE VARIATIONS",
+   "name": "Base Card Image Variations",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "1",
+     "name": "Mickey Mouse",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "5",
+     "name": "Sulley",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "6",
+     "name": "Mike Wazowski",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "8",
+     "name": "Baymax",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "15",
+     "name": "Maui",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "28",
+     "name": "Minnie Mouse",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "36",
+     "name": "Joe Gardner",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "50",
+     "name": "Lightning McQueen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "65",
+     "name": "Wreck-It Ralph",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "85",
+     "name": "Pinocchio",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "90",
+     "name": "Buzz Lightyear",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "95",
+     "name": "Pluto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "118",
+     "name": "Chef Gusteau",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "150",
+     "name": "Mr. Incredible",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "153",
+     "name": "Jack-Jack Parr",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "164",
+     "name": "Mei Lee",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "178",
+     "name": "Cheshire Cat",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "181",
+     "name": "Luca Paguro",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "183",
+     "name": "Genie",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "193",
+     "name": "Sisu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Speckle",
+     "odds": {
+      "Hobby": "1:180",
+      "Value Box": "1:2470",
+      "Mega Box": "1:2351"
+     },
+     "only": "",
+     "run": 265,
+     "oneOfOne": false
+    },
+    {
+     "name": "Mickey Mouse Red and Black Refractor",
+     "odds": {
+      "Hobby": "1:1641",
+      "Value Box": "1:37993",
+      "Mega Box": "1:31340"
+     },
+     "only": "",
+     "run": 28,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Refractor",
+     "odds": {
+      "Hobby": "1:1819",
+      "Value Box": "1:44901",
+      "Mega Box": "1:37113"
+     },
+     "only": "",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:4925",
+      "Value Box": "1:74088",
+      "Mega Box": "1:67157"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:9235",
+      "Value Box": "1:211680",
+      "Mega Box": "1:176287"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:49257",
+      "Value Box": "1:740880",
+      "Mega Box": "1:705150"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "ELIO FIRST EDITION",
+   "name": "Elio First Edition",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "EL-1",
+     "name": "Elio Solís",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "EL-2",
+     "name": "Ambassador Questa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "EL-3",
+     "name": "Ambassador Tegmen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "EL-4",
+     "name": "Ambassador Helix",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "EL-5",
+     "name": "Major Olga Solís",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "EL-6",
+     "name": "Ambassador Turais",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "EL-7",
+     "name": "Lord Grigon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "EL-8",
+     "name": "Glordon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Speckle",
+     "odds": {
+      "Hobby": "1:2875",
+      "Value Box": "1:5927",
+      "Mega Box": "1:5641"
+     },
+     "only": "",
+     "run": 99,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:10262",
+      "Value Box": "1:740880",
+      "Mega Box": "1:470100"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:21732",
+      "Value Box": "1:740880",
+      "Mega Box": "1:470100"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:105552",
+      "Value Box": "n/a",
+      "Mega Box": "1:1410300"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "SCORCHED",
+   "name": "Scorched",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "SC-1",
+     "name": "Cruz Ramirez",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-2",
+     "name": "Aladdin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-3",
+     "name": "Frozone",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-4",
+     "name": "Vanellope Von Schweetz",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-5",
+     "name": "Ariel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Speckle",
+     "odds": {
+      "Hobby": "1:14777",
+      "Value Box": "1:74088",
+      "Mega Box": "1:56412"
+     },
+     "only": "",
+     "run": 20,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:17182",
+      "Value Box": "1:740880",
+      "Mega Box": "1:470100"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:38887",
+      "Value Box": "1:740880",
+      "Mega Box": "1:470100"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:246288",
+      "Value Box": "1:1481760",
+      "Mega Box": "1:1410300"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "DISNEY VILLAINS",
+   "name": "Disney Villains",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "DV-1",
+     "name": "Evil Queen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-2",
+     "name": "Gaston",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-3",
+     "name": "Hades",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-4",
+     "name": "Jafar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-5",
+     "name": "Queen of Hearts",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Speckle",
+     "odds": {
+      "Hobby": "1:14777",
+      "Value Box": "1:74088",
+      "Mega Box": "1:56412"
+     },
+     "only": "",
+     "run": 20,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:17182",
+      "Value Box": "1:740880",
+      "Mega Box": "1:470100"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:38887",
+      "Value Box": "1:740880",
+      "Mega Box": "1:470100"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:246288",
+      "Value Box": "1:1481760",
+      "Mega Box": "1:1410300"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "MICKEY AND FRIENDS MLB HOME JERSEY SET",
+   "name": "Mickey and Friends MLB Home Jersey Set",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "MLBH-1",
+     "name": "Mickey Mouse",
+     "sub": "Los Angeles Dodgers®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-2",
+     "name": "Mickey Mouse",
+     "sub": "San Diego Padres™",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-3",
+     "name": "Mickey Mouse",
+     "sub": "San Francisco Giants®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-4",
+     "name": "Mickey Mouse",
+     "sub": "Arizona Diamondbacks®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-5",
+     "name": "Mickey Mouse",
+     "sub": "Colorado Rockies™",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-6",
+     "name": "Mickey Mouse",
+     "sub": "Angels®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-7",
+     "name": "Mickey Mouse",
+     "sub": "Athletics™",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-8",
+     "name": "Mickey Mouse",
+     "sub": "Houston Astros®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-9",
+     "name": "Mickey Mouse",
+     "sub": "Seattle Mariners™",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-10",
+     "name": "Mickey Mouse",
+     "sub": "Texas Rangers®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-11",
+     "name": "Donald Duck",
+     "sub": "Cleveland Guardians®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-12",
+     "name": "Donald Duck",
+     "sub": "Chicago White Sox®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-13",
+     "name": "Donald Duck",
+     "sub": "Detroit Tigers®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-14",
+     "name": "Donald Duck",
+     "sub": "Kansas City Royals®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-15",
+     "name": "Donald Duck",
+     "sub": "Minnesota Twins®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-16",
+     "name": "Donald Duck",
+     "sub": "St. Louis Cardinals®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-17",
+     "name": "Donald Duck",
+     "sub": "Milwaukee Brewers™",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-18",
+     "name": "Donald Duck",
+     "sub": "Chicago Cubs®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-19",
+     "name": "Donald Duck",
+     "sub": "Cincinnati Reds®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-20",
+     "name": "Donald Duck",
+     "sub": "Pittsburgh Pirates®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-21",
+     "name": "Goofy",
+     "sub": "Atlanta Braves™",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-22",
+     "name": "Goofy",
+     "sub": "New York Mets®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-23",
+     "name": "Goofy",
+     "sub": "Washington Nationals®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-24",
+     "name": "Goofy",
+     "sub": "Miami Marlins®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-25",
+     "name": "Goofy",
+     "sub": "Philadelphia Phillies®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-26",
+     "name": "Goofy",
+     "sub": "Toronto Blue Jays®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-27",
+     "name": "Goofy",
+     "sub": "Tampa Bay Rays™",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-28",
+     "name": "Goofy",
+     "sub": "Boston Red Sox®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-29",
+     "name": "Goofy",
+     "sub": "Baltimore Orioles®",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "MLBH-30",
+     "name": "Goofy",
+     "sub": "New York Yankees®",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Base Refractor",
+     "odds": {
+      "Hobby": "1:924",
+      "Value Box": "1:4234",
+      "Mega Box": "1:4029"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:4618",
+      "Value Box": "1:24291",
+      "Mega Box": "1:21696"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:7389",
+      "Value Box": "1:74088",
+      "Mega Box": "1:61317"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:32124",
+      "Value Box": "1:493920",
+      "Mega Box": "1:470100"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "SUPER STRENGTH CHROME (HOBBY EXCLUSIVE)",
+   "name": "Super Strength Chrome (Hobby Exclusive)",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "ST-1",
+     "name": "Hercules",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "ST-2",
+     "name": "Arthur",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "ST-3",
+     "name": "Quasimodo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "ST-4",
+     "name": "Gaston",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "ST-5",
+     "name": "Maui",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Speckle",
+     "odds": {
+      "Hobby": "1:7777",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 20,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:15393",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:30786",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:147772",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "PINOCCHIO 85TH ANNIVERSARY (HOBBY EXCLUSIVE)",
+   "name": "Pinocchio 85th Anniversary (Hobby Exclusive)",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "PN-1",
+     "name": "Pinocchio",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Base Speckle",
+     "odds": {
+      "Hobby": "1:9121",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:147772",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:738864",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "CASA MADRIGAL (HOBBY EXCLUSIVE)",
+   "name": "Casa Madrigal (Hobby Exclusive)",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "CM-1",
+     "name": "Mirabel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CM-2",
+     "name": "Abuela Alma",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CM-3",
+     "name": "Isabela",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CM-4",
+     "name": "Luisa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CM-5",
+     "name": "Julieta",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CM-6",
+     "name": "Dolores",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CM-7",
+     "name": "Camilo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CM-8",
+     "name": "Antonio",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Speckle",
+     "odds": {
+      "Hobby": "1:2414",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 40,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Refractor",
+     "odds": {
+      "Hobby": "1:3868",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:9595",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:18945",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:92358",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "MAGICAL MICKEY (HOBBY EXCLUSIVE)",
+   "name": "Magical Mickey (Hobby Exclusive)",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "MM-1",
+     "name": "Mickey Mouse",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Speckle",
+     "odds": {
+      "Hobby": "1:9121",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 85,
+     "oneOfOne": false
+    },
+    {
+     "name": "Mickey Mouse Red and Black Refractor",
+     "odds": {
+      "Hobby": "1:27365",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 28,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Refractor",
+     "odds": {
+      "Hobby": "1:30786",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:73886",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:147772",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:738864",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "THE GLASS SLIPPER (HOBBY EXCLUSIVE)",
+   "name": "The Glass Slipper (Hobby Exclusive)",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "GS-1",
+     "name": "Glass Slipper",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Speckle",
+     "odds": {
+      "Hobby": "1:10262",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 75,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:738864",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "AIR DISNEY (HOBBY EXCLUSIVE)",
+   "name": "Air Disney (Hobby Exclusive)",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "AIR-1",
+     "name": "Peter Pan",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AIR-2",
+     "name": "Dumbo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AIR-3",
+     "name": "Genie",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AIR-4",
+     "name": "Flit",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AIR-5",
+     "name": "Iago",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AIR-6",
+     "name": "Pegasus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AIR-7",
+     "name": "Scuttle",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AIR-8",
+     "name": "Zazu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AIR-9",
+     "name": "Dusty Crophopper",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AIR-10",
+     "name": "Buzz Lightyear",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Speckle",
+     "odds": {
+      "Hobby": "1:1934",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 40,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Refractor",
+     "odds": {
+      "Hobby": "1:3091",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:7777",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:15393",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:73886",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "THE ONE AND ONLY",
+   "name": "The One and Only",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "OO-1",
+     "name": "Scar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "OO-2",
+     "name": "Dory",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "OO-3",
+     "name": "We can't talk about him",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "OO-4",
+     "name": "Mulan",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "OO-5",
+     "name": "Anna",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:246288",
+      "Value Box": "1:1481760",
+      "Mega Box": "1:1410300"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "THE ONE AND ONLY WALT",
+   "name": "The One and Only Walt",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "OOW-1",
+     "name": "Walt Disney",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:738864",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "DISNEY REFLECTIONS (HOBBY EXCLUSIVE)",
+   "name": "Disney Reflections (Hobby Exclusive)",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "R-1",
+     "name": "Snow White and The Evil Queen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "R-2",
+     "name": "Captain Hook and Peter Pan",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "R-3",
+     "name": "Mickey Mouse and Minnie Mouse",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "R-4",
+     "name": "Buzz Lightyear and Zurg",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "R-5",
+     "name": "Linguini and Remy",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Base Refractor",
+     "odds": {
+      "Hobby": "1:720",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Kaleidoscope",
+     "odds": {
+      "Hobby": "1:6208",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Shimmer",
+     "odds": {
+      "Hobby": "1:15393",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "RayWave",
+     "odds": {
+      "Hobby": "1:30786",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:147772",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "DISNEY CHROME 2025 FACSIMILE AUTOGRAPHS",
+   "name": "Disney Chrome 2025 Facsimile Autographs",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "FA-1",
+     "name": "Goofy",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FA-2",
+     "name": "Lightning McQueen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FA-3",
+     "name": "Mickey Mouse",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FA-4",
+     "name": "Minnie Mouse",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FA-5",
+     "name": "Tinker Bell",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FA-6",
+     "name": "Remy",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FA-7",
+     "name": "Baloo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FA-8",
+     "name": "Donald Duck",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FA-9",
+     "name": "Peter Pan",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FA-10",
+     "name": "Hercules",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FA-11",
+     "name": "Ralph",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FA-12",
+     "name": "Mowgli",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FA-13",
+     "name": "Simba",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FA-14",
+     "name": "Winnie the Pooh",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "FA-15",
+     "name": "Elsa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Mickey Mouse Red and Black Refractor",
+     "odds": {
+      "Hobby": "1:3358",
+      "Value Box": "1:18522",
+      "Mega Box": "1:13826"
+     },
+     "only": "",
+     "run": 28,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Refractor",
+     "odds": {
+      "Hobby": "1:3694",
+      "Value Box": "1:21168",
+      "Mega Box": "1:16026"
+     },
+     "only": "",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:9235",
+      "Value Box": "1:49392",
+      "Mega Box": "1:42736"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:15078",
+      "Value Box": "1:164640",
+      "Mega Box": "1:100735"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:52776",
+      "Value Box": "n/a",
+      "Mega Box": "1:1410300"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "DISNEY CHROME 2025 DUAL FACSIMILE AUTOGRAPHS",
+   "name": "Disney Chrome 2025 Dual Facsimile Autographs",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "DL-1",
+     "name": "Chip and Dale",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DL-2",
+     "name": "Angel and Stitch",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DL-3",
+     "name": "Remy and Emile",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DL-4",
+     "name": "Aladdin and Jasmine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DL-5",
+     "name": "Alice and Mad Hatter",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Mickey Mouse Red and Black Refractor",
+     "odds": {
+      "Hobby": "1:12314",
+      "Value Box": "1:42336",
+      "Mega Box": "1:36161"
+     },
+     "only": "",
+     "run": 28,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Refractor",
+     "odds": {
+      "Hobby": "1:14777",
+      "Value Box": "1:51095",
+      "Mega Box": "1:35257"
+     },
+     "only": "",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:36943",
+      "Value Box": "1:105840",
+      "Mega Box": "1:100735"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:49257",
+      "Value Box": "1:370440",
+      "Mega Box": "1:282060"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:246288",
+      "Value Box": "1:1481760",
+      "Mega Box": "1:1410300"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "DISNEY CHROME 2025 TRIPLE FACSIMILE AUTOGRAPHS",
+   "name": "Disney Chrome 2025 Triple Facsimile Autographs",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "TR-1",
+     "name": "Donald Duck, José Carioca and Panchito",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TR-2",
+     "name": "Carl Fredricksen, Russell and Dug",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TR-3",
+     "name": "Hercules, Ralph and Pinocchio",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TR-4",
+     "name": "Aladdin, The Beast and Flynn Rider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TR-5",
+     "name": "Winnie the Pooh, Simba and Stitch",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Mickey Mouse Red and Black Refractor",
+     "odds": {
+      "Hobby": "1:12314",
+      "Value Box": "1:42336",
+      "Mega Box": "1:36161"
+     },
+     "only": "",
+     "run": 28,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Refractor",
+     "odds": {
+      "Hobby": "1:14777",
+      "Value Box": "1:51095",
+      "Mega Box": "1:35257"
+     },
+     "only": "",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:36943",
+      "Value Box": "1:105840",
+      "Mega Box": "1:100735"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:49257",
+      "Value Box": "1:370440",
+      "Mega Box": "1:282060"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:246288",
+      "Value Box": "1:1481760",
+      "Mega Box": "1:1410300"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "DISNEY CHROME 2025 QUAD FACSIMILE AUTOGRAPHS",
+   "name": "Disney Chrome 2025 Quad Facsimile Autographs",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "QD-1",
+     "name": "Mickey Mouse, Minnie Mouse, Donald Duck and Daisy Duck",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:184716",
+      "Value Box": "1:493920",
+      "Mega Box": "1:470100"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:246288",
+      "Value Box": "1:1481760",
+      "Mega Box": "1:1410300"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:738864",
+      "Value Box": "n/a",
+      "Mega Box": "n/a"
+     },
+     "only": "Hobby",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  },
+  {
+   "key": "DISNEY CHROME 2025 AUTHENTIC AUTOGRAPHS",
+   "name": "Disney Chrome 2025 Authentic Autographs",
+   "kind": "auto",
+   "cards": [
+    {
+     "no": "AA-TH",
+     "name": "Tom Hanks",
+     "sub": "Woody",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Tom Hanks",
+       "character": "Woody",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-SLJ",
+     "name": "Samuel L. Jackson",
+     "sub": "Frozone",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Samuel L. Jackson",
+       "character": "Frozone",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-KN",
+     "name": "Keira Knightley",
+     "sub": "Elizabeth Swann",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Keira Knightley",
+       "character": "Elizabeth Swann",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-CE",
+     "name": "Chris Evans",
+     "sub": "Buzz Lightyear",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Chris Evans",
+       "character": "Buzz Lightyear",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-TA",
+     "name": "Tim Allen",
+     "sub": "Buzz Lightyear",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Tim Allen",
+       "character": "Buzz Lightyear",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-BC",
+     "name": "Billy Crystal",
+     "sub": "Mike Wazowski",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Billy Crystal",
+       "character": "Mike Wazowski",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-MMC",
+     "name": "Melissa McCarthy",
+     "sub": "Ursula (Live Action)",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Melissa McCarthy",
+       "character": "Ursula (Live Action)",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-OB",
+     "name": "Orlando Bloom",
+     "sub": "William Turner",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Orlando Bloom",
+       "character": "William Turner",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-CPI",
+     "name": "Chris Pine",
+     "sub": "King Magnifico",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Chris Pine",
+       "character": "King Magnifico",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-GO",
+     "name": "John Goodman",
+     "sub": "Sulley",
+     "extra": "",
+     "signers": [
+      {
+       "name": "John Goodman",
+       "character": "Sulley",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-AB",
+     "name": "Albert Brooks",
+     "sub": "Marlin",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Albert Brooks",
+       "character": "Marlin",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-JC",
+     "name": "Jim Cummings",
+     "sub": "Winnie the Pooh",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Jim Cummings",
+       "character": "Winnie the Pooh",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-JB",
+     "name": "Jodi Benson",
+     "sub": "Ariel",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Jodi Benson",
+       "character": "Ariel",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-AC",
+     "name": "Auli'i Cravalho",
+     "sub": "Moana",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Auli'i Cravalho",
+       "character": "Moana",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-DS",
+     "name": "Dan Stevens",
+     "sub": "The Beast (Live Action)",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Dan Stevens",
+       "character": "The Beast (Live Action)",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-LL",
+     "name": "Linda Larkin",
+     "sub": "Jasmine",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Linda Larkin",
+       "character": "Jasmine",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-LE",
+     "name": "Luke Evans",
+     "sub": "Gaston (Live Action)",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Luke Evans",
+       "character": "Gaston (Live Action)",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-NS",
+     "name": "Naomi Scott",
+     "sub": "Jasmine (Live Action)",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Naomi Scott",
+       "character": "Jasmine (Live Action)",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-BG",
+     "name": "Brad Garrett",
+     "sub": "Lord Grigon",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Brad Garrett",
+       "character": "Lord Grigon",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-JJ",
+     "name": "Jameela Jamil",
+     "sub": "Ambassador Questa",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Jameela Jamil",
+       "character": "Ambassador Questa",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-IB",
+     "name": "Irene Bedard",
+     "sub": "Pocahontas",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Irene Bedard",
+       "character": "Pocahontas",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-PS",
+     "name": "Phyllis Smith",
+     "sub": "Sadness",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Phyllis Smith",
+       "character": "Sadness",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-SF",
+     "name": "Santino Fontana",
+     "sub": "Hans",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Santino Fontana",
+       "character": "Hans",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-RB",
+     "name": "Robby Benson",
+     "sub": "The Beast",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Robby Benson",
+       "character": "The Beast",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-DF",
+     "name": "Dave Foley",
+     "sub": "Flik",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Dave Foley",
+       "character": "Flik",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-MK",
+     "name": "Margaret Kerry",
+     "sub": "Tinker Bell",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Margaret Kerry",
+       "character": "Tinker Bell",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-SE",
+     "name": "Susan Egan",
+     "sub": "Megara",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Susan Egan",
+       "character": "Megara",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-TAN",
+     "name": "Tony Anselmo",
+     "sub": "Donald Duck",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Tony Anselmo",
+       "character": "Donald Duck",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-RK",
+     "name": "Richard Kind",
+     "sub": "Bing Bong",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Richard Kind",
+       "character": "Bing Bong",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "AA-AG",
+     "name": "Alexander Gould",
+     "sub": "Nemo",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Alexander Gould",
+       "character": "Nemo",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    }
+   ],
+   "parallels": [
+    {
+     "name": "Base Refractor",
+     "odds": {
+      "Hobby": "1:599",
+      "Value Box": "1:1743",
+      "Mega Box": "1:1566"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Green Refractor",
+     "odds": {
+      "Hobby": "1:614",
+      "Value Box": "1:6174",
+      "Mega Box": "1:4780"
+     },
+     "only": "",
+     "run": 99,
+     "oneOfOne": false
+    },
+    {
+     "name": "Purple Refractor",
+     "odds": {
+      "Hobby": "1:796",
+      "Value Box": "1:7840",
+      "Mega Box": "1:7050"
+     },
+     "only": "",
+     "run": 75,
+     "oneOfOne": false
+    },
+    {
+     "name": "Gold Refractor",
+     "odds": {
+      "Hobby": "1:1153",
+      "Value Box": "1:12884",
+      "Mega Box": "1:11557"
+     },
+     "only": "",
+     "run": 50,
+     "oneOfOne": false
+    },
+    {
+     "name": "Mickey Mouse Red and Black Refractor",
+     "odds": {
+      "Hobby": "1:1231",
+      "Value Box": "1:14817",
+      "Mega Box": "1:11849"
+     },
+     "only": "",
+     "run": 28,
+     "oneOfOne": false
+    },
+    {
+     "name": "Orange Refractor",
+     "odds": {
+      "Hobby": "1:1343",
+      "Value Box": "1:16840",
+      "Mega Box": "1:15161"
+     },
+     "only": "",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Black Refractor",
+     "odds": {
+      "Hobby": "1:3079",
+      "Value Box": "1:67363",
+      "Mega Box": "1:47000"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    },
+    {
+     "name": "Red Refractor",
+     "odds": {
+      "Hobby": "1:6007",
+      "Value Box": "1:148200",
+      "Mega Box": "1:100714"
+     },
+     "only": "",
+     "run": 5,
+     "oneOfOne": false
+    },
+    {
+     "name": "SuperFractor",
+     "odds": {
+      "Hobby": "1:32125",
+      "Value Box": "1:494000",
+      "Mega Box": "1:470000"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ]
+  }
+ ],
+ "sketch": {
+  "artists": 64,
+  "odds": [
+   {
+    "name": "Gold Foil",
+    "odds": {
+     "Hobby": "1:561",
+     "Value Box": "n/a",
+     "Mega Box": "n/a"
+    },
+    "only": "Hobby",
+    "run": null,
+    "oneOfOne": false
+   },
+   {
+    "name": "Black Foil",
+    "odds": {
+     "Hobby": "1:1502",
+     "Value Box": "n/a",
+     "Mega Box": "n/a"
+    },
+    "only": "Hobby",
+    "run": null,
+    "oneOfOne": false
+   }
+  ]
+ },
+ "oddsTable": [
+  {
+   "name": "Base Cards - Refractors",
+   "odds": {
+    "Hobby": "6 PER BOX",
+    "Value Box": "2 PER BOX",
+    "Mega Box": "3 PER BOX"
+   }
+  },
+  {
+   "name": "Base Cards - Prism Refractors (Hobby Exclusive)",
+   "odds": {
+    "Hobby": "4 PER BOX",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Base Cards - Yellow Mini Diamonds (Value Box Exclusive)",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "2 PER BOX",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Base Cards - Mini Diamonds (Mega Box Exclusive)",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "n/a",
+    "Mega Box": "4 PER BOX"
+   }
+  },
+  {
+   "name": "Base Cards - Teal Refractor /299",
+   "odds": {
+    "Hobby": "1:27",
+    "Value Box": "1:88",
+    "Mega Box": "1:113"
+   }
+  },
+  {
+   "name": "Base Cards - Yellow Refractor /275",
+   "odds": {
+    "Hobby": "1:27",
+    "Value Box": "1:106",
+    "Mega Box": "1:128"
+   }
+  },
+  {
+   "name": "Base Cards - Pink Refractor /250",
+   "odds": {
+    "Hobby": "1:30",
+    "Value Box": "1:116",
+    "Mega Box": "1:141"
+   }
+  },
+  {
+   "name": "Base Cards - Aqua Refractor /199",
+   "odds": {
+    "Hobby": "1:30",
+    "Value Box": "1:198",
+    "Mega Box": "1:235"
+   }
+  },
+  {
+   "name": "Base Cards - Aqua Mini Diamonds /199 (Mega Box Exclusive)",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "n/a",
+    "Mega Box": "1:37"
+   }
+  },
+  {
+   "name": "Base Cards - Blue Refractor /150",
+   "odds": {
+    "Hobby": "1:32",
+    "Value Box": "1:436",
+    "Mega Box": "1:641"
+   }
+  },
+  {
+   "name": "Base Cards - Blue Mini Diamonds /150 (Value Box Exclusive)",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "1:52",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Base Cards - Mickey Mouse Black and White Shimmer /101",
+   "odds": {
+    "Hobby": "1:53",
+    "Value Box": "1:463",
+    "Mega Box": "1:671"
+   }
+  },
+  {
+   "name": "Base Cards - Green Refractor /99",
+   "odds": {
+    "Hobby": "1:53",
+    "Value Box": "1:494",
+    "Mega Box": "1:705"
+   }
+  },
+  {
+   "name": "Base Cards - Green Wave /99 (Hobby Exclusive)",
+   "odds": {
+    "Hobby": "1:40",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Base Cards - Purple Refractor /75",
+   "odds": {
+    "Hobby": "1:64",
+    "Value Box": "1:1058",
+    "Mega Box": "1:1007"
+   }
+  },
+  {
+   "name": "Base Cards - Purple Wave /75 (Hobby Exclusive)",
+   "odds": {
+    "Hobby": "1:52",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Base Cards - Gold Refractor /50",
+   "odds": {
+    "Hobby": "1:103",
+    "Value Box": "1:1235",
+    "Mega Box": "1:1175"
+   }
+  },
+  {
+   "name": "Base Cards - Gold Wave /50 (Hobby Exclusive)",
+   "odds": {
+    "Hobby": "1:77",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Base Cards - Gold Mini Diamonds /50 (Value Box Exclusive)",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "1:155",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Base Cards - White Refractor /30",
+   "odds": {
+    "Hobby": "1:209",
+    "Value Box": "1:1347",
+    "Mega Box": "1:1282"
+   }
+  },
+  {
+   "name": "Base Cards - Mickey Mouse Red and Black Refractor /28",
+   "odds": {
+    "Hobby": "1:227",
+    "Value Box": "1:1411",
+    "Mega Box": "1:1343"
+   }
+  },
+  {
+   "name": "Base Cards - Orange Refractor /25",
+   "odds": {
+    "Hobby": "1:266",
+    "Value Box": "1:1482",
+    "Mega Box": "1:1410"
+   }
+  },
+  {
+   "name": "Base Cards - Orange Wave /25 (Hobby Exclusive)",
+   "odds": {
+    "Hobby": "1:155",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Base Cards - Toy Story 3 15th Anniversary Red and Orange Incinerator Lava /15 (Hobby Exclusive)",
+   "odds": {
+    "Hobby": "1:258",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Base Cards - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:435",
+    "Value Box": "1:16283",
+    "Mega Box": "1:11752"
+   }
+  },
+  {
+   "name": "Base Cards - Black Wave /10 (Hobby Exclusive)",
+   "odds": {
+    "Hobby": "1:387",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Base Cards - Black Mini Diamonds /10 (Mega Box Exclusive)",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "n/a",
+    "Mega Box": "1:738"
+   }
+  },
+  {
+   "name": "Base Cards - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:835",
+    "Value Box": "1:74088",
+    "Mega Box": "1:28206"
+   }
+  },
+  {
+   "name": "Base Cards - Red Wave /5 (Hobby Exclusive)",
+   "odds": {
+    "Hobby": "1:774",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Base Cards - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:4105",
+    "Value Box": "1:370440",
+    "Mega Box": "1:201471"
+   }
+  },
+  {
+   "name": "Common Inserts (Base Version) - Mix of Six Different Themes:",
+   "odds": {
+    "Hobby": "12 PER BOX",
+    "Value Box": "3 PER BOX",
+    "Mega Box": "5 PER BOX"
+   }
+  },
+  {
+   "name": "Disney Icons - Mickey Mouse Red and Black Refractor /28",
+   "odds": {
+    "Hobby": "1:1192",
+    "Value Box": "1:6735",
+    "Mega Box": "1:6131"
+   }
+  },
+  {
+   "name": "Disney Icons - Orange Refractor /25",
+   "odds": {
+    "Hobby": "1:1199",
+    "Value Box": "1:10584",
+    "Mega Box": "1:7086"
+   }
+  },
+  {
+   "name": "Disney Icons - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:2955",
+    "Value Box": "1:24696",
+    "Mega Box": "1:19587"
+   }
+  },
+  {
+   "name": "Disney Icons - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:6157",
+    "Value Box": "1:47798",
+    "Mega Box": "1:35257"
+   }
+  },
+  {
+   "name": "Disney Icons - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:23089",
+    "Value Box": "1:740880",
+    "Mega Box": "1:282060"
+   }
+  },
+  {
+   "name": "Iconic Moments - Mickey Mouse Red and Black Refractor /28",
+   "odds": {
+    "Hobby": "1:2212",
+    "Value Box": "1:18552",
+    "Mega Box": "1:11752"
+   }
+  },
+  {
+   "name": "Iconic Moments - Orange Refractor /25",
+   "odds": {
+    "Hobby": "1:1959",
+    "Value Box": "1:49392",
+    "Mega Box": "1:20147"
+   }
+  },
+  {
+   "name": "Iconic Moments - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:4618",
+    "Value Box": "1:148176",
+    "Mega Box": "1:67157"
+   }
+  },
+  {
+   "name": "Iconic Moments - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:9353",
+    "Value Box": "1:296352",
+    "Mega Box": "1:128209"
+   }
+  },
+  {
+   "name": "Iconic Moments - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:46179",
+    "Value Box": "1:1481760",
+    "Mega Box": "1:705150"
+   }
+  },
+  {
+   "name": "Future Stars - Mickey Mouse Red and Black Refractor /28",
+   "odds": {
+    "Hobby": "1:3823",
+    "Value Box": "1:49392",
+    "Mega Box": "1:31340"
+   }
+  },
+  {
+   "name": "Future Stars - Orange Refractor /25",
+   "odds": {
+    "Hobby": "1:4015",
+    "Value Box": "1:74088",
+    "Mega Box": "1:40294"
+   }
+  },
+  {
+   "name": "Future Stars - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:10865",
+    "Value Box": "1:148176",
+    "Mega Box": "1:82958"
+   }
+  },
+  {
+   "name": "Future Stars - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:20524",
+    "Value Box": "1:296352",
+    "Mega Box": "1:201471"
+   }
+  },
+  {
+   "name": "Future Stars - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:92358",
+    "Value Box": "1:1481760",
+    "Mega Box": "1:1410300"
+   }
+  },
+  {
+   "name": "Pluto 95th Anniversary - Mickey Mouse Red and Black Refractor /28",
+   "odds": {
+    "Hobby": "1:3828",
+    "Value Box": "1:49392",
+    "Mega Box": "1:28206"
+   }
+  },
+  {
+   "name": "Pluto 95th Anniversary - Orange Refractor /25",
+   "odds": {
+    "Hobby": "1:3909",
+    "Value Box": "1:74088",
+    "Mega Box": "1:40294"
+   }
+  },
+  {
+   "name": "Pluto 95th Anniversary - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:10865",
+    "Value Box": "1:148176",
+    "Mega Box": "1:82958"
+   }
+  },
+  {
+   "name": "Pluto 95th Anniversary - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:20524",
+    "Value Box": "1:296352",
+    "Mega Box": "1:201471"
+   }
+  },
+  {
+   "name": "Pluto 95th Anniversary - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:92358",
+    "Value Box": "1:1481760",
+    "Mega Box": "1:1410300"
+   }
+  },
+  {
+   "name": "The Emperor's New Groove 25th Anniversary - Mickey Mouse Red and Black Refractor /28",
+   "odds": {
+    "Hobby": "1:4104",
+    "Value Box": "1:59270",
+    "Mega Box": "1:24315"
+   }
+  },
+  {
+   "name": "The Emperor's New Groove 25th Anniversary - Orange Refractor /25",
+   "odds": {
+    "Hobby": "1:4174",
+    "Value Box": "1:98784",
+    "Mega Box": "1:33578"
+   }
+  },
+  {
+   "name": "The Emperor's New Groove 25th Anniversary - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:9596",
+    "Value Box": "1:148176",
+    "Mega Box": "1:117525"
+   }
+  },
+  {
+   "name": "The Emperor's New Groove 25th Anniversary - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:20524",
+    "Value Box": "1:296352",
+    "Mega Box": "1:201471"
+   }
+  },
+  {
+   "name": "The Emperor's New Groove 25th Anniversary - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:92358",
+    "Value Box": "1:1481760",
+    "Mega Box": "1:1410300"
+   }
+  },
+  {
+   "name": "Pocahontas 30th Anniversary - Mickey Mouse Red and Black Refractor /28",
+   "odds": {
+    "Hobby": "1:5316",
+    "Value Box": "1:49392",
+    "Mega Box": "1:31340"
+   }
+  },
+  {
+   "name": "Pocahontas 30th Anniversary - Orange Refractor /25",
+   "odds": {
+    "Hobby": "1:4926",
+    "Value Box": "1:74088",
+    "Mega Box": "1:67157"
+   }
+  },
+  {
+   "name": "Pocahontas 30th Anniversary - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:14777",
+    "Value Box": "1:246960",
+    "Mega Box": "1:82958"
+   }
+  },
+  {
+   "name": "Pocahontas 30th Anniversary - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:27365",
+    "Value Box": "1:296352",
+    "Mega Box": "1:201471"
+   }
+  },
+  {
+   "name": "Pocahontas 30th Anniversary - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:123144",
+    "Value Box": "1:1481760",
+    "Mega Box": "1:1410300"
+   }
+  },
+  {
+   "name": "Lady and the Tramp 70th Anniversary - Base",
+   "odds": {
+    "Hobby": "1:72",
+    "Value Box": "1:336",
+    "Mega Box": "1:360"
+   }
+  },
+  {
+   "name": "Lady and the Tramp 70th Anniversary - Spaghetti-Fractor /70",
+   "odds": {
+    "Hobby": "1:1620",
+    "Value Box": "1:21168",
+    "Mega Box": "1:9931"
+   }
+  },
+  {
+   "name": "Lady and the Tramp 70th Anniversary - Orange Spaghetti-Fractor /25",
+   "odds": {
+    "Hobby": "1:4127",
+    "Value Box": "1:74088",
+    "Mega Box": "1:35257"
+   }
+  },
+  {
+   "name": "Lady and the Tramp 70th Anniversary - Black Spaghetti-Fractor /10",
+   "odds": {
+    "Hobby": "1:9352",
+    "Value Box": "1:296352",
+    "Mega Box": "1:128209"
+   }
+  },
+  {
+   "name": "Lady and the Tramp 70th Anniversary - Red Spaghetti-Fractor /5",
+   "odds": {
+    "Hobby": "1:18945",
+    "Value Box": "1:493920",
+    "Mega Box": "1:235050"
+   }
+  },
+  {
+   "name": "Lady and the Tramp 70th Anniversary - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:105552",
+    "Value Box": "1:1481760",
+    "Mega Box": "1:705150"
+   }
+  },
+  {
+   "name": "Base Card Image Variations - Speckle /265",
+   "odds": {
+    "Hobby": "1:180",
+    "Value Box": "1:2470",
+    "Mega Box": "1:2351"
+   }
+  },
+  {
+   "name": "Base Card Image Variations - Mickey Mouse Red and Black Refractor /28",
+   "odds": {
+    "Hobby": "1:1641",
+    "Value Box": "1:37993",
+    "Mega Box": "1:31340"
+   }
+  },
+  {
+   "name": "Base Card Image Variations - Orange Refractor /25",
+   "odds": {
+    "Hobby": "1:1819",
+    "Value Box": "1:44901",
+    "Mega Box": "1:37113"
+   }
+  },
+  {
+   "name": "Base Card Image Variations - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:4925",
+    "Value Box": "1:74088",
+    "Mega Box": "1:67157"
+   }
+  },
+  {
+   "name": "Base Card Image Variations - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:9235",
+    "Value Box": "1:211680",
+    "Mega Box": "1:176287"
+   }
+  },
+  {
+   "name": "Base Card Image Variations - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:49257",
+    "Value Box": "1:740880",
+    "Mega Box": "1:705150"
+   }
+  },
+  {
+   "name": "Elio First Edition - Speckle /99",
+   "odds": {
+    "Hobby": "1:2875",
+    "Value Box": "1:5927",
+    "Mega Box": "1:5641"
+   }
+  },
+  {
+   "name": "Elio First Edition - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:10262",
+    "Value Box": "1:740880",
+    "Mega Box": "1:470100"
+   }
+  },
+  {
+   "name": "Elio First Edition - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:21732",
+    "Value Box": "1:740880",
+    "Mega Box": "1:470100"
+   }
+  },
+  {
+   "name": "Elio First Edition - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:105552",
+    "Value Box": "n/a",
+    "Mega Box": "1:1410300"
+   }
+  },
+  {
+   "name": "Scorched - Speckle /20",
+   "odds": {
+    "Hobby": "1:14777",
+    "Value Box": "1:74088",
+    "Mega Box": "1:56412"
+   }
+  },
+  {
+   "name": "Scorched - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:17182",
+    "Value Box": "1:740880",
+    "Mega Box": "1:470100"
+   }
+  },
+  {
+   "name": "Scorched - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:38887",
+    "Value Box": "1:740880",
+    "Mega Box": "1:470100"
+   }
+  },
+  {
+   "name": "Scorched - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:246288",
+    "Value Box": "1:1481760",
+    "Mega Box": "1:1410300"
+   }
+  },
+  {
+   "name": "Disney Villains - Speckle /20",
+   "odds": {
+    "Hobby": "1:14777",
+    "Value Box": "1:74088",
+    "Mega Box": "1:56412"
+   }
+  },
+  {
+   "name": "Disney Villains - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:17182",
+    "Value Box": "1:740880",
+    "Mega Box": "1:470100"
+   }
+  },
+  {
+   "name": "Disney Villains - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:38887",
+    "Value Box": "1:740880",
+    "Mega Box": "1:470100"
+   }
+  },
+  {
+   "name": "Disney Villains - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:246288",
+    "Value Box": "1:1481760",
+    "Mega Box": "1:1410300"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Facsimile Autographs - Mickey Mouse Red and Black Refractor /28",
+   "odds": {
+    "Hobby": "1:3358",
+    "Value Box": "1:18522",
+    "Mega Box": "1:13826"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Facsimile Autographs - Orange Refractor /25",
+   "odds": {
+    "Hobby": "1:3694",
+    "Value Box": "1:21168",
+    "Mega Box": "1:16026"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Facsimile Autographs - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:9235",
+    "Value Box": "1:49392",
+    "Mega Box": "1:42736"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Facsimile Autographs - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:15078",
+    "Value Box": "1:164640",
+    "Mega Box": "1:100735"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Facsimile Autographs - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:52776",
+    "Value Box": "n/a",
+    "Mega Box": "1:1410300"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Dual Facsimile Autographs - Mickey Mouse Red and Black Refractor /28",
+   "odds": {
+    "Hobby": "1:12314",
+    "Value Box": "1:42336",
+    "Mega Box": "1:36161"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Dual Facsimile Autographs - Orange Refractor /25",
+   "odds": {
+    "Hobby": "1:14777",
+    "Value Box": "1:51095",
+    "Mega Box": "1:35257"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Dual Facsimile Autographs - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:36943",
+    "Value Box": "1:105840",
+    "Mega Box": "1:100735"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Dual Facsimile Autographs - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:49257",
+    "Value Box": "1:370440",
+    "Mega Box": "1:282060"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Dual Facsimile Autographs - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:246288",
+    "Value Box": "1:1481760",
+    "Mega Box": "1:1410300"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Triple Facsimile Autographs - Mickey Mouse Red and Black Refractor /28",
+   "odds": {
+    "Hobby": "1:12314",
+    "Value Box": "1:42336",
+    "Mega Box": "1:36161"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Triple Facsimile Autographs - Orange Refractor /25",
+   "odds": {
+    "Hobby": "1:14777",
+    "Value Box": "1:51095",
+    "Mega Box": "1:35257"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Triple Facsimile Autographs - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:36943",
+    "Value Box": "1:105840",
+    "Mega Box": "1:100735"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Triple Facsimile Autographs - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:49257",
+    "Value Box": "1:370440",
+    "Mega Box": "1:282060"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Triple Facsimile Autographs - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:246288",
+    "Value Box": "1:1481760",
+    "Mega Box": "1:1410300"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Quad Facsimile Autograph - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:184716",
+    "Value Box": "1:493920",
+    "Mega Box": "1:470100"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Quad Facsimile Autograph - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:246288",
+    "Value Box": "1:1481760",
+    "Mega Box": "1:1410300"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Quad Facsimile Autograph - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:738864",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Mickey and Friends MLB Home Jersey Set - Base Refractor",
+   "odds": {
+    "Hobby": "1:924",
+    "Value Box": "1:4234",
+    "Mega Box": "1:4029"
+   }
+  },
+  {
+   "name": "Mickey and Friends MLB Home Jersey Set - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:4618",
+    "Value Box": "1:24291",
+    "Mega Box": "1:21696"
+   }
+  },
+  {
+   "name": "Mickey and Friends MLB Home Jersey Set - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:7389",
+    "Value Box": "1:74088",
+    "Mega Box": "1:61317"
+   }
+  },
+  {
+   "name": "Mickey and Friends MLB Home Jersey Set - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:32124",
+    "Value Box": "1:493920",
+    "Mega Box": "1:470100"
+   }
+  },
+  {
+   "name": "Pinocchio 85th Anniversary - Base Speckle",
+   "odds": {
+    "Hobby": "1:9121",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Pinocchio 85th Anniversary - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:147772",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Pinocchio 85th Anniversary - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:738864",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Disney Reflections - Base Refractor",
+   "odds": {
+    "Hobby": "1:720",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Disney Reflections - Kaleidoscope /25",
+   "odds": {
+    "Hobby": "1:6208",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Disney Reflections - Shimmer /10",
+   "odds": {
+    "Hobby": "1:15393",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Disney Reflections - RayWave /5",
+   "odds": {
+    "Hobby": "1:30786",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Disney Reflections - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:147772",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Super Strength Chrome - Speckle /20",
+   "odds": {
+    "Hobby": "1:7777",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Super Strength Chrome - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:15393",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Super Strength Chrome - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:30786",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Super Strength Chrome - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:147772",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Air Disney - Speckle /40",
+   "odds": {
+    "Hobby": "1:1934",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Air Disney - Orange Refractor /25",
+   "odds": {
+    "Hobby": "1:3091",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Air Disney - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:7777",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Air Disney - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:15393",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Air Disney - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:73886",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Casa Madrigal - Speckle /40",
+   "odds": {
+    "Hobby": "1:2414",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Casa Madrigal - Orange Refractor /25",
+   "odds": {
+    "Hobby": "1:3868",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Casa Madrigal - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:9595",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Casa Madrigal - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:18945",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Casa Madrigal - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:92358",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Magical Mickey - Speckle /85",
+   "odds": {
+    "Hobby": "1:9121",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Magical Mickey - Mickey Mouse Red and Black Refractor /28",
+   "odds": {
+    "Hobby": "1:27365",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Magical Mickey - Orange Refractor /25",
+   "odds": {
+    "Hobby": "1:30786",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Magical Mickey - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:73886",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Magical Mickey - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:147772",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Magical Mickey - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:738864",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "The Glass Slipper - Speckle /75",
+   "odds": {
+    "Hobby": "1:10262",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "The Glass Slipper - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:738864",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "The One and Only - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:246288",
+    "Value Box": "1:1481760",
+    "Mega Box": "1:1410300"
+   }
+  },
+  {
+   "name": "The One and Only Walt - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:738864",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Chicken Little 20th Anniversary - Base",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "1 PER BOX",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Chicken Little 20th Anniversary - Mickey Mouse Red and Black Refractor /28",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "1:5528",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Chicken Little 20th Anniversary - Orange Refractor /25",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "1:6199",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Chicken Little 20th Anniversary - Black Refractor /10",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "1:15597",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Chicken Little 20th Anniversary - Red Refractor /5",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "1:30870",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Chicken Little 20th Anniversary - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "1:148176",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Zootopia Icons - Base",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "n/a",
+    "Mega Box": "2 PER BOX"
+   }
+  },
+  {
+   "name": "Zootopia Icons - Mickey Mouse Red and Black Refractor /28",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "n/a",
+    "Mega Box": "1:6590"
+   }
+  },
+  {
+   "name": "Zootopia Icons - Orange Refractor /25",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "n/a",
+    "Mega Box": "1:7383"
+   }
+  },
+  {
+   "name": "Zootopia Icons - Black Refractor /10",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "n/a",
+    "Mega Box": "1:18315"
+   }
+  },
+  {
+   "name": "Zootopia Icons - Red Refractor /5",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "n/a",
+    "Mega Box": "1:36161"
+   }
+  },
+  {
+   "name": "Zootopia Icons - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "n/a",
+    "Value Box": "n/a",
+    "Mega Box": "1:176287"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Sketch Cards - Gold Foil",
+   "odds": {
+    "Hobby": "1:561",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Sketch Cards - Black Foil",
+   "odds": {
+    "Hobby": "1:1502",
+    "Value Box": "n/a",
+    "Mega Box": "n/a"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Authentic Autographs - Base Refractor",
+   "odds": {
+    "Hobby": "1:599",
+    "Value Box": "1:1743",
+    "Mega Box": "1:1566"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Authentic Autographs - Green Refractor /99",
+   "odds": {
+    "Hobby": "1:614",
+    "Value Box": "1:6174",
+    "Mega Box": "1:4780"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Authentic Autographs - Purple Refractor /75",
+   "odds": {
+    "Hobby": "1:796",
+    "Value Box": "1:7840",
+    "Mega Box": "1:7050"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Authentic Autographs - Gold Refractor /50",
+   "odds": {
+    "Hobby": "1:1153",
+    "Value Box": "1:12884",
+    "Mega Box": "1:11557"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Authentic Autographs - Mickey Mouse Red and Black Refractor /28",
+   "odds": {
+    "Hobby": "1:1231",
+    "Value Box": "1:14817",
+    "Mega Box": "1:11849"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Authentic Autographs - Orange Refractor /25",
+   "odds": {
+    "Hobby": "1:1343",
+    "Value Box": "1:16840",
+    "Mega Box": "1:15161"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Authentic Autographs - Black Refractor /10",
+   "odds": {
+    "Hobby": "1:3079",
+    "Value Box": "1:67363",
+    "Mega Box": "1:47000"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Authentic Autographs - Red Refractor /5",
+   "odds": {
+    "Hobby": "1:6007",
+    "Value Box": "1:148200",
+    "Mega Box": "1:100714"
+   }
+  },
+  {
+   "name": "Disney Chrome 2025 Authentic Autographs - SuperFractor 1/1",
+   "odds": {
+    "Hobby": "1:32125",
+    "Value Box": "1:494000",
+    "Mega Box": "1:470000"
+   }
+  }
+ ]
+}

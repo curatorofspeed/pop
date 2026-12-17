@@ -1,0 +1,4352 @@
+{
+ "slug": "2022-marvel-metal-universe-spider-man",
+ "name": "2022 Marvel Metal Universe Spider-Man",
+ "short": "Metal Universe Spider-Man",
+ "maker": "Upper Deck",
+ "franchise": "marvel",
+ "franchises": [
+  "marvel"
+ ],
+ "release": "2022-08-24",
+ "page": "https://upperdeck.com/checklist/2022-metal-universe-spider-man-checklist/",
+ "pageLabel": "Upper Deck checklist",
+ "checklist": "",
+ "odds": "",
+ "channels": [
+  "Hobby",
+  "e-Pack",
+  "Blaster"
+ ],
+ "about": "A 100-card base set plus a 100-card High Series with Light FX and Precious Metal Gems parallels, Planet Metal, Palladium and Z-Force Rave inserts, Skyscraper Shadow Boxes, and Comic Cuts relic cards built around Amazing Spider-Man issues.",
+ "sourceNote": "Card list, odds and serial numbering from Upper Deck’s own checklist page for this set.",
+ "sections": [
+  {
+   "key": "Base Set",
+   "name": "Base Set",
+   "kind": "base",
+   "note": "Four base cards per pack",
+   "parallels": [
+    {
+     "name": "Grandiose",
+     "odds": {
+      "Hobby": "1:9",
+      "e-Pack": "1:9",
+      "Blaster": "1:9"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Light FX Gold",
+     "odds": {
+      "Hobby": "1:8",
+      "e-Pack": "1:8",
+      "Blaster": "1:8"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Light FX Yellow",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "1:2"
+     },
+     "only": "Blaster",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Light FX Pink",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 75,
+     "oneOfOne": false
+    },
+    {
+     "name": "Light FX Turquoise",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 50,
+     "oneOfOne": false
+    },
+    {
+     "name": "Light FX Orange",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Light FX Purple",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    },
+    {
+     "name": "Precious Metal Gems Red",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 90,
+     "oneOfOne": false
+    },
+    {
+     "name": "Precious Metal Gems Green",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "1",
+     "name": "Agent Venom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "2",
+     "name": "Ai Apaec",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "3",
+     "name": "Alistair Smythe",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "4",
+     "name": "Ant-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "5",
+     "name": "Anya Corazon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "6",
+     "name": "Aunt May",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "7",
+     "name": "Beast",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "8",
+     "name": "Ben Parker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "9",
+     "name": "Black Bolt",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "10",
+     "name": "Black Cat",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "11",
+     "name": "Black Panther",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "12",
+     "name": "Black Tarantula",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "13",
+     "name": "Black Widow",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "14",
+     "name": "Boomerang",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "15",
+     "name": "Cosmic Spider-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "16",
+     "name": "Captain America",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "17",
+     "name": "Captain Marvel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "18",
+     "name": "Carnage",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "19",
+     "name": "Chameleon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "20",
+     "name": "Crime Master",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "21",
+     "name": "Daredevil",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "22",
+     "name": "Doctor Octopus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "23",
+     "name": "Doctor Strange",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "24",
+     "name": "Doppleganger",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "25",
+     "name": "Electro",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "26",
+     "name": "Falcon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "27",
+     "name": "Flash Thompson",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "28",
+     "name": "Ghost-Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "29",
+     "name": "Green Goblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "30",
+     "name": "Hammerhead",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "31",
+     "name": "Hawkeye",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "32",
+     "name": "Hobgoblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "33",
+     "name": "Hulk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "34",
+     "name": "Hydro-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "35",
+     "name": "Iron Fist",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "36",
+     "name": "Iron Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "37",
+     "name": "Iron Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "38",
+     "name": "Ironheart",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "39",
+     "name": "J. Jonah Jameson",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "40",
+     "name": "Jessica Jones",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "41",
+     "name": "Kangaroo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "42",
+     "name": "Knull",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "43",
+     "name": "Kraven",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "44",
+     "name": "Lizard",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "45",
+     "name": "Luke Cage",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "46",
+     "name": "Madame Web",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "47",
+     "name": "Magneto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "48",
+     "name": "Maria Hill",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "49",
+     "name": "Mary Jane Watson",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "50",
+     "name": "Mayday Parker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "51",
+     "name": "Medusa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "52",
+     "name": "Miles Morales",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "53",
+     "name": "Mister Sinister",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "54",
+     "name": "Molten Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "55",
+     "name": "Moon Knight",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "56",
+     "name": "Morbius",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "57",
+     "name": "Morlun",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "58",
+     "name": "Mr. Negative",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "59",
+     "name": "Ms. Marvel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "60",
+     "name": "Mysterio",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "61",
+     "name": "Nick Fury",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "62",
+     "name": "Nova",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "63",
+     "name": "SP//dr",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "64",
+     "name": "Spider-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "65",
+     "name": "Peter Porker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "66",
+     "name": "Prowler",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "67",
+     "name": "Jackal",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "68",
+     "name": "Rhino",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "69",
+     "name": "Ronin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "70",
+     "name": "Sandman",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "71",
+     "name": "Scarlet Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "72",
+     "name": "Scarlet Witch",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "73",
+     "name": "Scorpion",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "74",
+     "name": "Scream",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "75",
+     "name": "Sentry",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "76",
+     "name": "Spot",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "77",
+     "name": "She-Hulk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "78",
+     "name": "Shocker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "79",
+     "name": "Shriek",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "80",
+     "name": "Silk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "81",
+     "name": "Silver Sable",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "82",
+     "name": "Silvermane",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "83",
+     "name": "Spencer Smythe",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "84",
+     "name": "Spider-Man 2099",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "85",
+     "name": "Spider-Man Noir",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "86",
+     "name": "Spider-Punk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "87",
+     "name": "Spider-Woman",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "88",
+     "name": "Superior Spider-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "89",
+     "name": "Thor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "90",
+     "name": "Tinkerer",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "91",
+     "name": "Tombstone",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "92",
+     "name": "Toxin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "93",
+     "name": "Venom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "94",
+     "name": "Vision",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "95",
+     "name": "Vulture",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "96",
+     "name": "War Machine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "97",
+     "name": "White Tiger",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "98",
+     "name": "Wilson Fisk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "99",
+     "name": "Winter Soldier",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "100",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Base Set — High Series",
+   "name": "Base Set — High Series",
+   "kind": "base",
+   "note": "Four in every three packs",
+   "parallels": [
+    {
+     "name": "Grandiose",
+     "odds": {
+      "Hobby": "1:18",
+      "e-Pack": "1:18",
+      "Blaster": "1:18"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Light FX Gold",
+     "odds": {
+      "Hobby": "1:8",
+      "e-Pack": "1:8",
+      "Blaster": "1:8"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Light FX Yellow",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "1:2"
+     },
+     "only": "Blaster",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Light FX Pink",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 75,
+     "oneOfOne": false
+    },
+    {
+     "name": "Light FX Turquoise",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 50,
+     "oneOfOne": false
+    },
+    {
+     "name": "Light FX Orange",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Light FX Purple",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    },
+    {
+     "name": "Precious Metal Gems Red",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 90,
+     "oneOfOne": false
+    },
+    {
+     "name": "Precious Metal Gems Green",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "101",
+     "name": "Agent Venom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "102",
+     "name": "Ai Apaec",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "103",
+     "name": "Alistair Smythe",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "104",
+     "name": "Ant-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "105",
+     "name": "Anya Corazon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "106",
+     "name": "Aunt May",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "107",
+     "name": "Beast",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "108",
+     "name": "Ben Parker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "109",
+     "name": "Black Bolt",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "110",
+     "name": "Black Cat",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "111",
+     "name": "Black Panther",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "112",
+     "name": "Black Tarantula",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "113",
+     "name": "Black Widow",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "114",
+     "name": "Boomerang",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "115",
+     "name": "Calypso",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "116",
+     "name": "Captain America",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "117",
+     "name": "Captain Marvel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "118",
+     "name": "Carnage",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "119",
+     "name": "Chameleon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "120",
+     "name": "Crime Master",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "121",
+     "name": "Daredevil",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "122",
+     "name": "Doctor Octopus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "123",
+     "name": "Doctor Strange",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "124",
+     "name": "Doppleganger",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "125",
+     "name": "Electro",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "126",
+     "name": "Falcon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "127",
+     "name": "Flash Thompson",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "128",
+     "name": "Ghost-Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "129",
+     "name": "Green Goblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "130",
+     "name": "Hammerhead",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "131",
+     "name": "Hawkeye",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "132",
+     "name": "Hobgoblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "133",
+     "name": "Hulk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "134",
+     "name": "Hydro-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "135",
+     "name": "Iron Fist",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "136",
+     "name": "Iron Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "137",
+     "name": "Iron Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "138",
+     "name": "Ironheart",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "139",
+     "name": "J. Jonah Jameson",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "140",
+     "name": "Jessica Jones",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "141",
+     "name": "Kangaroo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "142",
+     "name": "Knull",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "143",
+     "name": "Kraven",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "144",
+     "name": "Lizard",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "145",
+     "name": "Luke Cage",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "146",
+     "name": "Madame Web",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "147",
+     "name": "Magneto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "148",
+     "name": "Maria Hill",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "149",
+     "name": "Mary Jane Watson",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "150",
+     "name": "Mayday Parker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "151",
+     "name": "Medusa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "152",
+     "name": "Miles Morales",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "153",
+     "name": "Mister Sinister",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "154",
+     "name": "Molten Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "155",
+     "name": "Moon Knight",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "156",
+     "name": "Morbius",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "157",
+     "name": "Morlun",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "158",
+     "name": "Mr. Negative",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "159",
+     "name": "Ms. Marvel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "160",
+     "name": "Mysterio",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "161",
+     "name": "Nick Fury",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "162",
+     "name": "Nova",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "163",
+     "name": "SP//dr",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "164",
+     "name": "Spider-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "165",
+     "name": "Peter Porker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "166",
+     "name": "Prowler",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "167",
+     "name": "Jackal",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "168",
+     "name": "Rhino",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "169",
+     "name": "Ronin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "170",
+     "name": "Sandman",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "171",
+     "name": "Scarlet Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "172",
+     "name": "Scarlet Witch",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "173",
+     "name": "Scorpion",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "174",
+     "name": "Scream",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "175",
+     "name": "Sentry",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "176",
+     "name": "Spot",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "177",
+     "name": "She-Hulk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "178",
+     "name": "Shocker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "179",
+     "name": "Shriek",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "180",
+     "name": "Silk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "181",
+     "name": "Silver Sable",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "182",
+     "name": "Silvermane",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "183",
+     "name": "Spencer Smythe",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "184",
+     "name": "Spider-Man 2099",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "185",
+     "name": "Spider-Man Noir",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "186",
+     "name": "Spider-Punk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "187",
+     "name": "Spider-Woman",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "188",
+     "name": "Superior Spider-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "189",
+     "name": "Thor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "190",
+     "name": "Tinkerer",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "191",
+     "name": "Tombstone",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "192",
+     "name": "Toxin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "193",
+     "name": "Venom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "194",
+     "name": "Vision",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "195",
+     "name": "Vulture",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "196",
+     "name": "War Machine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "197",
+     "name": "White Tiger",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "198",
+     "name": "Wilson Fisk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "199",
+     "name": "Winter Soldier",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "200",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Palladium",
+   "name": "Palladium",
+   "kind": "insert",
+   "note": "Upper Deck lists no #24",
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:12",
+      "e-Pack": "1:12",
+      "Blaster": "1:120"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "1-OF-50 P",
+     "name": "Aunt May",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "2-OF-50 P",
+     "name": "Ben Parker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "3-OF-50 P",
+     "name": "Black Cat",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "4-OF-50 P",
+     "name": "Black Tarantula",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "5-OF-50 P",
+     "name": "Carnage",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "6-OF-50 P",
+     "name": "Chameleon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "7-OF-50 P",
+     "name": "Daredevil",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "8-OF-50 P",
+     "name": "Doctor Octopus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "9-OF-50 P",
+     "name": "Doctor Strange",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "10-OF-50 P",
+     "name": "Electro",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "11-OF-50 P",
+     "name": "Ghost-Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "12-OF-50 P",
+     "name": "Hammerhead",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "13-OF-50 P",
+     "name": "Hawkeye",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "14-OF-50 P",
+     "name": "Hobgoblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "15-OF-50 P",
+     "name": "Hydro-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "16-OF-50 P",
+     "name": "Iron Fist",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "17-OF-50 P",
+     "name": "Iron Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "18-OF-50 P",
+     "name": "J. Jonah Jameson",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "19-OF-50 P",
+     "name": "Knull",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "20-OF-50 P",
+     "name": "Kraven",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "21-OF-50 P",
+     "name": "Lizard",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "22-OF-50 P",
+     "name": "Luke Cage",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "23-OF-50 P",
+     "name": "Maria Hill",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "25-OF-50 P",
+     "name": "Miles Morales",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "26-OF-50 P",
+     "name": "Molten Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "27-OF-50 P",
+     "name": "Morbius",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "28-OF-50 P",
+     "name": "Mr. Negative",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "29-OF-50 P",
+     "name": "Ms. Marvel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "30-OF-50 P",
+     "name": "Mysterio",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "31-OF-50 P",
+     "name": "Nick Fury",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "32-OF-50 P",
+     "name": "Prowler",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "33-OF-50 P",
+     "name": "Captain America",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "34-OF-50 P",
+     "name": "Rhino",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "35-OF-50 P",
+     "name": "Sandman",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "36-OF-50 P",
+     "name": "Scarlet Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "37-OF-50 P",
+     "name": "Scorpion",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "38-OF-50 P",
+     "name": "Scream",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "39-OF-50 P",
+     "name": "Silver Sable",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "40-OF-50 P",
+     "name": "Silvermane",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "41-OF-50 P",
+     "name": "Spider-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "42-OF-50 P",
+     "name": "Spider-Man 2099",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "43-OF-50 P",
+     "name": "Spider-Woman",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "44-OF-50 P",
+     "name": "Superior Spider-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "45-OF-50 P",
+     "name": "Tombstone",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "46-OF-50 P",
+     "name": "Venom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "47-OF-50 P",
+     "name": "Vulture",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "48-OF-50 P",
+     "name": "Wilson Fisk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "49-OF-50 P",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "50-OF-50 P",
+     "name": "Green Goblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Planet Metal",
+   "name": "Planet Metal",
+   "kind": "insert",
+   "note": "",
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:48",
+      "e-Pack": "1:48",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    },
+    {
+     "name": "Copper",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 99,
+     "oneOfOne": false
+    },
+    {
+     "name": "Platinum",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 49,
+     "oneOfOne": false
+    },
+    {
+     "name": "Gold",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 25,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "1 OF 20 PM",
+     "name": "Carnage",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "2 OF 20 PM",
+     "name": "Doctor Octopus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "3 OF 20 PM",
+     "name": "Electro",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "4 OF 20 PM",
+     "name": "Green Goblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "5 OF 20 PM",
+     "name": "Hobgoblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "6 OF 20 PM",
+     "name": "Knull",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "7 OF 20 PM",
+     "name": "Kraven",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "8 OF 20 PM",
+     "name": "Lizard",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "9 OF 20 PM",
+     "name": "Morbius",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "10 OF 20 PM",
+     "name": "Mysterio",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "11 OF 20 PM",
+     "name": "Miles Morales",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "12 OF 20 PM",
+     "name": "Rhino",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "13 OF 20 PM",
+     "name": "Sandman",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "14 OF 20 PM",
+     "name": "Scorpion",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "15 OF 20 PM",
+     "name": "Shocker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "16 OF 20 PM",
+     "name": "Venom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "17 OF 20 PM",
+     "name": "Vulture",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "18 OF 20 PM",
+     "name": "Wilson Fisk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "19 OF 20 PM",
+     "name": "Spider-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "20 OF 20 PM",
+     "name": "Ghost-Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Z-Force Rave",
+   "name": "Z-Force Rave",
+   "kind": "insert",
+   "note": "",
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 100,
+     "oneOfOne": false
+    },
+    {
+     "name": "Amazing Rave",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 62,
+     "oneOfOne": false
+    },
+    {
+     "name": "Spectacular Rave",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 25,
+     "oneOfOne": false
+    },
+    {
+     "name": "Super Rave",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 1,
+     "oneOfOne": true
+    }
+   ],
+   "cards": [
+    {
+     "no": "Z-1",
+     "name": "Agent Venom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-2",
+     "name": "Anya Corazon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-3",
+     "name": "Aunt May",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-4",
+     "name": "Ben Parker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-5",
+     "name": "Black Cat",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-6",
+     "name": "Carnage",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-7",
+     "name": "Chameleon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-8",
+     "name": "Crime Master",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-9",
+     "name": "Daredevil",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-10",
+     "name": "Doctor Octopus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-11",
+     "name": "Electro",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-12",
+     "name": "Green Goblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-13",
+     "name": "Hammerhead",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-14",
+     "name": "Hobgoblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-15",
+     "name": "Iron Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-16",
+     "name": "Knull",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-17",
+     "name": "Kraven",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-18",
+     "name": "Lizard",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-19",
+     "name": "Mary Jane Watson",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-20",
+     "name": "Miles Morales",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-21",
+     "name": "Mister Sinister",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-22",
+     "name": "Moon Knight",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-23",
+     "name": "Morbius",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-24",
+     "name": "SP//dr",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-25",
+     "name": "Peter Porker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-26",
+     "name": "Prowler",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-27",
+     "name": "Captain America",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-28",
+     "name": "Rhino",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-29",
+     "name": "Sandman",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-30",
+     "name": "Scarlet Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-31",
+     "name": "Scorpion",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-32",
+     "name": "Scream",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-33",
+     "name": "Shocker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-34",
+     "name": "Shriek",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-35",
+     "name": "Silk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-36",
+     "name": "She-Hulk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-37",
+     "name": "Mayday Parker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-38",
+     "name": "Ghost-Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-39",
+     "name": "Spider-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-40",
+     "name": "Spider-Man 2099",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-41",
+     "name": "Spider-Man Noir",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-42",
+     "name": "Spider-Punk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-43",
+     "name": "Spider-Woman",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-44",
+     "name": "Superior Spider-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-45",
+     "name": "Tombstone",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-46",
+     "name": "Venom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-47",
+     "name": "Vulture",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-48",
+     "name": "White Tiger",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-49",
+     "name": "Wilson Fisk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "Z-50",
+     "name": "Mysterio",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Daily Bugle Headlines",
+   "name": "Daily Bugle Headlines",
+   "kind": "insert",
+   "note": "",
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:64",
+      "e-Pack": "1:64",
+      "Blaster": "1:192"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "DB-1",
+     "name": "Scarlet Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-2",
+     "name": "Black Cat",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-3",
+     "name": "Carnage",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-4",
+     "name": "Daredevil",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-5",
+     "name": "Doctor Octopus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-7",
+     "name": "Hobgoblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-8",
+     "name": "Iron Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-9",
+     "name": "Iron Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-10",
+     "name": "Knull",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-11",
+     "name": "Mysterio",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-12",
+     "name": "SP//dr",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-13",
+     "name": "Sandman",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-14",
+     "name": "Silk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-15",
+     "name": "Scorpion",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-23",
+     "name": "Green Goblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Daily Bugle Headlines — SP",
+   "name": "Daily Bugle Headlines — SP",
+   "kind": "insert",
+   "note": "",
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:192",
+      "e-Pack": "1:192",
+      "Blaster": "1:384"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "DB-6",
+     "name": "Electro",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-16",
+     "name": "Mayday Parker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-17",
+     "name": "Ghost-Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-18",
+     "name": "Miles Morales",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-19",
+     "name": "Spider-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-20",
+     "name": "Spider-Man Noir",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-21",
+     "name": "Venom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-22",
+     "name": "Lizard",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-24",
+     "name": "Wilson Fisk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DB-25",
+     "name": "Kraven",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Rogues Gallery",
+   "name": "Rogues Gallery",
+   "kind": "insert",
+   "note": "",
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:144",
+      "e-Pack": "1:144",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "RG-1",
+     "name": "Alistair Smythe",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-2",
+     "name": "Carnage",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-3",
+     "name": "Chameleon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-4",
+     "name": "Vulture",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-5",
+     "name": "Doctor Octopus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-6",
+     "name": "Doppleganger",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-7",
+     "name": "Electro",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-8",
+     "name": "Flash Thompson",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-9",
+     "name": "Green Goblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-10",
+     "name": "Hammerhead",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-11",
+     "name": "Hobgoblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-12",
+     "name": "Hydro-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-13",
+     "name": "Wilson Fisk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-14",
+     "name": "Knull",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-15",
+     "name": "Kraven",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-16",
+     "name": "Lizard",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-17",
+     "name": "Mr. Negative",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-18",
+     "name": "Morbius",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-19",
+     "name": "Mysterio",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-20",
+     "name": "Prowler",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-21",
+     "name": "Rhino",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-22",
+     "name": "Scorpion",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-23",
+     "name": "Shocker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "RG-24",
+     "name": "Venom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Skyscraper Shadow Box",
+   "name": "Skyscraper Shadow Box",
+   "kind": "insert",
+   "note": "",
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:96",
+      "e-Pack": "1:96",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "SS1",
+     "name": "Agent Venom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS2",
+     "name": "Anya Corazon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS3",
+     "name": "Carnage",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS4",
+     "name": "Daredevil",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS5",
+     "name": "Doctor Octopus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS6",
+     "name": "Doppleganger",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS7",
+     "name": "Falcon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS8",
+     "name": "Green Goblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS9",
+     "name": "Hobgoblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS10",
+     "name": "Black Cat",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS11",
+     "name": "Iron Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS12",
+     "name": "Ironheart",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS13",
+     "name": "Knull",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS14",
+     "name": "Mysterio",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS15",
+     "name": "Peni Parker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS16",
+     "name": "Sandman",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS17",
+     "name": "Silk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS18",
+     "name": "Mayday Parker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Skyscraper Shadow Box — SP",
+   "name": "Skyscraper Shadow Box — SP",
+   "kind": "insert",
+   "note": "",
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:408",
+      "e-Pack": "1:408",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "SS19",
+     "name": "Spider-Man 2099",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS20",
+     "name": "Spider-Woman",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS21",
+     "name": "Vulture",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS22",
+     "name": "Doctor Strange",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS23",
+     "name": "Thor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS24",
+     "name": "Venom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Skyscraper Shadow Box — SSP",
+   "name": "Skyscraper Shadow Box — SSP",
+   "kind": "insert",
+   "note": "",
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:936",
+      "e-Pack": "1:936",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "SS25",
+     "name": "Miles Morales",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS26",
+     "name": "Peter Porker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS27",
+     "name": "Ghost-Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS28",
+     "name": "Peter Parker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS29",
+     "name": "Spider-Man Noir",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SS30",
+     "name": "Spider-Punk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Platinum Portraits",
+   "name": "Platinum Portraits",
+   "kind": "insert",
+   "note": "",
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "1:864",
+      "e-Pack": "1:864",
+      "Blaster": "1:8,640"
+     },
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "1-OF-15 PP",
+     "name": "Carnage",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "2-OF-15 PP",
+     "name": "Doctor Octopus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "3-OF-15 PP",
+     "name": "Green Goblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "4-OF-15 PP",
+     "name": "Knull",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "5-OF-15 PP",
+     "name": "Kraven",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "6-OF-15 PP",
+     "name": "Lizard",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "7-OF-15 PP",
+     "name": "Mysterio",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "8-OF-15 PP",
+     "name": "Ghost-Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "9-OF-15 PP",
+     "name": "Rhino",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "10-OF-15 PP",
+     "name": "Sandman",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "11-OF-15 PP",
+     "name": "Shocker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "12-OF-15 PP",
+     "name": "Venom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "13-OF-15 PP",
+     "name": "Vulture",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "14-OF-15 PP",
+     "name": "Wilson Fisk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "15-OF-15 PP",
+     "name": "Spider-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Comic Cuts",
+   "name": "Comic Cuts",
+   "kind": "relic",
+   "note": "Pieces of the original comics; each issue numbered separately (/30 to /55)",
+   "parallels": [],
+   "cards": [
+    {
+     "no": "CC-ASM1",
+     "name": "Amazing Spider-Man #1",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM2",
+     "name": "Amazing Spider-Man #2",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM3",
+     "name": "Amazing Spider-Man #3",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM5",
+     "name": "Amazing Spider-Man #5",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM6",
+     "name": "Amazing Spider-Man #6",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM7",
+     "name": "Amazing Spider-Man #7",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM11",
+     "name": "Amazing Spider-Man #11",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM12",
+     "name": "Amazing Spider-Man #12",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM13",
+     "name": "Amazing Spider-Man #13",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM14",
+     "name": "Amazing Spider-Man #14",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM15",
+     "name": "Amazing Spider-Man #15",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM17",
+     "name": "Amazing Spider-Man #17",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM18",
+     "name": "Amazing Spider-Man #18",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM20",
+     "name": "Amazing Spider-Man #20",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM21",
+     "name": "Amazing Spider-Man #21",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM22",
+     "name": "Amazing Spider-Man #22",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM23",
+     "name": "Amazing Spider-Man #23",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM24",
+     "name": "Amazing Spider-Man #24",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM25",
+     "name": "Amazing Spider-Man #25",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM26",
+     "name": "Amazing Spider-Man #26",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM28",
+     "name": "Amazing Spider-Man #28",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM29",
+     "name": "Amazing Spider-Man #29",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM31",
+     "name": "Amazing Spider-Man #31",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM32",
+     "name": "Amazing Spider-Man #32",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM33",
+     "name": "Amazing Spider-Man #33",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM34",
+     "name": "Amazing Spider-Man #34",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM35",
+     "name": "Amazing Spider-Man #35",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM37",
+     "name": "Amazing Spider-Man #37",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM38",
+     "name": "Amazing Spider-Man #38",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM39",
+     "name": "Amazing Spider-Man #39",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM40",
+     "name": "Amazing Spider-Man #40",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM41",
+     "name": "Amazing Spider-Man #41",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM42",
+     "name": "Amazing Spider-Man #42",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM43",
+     "name": "Amazing Spider-Man #43",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM44",
+     "name": "Amazing Spider-Man #44",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM46",
+     "name": "Amazing Spider-Man #46",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM50",
+     "name": "Amazing Spider-Man #50",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM51",
+     "name": "Amazing Spider-Man #51",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM59",
+     "name": "Amazing Spider-Man #59",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM62",
+     "name": "Amazing Spider-Man #62",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM68",
+     "name": "Amazing Spider-Man #68",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM75",
+     "name": "Amazing Spider-Man #75",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM78",
+     "name": "Amazing Spider-Man #78",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM82",
+     "name": "Amazing Spider-Man #82",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM86",
+     "name": "Amazing Spider-Man #86",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM89",
+     "name": "Amazing Spider-Man #89",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM92",
+     "name": "Amazing Spider-Man #92",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM94",
+     "name": "Amazing Spider-Man #94",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM96",
+     "name": "Amazing Spider-Man #96",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM97",
+     "name": "Amazing Spider-Man #97",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM98",
+     "name": "Amazing Spider-Man #98",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM100",
+     "name": "Amazing Spider-Man #100",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM101",
+     "name": "Amazing Spider-Man #101",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM102",
+     "name": "Amazing Spider-Man #102",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM111",
+     "name": "Amazing Spider-Man #111",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM113",
+     "name": "Amazing Spider-Man #113",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM114",
+     "name": "Amazing Spider-Man #114",
+     "sub": "",
+     "extra": "/30",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM119",
+     "name": "Amazing Spider-Man #119",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM120",
+     "name": "Amazing Spider-Man #120",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM121",
+     "name": "Amazing Spider-Man #121",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM122",
+     "name": "Amazing Spider-Man #122",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM123",
+     "name": "Amazing Spider-Man #123",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM124",
+     "name": "Amazing Spider-Man #124",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM125",
+     "name": "Amazing Spider-Man #125",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM131",
+     "name": "Amazing Spider-Man #131",
+     "sub": "",
+     "extra": "/35",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM133",
+     "name": "Amazing Spider-Man #133",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM134",
+     "name": "Amazing Spider-Man #134",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM136",
+     "name": "Amazing Spider-Man #136",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM137",
+     "name": "Amazing Spider-Man #137",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM144",
+     "name": "Amazing Spider-Man #144",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM149",
+     "name": "Amazing Spider-Man #149",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM194",
+     "name": "Amazing Spider-Man #194",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM195",
+     "name": "Amazing Spider-Man #195",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM210",
+     "name": "Amazing Spider-Man #210",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM212",
+     "name": "Amazing Spider-Man #212",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM238",
+     "name": "Amazing Spider-Man #238",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM252",
+     "name": "Amazing Spider-Man #252",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM256",
+     "name": "Amazing Spider-Man #256",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM265",
+     "name": "Amazing Spider-Man #265",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM293",
+     "name": "Amazing Spider-Man #293",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM294",
+     "name": "Amazing Spider-Man #294",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM298",
+     "name": "Amazing Spider-Man #298",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM299",
+     "name": "Amazing Spider-Man #299",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM300",
+     "name": "Amazing Spider-Man #300",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM316",
+     "name": "Amazing Spider-Man #316",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM337",
+     "name": "Amazing Spider-Man #337",
+     "sub": "",
+     "extra": "/30",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM345",
+     "name": "Amazing Spider-Man #345",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM346",
+     "name": "Amazing Spider-Man #346",
+     "sub": "",
+     "extra": "/35",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM360",
+     "name": "Amazing Spider-Man #360",
+     "sub": "",
+     "extra": "/45",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM361",
+     "name": "Amazing Spider-Man #361",
+     "sub": "",
+     "extra": "/45",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM362",
+     "name": "Amazing Spider-Man #362",
+     "sub": "",
+     "extra": "/30",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM363",
+     "name": "Amazing Spider-Man #363",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM375",
+     "name": "Amazing Spider-Man #375",
+     "sub": "",
+     "extra": "/55",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM400",
+     "name": "Amazing Spider-Man #400",
+     "sub": "",
+     "extra": "/50",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM410",
+     "name": "Amazing Spider-Man #410",
+     "sub": "",
+     "extra": "/35",
+     "debut": false
+    },
+    {
+     "no": "CC-ASM415",
+     "name": "Amazing Spider-Man #415",
+     "sub": "",
+     "extra": "/30",
+     "debut": false
+    },
+    {
+     "no": "CC-ASMA1",
+     "name": "Amazing Spider-Man Annual #1",
+     "sub": "",
+     "extra": "/40",
+     "debut": false
+    },
+    {
+     "no": "CC-ASMA16",
+     "name": "Amazing Spider-Man Annual #16",
+     "sub": "",
+     "extra": "/45",
+     "debut": false
+    },
+    {
+     "no": "CC-ASMA21",
+     "name": "Amazing Spider-Man Annual #21",
+     "sub": "",
+     "extra": "/55",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Amazing Fantasy #15 Comic Cuts",
+   "name": "Amazing Fantasy #15 Comic Cuts",
+   "kind": "relic",
+   "note": "",
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 15,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "AFCC-1",
+     "name": "Amazing Fantasy #15",
+     "sub": "",
+     "extra": "/15",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Comic Cuts Autographed Masterworks",
+   "name": "Comic Cuts Autographed Masterworks",
+   "kind": "auto",
+   "note": "",
+   "parallels": [
+    {
+     "name": "Base",
+     "odds": {
+      "Hobby": "-",
+      "e-Pack": "-",
+      "Blaster": "-"
+     },
+     "only": "",
+     "run": 10,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "CCA-GCSM111",
+     "name": "Gerry Conway",
+     "sub": "",
+     "extra": "Writer, Spider-Man #111",
+     "debut": false
+    },
+    {
+     "no": "CCA-GCSM113",
+     "name": "Gerry Conway",
+     "sub": "",
+     "extra": "Writer, Spider-Man #113",
+     "debut": false
+    },
+    {
+     "no": "CCA-GCSM114",
+     "name": "Gerry Conway",
+     "sub": "",
+     "extra": "Writer, Spider-Man #114",
+     "debut": false
+    },
+    {
+     "no": "CCA-GCSM119",
+     "name": "Gerry Conway",
+     "sub": "",
+     "extra": "Writer, Spider-Man #119",
+     "debut": false
+    },
+    {
+     "no": "CCA-GCSM120",
+     "name": "Gerry Conway",
+     "sub": "",
+     "extra": "Writer, Spider-Man #120",
+     "debut": false
+    },
+    {
+     "no": "CCA-GCSM121",
+     "name": "Gerry Conway",
+     "sub": "",
+     "extra": "Writer, Spider-Man #121",
+     "debut": false
+    },
+    {
+     "no": "CCA-GCSM122",
+     "name": "Gerry Conway",
+     "sub": "",
+     "extra": "Writer, Spider-Man #122",
+     "debut": false
+    },
+    {
+     "no": "CCA-GCSM123",
+     "name": "Gerry Conway",
+     "sub": "",
+     "extra": "Writer, Spider-Man #123",
+     "debut": false
+    },
+    {
+     "no": "CCA-GCSM124",
+     "name": "Gerry Conway",
+     "sub": "",
+     "extra": "Writer, Spider-Man #124",
+     "debut": false
+    },
+    {
+     "no": "CCA-GCSM125",
+     "name": "Gerry Conway",
+     "sub": "",
+     "extra": "Writer, Spider-Man #125",
+     "debut": false
+    },
+    {
+     "no": "CCA-GCSM131",
+     "name": "Gerry Conway",
+     "sub": "",
+     "extra": "Writer, Spider-Man #131",
+     "debut": false
+    },
+    {
+     "no": "CCA-GCSM133",
+     "name": "Gerry Conway",
+     "sub": "",
+     "extra": "Writer, Spider-Man #133",
+     "debut": false
+    },
+    {
+     "no": "CCA-GCSM136",
+     "name": "Gerry Conway",
+     "sub": "",
+     "extra": "Writer, Spider-Man #136",
+     "debut": false
+    },
+    {
+     "no": "CCA-GCSM137",
+     "name": "Gerry Conway",
+     "sub": "",
+     "extra": "Writer, Spider-Man #137",
+     "debut": false
+    },
+    {
+     "no": "CCA-GCSM144",
+     "name": "Gerry Conway",
+     "sub": "",
+     "extra": "Writer, Spider-Man #144",
+     "debut": false
+    },
+    {
+     "no": "CCA-GCSM149",
+     "name": "Gerry Conway",
+     "sub": "",
+     "extra": "Writer, Spider-Man #149",
+     "debut": false
+    },
+    {
+     "no": "CCA-MBSM345",
+     "name": "Mark Bagley",
+     "sub": "",
+     "extra": "Penciller, Spider-Man #345",
+     "debut": false
+    },
+    {
+     "no": "CCA-MBSM361",
+     "name": "Mark Bagley",
+     "sub": "",
+     "extra": "Penciller, Spider-Man #361",
+     "debut": false
+    },
+    {
+     "no": "CCA-MBSM362",
+     "name": "Mark Bagley",
+     "sub": "",
+     "extra": "Penciller, Spider-Man #362",
+     "debut": false
+    },
+    {
+     "no": "CCA-MBSM363",
+     "name": "Mark Bagley",
+     "sub": "",
+     "extra": "Penciller, Spider-Man #363",
+     "debut": false
+    },
+    {
+     "no": "CCA-MBSM375",
+     "name": "Mark Bagley",
+     "sub": "",
+     "extra": "Penciller, Spider-Man #375",
+     "debut": false
+    },
+    {
+     "no": "CCA-MBSM378",
+     "name": "Mark Bagley",
+     "sub": "",
+     "extra": "Penciller, Spider-Man #378",
+     "debut": false
+    },
+    {
+     "no": "CCA-MBSM400",
+     "name": "Mark Bagley",
+     "sub": "",
+     "extra": "Penciller, Spider-Man #400",
+     "debut": false
+    },
+    {
+     "no": "CCA-MBSM410",
+     "name": "Mark Bagley",
+     "sub": "",
+     "extra": "Penciller, Spider-Man #410",
+     "debut": false
+    },
+    {
+     "no": "CCA-MBSM415",
+     "name": "Mark Bagley",
+     "sub": "",
+     "extra": "Penciller, Spider-Man #415",
+     "debut": false
+    }
+   ]
+  }
+ ],
+ "sketch": {
+  "artists": 54,
+  "odds": [
+   {
+    "name": "Sketch card",
+    "odds": {
+     "Hobby": "1:144",
+     "e-Pack": "1:144",
+     "Blaster": "1:1,440"
+    },
+    "only": "",
+    "run": null,
+    "oneOfOne": false
+   }
+  ]
+ },
+ "oddsTable": []
+}

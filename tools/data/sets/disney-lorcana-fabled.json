@@ -1,0 +1,1833 @@
+{
+ "slug": "disney-lorcana-fabled",
+ "name": "Disney Lorcana — Fabled",
+ "short": "Lorcana Fabled",
+ "maker": "Ravensburger",
+ "franchise": "lorcana",
+ "franchises": [
+  "lorcana"
+ ],
+ "release": "2025-08-29",
+ "page": "https://lorcast.com/sets/9",
+ "pageLabel": "Card images on Lorcast",
+ "checklist": "",
+ "odds": "",
+ "channels": [
+  "Booster"
+ ],
+ "about": "The ninth main Disney Lorcana set: 243 cards — 72 Commons, 54 Uncommons, 48 Rares, 19 Super Rares, 12 Legendaries, 18 Epics, 18 Enchanted, 2 Iconic.",
+ "sourceNote": "Card list from Lorcast (lorcast.com), a community database of the official Disney Lorcana card data; Ravensburger does not publish a checklist file. Every Common to Legendary card also has a Cold Foil version; Epic, Enchanted and Iconic cards are foil-only alternate arts.",
+ "sections": [
+  {
+   "key": "Common",
+   "name": "Commons",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "7",
+     "name": "The Queen — Regal Monarch",
+     "sub": "Amber · Character",
+     "extra": "Eva Widermann",
+     "debut": false
+    },
+    {
+     "no": "8",
+     "name": "Rapunzel — Sunshine",
+     "sub": "Amber · Character",
+     "extra": "Aubrey Archer",
+     "debut": false
+    },
+    {
+     "no": "9",
+     "name": "Stitch — Alien Dancer",
+     "sub": "Amber · Character",
+     "extra": "Aisha Durmagambetova",
+     "debut": false
+    },
+    {
+     "no": "10",
+     "name": "Mulan — Free Spirit",
+     "sub": "Amber · Character",
+     "extra": "Amber Kommavongsa",
+     "debut": false
+    },
+    {
+     "no": "11",
+     "name": "Daisy Duck — Musketeer Spy",
+     "sub": "Amber · Character",
+     "extra": "Kendall Hale",
+     "debut": false
+    },
+    {
+     "no": "16",
+     "name": "Pluto — Rescue Dog",
+     "sub": "Amber · Character",
+     "extra": "Kenneth Anderson",
+     "debut": false
+    },
+    {
+     "no": "21",
+     "name": "Pluto — Friendly Pooch",
+     "sub": "Amber · Character",
+     "extra": "Jiahui Eva Gao",
+     "debut": false
+    },
+    {
+     "no": "22",
+     "name": "Ursula — Vanessa",
+     "sub": "Amber · Character",
+     "extra": "Angie Simpson",
+     "debut": false
+    },
+    {
+     "no": "27",
+     "name": "Heal What Has Been Hurt",
+     "sub": "Amber · Action/Song",
+     "extra": "Monica Catalano",
+     "debut": false
+    },
+    {
+     "no": "28",
+     "name": "Lost in the Woods",
+     "sub": "Amber · Action/Song",
+     "extra": "Ellie Horie",
+     "debut": false
+    },
+    {
+     "no": "31",
+     "name": "Be Our Guest",
+     "sub": "Amber · Action/Song",
+     "extra": "Rosa la Barbera / Leonardo Giammichele",
+     "debut": false
+    },
+    {
+     "no": "34",
+     "name": "Atlantica — Concert Hall",
+     "sub": "Amber · Location",
+     "extra": "Alex Shin",
+     "debut": false
+    },
+    {
+     "no": "39",
+     "name": "Belle — Untrained Mystic",
+     "sub": "Amethyst · Character",
+     "extra": "Angelina \"Spikie\" Ricardo",
+     "debut": false
+    },
+    {
+     "no": "41",
+     "name": "Winnie the Pooh — Hunny Wizard",
+     "sub": "Amethyst · Character",
+     "extra": "John Loren",
+     "debut": false
+    },
+    {
+     "no": "47",
+     "name": "Timothy Q. Mouse — Flight Instructor",
+     "sub": "Amethyst · Character",
+     "extra": "Grace Tran",
+     "debut": false
+    },
+    {
+     "no": "48",
+     "name": "Elsa — Gloves Off",
+     "sub": "Amethyst · Character",
+     "extra": "Cristian Romero",
+     "debut": false
+    },
+    {
+     "no": "49",
+     "name": "Kuzco — Wanted Llama",
+     "sub": "Amethyst · Character",
+     "extra": "Michaela Martin",
+     "debut": false
+    },
+    {
+     "no": "50",
+     "name": "Tick-Tock — Ever-Present Pursuer",
+     "sub": "Amethyst · Character",
+     "extra": "Kenneth Anderson",
+     "debut": false
+    },
+    {
+     "no": "51",
+     "name": "Dolores Madrigal — Easy Listener",
+     "sub": "Amethyst · Character",
+     "extra": "Otto Paredes",
+     "debut": false
+    },
+    {
+     "no": "58",
+     "name": "Luisa Madrigal — Magically Strong One",
+     "sub": "Amethyst · Character",
+     "extra": "Juan Diego León",
+     "debut": false
+    },
+    {
+     "no": "61",
+     "name": "Poor Unfortunate Souls",
+     "sub": "Amethyst · Action/Song",
+     "extra": "Denny Minonne",
+     "debut": false
+    },
+    {
+     "no": "63",
+     "name": "I'm Stuck!",
+     "sub": "Amethyst · Action",
+     "extra": "Rob Di Salvo",
+     "debut": false
+    },
+    {
+     "no": "67",
+     "name": "Rose Lantern",
+     "sub": "Amethyst · Item",
+     "extra": "Gabriel Angelo",
+     "debut": false
+    },
+    {
+     "no": "68",
+     "name": "Casa Madrigal — Casita",
+     "sub": "Amethyst · Location",
+     "extra": "Rachel Elese",
+     "debut": false
+    },
+    {
+     "no": "79",
+     "name": "Megara — Pulling the Strings",
+     "sub": "Emerald · Character",
+     "extra": "Aubrey Archer",
+     "debut": false
+    },
+    {
+     "no": "80",
+     "name": "Mickey Mouse — Steamboat Pilot",
+     "sub": "Emerald · Character",
+     "extra": "Juan Diego León",
+     "debut": false
+    },
+    {
+     "no": "81",
+     "name": "Enchantress — Unexpected Judge",
+     "sub": "Emerald · Character",
+     "extra": "Isaiah Mesq",
+     "debut": false
+    },
+    {
+     "no": "82",
+     "name": "Virana — Fang Chief",
+     "sub": "Emerald · Character",
+     "extra": "Mané Kandalyan / Luca Pinelli",
+     "debut": false
+    },
+    {
+     "no": "83",
+     "name": "Donald Duck — Sleepwalker",
+     "sub": "Emerald · Character",
+     "extra": "Leonardo Giammichele",
+     "debut": false
+    },
+    {
+     "no": "84",
+     "name": "Pegasus — Gift for Hercules",
+     "sub": "Emerald · Character",
+     "extra": "Brian Weisz",
+     "debut": false
+    },
+    {
+     "no": "88",
+     "name": "Tinker Bell — Most Helpful",
+     "sub": "Emerald · Character",
+     "extra": "Caner Soylu",
+     "debut": false
+    },
+    {
+     "no": "92",
+     "name": "Aladdin — Prince Ali",
+     "sub": "Emerald · Character",
+     "extra": "Lauren Walsh",
+     "debut": false
+    },
+    {
+     "no": "95",
+     "name": "Sudden Chill",
+     "sub": "Emerald · Action/Song",
+     "extra": "Giulia Riva",
+     "debut": false
+    },
+    {
+     "no": "96",
+     "name": "Improvise",
+     "sub": "Emerald · Action",
+     "extra": "Mané Kandalyan / Anna Stosik",
+     "debut": false
+    },
+    {
+     "no": "98",
+     "name": "Make the Potion",
+     "sub": "Emerald · Action",
+     "extra": "Elodie Mondoloni",
+     "debut": false
+    },
+    {
+     "no": "102",
+     "name": "Hidden Cove — Tranquil Haven",
+     "sub": "Emerald · Location",
+     "extra": "Roberto Gatto",
+     "debut": false
+    },
+    {
+     "no": "109",
+     "name": "Powerline — Taking the Stage",
+     "sub": "Ruby · Character",
+     "extra": "Stefano Spagnuolo",
+     "debut": false
+    },
+    {
+     "no": "112",
+     "name": "Max Goof — Rockin' Teen",
+     "sub": "Ruby · Character",
+     "extra": "Stefano Spagnuolo",
+     "debut": false
+    },
+    {
+     "no": "114",
+     "name": "P.J. Pete — Caught Up in the Music",
+     "sub": "Ruby · Character",
+     "extra": "Kenneth Anderson",
+     "debut": false
+    },
+    {
+     "no": "115",
+     "name": "Gaston — Arrogant Hunter",
+     "sub": "Ruby · Character",
+     "extra": "Matthew Robert Davies",
+     "debut": false
+    },
+    {
+     "no": "116",
+     "name": "Moana — Undeterred Voyager",
+     "sub": "Ruby · Character",
+     "extra": "Mila Useche",
+     "debut": false
+    },
+    {
+     "no": "123",
+     "name": "Queen of Hearts — Impulsive Ruler",
+     "sub": "Ruby · Character",
+     "extra": "Valerio Buonfantino",
+     "debut": false
+    },
+    {
+     "no": "124",
+     "name": "Rapunzel — Letting Down Her Hair",
+     "sub": "Ruby · Character",
+     "extra": "Clio Wolfensberger",
+     "debut": false
+    },
+    {
+     "no": "125",
+     "name": "Mulan — Injured Soldier",
+     "sub": "Ruby · Character",
+     "extra": "Jared Mathews",
+     "debut": false
+    },
+    {
+     "no": "127",
+     "name": "Raya — Headstrong",
+     "sub": "Ruby · Character",
+     "extra": "Amber Kommavongsa",
+     "debut": false
+    },
+    {
+     "no": "128",
+     "name": "Sergeant Tibbs — Courageous Cat",
+     "sub": "Ruby · Character",
+     "extra": "Cory Godbey",
+     "debut": false
+    },
+    {
+     "no": "131",
+     "name": "You Can Fly!",
+     "sub": "Ruby · Action/Song",
+     "extra": "Eva Widermann",
+     "debut": false
+    },
+    {
+     "no": "136",
+     "name": "Agrabah — Marketplace",
+     "sub": "Ruby · Location",
+     "extra": "Kaitlin Cuthbertson",
+     "debut": false
+    },
+    {
+     "no": "140",
+     "name": "Louie — Chill Nephew",
+     "sub": "Sapphire · Character",
+     "extra": "Federico Maria Cugliari",
+     "debut": false
+    },
+    {
+     "no": "144",
+     "name": "Mufasa — King of the Pride Lands",
+     "sub": "Sapphire · Character",
+     "extra": "Luis Huerta",
+     "debut": false
+    },
+    {
+     "no": "145",
+     "name": "Cruella De Vil — Fashionable Cruiser",
+     "sub": "Sapphire · Character",
+     "extra": "Aisha Durmagambetova",
+     "debut": false
+    },
+    {
+     "no": "146",
+     "name": "Anna — Braving the Storm",
+     "sub": "Sapphire · Character",
+     "extra": "Maria Dresden",
+     "debut": false
+    },
+    {
+     "no": "147",
+     "name": "Flounder — Voice of Reason",
+     "sub": "Sapphire · Character",
+     "extra": "Brian Weisz",
+     "debut": false
+    },
+    {
+     "no": "148",
+     "name": "Hans — Noble Scoundrel",
+     "sub": "Sapphire · Character",
+     "extra": "Dustin Panzino / Leonardo Giammichele",
+     "debut": false
+    },
+    {
+     "no": "154",
+     "name": "Aurora — Tranquil Princess",
+     "sub": "Sapphire · Character",
+     "extra": "Koni",
+     "debut": false
+    },
+    {
+     "no": "155",
+     "name": "Jasmine — Heir of Agrabah",
+     "sub": "Sapphire · Character",
+     "extra": "Rosa la Barbera / Leonardo Giammichele",
+     "debut": false
+    },
+    {
+     "no": "158",
+     "name": "Maid Marian — Delightful Dreamer",
+     "sub": "Sapphire · Character",
+     "extra": "Jenna Gray",
+     "debut": false
+    },
+    {
+     "no": "163",
+     "name": "Develop Your Brain",
+     "sub": "Sapphire · Action",
+     "extra": "Pao Yong",
+     "debut": false
+    },
+    {
+     "no": "165",
+     "name": "One Jump Ahead",
+     "sub": "Sapphire · Action/Song",
+     "extra": "Bill Robinson",
+     "debut": false
+    },
+    {
+     "no": "169",
+     "name": "Coconut Basket",
+     "sub": "Sapphire · Item",
+     "extra": "Milica Celikovic",
+     "debut": false
+    },
+    {
+     "no": "179",
+     "name": "Tiana — Diligent Waitress",
+     "sub": "Steel · Character",
+     "extra": "Samanta Erdini",
+     "debut": false
+    },
+    {
+     "no": "180",
+     "name": "Benja — Guardian of the Dragon Gem",
+     "sub": "Steel · Character",
+     "extra": "Grace Tran",
+     "debut": false
+    },
+    {
+     "no": "181",
+     "name": "Jafar — Royal Vizier",
+     "sub": "Steel · Character",
+     "extra": "Rob Di Salvo",
+     "debut": false
+    },
+    {
+     "no": "182",
+     "name": "Prince Naveen — Penniless Royal",
+     "sub": "Steel · Character",
+     "extra": "Gaku Kumatori",
+     "debut": false
+    },
+    {
+     "no": "183",
+     "name": "Eeyore — Overstuffed Donkey",
+     "sub": "Steel · Character",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "185",
+     "name": "Mickey Mouse — Standard Bearer",
+     "sub": "Steel · Character",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "189",
+     "name": "Tinker Bell — Tiny Tactician",
+     "sub": "Steel · Character",
+     "extra": "Grace Tran",
+     "debut": false
+    },
+    {
+     "no": "191",
+     "name": "Hercules — True Hero",
+     "sub": "Steel · Character",
+     "extra": "Marcel Berg",
+     "debut": false
+    },
+    {
+     "no": "194",
+     "name": "Prince Eric — Dashing and Brave",
+     "sub": "Steel · Character",
+     "extra": "Cristian Romero",
+     "debut": false
+    },
+    {
+     "no": "196",
+     "name": "Ariel — Determined Mermaid",
+     "sub": "Steel · Character",
+     "extra": "Dylan Bonner",
+     "debut": false
+    },
+    {
+     "no": "200",
+     "name": "Fire the Cannons!",
+     "sub": "Steel · Action",
+     "extra": "Matt Chapman",
+     "debut": false
+    },
+    {
+     "no": "203",
+     "name": "Beast's Mirror",
+     "sub": "Steel · Item",
+     "extra": "Samanta Erdini",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Uncommon",
+   "name": "Uncommons",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "6",
+     "name": "Aurora — Holding Court",
+     "sub": "Amber · Character",
+     "extra": "Jeanne Plounevez",
+     "debut": false
+    },
+    {
+     "no": "12",
+     "name": "Tinker Bell — Generous Fairy",
+     "sub": "Amber · Character",
+     "extra": "Aisha Durmagambetova",
+     "debut": false
+    },
+    {
+     "no": "13",
+     "name": "Mickey Mouse — True Friend",
+     "sub": "Amber · Character",
+     "extra": "Dave Beauchene",
+     "debut": false
+    },
+    {
+     "no": "17",
+     "name": "Nani — Protective Sister",
+     "sub": "Amber · Character",
+     "extra": "Shannon Hallstein",
+     "debut": false
+    },
+    {
+     "no": "18",
+     "name": "Julieta Madrigal — Excellent Cook",
+     "sub": "Amber · Character",
+     "extra": "Cristian Romero",
+     "debut": false
+    },
+    {
+     "no": "19",
+     "name": "Cinderella — Gentle and Kind",
+     "sub": "Amber · Character",
+     "extra": "Javi Salas",
+     "debut": false
+    },
+    {
+     "no": "23",
+     "name": "Queen of Hearts — Wonderland Empress",
+     "sub": "Amber · Character",
+     "extra": "Brianna Garcia",
+     "debut": false
+    },
+    {
+     "no": "29",
+     "name": "Bruno's Return",
+     "sub": "Amber · Action",
+     "extra": "Cristian Romero",
+     "debut": false
+    },
+    {
+     "no": "30",
+     "name": "World's Greatest Criminal Mind",
+     "sub": "Amber · Action/Song",
+     "extra": "Giulia Riva",
+     "debut": false
+    },
+    {
+     "no": "46",
+     "name": "Dumbo — The Flying Elephant",
+     "sub": "Amethyst · Character",
+     "extra": "Sandara Tang",
+     "debut": false
+    },
+    {
+     "no": "52",
+     "name": "Camilo Madrigal — Prankster",
+     "sub": "Amethyst · Character",
+     "extra": "Emily Abeydeera",
+     "debut": false
+    },
+    {
+     "no": "53",
+     "name": "Elsa — Snow Queen",
+     "sub": "Amethyst · Character",
+     "extra": "Nicholas Kole",
+     "debut": false
+    },
+    {
+     "no": "55",
+     "name": "Olaf — Friendly Snowman",
+     "sub": "Amethyst · Character",
+     "extra": "Giulia Riva",
+     "debut": false
+    },
+    {
+     "no": "56",
+     "name": "Sven — Official Ice Deliverer",
+     "sub": "Amethyst · Character",
+     "extra": "Jared Nickerl",
+     "debut": false
+    },
+    {
+     "no": "57",
+     "name": "Mama Odie — Voice of Wisdom",
+     "sub": "Amethyst · Character",
+     "extra": "Cristian Romero",
+     "debut": false
+    },
+    {
+     "no": "59",
+     "name": "Jafar — Lamp Thief",
+     "sub": "Amethyst · Character",
+     "extra": "Veronica Di Lorenzo / Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "62",
+     "name": "Last-Ditch Effort",
+     "sub": "Amethyst · Action",
+     "extra": "Ian MacDonald",
+     "debut": false
+    },
+    {
+     "no": "65",
+     "name": "Magic Mirror",
+     "sub": "Amethyst · Item",
+     "extra": "Andrew Trabbold",
+     "debut": false
+    },
+    {
+     "no": "78",
+     "name": "Bobby Zimuruski — Spray Cheese Kid",
+     "sub": "Emerald · Character",
+     "extra": "Stefano Spagnuolo",
+     "debut": false
+    },
+    {
+     "no": "85",
+     "name": "Donald Duck — Perfect Gentleman",
+     "sub": "Emerald · Character",
+     "extra": "Ron Baird",
+     "debut": false
+    },
+    {
+     "no": "86",
+     "name": "Heihei — Bumbling Rooster",
+     "sub": "Emerald · Character",
+     "extra": "Anna Stosik",
+     "debut": false
+    },
+    {
+     "no": "90",
+     "name": "Ursula — Deceiver",
+     "sub": "Emerald · Character",
+     "extra": "Lisanne Koeteeuw",
+     "debut": false
+    },
+    {
+     "no": "91",
+     "name": "Wildcat — Mechanic",
+     "sub": "Emerald · Character",
+     "extra": "Valentina Graziuso",
+     "debut": false
+    },
+    {
+     "no": "93",
+     "name": "Daisy Duck — Secret Agent",
+     "sub": "Emerald · Character",
+     "extra": "Lissette Carrera",
+     "debut": false
+    },
+    {
+     "no": "94",
+     "name": "Stand Out",
+     "sub": "Emerald · Action/Song",
+     "extra": "Raquel Villanueva",
+     "debut": false
+    },
+    {
+     "no": "99",
+     "name": "Mother Knows Best",
+     "sub": "Emerald · Action/Song",
+     "extra": "Rosa la Barbera / Leonardo Giammichele",
+     "debut": false
+    },
+    {
+     "no": "101",
+     "name": "Signed Contract",
+     "sub": "Emerald · Item",
+     "extra": "Andrew Peña",
+     "debut": false
+    },
+    {
+     "no": "103",
+     "name": "LeFou — Instigator",
+     "sub": "Ruby · Character",
+     "extra": "Gaku Kumatori",
+     "debut": false
+    },
+    {
+     "no": "113",
+     "name": "Roxanne — Powerline Fan",
+     "sub": "Ruby · Character",
+     "extra": "Carlos Ruiz",
+     "debut": false
+    },
+    {
+     "no": "119",
+     "name": "Sisu — Daring Visitor",
+     "sub": "Ruby · Character",
+     "extra": "Otto Paredes",
+     "debut": false
+    },
+    {
+     "no": "120",
+     "name": "Queen of Hearts — Sensing Weakness",
+     "sub": "Ruby · Character",
+     "extra": "Isaiah Mesq",
+     "debut": false
+    },
+    {
+     "no": "122",
+     "name": "Card Soldiers — Full Deck",
+     "sub": "Ruby · Character",
+     "extra": "Bill Robinson",
+     "debut": false
+    },
+    {
+     "no": "129",
+     "name": "Tuk Tuk — Lively Partner",
+     "sub": "Ruby · Character",
+     "extra": "Sandra Rios",
+     "debut": false
+    },
+    {
+     "no": "132",
+     "name": "A Pirate's Life",
+     "sub": "Ruby · Action/Song",
+     "extra": "Valentina Graziuso",
+     "debut": false
+    },
+    {
+     "no": "133",
+     "name": "Be King Undisputed",
+     "sub": "Ruby · Action/Song",
+     "extra": "Emily Abeydeera",
+     "debut": false
+    },
+    {
+     "no": "134",
+     "name": "Medallion Weights",
+     "sub": "Ruby · Item",
+     "extra": "Defne Tözüm",
+     "debut": false
+    },
+    {
+     "no": "139",
+     "name": "Dewey — Showy Nephew",
+     "sub": "Sapphire · Character",
+     "extra": "Federico Maria Cugliari",
+     "debut": false
+    },
+    {
+     "no": "149",
+     "name": "The Queen — Mirror Seeker",
+     "sub": "Sapphire · Character",
+     "extra": "Jennifer Gheduzzi / Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "156",
+     "name": "Belle — Inventive Engineer",
+     "sub": "Sapphire · Character",
+     "extra": "Gabriel Romero / Pix Smith",
+     "debut": false
+    },
+    {
+     "no": "157",
+     "name": "Judy Hopps — Optimistic Officer",
+     "sub": "Sapphire · Character",
+     "extra": "Arianna Rea",
+     "debut": false
+    },
+    {
+     "no": "161",
+     "name": "Aurora — Regal Princess",
+     "sub": "Sapphire · Character",
+     "extra": "Samanta Erdini",
+     "debut": false
+    },
+    {
+     "no": "164",
+     "name": "Four Dozen Eggs",
+     "sub": "Sapphire · Action/Song",
+     "extra": "Jochem van Gool",
+     "debut": false
+    },
+    {
+     "no": "166",
+     "name": "Dig a Little Deeper",
+     "sub": "Sapphire · Action/Song",
+     "extra": "Rachel Elese",
+     "debut": false
+    },
+    {
+     "no": "167",
+     "name": "Aurelian Gyrosensor",
+     "sub": "Sapphire · Item",
+     "extra": "Mario Oscar Gabriele",
+     "debut": false
+    },
+    {
+     "no": "170",
+     "name": "Motunui — Island Paradise",
+     "sub": "Sapphire · Location",
+     "extra": "Etienne Savoie",
+     "debut": false
+    },
+    {
+     "no": "176",
+     "name": "Little John — Sir Reginald",
+     "sub": "Steel · Character",
+     "extra": "Cristian Romero",
+     "debut": false
+    },
+    {
+     "no": "184",
+     "name": "Robin Hood — Capable Fighter",
+     "sub": "Steel · Character",
+     "extra": "Noukah",
+     "debut": false
+    },
+    {
+     "no": "186",
+     "name": "Hercules — Beloved Hero",
+     "sub": "Steel · Character",
+     "extra": "Leonardo Giammichele",
+     "debut": false
+    },
+    {
+     "no": "187",
+     "name": "Lawrence — Jealous Manservant",
+     "sub": "Steel · Character",
+     "extra": "Luis Huerta",
+     "debut": false
+    },
+    {
+     "no": "193",
+     "name": "Li Shang — Imperial Captain",
+     "sub": "Steel · Character",
+     "extra": "Carlos Ruiz",
+     "debut": false
+    },
+    {
+     "no": "198",
+     "name": "Smash",
+     "sub": "Steel · Action",
+     "extra": "Simangaliso Sibaya",
+     "debut": false
+    },
+    {
+     "no": "199",
+     "name": "I Find 'Em, I Flatten 'Em",
+     "sub": "Steel · Action/Song",
+     "extra": "Jennifer Park",
+     "debut": false
+    },
+    {
+     "no": "202",
+     "name": "The Mob Song",
+     "sub": "Steel · Action/Song",
+     "extra": "Ian MacDonald",
+     "debut": false
+    },
+    {
+     "no": "204",
+     "name": "Maui's Place of Exile — Hidden Island",
+     "sub": "Steel · Location",
+     "extra": "Jeremy Adams",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Rare",
+   "name": "Rares",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "1",
+     "name": "The Queen — Conceited Ruler",
+     "sub": "Amber · Character",
+     "extra": "Eri Welli",
+     "debut": false
+    },
+    {
+     "no": "4",
+     "name": "Beast — Gracious Prince",
+     "sub": "Amber · Character",
+     "extra": "Grace Tran",
+     "debut": false
+    },
+    {
+     "no": "14",
+     "name": "Pluto — Determined Defender",
+     "sub": "Amber · Character",
+     "extra": "Dave Alvarez / Alice Pisoni",
+     "debut": false
+    },
+    {
+     "no": "15",
+     "name": "Ariel — Singing Mermaid",
+     "sub": "Amber · Character",
+     "extra": "Matthew Robert Davies",
+     "debut": false
+    },
+    {
+     "no": "20",
+     "name": "Moana — Of Motunui",
+     "sub": "Amber · Character",
+     "extra": "Nicholas Kole",
+     "debut": false
+    },
+    {
+     "no": "25",
+     "name": "Look at This Family",
+     "sub": "Amber · Action/Song",
+     "extra": "Giulia Riva",
+     "debut": false
+    },
+    {
+     "no": "32",
+     "name": "Lantern",
+     "sub": "Amber · Item",
+     "extra": "Eri Welli",
+     "debut": false
+    },
+    {
+     "no": "33",
+     "name": "Ursula's Shell Necklace",
+     "sub": "Amber · Item",
+     "extra": "Jenna Gray",
+     "debut": false
+    },
+    {
+     "no": "35",
+     "name": "The Queen — Wicked and Vain",
+     "sub": "Amethyst · Character",
+     "extra": "Matthew Robert Davies",
+     "debut": false
+    },
+    {
+     "no": "36",
+     "name": "Rafiki — Mystical Fighter",
+     "sub": "Amethyst · Character",
+     "extra": "Otto Paredes",
+     "debut": false
+    },
+    {
+     "no": "37",
+     "name": "Ursula — Sea Witch",
+     "sub": "Amethyst · Character",
+     "extra": "John Loren",
+     "debut": false
+    },
+    {
+     "no": "38",
+     "name": "Jafar — Keeper of Secrets",
+     "sub": "Amethyst · Character",
+     "extra": "Marcel Berg",
+     "debut": false
+    },
+    {
+     "no": "54",
+     "name": "Genie — Supportive Friend",
+     "sub": "Amethyst · Character",
+     "extra": "Koni",
+     "debut": false
+    },
+    {
+     "no": "60",
+     "name": "Second Star to the Right",
+     "sub": "Amethyst · Action/Song",
+     "extra": "Natalia Trykowska",
+     "debut": false
+    },
+    {
+     "no": "64",
+     "name": "The Magic Feather",
+     "sub": "Amethyst · Item",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "66",
+     "name": "White Rabbit's Pocket Watch",
+     "sub": "Amethyst · Item",
+     "extra": "Kamil Murzyn",
+     "debut": false
+    },
+    {
+     "no": "69",
+     "name": "Kuzco — Temperamental Emperor",
+     "sub": "Emerald · Character",
+     "extra": "Grace Tran",
+     "debut": false
+    },
+    {
+     "no": "70",
+     "name": "Robin Hood — Daydreamer",
+     "sub": "Emerald · Character",
+     "extra": "John Loren",
+     "debut": false
+    },
+    {
+     "no": "71",
+     "name": "Cursed Merfolk — Ursula's Handiwork",
+     "sub": "Emerald · Character",
+     "extra": "Massimiliano Narciso / Marieke Ferrari",
+     "debut": false
+    },
+    {
+     "no": "72",
+     "name": "Prince Phillip — Warden of the Woods",
+     "sub": "Emerald · Character",
+     "extra": "Mike Parker",
+     "debut": false
+    },
+    {
+     "no": "74",
+     "name": "Goofy — Set for Adventure",
+     "sub": "Emerald · Character",
+     "extra": "Carlos Ruiz",
+     "debut": false
+    },
+    {
+     "no": "75",
+     "name": "Max Goof — Rebellious Teen",
+     "sub": "Emerald · Character",
+     "extra": "Rodrigo Camilo",
+     "debut": false
+    },
+    {
+     "no": "97",
+     "name": "Under the Sea",
+     "sub": "Emerald · Action/Song",
+     "extra": "Dylan Bonner",
+     "debut": false
+    },
+    {
+     "no": "100",
+     "name": "Family Fishing Pole",
+     "sub": "Emerald · Item",
+     "extra": "Carlos Ruiz",
+     "debut": false
+    },
+    {
+     "no": "104",
+     "name": "Shere Khan — Menacing Predator",
+     "sub": "Ruby · Character",
+     "extra": "Matthew Robert Davies / Leonardo Giammichele",
+     "debut": false
+    },
+    {
+     "no": "105",
+     "name": "Simba — Scrappy Cub",
+     "sub": "Ruby · Character",
+     "extra": "Oggy Christiansson",
+     "debut": false
+    },
+    {
+     "no": "106",
+     "name": "Maui — Whale",
+     "sub": "Ruby · Character",
+     "extra": "Sandara Tang",
+     "debut": false
+    },
+    {
+     "no": "117",
+     "name": "Powerline — Musical Superstar",
+     "sub": "Ruby · Character",
+     "extra": "Kenneth Anderson",
+     "debut": false
+    },
+    {
+     "no": "118",
+     "name": "Sisu — Emboldened Warrior",
+     "sub": "Ruby · Character",
+     "extra": "LadyShalirin",
+     "debut": false
+    },
+    {
+     "no": "121",
+     "name": "Lumiere — Fiery Friend",
+     "sub": "Ruby · Character",
+     "extra": "Valentin Palombo",
+     "debut": false
+    },
+    {
+     "no": "130",
+     "name": "I2I",
+     "sub": "Ruby · Action/Song",
+     "extra": "Eri Welli",
+     "debut": false
+    },
+    {
+     "no": "135",
+     "name": "Dinner Bell",
+     "sub": "Ruby · Item",
+     "extra": "Peter Brockhammer",
+     "debut": false
+    },
+    {
+     "no": "137",
+     "name": "Anna — True-Hearted",
+     "sub": "Sapphire · Character",
+     "extra": "Leonardo Giammichele",
+     "debut": false
+    },
+    {
+     "no": "138",
+     "name": "Huey — Savvy Nephew",
+     "sub": "Sapphire · Character",
+     "extra": "Federico Maria Cugliari",
+     "debut": false
+    },
+    {
+     "no": "141",
+     "name": "Alice — Accidentally Adrift",
+     "sub": "Sapphire · Character",
+     "extra": "Ellie Horie",
+     "debut": false
+    },
+    {
+     "no": "150",
+     "name": "Grand Pabbie — Oldest and Wisest",
+     "sub": "Sapphire · Character",
+     "extra": "Juan Diego León",
+     "debut": false
+    },
+    {
+     "no": "152",
+     "name": "Mama Odie — Mystical Maven",
+     "sub": "Sapphire · Character",
+     "extra": "Rogie Custodio / Erin Shin",
+     "debut": false
+    },
+    {
+     "no": "159",
+     "name": "Winnie the Pooh — Having a Think",
+     "sub": "Sapphire · Character",
+     "extra": "Rianti Hidayat",
+     "debut": false
+    },
+    {
+     "no": "162",
+     "name": "Robin Hood — Unrivaled Archer",
+     "sub": "Sapphire · Character",
+     "extra": "John Loren",
+     "debut": false
+    },
+    {
+     "no": "168",
+     "name": "Heart of Te Fiti",
+     "sub": "Sapphire · Item",
+     "extra": "Kamil Murzyn",
+     "debut": false
+    },
+    {
+     "no": "171",
+     "name": "Philoctetes — No-Nonsense Instructor",
+     "sub": "Steel · Character",
+     "extra": "Stefano Spagnuolo",
+     "debut": false
+    },
+    {
+     "no": "173",
+     "name": "Nala — Undaunted Lioness",
+     "sub": "Steel · Character",
+     "extra": "Eri Welli",
+     "debut": false
+    },
+    {
+     "no": "178",
+     "name": "Jasmine — Fearless Princess",
+     "sub": "Steel · Character",
+     "extra": "Ian MacDonald",
+     "debut": false
+    },
+    {
+     "no": "190",
+     "name": "Captain Hook — Captain of the Jolly Roger",
+     "sub": "Steel · Character",
+     "extra": "Adrianne Gumaya",
+     "debut": false
+    },
+    {
+     "no": "192",
+     "name": "John Silver — Greedy Treasure Seeker",
+     "sub": "Steel · Character",
+     "extra": "Gaku Kumatori",
+     "debut": false
+    },
+    {
+     "no": "195",
+     "name": "Ariel — Sonic Warrior",
+     "sub": "Steel · Character",
+     "extra": "Marcel Berg",
+     "debut": false
+    },
+    {
+     "no": "197",
+     "name": "One Last Hope",
+     "sub": "Steel · Action/Song",
+     "extra": "Alice Pisoni",
+     "debut": false
+    },
+    {
+     "no": "201",
+     "name": "Strength of a Raging Fire",
+     "sub": "Steel · Action/Song",
+     "extra": "Jared Nickerl / Alex Accorsi",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Super_rare",
+   "name": "Super Rares",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "0",
+     "name": "Bruno Madrigal — Undetected Uncle",
+     "sub": "Amethyst · Character",
+     "extra": "Juan Diego León",
+     "debut": false
+    },
+    {
+     "no": "2",
+     "name": "Pongo — Determined Father",
+     "sub": "Amber · Character",
+     "extra": "Grace Tran",
+     "debut": false
+    },
+    {
+     "no": "3",
+     "name": "Stitch — Rock Star",
+     "sub": "Amber · Character",
+     "extra": "Simangaliso Sibaya",
+     "debut": false
+    },
+    {
+     "no": "5",
+     "name": "Minnie Mouse — Sweetheart Princess",
+     "sub": "Amber · Character",
+     "extra": "Ellie Horie",
+     "debut": false
+    },
+    {
+     "no": "40",
+     "name": "Belle — Accomplished Mystic",
+     "sub": "Amethyst · Character",
+     "extra": "Malia Ewart",
+     "debut": false
+    },
+    {
+     "no": "42",
+     "name": "Peter Pan's Shadow — Not Sewn On",
+     "sub": "Amethyst · Character",
+     "extra": "Giulia Riva",
+     "debut": false
+    },
+    {
+     "no": "44",
+     "name": "Ursula — Voice Stealer",
+     "sub": "Amethyst · Character",
+     "extra": "Max Ulichney",
+     "debut": false
+    },
+    {
+     "no": "73",
+     "name": "Prince Phillip — Vanquisher of Foes",
+     "sub": "Emerald · Character",
+     "extra": "Randy Bishop",
+     "debut": false
+    },
+    {
+     "no": "76",
+     "name": "Genie — Of the Lamp",
+     "sub": "Emerald · Character",
+     "extra": "Jeanne Plounevez",
+     "debut": false
+    },
+    {
+     "no": "87",
+     "name": "Shenzi — Hyena Pack Leader",
+     "sub": "Emerald · Character",
+     "extra": "Jochem van Gool",
+     "debut": false
+    },
+    {
+     "no": "107",
+     "name": "Ariel — Adventurous Collector",
+     "sub": "Ruby · Character",
+     "extra": "Javi Salas",
+     "debut": false
+    },
+    {
+     "no": "110",
+     "name": "Powerline — World's Greatest Rock Star",
+     "sub": "Ruby · Character",
+     "extra": "Nicholas Kole",
+     "debut": false
+    },
+    {
+     "no": "126",
+     "name": "Mulan — Elite Archer",
+     "sub": "Ruby · Character",
+     "extra": "Nicola Saviori",
+     "debut": false
+    },
+    {
+     "no": "142",
+     "name": "Mulan — Considerate Diplomat",
+     "sub": "Sapphire · Character",
+     "extra": "LadyShalirin",
+     "debut": false
+    },
+    {
+     "no": "153",
+     "name": "Aurora — Dreaming Guardian",
+     "sub": "Sapphire · Character",
+     "extra": "Nicholas Kole",
+     "debut": false
+    },
+    {
+     "no": "160",
+     "name": "Alice — Growing Girl",
+     "sub": "Sapphire · Character",
+     "extra": "Alice Pisoni",
+     "debut": false
+    },
+    {
+     "no": "172",
+     "name": "Mickey Mouse — Trumpeter",
+     "sub": "Steel · Character",
+     "extra": "Gonzalo Kenny",
+     "debut": false
+    },
+    {
+     "no": "174",
+     "name": "Lilo — Best Explorer Ever",
+     "sub": "Steel · Character",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "188",
+     "name": "Tinker Bell — Giant Fairy",
+     "sub": "Steel · Character",
+     "extra": "Cookie",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Legendary",
+   "name": "Legendaries",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "24",
+     "name": "Stitch — Carefree Surfer",
+     "sub": "Amber · Character",
+     "extra": "Marcel Berg",
+     "debut": false
+    },
+    {
+     "no": "26",
+     "name": "Circle of Life",
+     "sub": "Amber · Action/Song",
+     "extra": "Eri Welli",
+     "debut": false
+    },
+    {
+     "no": "43",
+     "name": "Elsa — Spirit of Winter",
+     "sub": "Amethyst · Character",
+     "extra": "Matthew Robert Davies",
+     "debut": false
+    },
+    {
+     "no": "45",
+     "name": "Dumbo — Ninth Wonder of the Universe",
+     "sub": "Amethyst · Character",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "77",
+     "name": "Max Goof — Chart Topper",
+     "sub": "Emerald · Character",
+     "extra": "Max Ulichney",
+     "debut": false
+    },
+    {
+     "no": "89",
+     "name": "John Silver — Alien Pirate",
+     "sub": "Emerald · Character",
+     "extra": "Duyen Nguyen / Jared Nickerl",
+     "debut": false
+    },
+    {
+     "no": "108",
+     "name": "Maleficent — Monstrous Dragon",
+     "sub": "Ruby · Character",
+     "extra": "Luis Huerta",
+     "debut": false
+    },
+    {
+     "no": "111",
+     "name": "Mickey Mouse — Brave Little Prince",
+     "sub": "Ruby · Character",
+     "extra": "Cristian Romero",
+     "debut": false
+    },
+    {
+     "no": "143",
+     "name": "Cruella De Vil — Style Icon",
+     "sub": "Sapphire · Character",
+     "extra": "Juan Diego León",
+     "debut": false
+    },
+    {
+     "no": "151",
+     "name": "Hades — Infernal Schemer",
+     "sub": "Sapphire · Character",
+     "extra": "Matthew Robert Davies",
+     "debut": false
+    },
+    {
+     "no": "175",
+     "name": "Scar — Finally King",
+     "sub": "Steel · Character",
+     "extra": "Kenneth Anderson",
+     "debut": false
+    },
+    {
+     "no": "177",
+     "name": "Robin Hood — Champion of Sherwood",
+     "sub": "Steel · Character",
+     "extra": "Rudy Hill",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Epic",
+   "name": "Epics",
+   "kind": "base",
+   "parallels": [],
+   "cards": [
+    {
+     "no": "205",
+     "name": "The Queen — Conceited Ruler",
+     "sub": "Amber · Character",
+     "extra": "Eri Welli",
+     "debut": false
+    },
+    {
+     "no": "206",
+     "name": "Aurora — Holding Court",
+     "sub": "Amber · Character",
+     "extra": "Jeanne Plounevez",
+     "debut": false
+    },
+    {
+     "no": "207",
+     "name": "Stitch — Alien Dancer",
+     "sub": "Amber · Character",
+     "extra": "Aisha Durmagambetova",
+     "debut": false
+    },
+    {
+     "no": "208",
+     "name": "Ursula — Sea Witch",
+     "sub": "Amethyst · Character",
+     "extra": "John Loren",
+     "debut": false
+    },
+    {
+     "no": "209",
+     "name": "Kuzco — Wanted Llama",
+     "sub": "Amethyst · Character",
+     "extra": "Michaela Martin",
+     "debut": false
+    },
+    {
+     "no": "210",
+     "name": "Elsa — Snow Queen",
+     "sub": "Amethyst · Character",
+     "extra": "Nicholas Kole",
+     "debut": false
+    },
+    {
+     "no": "211",
+     "name": "Goofy — Set for Adventure",
+     "sub": "Emerald · Character",
+     "extra": "Carlos Ruiz",
+     "debut": false
+    },
+    {
+     "no": "212",
+     "name": "Pegasus — Gift for Hercules",
+     "sub": "Emerald · Character",
+     "extra": "Brian Weisz",
+     "debut": false
+    },
+    {
+     "no": "213",
+     "name": "Stand Out",
+     "sub": "Emerald · Action/Song",
+     "extra": "Raquel Villanueva",
+     "debut": false
+    },
+    {
+     "no": "214",
+     "name": "Max Goof — Rockin' Teen",
+     "sub": "Ruby · Character",
+     "extra": "Stefano Spagnuolo",
+     "debut": false
+    },
+    {
+     "no": "215",
+     "name": "Powerline — Musical Superstar",
+     "sub": "Ruby · Character",
+     "extra": "Kenneth Anderson",
+     "debut": false
+    },
+    {
+     "no": "216",
+     "name": "Be King Undisputed",
+     "sub": "Ruby · Action/Song",
+     "extra": "Emily Abeydeera",
+     "debut": false
+    },
+    {
+     "no": "217",
+     "name": "Alice — Accidentally Adrift",
+     "sub": "Sapphire · Character",
+     "extra": "Ellie Horie",
+     "debut": false
+    },
+    {
+     "no": "218",
+     "name": "Anna — Braving the Storm",
+     "sub": "Sapphire · Character",
+     "extra": "Maria Dresden",
+     "debut": false
+    },
+    {
+     "no": "219",
+     "name": "The Queen — Mirror Seeker",
+     "sub": "Sapphire · Character",
+     "extra": "Jennifer Gheduzzi / Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "220",
+     "name": "Robin Hood — Capable Fighter",
+     "sub": "Steel · Character",
+     "extra": "Noukah",
+     "debut": false
+    },
+    {
+     "no": "221",
+     "name": "Mickey Mouse — Standard Bearer",
+     "sub": "Steel · Character",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "222",
+     "name": "One Last Hope",
+     "sub": "Steel · Action/Song",
+     "extra": "Alice Pisoni",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Enchanted",
+   "name": "Enchanted",
+   "kind": "base",
+   "parallels": [],
+   "cards": [
+    {
+     "no": "223",
+     "name": "Pongo — Determined Father",
+     "sub": "Amber · Character",
+     "extra": "Kenneth Anderson",
+     "debut": false
+    },
+    {
+     "no": "224",
+     "name": "Beast — Gracious Prince",
+     "sub": "Amber · Character",
+     "extra": "Ian MacDonald",
+     "debut": false
+    },
+    {
+     "no": "225",
+     "name": "Circle of Life",
+     "sub": "Amber · Action/Song",
+     "extra": "Alice Pisoni",
+     "debut": false
+    },
+    {
+     "no": "226",
+     "name": "Belle — Accomplished Mystic",
+     "sub": "Amethyst · Character",
+     "extra": "Giulia Riva",
+     "debut": false
+    },
+    {
+     "no": "227",
+     "name": "Winnie the Pooh — Hunny Wizard",
+     "sub": "Amethyst · Character",
+     "extra": "Carlos Ruiz",
+     "debut": false
+    },
+    {
+     "no": "228",
+     "name": "Dumbo — Ninth Wonder of the Universe",
+     "sub": "Amethyst · Character",
+     "extra": "Anna Stosik",
+     "debut": false
+    },
+    {
+     "no": "229",
+     "name": "Genie — Of the Lamp",
+     "sub": "Emerald · Character",
+     "extra": "Grace Tran",
+     "debut": false
+    },
+    {
+     "no": "230",
+     "name": "Max Goof — Chart Topper",
+     "sub": "Emerald · Character",
+     "extra": "Federico Maria Cugliari",
+     "debut": false
+    },
+    {
+     "no": "231",
+     "name": "Mickey Mouse — Steamboat Pilot",
+     "sub": "Emerald · Character",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "232",
+     "name": "Ariel — Adventurous Collector",
+     "sub": "Ruby · Character",
+     "extra": "João Moura",
+     "debut": false
+    },
+    {
+     "no": "233",
+     "name": "Powerline — World's Greatest Rock Star",
+     "sub": "Ruby · Character",
+     "extra": "Max Ulichney",
+     "debut": false
+    },
+    {
+     "no": "234",
+     "name": "I2I",
+     "sub": "Ruby · Action/Song",
+     "extra": "Jochem van Gool",
+     "debut": false
+    },
+    {
+     "no": "235",
+     "name": "Mulan — Considerate Diplomat",
+     "sub": "Sapphire · Character",
+     "extra": "Aubrey Archer",
+     "debut": false
+    },
+    {
+     "no": "236",
+     "name": "Cruella De Vil — Style Icon",
+     "sub": "Sapphire · Character",
+     "extra": "Alex Accorsi",
+     "debut": false
+    },
+    {
+     "no": "237",
+     "name": "Hades — Infernal Schemer",
+     "sub": "Sapphire · Character",
+     "extra": "LadyShalirin",
+     "debut": false
+    },
+    {
+     "no": "238",
+     "name": "Lilo — Best Explorer Ever",
+     "sub": "Steel · Character",
+     "extra": "Kuya Jaypi",
+     "debut": false
+    },
+    {
+     "no": "239",
+     "name": "Scar — Finally King",
+     "sub": "Steel · Character",
+     "extra": "Jeanne Plounevez",
+     "debut": false
+    },
+    {
+     "no": "240",
+     "name": "Jasmine — Fearless Princess",
+     "sub": "Steel · Character",
+     "extra": "Juan Diego León",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Iconic",
+   "name": "Iconic",
+   "kind": "base",
+   "parallels": [],
+   "cards": [
+    {
+     "no": "241",
+     "name": "Minnie Mouse — Sweetheart Princess",
+     "sub": "Amber · Character",
+     "extra": "Alice Pisoni",
+     "debut": false
+    },
+    {
+     "no": "242",
+     "name": "Mickey Mouse — Brave Little Prince",
+     "sub": "Ruby · Character",
+     "extra": "Nicola Saviori",
+     "debut": false
+    }
+   ]
+  }
+ ],
+ "sketch": {
+  "artists": 0,
+  "odds": []
+ },
+ "oddsTable": [],
+ "matchExact": true
+}

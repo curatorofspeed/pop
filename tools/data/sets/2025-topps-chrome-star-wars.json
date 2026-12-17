@@ -1,0 +1,10363 @@
+{
+ "name": "2025 Topps Chrome Star Wars",
+ "short": "Chrome Star Wars 2025",
+ "maker": "Topps",
+ "release": "2025-08-20",
+ "page": "https://www.topps.com/products/2025-topps-chrome-star-wars-hobby-box",
+ "checklist": "https://www.midwestcards.com/content/Checklists/Topps/Star%20Wars/2025/Checklist_-_2025_Topps_Chrome_Star_Wars.pdf",
+ "odds": "",
+ "about": "A 200-card Star Wars Chrome base set with Hothfractor and Aurebesh short prints, a 1975 Tribute insert, Skeleton Crew and Acolyte sets, Galactic Graffiti and Kyber Light, plus duo and trio autographs.",
+ "checklistNote": "Topps’ checklist, as mirrored by Midwest Cards",
+ "oddsNote": "",
+ "slug": "2025-topps-chrome-star-wars",
+ "franchises": [
+  "starwars"
+ ],
+ "franchise": "starwars",
+ "channels": [
+  "Hobby"
+ ],
+ "sections": [
+  {
+   "key": "CHARACTERS",
+   "name": "Characters",
+   "kind": "base",
+   "cards": [
+    {
+     "no": "1",
+     "name": "Admiral Ackbar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "2",
+     "name": "Ahsoka Tano",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "3",
+     "name": "Anakin Skywalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "4",
+     "name": "Arvel Skeen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "5",
+     "name": "Baylan Skoll",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "6",
+     "name": "Bazil",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "7",
+     "name": "Beru Lars",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "8",
+     "name": "Birnok",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "9",
+     "name": "Bix Caleen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "10",
+     "name": "Bo-Katan Kryze",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "11",
+     "name": "Boba Fett",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "12",
+     "name": "Bodhi Rook",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "13",
+     "name": "C-3PO",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "14",
+     "name": "C1-D1",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "15",
+     "name": "Captain Blex",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "16",
+     "name": "Captain Elk",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "17",
+     "name": "Captain Girard",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "18",
+     "name": "Captain Hayle",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "19",
+     "name": "Captain Phasma",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "20",
+     "name": "Captain Porter",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "21",
+     "name": "Captain Silvo",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "22",
+     "name": "Cassian Andor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "23",
+     "name": "Chewbacca",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "24",
+     "name": "Chirrut Îmwe",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "25",
+     "name": "Chopper",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "26",
+     "name": "Clone Captain Rex",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "27",
+     "name": "Count Dooku",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "28",
+     "name": "Darth Maul",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "29",
+     "name": "Darth Vader",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "30",
+     "name": "Dedra Meero",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "31",
+     "name": "Dengar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "32",
+     "name": "Dinghy Driver",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "33",
+     "name": "DJ",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "34",
+     "name": "Dr. Gorst",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "35",
+     "name": "Dryden Vos",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "36",
+     "name": "Eedy Karn",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "37",
+     "name": "Elder Naasa",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "38",
+     "name": "Emperor Palpatine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "39",
+     "name": "Ezra Bridger",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "40",
+     "name": "Fara",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "41",
+     "name": "Fennec Shand",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "42",
+     "name": "Fern",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "43",
+     "name": "Fifth Brother Inquisitor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "44",
+     "name": "Fillik",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "45",
+     "name": "Finn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "46",
+     "name": "First Officer Jensen Corbyt",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "47",
+     "name": "Galen Erso",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "48",
+     "name": "Garsa Fwip",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "49",
+     "name": "General Grievous",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "50",
+     "name": "General Hux",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "51",
+     "name": "General Pryde",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "52",
+     "name": "Grand Admiral Thrawn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "53",
+     "name": "Grand Moff Tarkin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "54",
+     "name": "Greedo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "55",
+     "name": "Greef Karga",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "56",
+     "name": "Grogu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "57",
+     "name": "Gunter",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "58",
+     "name": "Han Solo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "59",
+     "name": "Hera Syndulla",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "60",
+     "name": "IG-11",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "61",
+     "name": "Indara",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "62",
+     "name": "Jabba The Hutt",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "63",
+     "name": "Jar Jar Binks",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "64",
+     "name": "Jecki Lon",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "65",
+     "name": "Jod Na Nawood",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "66",
+     "name": "Jyn Erso",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "67",
+     "name": "K-2SO",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "68",
+     "name": "Karis Nemik",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "69",
+     "name": "Kassa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "70",
+     "name": "Kawlan Roken",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "71",
+     "name": "Kaydel Connix",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "72",
+     "name": "Kelleran Beq",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "73",
+     "name": "Kelnacca",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "74",
+     "name": "Kh'ymm",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "75",
+     "name": "Klothow",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "76",
+     "name": "Koska Reeves",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "77",
+     "name": "L3-37",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "78",
+     "name": "Lando Calrissian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "79",
+     "name": "Lando Calrissian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "80",
+     "name": "Leia Organa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "81",
+     "name": "Logray",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "82",
+     "name": "Lor San Tekka",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "83",
+     "name": "Luke Skywalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "84",
+     "name": "Luthen Rael",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "85",
+     "name": "Mace Windu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "86",
+     "name": "Mae Aniseya",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "87",
+     "name": "Maree",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "88",
+     "name": "Master Codebreaker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "89",
+     "name": "Max Rebo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "90",
+     "name": "Maz Kanata",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "91",
+     "name": "Moff Gideon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "92",
+     "name": "Mog Adana",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "93",
+     "name": "Mon Mothma",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "94",
+     "name": "Mother Aniseya",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "95",
+     "name": "Mother Koril",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "96",
+     "name": "Nol",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "97",
+     "name": "Pokkit",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "98",
+     "name": "Skull Ridge Mountain Hotelier",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "99",
+     "name": "SM-33",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "100",
+     "name": "Trash crab",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "101",
+     "name": "2-1B Droid",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "102",
+     "name": "Adi Gallia",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "103",
+     "name": "Aemon Gremm",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "104",
+     "name": "Bazine Netal",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "105",
+     "name": "BB-9E",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "106",
+     "name": "Beaumont Kin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "107",
+     "name": "Benjar Pranic",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "108",
+     "name": "Bossk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "109",
+     "name": "Brasso",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "110",
+     "name": "Cabuck",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "111",
+     "name": "Chancellor Drellik",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "112",
+     "name": "Chief Chirpa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "113",
+     "name": "Darth Bane",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "114",
+     "name": "Dokk Strassi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "115",
+     "name": "Enfys Nest",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "116",
+     "name": "Figrin D'an",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "117",
+     "name": "Fuzzball",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "118",
+     "name": "Fyrnock",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "119",
+     "name": "General Pong Krell",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "120",
+     "name": "General Strix",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "121",
+     "name": "Glerb",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "122",
+     "name": "Hayna",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "123",
+     "name": "Hondo Ohnaka",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "124",
+     "name": "IG-88",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "125",
+     "name": "Jawa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "126",
+     "name": "Jess Pava",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "127",
+     "name": "Kayo Organa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "128",
+     "name": "KB",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "129",
+     "name": "Kona",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "130",
+     "name": "Kragan Gorr",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "131",
+     "name": "Lobot",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "132",
+     "name": "Lortha Peel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "133",
+     "name": "Mas Amedda",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "134",
+     "name": "Mayor Mok Shaiz",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "135",
+     "name": "Melna",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "136",
+     "name": "Mother Talzin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "137",
+     "name": "Neel",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "138",
+     "name": "Obi-Wan Kenobi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "139",
+     "name": "Obi-Wan Kenobi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "140",
+     "name": "Osha Aniseya",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "141",
+     "name": "Padmé Amidala",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "142",
+     "name": "Pegla",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "143",
+     "name": "Pip",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "144",
+     "name": "Pirate Captain Brutus",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "145",
+     "name": "Poe Dameron",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "146",
+     "name": "Poggle the Lesser",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "147",
+     "name": "Porg",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "148",
+     "name": "Professor Huyang",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "149",
+     "name": "Pyke Boss",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "150",
+     "name": "Qi'ra",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "151",
+     "name": "Queen Apailana",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "152",
+     "name": "Qui-Gon Jinn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "153",
+     "name": "R2-D2",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "154",
+     "name": "Ragnar Vizsla",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "155",
+     "name": "Rey",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "156",
+     "name": "Rio Durant",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "157",
+     "name": "Roona",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "158",
+     "name": "Rose Tico",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "159",
+     "name": "Sabé",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "160",
+     "name": "Sabine Wren",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "161",
+     "name": "Safety Droid",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "162",
+     "name": "Savage Opress",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "163",
+     "name": "Senator Rayencourt",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "164",
+     "name": "Sergeant Linus Mosk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "165",
+     "name": "Shaak Ti",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "166",
+     "name": "Shin Hati",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "167",
+     "name": "Skura",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "168",
+     "name": "Slowen Lo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "169",
+     "name": "Sly Moore",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "170",
+     "name": "Snowball",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "171",
+     "name": "Sol",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "172",
+     "name": "Sully Stark",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "173",
+     "name": "Supreme Leader Kylo Ren",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "174",
+     "name": "Supreme Leader Snoke",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "175",
+     "name": "Tasi Lowa",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "176",
+     "name": "Teacher Droid",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "177",
+     "name": "Tera Sinube",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "178",
+     "name": "The Armorer",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "179",
+     "name": "The Client",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "180",
+     "name": "The Grand Inquisitor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "181",
+     "name": "The Mandalorian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "182",
+     "name": "The Stranger",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "183",
+     "name": "Tion Medon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "184",
+     "name": "Tobias Beckett",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "185",
+     "name": "Torbin",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "186",
+     "name": "Unkar Plutt",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "187",
+     "name": "Val",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "188",
+     "name": "Vernestra Rwoh",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "189",
+     "name": "Vetch",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "190",
+     "name": "Watto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "191",
+     "name": "Wendle",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "192",
+     "name": "Wilmon Paak",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "193",
+     "name": "Wim",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "194",
+     "name": "Wullf Yularen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "195",
+     "name": "Xanwan",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "196",
+     "name": "Yarael Poof",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "197",
+     "name": "Yoda",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "198",
+     "name": "Yord Fandar",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "199",
+     "name": "Zam Wesell",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "200",
+     "name": "Zorii Bliss",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "PRINTING PLATE BOOK CARD",
+   "name": "Printing Plate Book Card",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "BC-1",
+     "name": "Admiral Ackbar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-2",
+     "name": "Ahsoka Tano",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-3",
+     "name": "Anakin Skywalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-4",
+     "name": "Arvel Skeen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-5",
+     "name": "Baylan Skoll",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-6",
+     "name": "Bazil",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-7",
+     "name": "Beru Lars",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-8",
+     "name": "Birnok",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-9",
+     "name": "Bix Caleen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-10",
+     "name": "Bo-Katan Kryze",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-11",
+     "name": "Boba Fett",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-12",
+     "name": "Bodhi Rook",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-13",
+     "name": "C-3PO",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-14",
+     "name": "C1-D1",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-15",
+     "name": "Captain Blex",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-16",
+     "name": "Captain Elk",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-17",
+     "name": "Captain Girard",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-18",
+     "name": "Captain Hayle",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-19",
+     "name": "Captain Phasma",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-20",
+     "name": "Captain Porter",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-21",
+     "name": "Captain Silvo",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-22",
+     "name": "Cassian Andor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-23",
+     "name": "Chewbacca",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-24",
+     "name": "Chirrut Îmwe",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-25",
+     "name": "Chopper",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-26",
+     "name": "Clone Captain Rex",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-27",
+     "name": "Count Dooku",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-28",
+     "name": "Darth Maul",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-29",
+     "name": "Darth Vader",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-30",
+     "name": "Dedra Meero",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-31",
+     "name": "Dengar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-32",
+     "name": "Dinghy Driver",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-33",
+     "name": "DJ",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-34",
+     "name": "Dr. Gorst",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-35",
+     "name": "Dryden Vos",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-36",
+     "name": "Eedy Karn",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-37",
+     "name": "Elder Naasa",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-38",
+     "name": "Emperor Palpatine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-39",
+     "name": "Ezra Bridger",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-40",
+     "name": "Fara",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-41",
+     "name": "Fennec Shand",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-42",
+     "name": "Fern",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-43",
+     "name": "Fifth Brother Inquisitor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-44",
+     "name": "Fillik",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-45",
+     "name": "Finn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-46",
+     "name": "First Officer Jensen Corbyt",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-47",
+     "name": "Galen Erso",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-48",
+     "name": "Garsa Fwip",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-49",
+     "name": "General Grievous",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-50",
+     "name": "General Hux",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-51",
+     "name": "General Pryde",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-52",
+     "name": "Grand Admiral Thrawn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-53",
+     "name": "Grand Moff Tarkin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-54",
+     "name": "Greedo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-55",
+     "name": "Greef Karga",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-56",
+     "name": "Grogu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-57",
+     "name": "Gunter",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-58",
+     "name": "Han Solo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-59",
+     "name": "Hera Syndulla",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-60",
+     "name": "IG-11",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-61",
+     "name": "Indara",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-62",
+     "name": "Jabba The Hutt",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-63",
+     "name": "Jar Jar Binks",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-64",
+     "name": "Jecki Lon",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-65",
+     "name": "Jod Na Nawood",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-66",
+     "name": "Jyn Erso",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-67",
+     "name": "K-2SO",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-68",
+     "name": "Karis Nemik",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-69",
+     "name": "Kassa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-70",
+     "name": "Kawlan Roken",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-71",
+     "name": "Kaydel Connix",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-72",
+     "name": "Kelleran Beq",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-73",
+     "name": "Kelnacca",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-74",
+     "name": "Kh'ymm",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-75",
+     "name": "Klothow",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-76",
+     "name": "Koska Reeves",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-77",
+     "name": "L3-37",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-78",
+     "name": "Lando Calrissian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-79",
+     "name": "Lando Calrissian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-80",
+     "name": "Leia Organa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-81",
+     "name": "Logray",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-82",
+     "name": "Lor San Tekka",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-83",
+     "name": "Luke Skywalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-84",
+     "name": "Luthen Rael",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-85",
+     "name": "Mace Windu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-86",
+     "name": "Mae Aniseya",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-87",
+     "name": "Maree",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-88",
+     "name": "Master Codebreaker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-89",
+     "name": "Max Rebo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-90",
+     "name": "Maz Kanata",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-91",
+     "name": "Moff Gideon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-92",
+     "name": "Mog Adana",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-93",
+     "name": "Mon Mothma",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-94",
+     "name": "Mother Aniseya",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-95",
+     "name": "Mother Koril",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-96",
+     "name": "Nol",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-97",
+     "name": "Pokkit",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-98",
+     "name": "Skull Ridge Mountain Hotelier",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-99",
+     "name": "SM-33",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-100",
+     "name": "Trash crab",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-101",
+     "name": "2-1B Droid",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-102",
+     "name": "Adi Gallia",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-103",
+     "name": "Aemon Gremm",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-104",
+     "name": "Bazine Netal",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-105",
+     "name": "BB-9E",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-106",
+     "name": "Beaumont Kin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-107",
+     "name": "Benjar Pranic",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-108",
+     "name": "Bossk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-109",
+     "name": "Brasso",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-110",
+     "name": "Cabuck",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-111",
+     "name": "Chancellor Drellik",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-112",
+     "name": "Chief Chirpa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-113",
+     "name": "Darth Bane",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-114",
+     "name": "Dokk Strassi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-115",
+     "name": "Enfys Nest",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-116",
+     "name": "Figrin D'an",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-117",
+     "name": "Fuzzball",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-118",
+     "name": "Fyrnock",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-119",
+     "name": "General Pong Krell",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-120",
+     "name": "General Strix",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-121",
+     "name": "Glerb",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-122",
+     "name": "Hayna",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-123",
+     "name": "Hondo Ohnaka",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-124",
+     "name": "IG-88",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-125",
+     "name": "Jawa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-126",
+     "name": "Jess Pava",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-127",
+     "name": "Kayo Organa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-128",
+     "name": "KB",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-129",
+     "name": "Kona",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-130",
+     "name": "Kragan Gorr",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-131",
+     "name": "Lobot",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-132",
+     "name": "Lortha Peel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-133",
+     "name": "Mas Amedda",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-134",
+     "name": "Mayor Mok Shaiz",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-135",
+     "name": "Melna",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-136",
+     "name": "Mother Talzin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-137",
+     "name": "Neel",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-138",
+     "name": "Obi-Wan Kenobi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-139",
+     "name": "Obi-Wan Kenobi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-140",
+     "name": "Osha Aniseya",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-141",
+     "name": "Padmé Amidala",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-142",
+     "name": "Pegla",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-143",
+     "name": "Pip",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-144",
+     "name": "Pirate Captain Brutus",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-145",
+     "name": "Poe Dameron",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-146",
+     "name": "Poggle the Lesser",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-147",
+     "name": "Porg",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-148",
+     "name": "Professor Huyang",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-149",
+     "name": "Pyke Boss",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-150",
+     "name": "Qi'ra",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-151",
+     "name": "Queen Apailana",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-152",
+     "name": "Qui-Gon Jinn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-153",
+     "name": "R2-D2",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-154",
+     "name": "Ragnar Vizsla",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-155",
+     "name": "Rey",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-156",
+     "name": "Rio Durant",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-157",
+     "name": "Roona",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-158",
+     "name": "Rose Tico",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-159",
+     "name": "Sabé",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-160",
+     "name": "Sabine Wren",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-161",
+     "name": "Safety Droid",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-162",
+     "name": "Savage Opress",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-163",
+     "name": "Senator Rayencourt",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-164",
+     "name": "Sergeant Linus Mosk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-165",
+     "name": "Shaak Ti",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-166",
+     "name": "Shin Hati",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-167",
+     "name": "Skura",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-168",
+     "name": "Slowen Lo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-169",
+     "name": "Sly Moore",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-170",
+     "name": "Snowball",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-171",
+     "name": "Sol",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-172",
+     "name": "Sully Stark",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-173",
+     "name": "Supreme Leader Kylo Ren",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-174",
+     "name": "Supreme Leader Snoke",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-175",
+     "name": "Tasi Lowa",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-176",
+     "name": "Teacher Droid",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-177",
+     "name": "Tera Sinube",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-178",
+     "name": "The Armorer",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-179",
+     "name": "The Client",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-180",
+     "name": "The Grand Inquisitor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-181",
+     "name": "The Mandalorian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-182",
+     "name": "The Stranger",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-183",
+     "name": "Tion Medon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-184",
+     "name": "Tobias Beckett",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-185",
+     "name": "Torbin",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-186",
+     "name": "Unkar Plutt",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-187",
+     "name": "Val",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-188",
+     "name": "Vernestra Rwoh",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-189",
+     "name": "Vetch",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-190",
+     "name": "Watto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-191",
+     "name": "Wendle",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-192",
+     "name": "Wilmon Paak",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-193",
+     "name": "Wim",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-194",
+     "name": "Wullf Yularen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-195",
+     "name": "Xanwan",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-196",
+     "name": "Yarael Poof",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-197",
+     "name": "Yoda",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-198",
+     "name": "Yord Fandar",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "BC-199",
+     "name": "Zam Wesell",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BC-200",
+     "name": "Zorii Bliss",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "HOTHFRACTOR SHORT PRINT",
+   "name": "Hothfractor Short Print",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "HF-1",
+     "name": "Admiral Ackbar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-2",
+     "name": "Ahsoka Tano",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-3",
+     "name": "Anakin Skywalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-4",
+     "name": "Arvel Skeen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-5",
+     "name": "Baylan Skoll",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-6",
+     "name": "Bazil",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-7",
+     "name": "Beru Lars",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-8",
+     "name": "Birnok",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-9",
+     "name": "Bix Caleen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-10",
+     "name": "Bo-Katan Kryze",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-11",
+     "name": "Boba Fett",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-12",
+     "name": "Bodhi Rook",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-13",
+     "name": "C-3PO",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-14",
+     "name": "C1-D1",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-15",
+     "name": "Captain Blex",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-16",
+     "name": "Captain Elk",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-17",
+     "name": "Captain Girard",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-18",
+     "name": "Captain Hayle",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-19",
+     "name": "Captain Phasma",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-20",
+     "name": "Captain Porter",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-21",
+     "name": "Captain Silvo",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-22",
+     "name": "Cassian Andor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-23",
+     "name": "Chewbacca",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-24",
+     "name": "Chirrut Îmwe",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-25",
+     "name": "Chopper",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-26",
+     "name": "Clone Captain Rex",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-27",
+     "name": "Count Dooku",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-28",
+     "name": "Darth Maul",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-29",
+     "name": "Darth Vader",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-30",
+     "name": "Dedra Meero",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-31",
+     "name": "Dengar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-32",
+     "name": "Dinghy Driver",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-33",
+     "name": "DJ",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-34",
+     "name": "Dr. Gorst",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-35",
+     "name": "Dryden Vos",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-36",
+     "name": "Eedy Karn",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-37",
+     "name": "Elder Naasa",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-38",
+     "name": "Emperor Palpatine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-39",
+     "name": "Ezra Bridger",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-40",
+     "name": "Fara",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-41",
+     "name": "Fennec Shand",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-42",
+     "name": "Fern",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-43",
+     "name": "Fifth Brother Inquisitor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-44",
+     "name": "Fillik",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-45",
+     "name": "Finn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-46",
+     "name": "First Officer Jensen Corbyt",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-47",
+     "name": "Galen Erso",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-48",
+     "name": "Garsa Fwip",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-49",
+     "name": "General Grievous",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-50",
+     "name": "General Hux",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-51",
+     "name": "General Pryde",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-52",
+     "name": "Grand Admiral Thrawn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-53",
+     "name": "Grand Moff Tarkin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-54",
+     "name": "Greedo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-55",
+     "name": "Greef Karga",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-56",
+     "name": "Grogu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-57",
+     "name": "Gunter",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-58",
+     "name": "Han Solo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-59",
+     "name": "Hera Syndulla",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-60",
+     "name": "IG-11",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-61",
+     "name": "Indara",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-62",
+     "name": "Jabba The Hutt",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-63",
+     "name": "Jar Jar Binks",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-64",
+     "name": "Jecki Lon",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-65",
+     "name": "Jod Na Nawood",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-66",
+     "name": "Jyn Erso",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-67",
+     "name": "K-2SO",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-68",
+     "name": "Karis Nemik",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-69",
+     "name": "Kassa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-70",
+     "name": "Kawlan Roken",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-71",
+     "name": "Kaydel Connix",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-72",
+     "name": "Kelleran Beq",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-73",
+     "name": "Kelnacca",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-74",
+     "name": "Kh'ymm",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-75",
+     "name": "Klothow",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-76",
+     "name": "Koska Reeves",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-77",
+     "name": "L3-37",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-78",
+     "name": "Lando Calrissian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-79",
+     "name": "Lando Calrissian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-80",
+     "name": "Leia Organa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-81",
+     "name": "Logray",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-82",
+     "name": "Lor San Tekka",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-83",
+     "name": "Luke Skywalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-84",
+     "name": "Luthen Rael",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-85",
+     "name": "Mace Windu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-86",
+     "name": "Mae Aniseya",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-87",
+     "name": "Maree",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-88",
+     "name": "Master Codebreaker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-89",
+     "name": "Max Rebo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-90",
+     "name": "Maz Kanata",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-91",
+     "name": "Moff Gideon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-92",
+     "name": "Mog Adana",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-93",
+     "name": "Mon Mothma",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-94",
+     "name": "Mother Aniseya",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-95",
+     "name": "Mother Koril",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-96",
+     "name": "Nol",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-97",
+     "name": "Pokkit",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-98",
+     "name": "Skull Ridge Mountain Hotelier",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-99",
+     "name": "SM-33",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-100",
+     "name": "Trash crab",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-101",
+     "name": "2-1B Droid",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-102",
+     "name": "Adi Gallia",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-103",
+     "name": "Aemon Gremm",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-104",
+     "name": "Bazine Netal",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-105",
+     "name": "BB-9E",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-106",
+     "name": "Beaumont Kin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-107",
+     "name": "Benjar Pranic",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-108",
+     "name": "Bossk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-109",
+     "name": "Brasso",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-110",
+     "name": "Cabuck",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-111",
+     "name": "Chancellor Drellik",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-112",
+     "name": "Chief Chirpa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-113",
+     "name": "Darth Bane",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-114",
+     "name": "Dokk Strassi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-115",
+     "name": "Enfys Nest",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-116",
+     "name": "Figrin D'an",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-117",
+     "name": "Fuzzball",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-118",
+     "name": "Fyrnock",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-119",
+     "name": "General Pong Krell",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-120",
+     "name": "General Strix",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-121",
+     "name": "Glerb",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-122",
+     "name": "Hayna",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-123",
+     "name": "Hondo Ohnaka",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-124",
+     "name": "IG-88",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-125",
+     "name": "Jawa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-126",
+     "name": "Jess Pava",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-127",
+     "name": "Kayo Organa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-128",
+     "name": "KB",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-129",
+     "name": "Kona",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-130",
+     "name": "Kragan Gorr",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-131",
+     "name": "Lobot",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-132",
+     "name": "Lortha Peel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-133",
+     "name": "Mas Amedda",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-134",
+     "name": "Mayor Mok Shaiz",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-135",
+     "name": "Melna",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-136",
+     "name": "Mother Talzin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-137",
+     "name": "Neel",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-138",
+     "name": "Obi-Wan Kenobi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-139",
+     "name": "Obi-Wan Kenobi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-140",
+     "name": "Osha Aniseya",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-141",
+     "name": "Padmé Amidala",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-142",
+     "name": "Pegla",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-143",
+     "name": "Pip",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-144",
+     "name": "Pirate Captain Brutus",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-145",
+     "name": "Poe Dameron",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-146",
+     "name": "Poggle the Lesser",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-147",
+     "name": "Porg",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-148",
+     "name": "Professor Huyang",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-149",
+     "name": "Pyke Boss",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-150",
+     "name": "Qi'ra",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-151",
+     "name": "Queen Apailana",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-152",
+     "name": "Qui-Gon Jinn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-153",
+     "name": "R2-D2",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-154",
+     "name": "Ragnar Vizsla",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-155",
+     "name": "Rey",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-156",
+     "name": "Rio Durant",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-157",
+     "name": "Roona",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-158",
+     "name": "Rose Tico",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-159",
+     "name": "Sabé",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-160",
+     "name": "Sabine Wren",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-161",
+     "name": "Safety Droid",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-162",
+     "name": "Savage Opress",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-163",
+     "name": "Senator Rayencourt",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-164",
+     "name": "Sergeant Linus Mosk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-165",
+     "name": "Shaak Ti",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-166",
+     "name": "Shin Hati",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-167",
+     "name": "Skura",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-168",
+     "name": "Slowen Lo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-169",
+     "name": "Sly Moore",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-170",
+     "name": "Snowball",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-171",
+     "name": "Sol",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-172",
+     "name": "Sully Stark",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-173",
+     "name": "Supreme Leader Kylo Ren",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-174",
+     "name": "Supreme Leader Snoke",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-175",
+     "name": "Tasi Lowa",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-176",
+     "name": "Teacher Droid",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-177",
+     "name": "Tera Sinube",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-178",
+     "name": "The Armorer",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-179",
+     "name": "The Client",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-180",
+     "name": "The Grand Inquisitor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-181",
+     "name": "The Mandalorian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-182",
+     "name": "The Stranger",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-183",
+     "name": "Tion Medon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-184",
+     "name": "Tobias Beckett",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-185",
+     "name": "Torbin",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-186",
+     "name": "Unkar Plutt",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-187",
+     "name": "Val",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-188",
+     "name": "Vernestra Rwoh",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-189",
+     "name": "Vetch",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-190",
+     "name": "Watto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-191",
+     "name": "Wendle",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-192",
+     "name": "Wilmon Paak",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-193",
+     "name": "Wim",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-194",
+     "name": "Wullf Yularen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-195",
+     "name": "Xanwan",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-196",
+     "name": "Yarael Poof",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-197",
+     "name": "Yoda",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-198",
+     "name": "Yord Fandar",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "HF-199",
+     "name": "Zam Wesell",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "HF-200",
+     "name": "Zorii Bliss",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "AUREBESH SHORT PRINT",
+   "name": "Aurebesh Short Print",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "AV-1",
+     "name": "Admiral Ackbar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-2",
+     "name": "Ahsoka Tano",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-3",
+     "name": "Anakin Skywalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-4",
+     "name": "Arvel Skeen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-5",
+     "name": "Baylan Skoll",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-6",
+     "name": "Bazil",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-7",
+     "name": "Beru Lars",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-8",
+     "name": "Birnok",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-9",
+     "name": "Bix Caleen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-10",
+     "name": "Bo-Katan Kryze",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-11",
+     "name": "Boba Fett",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-12",
+     "name": "Bodhi Rook",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-13",
+     "name": "C-3PO",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-14",
+     "name": "C1-D1",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-15",
+     "name": "Captain Blex",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-16",
+     "name": "Captain Elk",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-17",
+     "name": "Captain Girard",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-18",
+     "name": "Captain Hayle",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-19",
+     "name": "Captain Phasma",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-20",
+     "name": "Captain Porter",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-21",
+     "name": "Captain Silvo",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-22",
+     "name": "Cassian Andor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-23",
+     "name": "Chewbacca",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-24",
+     "name": "Chirrut Imwe",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-25",
+     "name": "Chopper",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-26",
+     "name": "Clone Captain Rex",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-27",
+     "name": "Count Dooku",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-28",
+     "name": "Darth Maul",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-29",
+     "name": "Darth Vader",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-30",
+     "name": "Dedra Meero",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-31",
+     "name": "Dengar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-32",
+     "name": "Dinghy Driver",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-33",
+     "name": "DJ",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-34",
+     "name": "Dr. Gorst",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-35",
+     "name": "Dryden Vos",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-36",
+     "name": "Eedy Karn",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-37",
+     "name": "Elder Naasa",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-38",
+     "name": "Emperor Palpatine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-39",
+     "name": "Ezra Bridger",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-40",
+     "name": "Fara",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-41",
+     "name": "Fennec Shand",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-42",
+     "name": "Fern",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-43",
+     "name": "Fifth Brother Inquisitor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-44",
+     "name": "Fillik",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-45",
+     "name": "Finn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-46",
+     "name": "First Officer Jensen Corbyt",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-47",
+     "name": "Galen Erso",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-48",
+     "name": "Garsa Fwip",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-49",
+     "name": "General Grievous",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-50",
+     "name": "General Hux",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-51",
+     "name": "General Pryde",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-52",
+     "name": "Grand Admiral Thrawn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-53",
+     "name": "Grand Moff Tarkin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-54",
+     "name": "Greedo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-55",
+     "name": "Greef Karga",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-56",
+     "name": "Grogu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-57",
+     "name": "Gunter",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-58",
+     "name": "Han Solo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-59",
+     "name": "Hera Syndulla",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-60",
+     "name": "IG-11",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-61",
+     "name": "Indara",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-62",
+     "name": "Jabba The Hutt",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-63",
+     "name": "Jar Jar Binks",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-64",
+     "name": "Jecki Lon",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-65",
+     "name": "Jod Na Nawood",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-66",
+     "name": "Jyn Erso",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-67",
+     "name": "K-2SO",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-68",
+     "name": "Karis Nemik",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-69",
+     "name": "Kassa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-70",
+     "name": "Kawlan Roken",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-71",
+     "name": "Kaydel Connix",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-72",
+     "name": "Kelleran Beq",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-73",
+     "name": "Kelnacca",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-74",
+     "name": "Kh'ymm",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-75",
+     "name": "Klothow",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-76",
+     "name": "Koska Reeves",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-77",
+     "name": "L3-37",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-78",
+     "name": "Lando Calrissian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-79",
+     "name": "Lando Calrissian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-80",
+     "name": "Leia Organa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-81",
+     "name": "Logray",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-82",
+     "name": "Lor San Tekka",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-83",
+     "name": "Luke Skywalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-84",
+     "name": "Luthen Rael",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-85",
+     "name": "Mace Windu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-86",
+     "name": "Mae Aniseya",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-87",
+     "name": "Maree",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-88",
+     "name": "Master Codebreaker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-89",
+     "name": "Max Rebo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-90",
+     "name": "Maz Kanata",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-91",
+     "name": "Moff Gideon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-92",
+     "name": "Mog Adana",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-93",
+     "name": "Mon Mothma",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-94",
+     "name": "Mother Aniseya",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-95",
+     "name": "Mother Koril",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-96",
+     "name": "Nol",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-97",
+     "name": "Pokkit",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-98",
+     "name": "Skull Ridge Mountain Hotelier",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-99",
+     "name": "SM-33",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-100",
+     "name": "Trash crab",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-101",
+     "name": "2-1B Droid",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-102",
+     "name": "Adi Gallia",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-103",
+     "name": "Aemon Gremm",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-104",
+     "name": "Bazine Netal",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-105",
+     "name": "BB-9E",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-106",
+     "name": "Beaumont Kin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-107",
+     "name": "Benjar Pranic",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-108",
+     "name": "Bossk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-109",
+     "name": "Brasso",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-110",
+     "name": "Cabuck",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-111",
+     "name": "Chancellor Drellik",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-112",
+     "name": "Chief Chirpa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-113",
+     "name": "Darth Bane",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-114",
+     "name": "Dokk Strassi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-115",
+     "name": "Enfys Nest",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-116",
+     "name": "Figrin D'an",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-117",
+     "name": "Fuzzball",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-118",
+     "name": "Fyrnock",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-119",
+     "name": "General Pong Krell",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-120",
+     "name": "General Strix",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-121",
+     "name": "Glerb",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-122",
+     "name": "Hayna",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-123",
+     "name": "Hondo Ohnaka",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-124",
+     "name": "IG-88",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-125",
+     "name": "Jawa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-126",
+     "name": "Jess Pava",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-127",
+     "name": "Kayo Organa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-128",
+     "name": "KB",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-129",
+     "name": "Kona",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-130",
+     "name": "Kragan Gorr",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-131",
+     "name": "Lobot",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-132",
+     "name": "Lortha Peel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-133",
+     "name": "Mas Amedda",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-134",
+     "name": "Mayor Mok Shaiz",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-135",
+     "name": "Melna",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-136",
+     "name": "Mother Talzin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-137",
+     "name": "Neel",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-138",
+     "name": "Obi-Wan Kenobi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-139",
+     "name": "Obi-Wan Kenobi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-140",
+     "name": "Osha Aniseya",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-141",
+     "name": "Padmé Amidala",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-142",
+     "name": "Pegla",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-143",
+     "name": "Pip",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-144",
+     "name": "Pirate Captain Brutus",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-145",
+     "name": "Poe Dameron",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-146",
+     "name": "Poggle the Lesser",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-147",
+     "name": "Porg",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-148",
+     "name": "Professor Huyang",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-149",
+     "name": "Pyke Boss",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-150",
+     "name": "Qi'ra",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-151",
+     "name": "Queen Apailana",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-152",
+     "name": "Qui-Gon Jinn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-153",
+     "name": "R2-D2",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-154",
+     "name": "Ragnar Vizsla",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-155",
+     "name": "Rey",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-156",
+     "name": "Rio Durant",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-157",
+     "name": "Roona",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-158",
+     "name": "Rose Tico",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-159",
+     "name": "Sabé",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-160",
+     "name": "Sabine Wren",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-161",
+     "name": "Safety Droid",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-162",
+     "name": "Savage Opress",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-163",
+     "name": "Senator Rayencourt",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-164",
+     "name": "Sergeant Linus Mosk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-165",
+     "name": "Shaak Ti",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-166",
+     "name": "Shin Hati",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-167",
+     "name": "Skura",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-168",
+     "name": "Slowen Lo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-169",
+     "name": "Sly Moore",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-170",
+     "name": "Snowball",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-171",
+     "name": "Sol",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-172",
+     "name": "Sully Stark",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-173",
+     "name": "Supreme Leader Kylo Ren",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-174",
+     "name": "Supreme Leader Snoke",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-175",
+     "name": "Tasi Lowa",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-176",
+     "name": "Teacher Droid",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-177",
+     "name": "Tera Sinube",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-178",
+     "name": "The Armorer",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-179",
+     "name": "The Client",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-180",
+     "name": "The Grand Inquisitor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-181",
+     "name": "The Mandalorian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-182",
+     "name": "The Stranger",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-183",
+     "name": "Tion Medon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-184",
+     "name": "Tobias Beckett",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-185",
+     "name": "Torbin",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-186",
+     "name": "Unkar Plutt",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-187",
+     "name": "Val",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-188",
+     "name": "Vernestra Rwoh",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-189",
+     "name": "Vetch",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-190",
+     "name": "Watto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-191",
+     "name": "Wendle",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-192",
+     "name": "Wilmon Paak",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-193",
+     "name": "Wim",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-194",
+     "name": "Wullf Yularen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-195",
+     "name": "Xanwan",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-196",
+     "name": "Yarael Poof",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-197",
+     "name": "Yoda",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-198",
+     "name": "Yord Fandar",
+     "sub": "",
+     "extra": "",
+     "debut": true
+    },
+    {
+     "no": "AV-199",
+     "name": "Zam Wesell",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AV-200",
+     "name": "Zorii Bliss",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "1975 TRIBUTE",
+   "name": "1975 Tribute",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "TB-1",
+     "name": "Admiral Ackbar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-2",
+     "name": "Ahsoka Tano",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-3",
+     "name": "Anakin Skywalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-4",
+     "name": "Bail Organa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-5",
+     "name": "Baylan Skoll",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-6",
+     "name": "Bo-Katan Kryze",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-7",
+     "name": "Boba Fett",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-8",
+     "name": "C-3PO",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-9",
+     "name": "Captain Phasma",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-10",
+     "name": "Cassian Andor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-11",
+     "name": "Chewbacca",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-12",
+     "name": "Chirrut Îmwe",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-13",
+     "name": "Count Dooku",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-14",
+     "name": "Darth Maul",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-15",
+     "name": "Darth Vader",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-16",
+     "name": "Emperor Palpatine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-17",
+     "name": "General Grievous",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-18",
+     "name": "General Hux",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-19",
+     "name": "Grand Admiral Thrawn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-20",
+     "name": "Grand Moff Tarkin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-21",
+     "name": "Greedo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-22",
+     "name": "Greef Karga",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-23",
+     "name": "Grogu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-24",
+     "name": "Han Solo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-25",
+     "name": "Hera Syndulla",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-26",
+     "name": "IG-11",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-27",
+     "name": "Jabba The Hutt",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-28",
+     "name": "Jar Jar Binks",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-29",
+     "name": "Jod Na Nawood",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-30",
+     "name": "Jyn Erso",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-31",
+     "name": "Lando Calrissian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-32",
+     "name": "Lando Calrissian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-33",
+     "name": "Leia Organa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-34",
+     "name": "Luke Skywalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-35",
+     "name": "Mace Windu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-36",
+     "name": "Moff Gideon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-37",
+     "name": "Mon Mothma",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-38",
+     "name": "Nien Nunb",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-39",
+     "name": "Obi-Wan Kenobi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-40",
+     "name": "Obi-Wan Kenobi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-41",
+     "name": "Padmé Amidala",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-42",
+     "name": "Qui-Gon Jinn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-43",
+     "name": "R2-D2",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-44",
+     "name": "Sabine Wren",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-45",
+     "name": "Shin Hati",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-46",
+     "name": "Supreme Leader Kylo Ren",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-47",
+     "name": "The Armorer",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-48",
+     "name": "The Mandalorian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-49",
+     "name": "Wicket W. Warrick",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "TB-50",
+     "name": "Yoda",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "SKELETON CREW",
+   "name": "Skeleton Crew",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "SC-1",
+     "name": "Captain Silvo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-2",
+     "name": "Wim and Neel Shuttle To Class",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-3",
+     "name": "Fern and KB Speed To Class",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-4",
+     "name": "Preparing For Career Day",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-5",
+     "name": "\"What Are You In For?\"",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-6",
+     "name": "Discovering The Onyx Cinder",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-7",
+     "name": "SM-33 and Snowball",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-8",
+     "name": "Jumping Into Hyperdrive",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-9",
+     "name": "Docking At Port Borgo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-10",
+     "name": "Jod Na Nawood",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-11",
+     "name": "Kh'ymm Helps The Children",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-12",
+     "name": "Neel And Hayna",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-13",
+     "name": "The Crew Gets Enlisted",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-14",
+     "name": "The Wise Elders",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-15",
+     "name": "Tak Rennod's Lair",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-16",
+     "name": "Jod Captured",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-17",
+     "name": "Equal Time",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-18",
+     "name": "Jod Rallies The Pirates",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-19",
+     "name": "The Crew Reunites",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-20",
+     "name": "The Crew Finds At Attin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-21",
+     "name": "Jod Threatens The Crew",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-22",
+     "name": "Jod Finds His Treasure",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-23",
+     "name": "Racing To Save At Attin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-24",
+     "name": "The Supervisor Revealed",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "SC-25",
+     "name": "The Real Good Guys Save At Attin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "ACOLYTE",
+   "name": "Acolyte",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "AC-1",
+     "name": "Mae Aniseya Defeats Jedi Master Indara",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-2",
+     "name": "A Crash On Carlac",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-3",
+     "name": "Jedi Master Sol Saves Osha Aniseya",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-4",
+     "name": "Mae Aniseya's Next Assignment",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-5",
+     "name": "Bottled Absolution",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-6",
+     "name": "Tracking Down Mae Aniseya",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-7",
+     "name": "The Power Of Many",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-8",
+     "name": "The Twins Are Tested",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-9",
+     "name": "A Deadly Fire",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-10",
+     "name": "Mae Aniseya Changes Course",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-11",
+     "name": "The Stranger Vs The Jedi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-12",
+     "name": "The Stranger, Unmasked",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-13",
+     "name": "Mae Aniseya Assumes Osha's Identity",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-14",
+     "name": "Osha Aniseya Threatens Qimir",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-15",
+     "name": "Osha Aniseya Wears The Cortosis Helmet",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-16",
+     "name": "Vernestra Rwoh",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-17",
+     "name": "Master Sol Finds The Twins",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-18",
+     "name": "The Jedi Search For A Vergence",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-19",
+     "name": "Kelnacca Unleashed",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-20",
+     "name": "The Witches Perish",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-21",
+     "name": "A Sith Lord Observes",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-22",
+     "name": "Sol Vs Qimir",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-23",
+     "name": "Without A Weapon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-24",
+     "name": "The Bleeding Of A Kyber Crystal",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "AC-25",
+     "name": "Memory Loss",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "UNDERWORLD ODDITIES",
+   "name": "Underworld Oddities",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "UO-1",
+     "name": "Acklay",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-2",
+     "name": "Brain Worm",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-3",
+     "name": "Colo Claw Fish",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-4",
+     "name": "Fyrnock",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-5",
+     "name": "Gundark",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-6",
+     "name": "Ice Spider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-7",
+     "name": "Irling",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-8",
+     "name": "Kouhun",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-9",
+     "name": "Krayt Dragon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-10",
+     "name": "Krykna",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-11",
+     "name": "Blurrg",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-12",
+     "name": "Nexu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-13",
+     "name": "Rancor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-14",
+     "name": "Rathtar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-15",
+     "name": "Ravinak",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-16",
+     "name": "Rokkna",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-17",
+     "name": "Tatooine sand beast",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-18",
+     "name": "Sando Aqua Monster",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-19",
+     "name": "Sarlacc",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-20",
+     "name": "Space Slug",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-21",
+     "name": "Summa-Verminoth",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-22",
+     "name": "Vexis",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-23",
+     "name": "Vixus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-24",
+     "name": "Wampa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "UO-25",
+     "name": "Zillo Beast",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "STAR WARS BY THE NUMBER",
+   "name": "Star Wars By the Number",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "CP-1",
+     "name": "R2-D2",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-2",
+     "name": "Boba Fett",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-3",
+     "name": "Han Solo, Leia Organa and Luke Skywalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-4",
+     "name": "Jabba the Hutt, Bib Fortuna and Salacious B. Crumb",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-5",
+     "name": "Max Rebo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-6",
+     "name": "Imperial Royal Guard",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-7",
+     "name": "Darth Vader",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-8",
+     "name": "Yoda",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-9",
+     "name": "Han Solo in Carbonite and Boushh",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-10",
+     "name": "Darth Vader, Luke Skywalker and Emperor Palpatine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-11",
+     "name": "Darth Vader and Emperor Palpatine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-12",
+     "name": "Jawas",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-13",
+     "name": "Star Destroyer",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-14",
+     "name": "Stormtrooper",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-15",
+     "name": "Starfighters",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-16",
+     "name": "Chewbacca",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-17",
+     "name": "Millennium Falcon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-18",
+     "name": "Lando Calrissian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-19",
+     "name": "Darth Vader vs Luke Skywalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-20",
+     "name": "May the Force Be With You",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-21",
+     "name": "C-3PO & R2-D2",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-22",
+     "name": "Stormtrooper",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-23",
+     "name": "Luke Skywalker & Yoda",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "CP-24",
+     "name": "Yoda",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "GALACTIC GRAFITTI",
+   "name": "Galactic Grafitti",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "GG-1",
+     "name": "Ahsoka Tano",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-2",
+     "name": "Baylan Skoll",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-3",
+     "name": "BB-8",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-4",
+     "name": "Boba Fett",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-5",
+     "name": "C-3P0 & R2-D2",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-6",
+     "name": "Captain Phasma",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-7",
+     "name": "Cassian Andor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-8",
+     "name": "Chewbacca",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-9",
+     "name": "Darth Maul",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-10",
+     "name": "Ezra Bridger",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-11",
+     "name": "Grand Admiral Thrawn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-12",
+     "name": "Jecki Lon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-13",
+     "name": "Mace Windu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-14",
+     "name": "Mae Aniseya",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-15",
+     "name": "Obi-Wan Kenobi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-16",
+     "name": "Padmé Amidala",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-17",
+     "name": "Sabine Wren",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-18",
+     "name": "Stormtooper",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-19",
+     "name": "The Mandalorian",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-20",
+     "name": "The Stranger",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "GG-21",
+     "name": "Yoda",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "BONUS STAGE",
+   "name": "Bonus Stage",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "BS-AV",
+     "name": "Asajj Ventress",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BS-BK",
+     "name": "Bo-Katan Kryze",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BS-CB",
+     "name": "Cad Bane",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BS-F",
+     "name": "Fives",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BS-HO",
+     "name": "Hondo Ohnaka",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BS-HS",
+     "name": "Hera Syndulla",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BS-M",
+     "name": "Darth Maul",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BS-SG",
+     "name": "Saw Gerrera",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BS-SO",
+     "name": "Savage Opress",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "BS-T",
+     "name": "Grand Admiral Thrawn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "KYBER LIGHT",
+   "name": "Kyber Light",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "KL-1",
+     "name": "Admiral Ackbar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-2",
+     "name": "Ahsoka Tano",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-3",
+     "name": "Baylan Skoll",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-4",
+     "name": "BB-8",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-5",
+     "name": "C-3PO",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-6",
+     "name": "Chewbacca",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-7",
+     "name": "Darth Maul",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-8",
+     "name": "Figrin D'an",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-9",
+     "name": "Greedo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-10",
+     "name": "Han Solo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-11",
+     "name": "IG-88",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-12",
+     "name": "Jabba the Hutt",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-13",
+     "name": "Jar Jar Binks",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-14",
+     "name": "Luke Skywalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-15",
+     "name": "Max Rebo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-16",
+     "name": "Maz Kanata",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-17",
+     "name": "Padmé Amidala",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-18",
+     "name": "Stormtrooper",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-19",
+     "name": "The Mandalorian And Grogu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "KL-20",
+     "name": "Yoda",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "REFLECTIONS",
+   "name": "Reflections",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "R-11",
+     "name": "C-3PO",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "R-12",
+     "name": "Crossing Paths",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "R-13",
+     "name": "Showdown on Scarif",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "R-14",
+     "name": "Want Some Soup",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "R-15",
+     "name": "Geonosis Reflections",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "COMICFRACTOR",
+   "name": "Comicfractor",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "VC-6",
+     "name": "Anakin Skywalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "VC-7",
+     "name": "Boba Fett",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "VC-8",
+     "name": "Queen Padmé Amidala",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "VC-9",
+     "name": "Artoo-Detoo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "VC-10",
+     "name": "Yoda",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "ONE WITH THE FORCE",
+   "name": "One With the Force",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "OF-6",
+     "name": "Ben Solo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "OF-7",
+     "name": "Chirrut Îmwe",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "OF-8",
+     "name": "Leia Organa",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "OF-9",
+     "name": "Luke Skywalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "OF-10",
+     "name": "Mace Windu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "DOUBLE VISION",
+   "name": "Double Vision",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "DV-1",
+     "name": "Ahsoka Tano",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-2",
+     "name": "Anakin Skywalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-3",
+     "name": "Aurra Sing",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-4",
+     "name": "Bo-Katan Kryze",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-5",
+     "name": "Cad Bane",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-6",
+     "name": "Chewbacca",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-7",
+     "name": "Clone Captain Rex",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-8",
+     "name": "Count Dooku",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-9",
+     "name": "Darth Sidious",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-10",
+     "name": "Ezra Bridger",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-11",
+     "name": "Garazeb \"Zeb\" Orrelios",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-12",
+     "name": "General Grievous",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-13",
+     "name": "Grand Admiral Thrawn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-14",
+     "name": "Hera Syndulla",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-15",
+     "name": "Kit Fisto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-16",
+     "name": "Mace Windu",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-17",
+     "name": "Darth Maul",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-18",
+     "name": "Obi-Wan Kenobi",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-19",
+     "name": "Padmé Amidala",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-20",
+     "name": "Plo Koon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-21",
+     "name": "Professor Huyang",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-22",
+     "name": "Sabine Wren",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-23",
+     "name": "Saw Gerrera",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-24",
+     "name": "The Grand Inquisitor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "DV-25",
+     "name": "Yoda",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "AUTOGRAPH CARDS",
+   "name": "Autograph Cards",
+   "kind": "auto",
+   "cards": [
+    {
+     "no": "A-SLKR",
+     "name": "Adam Driver",
+     "sub": "Supreme Leader Kylo Ren",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Adam Driver",
+       "character": "Supreme Leader Kylo Ren",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-AA",
+     "name": "Adria Arjona",
+     "sub": "Bix Caleen",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Adria Arjona",
+       "character": "Bix Caleen",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-AW",
+     "name": "Adrienne Wilkinson",
+     "sub": "Mortis Daughter",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Adrienne Wilkinson",
+       "character": "Mortis Daughter",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-AB",
+     "name": "Ahmed Best",
+     "sub": "Kelleran Beq",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ahmed Best",
+       "character": "Kelleran Beq",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-ABE",
+     "name": "Ahmed Best",
+     "sub": "Jar Jar Binks",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ahmed Best",
+       "character": "Jar Jar Binks",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-AF",
+     "name": "Alex Ferns",
+     "sub": "Sergeant Linus Mosk",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Alex Ferns",
+       "character": "Sergeant Linus Mosk",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-AL",
+     "name": "Alex Lawther",
+     "sub": "Karis Nemik",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Alex Lawther",
+       "character": "Karis Nemik",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-AP",
+     "name": "Alistair Petrie",
+     "sub": "General Draven",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Alistair Petrie",
+       "character": "General Draven",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-AM",
+     "name": "Amy Allen",
+     "sub": "Aayla Secura",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Amy Allen",
+       "character": "Aayla Secura",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-SE",
+     "name": "Amy Sedaris",
+     "sub": "Peli Motto",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Amy Sedaris",
+       "character": "Peli Motto",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-ASE",
+     "name": "Andy Serkis",
+     "sub": "Kino Loy",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Andy Serkis",
+       "character": "Kino Loy",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-SLS",
+     "name": "Andy Serkis",
+     "sub": "Supreme Leader Snoke",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Andy Serkis",
+       "character": "Supreme Leader Snoke",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-AN",
+     "name": "Anna Brewster",
+     "sub": "Bazine Netal",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Anna Brewster",
+       "character": "Bazine Netal",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-AD",
+     "name": "Anthony Daniels",
+     "sub": "C-3PO",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Anthony Daniels",
+       "character": "C-3PO",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-LE",
+     "name": "Anton Lesser",
+     "sub": "Major Partagaz",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Anton Lesser",
+       "character": "Major Partagaz",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-AV",
+     "name": "Antonio Viña",
+     "sub": "Kassa",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Antonio Viña",
+       "character": "Kassa",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-BL",
+     "name": "Billie Lourd",
+     "sub": "Kaydel Connix",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Billie Lourd",
+       "character": "Kaydel Connix",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-BDW",
+     "name": "Billy Dee Williams",
+     "sub": "Lando Calrissian",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Billy Dee Williams",
+       "character": "Lando Calrissian",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-BLA",
+     "name": "Bonnie Piesse",
+     "sub": "Beru Lars",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Bonnie Piesse",
+       "character": "Beru Lars",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-CJ",
+     "name": "Carey Jones",
+     "sub": "Gorian Shard",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Carey Jones",
+       "character": "Gorian Shard",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-CAM",
+     "name": "Carrie-Anne Moss",
+     "sub": "Indara",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Carrie-Anne Moss",
+       "character": "Indara",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-CH",
+     "name": "Charlie Barnett",
+     "sub": "Yord Fandar",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Charlie Barnett",
+       "character": "Yord Fandar",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-CBA",
+     "name": "Chris Bartlett",
+     "sub": "C1-D1",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Chris Bartlett",
+       "character": "C1-D1",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-CB",
+     "name": "Claudia Black",
+     "sub": "Klothow",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Claudia Black",
+       "character": "Klothow",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-DK",
+     "name": "Dafne Keen",
+     "sub": "Jecki Lon",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Dafne Keen",
+       "character": "Jecki Lon",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-DR",
+     "name": "Daisy Ridley",
+     "sub": "Rey",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Daisy Ridley",
+       "character": "Rey",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-DCA",
+     "name": "Dave Chapman",
+     "sub": "B2EMO",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Dave Chapman",
+       "character": "B2EMO",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-DB",
+     "name": "David Barclay",
+     "sub": "Jabba The Hutt",
+     "extra": "",
+     "signers": [
+      {
+       "name": "David Barclay",
+       "character": "Jabba The Hutt",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-DCC",
+     "name": "Dean Charles-Chapman",
+     "sub": "Torbin",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Dean Charles-Chapman",
+       "character": "Torbin",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-DER",
+     "name": "Deep Roy",
+     "sub": "Droopy McCool",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Deep Roy",
+       "character": "Droopy McCool",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-DGO",
+     "name": "Denise Gough",
+     "sub": "Dedra Meero",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Denise Gough",
+       "character": "Dedra Meero",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-DLR",
+     "name": "Diana Lee Inosanto",
+     "sub": "Morgan Elsbeth",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Diana Lee Inosanto",
+       "character": "Morgan Elsbeth",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-DL",
+     "name": "Diego Luna",
+     "sub": "Cassian Andor",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Diego Luna",
+       "character": "Cassian Andor",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-DGR",
+     "name": "Domhnall Gleeson",
+     "sub": "General Hux",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Domhnall Gleeson",
+       "character": "General Hux",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-EE",
+     "name": "Eman Esfandi",
+     "sub": "Ezra Bridger",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Eman Esfandi",
+       "character": "Ezra Bridger",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-ES",
+     "name": "Emily Swallow",
+     "sub": "The Armorer",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Emily Swallow",
+       "character": "The Armorer",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-EK",
+     "name": "Erin Kellyman",
+     "sub": "Enfys Nest",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Erin Kellyman",
+       "character": "Enfys Nest",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-EM",
+     "name": "Ewan McGregor",
+     "sub": "Obi-Wan Kenobi",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ewan McGregor",
+       "character": "Obi-Wan Kenobi",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-FM",
+     "name": "Faye Marsay",
+     "sub": "Vel Sartha",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Faye Marsay",
+       "character": "Vel Sartha",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-FJ",
+     "name": "Felicity Jones",
+     "sub": "Jyn Erso",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Felicity Jones",
+       "character": "Jyn Erso",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-FS",
+     "name": "Fiona Shaw",
+     "sub": "Maarva Andor",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Fiona Shaw",
+       "character": "Maarva Andor",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-FW",
+     "name": "Forest",
+     "sub": "Whitaker",
+     "extra": "Saw Gerrera",
+     "signers": [
+      {
+       "name": "Forest",
+       "character": "Whitaker",
+       "extra": "Saw Gerrera"
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-FT",
+     "name": "Fred Tatasciore",
+     "sub": "Captain Brutus",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Fred Tatasciore",
+       "character": "Captain Brutus",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-GB",
+     "name": "Gary Beadle",
+     "sub": "Clem Andor",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Gary Beadle",
+       "character": "Clem Andor",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-GOR",
+     "name": "Genevieve O'Reilly",
+     "sub": "Mon Mothma",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Genevieve O'Reilly",
+       "character": "Mon Mothma",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-GE",
+     "name": "Giancarlo Esposito",
+     "sub": "Moff Gideon",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Giancarlo Esposito",
+       "character": "Moff Gideon",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-GH",
+     "name": "Guy Henry",
+     "sub": "Grand Moff Tarkin",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Guy Henry",
+       "character": "Grand Moff Tarkin",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-GC",
+     "name": "Gwendoline Christie",
+     "sub": "Captain Phasma",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Gwendoline Christie",
+       "character": "Captain Phasma",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-HF",
+     "name": "Harrison Ford",
+     "sub": "Han Solo",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Harrison Ford",
+       "character": "Han Solo",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-HC",
+     "name": "Hayden Christensen",
+     "sub": "Anakin Skywalker",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Hayden Christensen",
+       "character": "Anakin Skywalker",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-IM",
+     "name": "Ian McDiarmid",
+     "sub": "Emperor Palpatine",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ian McDiarmid",
+       "character": "Emperor Palpatine",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-IW",
+     "name": "Ian Whyte",
+     "sub": "Vetch",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ian Whyte",
+       "character": "Vetch",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-IS",
+     "name": "Ivanna Sakhno",
+     "sub": "Shin Hati",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ivanna Sakhno",
+       "character": "Shin Hati",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-JC",
+     "name": "Jake Cannavale",
+     "sub": "Toro Calican",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Jake Cannavale",
+       "character": "Toro Calican",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-JAL",
+     "name": "Jaleel White",
+     "sub": "Gunter",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Jaleel White",
+       "character": "Gunter",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-JE",
+     "name": "Joel Edgerton",
+     "sub": "Owen Lars",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Joel Edgerton",
+       "character": "Owen Lars",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-JR",
+     "name": "John Ratzenberger",
+     "sub": "Major Bren Derlin",
+     "extra": "",
+     "signers": [
+      {
+       "name": "John Ratzenberger",
+       "character": "Major Bren Derlin",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-JS",
+     "name": "Joonas Suotamo",
+     "sub": "Kelnacca",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Joonas Suotamo",
+       "character": "Kelnacca",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-LAW",
+     "name": "Jude Law",
+     "sub": "Jod Na Nawood",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Jude Law",
+       "character": "Jod Na Nawood",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-KCS",
+     "name": "Karol Sìlva",
+     "sub": "Rabé",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Karol Sìlva",
+       "character": "Rabé",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-KS",
+     "name": "Katee Sackhoff",
+     "sub": "Bo-Katan Kryze",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Katee Sackhoff",
+       "character": "Bo-Katan Kryze",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-KCH",
+     "name": "Keisha Castle-Hughes",
+     "sub": "Queen Apailana",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Keisha Castle-Hughes",
+       "character": "Queen Apailana",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-K",
+     "name": "Kelly Macdonald",
+     "sub": "Pokkit",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Kelly Macdonald",
+       "character": "Pokkit",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-KMT",
+     "name": "Kelly Marie Tran",
+     "sub": "Rose Tico",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Kelly Marie Tran",
+       "character": "Rose Tico",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-KC",
+     "name": "Kenneth Colley",
+     "sub": "Admiral Piett",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Kenneth Colley",
+       "character": "Admiral Piett",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-KR",
+     "name": "Keri Russell",
+     "sub": "Zorii Bliss",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Keri Russell",
+       "character": "Zorii Bliss",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-KOB",
+     "name": "Kieran O'Brien",
+     "sub": "Pegla",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Kieran O'Brien",
+       "character": "Pegla",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-LM",
+     "name": "Lars Mikkelsen",
+     "sub": "Grand Admiral Thrawn",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Lars Mikkelsen",
+       "character": "Grand Admiral Thrawn",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-LD",
+     "name": "Laura Dern",
+     "sub": "Vice Admiral Holdo",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Laura Dern",
+       "character": "Vice Admiral Holdo",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-LJJ",
+     "name": "Lee Jung-jae",
+     "sub": "Sol",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Lee Jung-jae",
+       "character": "Sol",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-LL",
+     "name": "Lex Lang",
+     "sub": "Major Vonreg",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Lex Lang",
+       "character": "Major Vonreg",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-LN",
+     "name": "Lupita Nyong'o",
+     "sub": "Maz Kanata",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Lupita Nyong'o",
+       "character": "Maz Kanata",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-MJ",
+     "name": "Manny Jacinto",
+     "sub": "The Stranger",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Manny Jacinto",
+       "character": "The Stranger",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-MVE",
+     "name": "Mario Vernazza",
+     "sub": "Vult Skerris",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Mario Vernazza",
+       "character": "Vult Skerris",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-MH",
+     "name": "Mark Hamill",
+     "sub": "Luke Skywalker",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Mark Hamill",
+       "character": "Luke Skywalker",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-MR",
+     "name": "Mark Rolston",
+     "sub": "Captain Hayle",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Mark Rolston",
+       "character": "Captain Hayle",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-M",
+     "name": "Marton Csokas",
+     "sub": "Poggle the Lesser",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Marton Csokas",
+       "character": "Poggle the Lesser",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-MEW",
+     "name": "Mary Elizabeth Winstead",
+     "sub": "Hera Syndulla",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Mary Elizabeth Winstead",
+       "character": "Hera Syndulla",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-MO",
+     "name": "Mary Oyaya",
+     "sub": "Luminara Unduli",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Mary Oyaya",
+       "character": "Luminara Unduli",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-MW",
+     "name": "Matthew Wood",
+     "sub": "General Grievous",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Matthew Wood",
+       "character": "General Grievous",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-MA",
+     "name": "Maya Erskine",
+     "sub": "Sully Stark",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Maya Erskine",
+       "character": "Sully Stark",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-MSA",
+     "name": "Meredith Salenger",
+     "sub": "Barriss Offee",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Meredith Salenger",
+       "character": "Barriss Offee",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-MC",
+     "name": "Michaela Cottrell",
+     "sub": "Even Piell",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Michaela Cottrell",
+       "character": "Even Piell",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-MAG",
+     "name": "Michelle Ang",
+     "sub": "Omega",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Michelle Ang",
+       "character": "Omega",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-MQ",
+     "name": "Mike Quinn",
+     "sub": "Nien Nunb",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Mike Quinn",
+       "character": "Nien Nunb",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-MNW",
+     "name": "Ming-Na Wen",
+     "sub": "Fennec Shand",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ming-Na Wen",
+       "character": "Fennec Shand",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-MI",
+     "name": "Moses Ingram",
+     "sub": "Reva",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Moses Ingram",
+       "character": "Reva",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-MB",
+     "name": "Muhannad",
+     "sub": "Bhaier",
+     "extra": "Wilmon Paak",
+     "signers": [
+      {
+       "name": "Muhannad",
+       "character": "Bhaier",
+       "extra": "Wilmon Paak"
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-NP",
+     "name": "Natalie Portman",
+     "sub": "Padmé Amidala",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Natalie Portman",
+       "character": "Padmé Amidala",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-NLB",
+     "name": "Natasha Liu Bordizzo",
+     "sub": "Sabine Wren",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Natasha Liu Bordizzo",
+       "character": "Sabine Wren",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-FRO",
+     "name": "Nick Frost",
+     "sub": "SM-33",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Nick Frost",
+       "character": "SM-33",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-AJ",
+     "name": "Nika Futterman",
+     "sub": "Asajj Ventress",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Nika Futterman",
+       "character": "Asajj Ventress",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-OSJ",
+     "name": "O'Shea Jackson",
+     "sub": "Kawlan Roken",
+     "extra": "",
+     "signers": [
+      {
+       "name": "O'Shea Jackson",
+       "character": "Kawlan Roken",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-OS",
+     "name": "Orli Shoshan",
+     "sub": "Shaak Ti",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Orli Shoshan",
+       "character": "Shaak Ti",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-OI",
+     "name": "Oscar Isaac",
+     "sub": "Poe Dameron",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Oscar Isaac",
+       "character": "Poe Dameron",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-PB",
+     "name": "Paul Blake",
+     "sub": "Greedo",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Paul Blake",
+       "character": "Greedo",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-PD",
+     "name": "Paul Darnell",
+     "sub": "Marrok",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Paul Darnell",
+       "character": "Marrok",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-PP",
+     "name": "Pedro Pascal",
+     "sub": "The Mandalorian",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Pedro Pascal",
+       "character": "The Mandalorian",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-MWE",
+     "name": "Peter Jacobson",
+     "sub": "Myn Weaver",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Peter Jacobson",
+       "character": "Myn Weaver",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-PL",
+     "name": "Phil LaMarr",
+     "sub": "Kit Fisto",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Phil LaMarr",
+       "character": "Kit Fisto",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-RAB",
+     "name": "Rajia Baroudi",
+     "sub": "Queen Miraj Scintel",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Rajia Baroudi",
+       "character": "Queen Miraj Scintel",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-RCC",
+     "name": "Ravi Cabot-Conyers",
+     "sub": "Wim",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ravi Cabot-Conyers",
+       "character": "Wim",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-RP",
+     "name": "Ray Park",
+     "sub": "Darth Maul",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ray Park",
+       "character": "Darth Maul",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-RH",
+     "name": "Rebecca Henderson",
+     "sub": "Vernestra Rwoh",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Rebecca Henderson",
+       "character": "Vernestra Rwoh",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-RA",
+     "name": "Riz Ahmed",
+     "sub": "Bodhi Rook",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Riz Ahmed",
+       "character": "Bodhi Rook",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-RTS",
+     "name": "Robert Timothy Smith",
+     "sub": "Neel",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Robert Timothy Smith",
+       "character": "Neel",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-RD",
+     "name": "Rosario Dawson",
+     "sub": "Ahsoka Tano",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Rosario Dawson",
+       "character": "Ahsoka Tano",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-RF",
+     "name": "Rupert Friend",
+     "sub": "The Grand Inquisitor",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Rupert Friend",
+       "character": "The Grand Inquisitor",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-RK",
+     "name": "Rya Kihlstedt",
+     "sub": "Fourth Sister Inquisitor",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Rya Kihlstedt",
+       "character": "Fourth Sister Inquisitor",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-SWIT",
+     "name": "Sam Witwer",
+     "sub": "Dinghy Driver",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Sam Witwer",
+       "character": "Dinghy Driver",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-SLJ",
+     "name": "Samuel L. Jackson",
+     "sub": "Mace Windu",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Samuel L. Jackson",
+       "character": "Mace Windu",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-SP",
+     "name": "Simon Pegg",
+     "sub": "Unkar Plutt",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Simon Pegg",
+       "character": "Unkar Plutt",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-SW",
+     "name": "Simon Williamson",
+     "sub": "Max Rebo",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Simon Williamson",
+       "character": "Max Rebo",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-SI",
+     "name": "Simone Kessell",
+     "sub": "Breha Organa",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Simone Kessell",
+       "character": "Breha Organa",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-SS",
+     "name": "Stellan Skarsgård",
+     "sub": "Luthen Rael",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Stellan Skarsgård",
+       "character": "Luthen Rael",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-TW",
+     "name": "Taika Waititi",
+     "sub": "IG-11",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Taika Waititi",
+       "character": "IG-11",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-TM",
+     "name": "Temuera Morrison",
+     "sub": "Boba Fett",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Temuera Morrison",
+       "character": "Boba Fett",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-TO",
+     "name": "Timothy Olyphant",
+     "sub": "Cobb Vanth",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Timothy Olyphant",
+       "character": "Cobb Vanth",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-TAD",
+     "name": "Tunde Adebimpe",
+     "sub": "Wendle",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Tunde Adebimpe",
+       "character": "Wendle",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    },
+    {
+     "no": "A-WD",
+     "name": "Warwick Davis",
+     "sub": "Wicket W. Warrick",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Warwick Davis",
+       "character": "Wicket W. Warrick",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-WE",
+     "name": "Werner Herzog",
+     "sub": "The Client",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Werner Herzog",
+       "character": "The Client",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "A-ZV",
+     "name": "Zubin Varla",
+     "sub": "Xanwan",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Zubin Varla",
+       "character": "Xanwan",
+       "extra": ""
+      }
+     ],
+     "debut": true
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "DUO AUTOGRAPHS",
+   "name": "Duo Autographs",
+   "kind": "auto",
+   "cards": [
+    {
+     "no": "DA-AD",
+     "name": "Domhnall Gleeson / Andy Serkis",
+     "sub": "General Hux / Supreme Leader Snoke",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Domhnall Gleeson",
+       "character": "General Hux",
+       "extra": ""
+      },
+      {
+       "name": "Andy Serkis",
+       "character": "Supreme Leader Snoke",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "DA-BD",
+     "name": "Billie Lourd / Dominic Monaghan",
+     "sub": "Kaydel Connix / Beaumont Kin",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Billie Lourd",
+       "character": "Kaydel Connix",
+       "extra": ""
+      },
+      {
+       "name": "Dominic Monaghan",
+       "character": "Beaumont Kin",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "DA-CB",
+     "name": "Dafne Keen / Charlie Barnett",
+     "sub": "Jecki Lon / Yord Fandar",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Dafne Keen",
+       "character": "Jecki Lon",
+       "extra": ""
+      },
+      {
+       "name": "Charlie Barnett",
+       "character": "Yord Fandar",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "DA-CL",
+     "name": "Carrie-Anne Moss / Lee Jung-jae",
+     "sub": "Indara / Sol",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Carrie-Anne Moss",
+       "character": "Indara",
+       "extra": ""
+      },
+      {
+       "name": "Lee Jung-jae",
+       "character": "Sol",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "DA-DSK",
+     "name": "Stellan Skarsgård / Diego Luna",
+     "sub": "Luthen Rael / Cassian Andor",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Stellan Skarsgård",
+       "character": "Luthen Rael",
+       "extra": ""
+      },
+      {
+       "name": "Diego Luna",
+       "character": "Cassian Andor",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "DA-EP",
+     "name": "Pedro Pascal / Emily Swallow",
+     "sub": "The Mandalorian / The Armorer",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Pedro Pascal",
+       "character": "The Mandalorian",
+       "extra": ""
+      },
+      {
+       "name": "Emily Swallow",
+       "character": "The Armorer",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "DA-FM",
+     "name": "Forest / Mads Mikkelsen",
+     "sub": "Whitaker / Galen Erso",
+     "extra": "Saw Gerrera",
+     "signers": [
+      {
+       "name": "Forest",
+       "character": "Whitaker",
+       "extra": "Saw Gerrera"
+      },
+      {
+       "name": "Mads Mikkelsen",
+       "character": "Galen Erso",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "DA-ID",
+     "name": "Ivanna Sakhno / Diana Lee Inosanto",
+     "sub": "Shin Hati / Morgan Elsbeth",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ivanna Sakhno",
+       "character": "Shin Hati",
+       "extra": ""
+      },
+      {
+       "name": "Diana Lee Inosanto",
+       "character": "Morgan Elsbeth",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "DA-JA",
+     "name": "Amy Sedaris / Jake Cannavale",
+     "sub": "Peli Motto / Toro Calican",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Amy Sedaris",
+       "character": "Peli Motto",
+       "extra": ""
+      },
+      {
+       "name": "Jake Cannavale",
+       "character": "Toro Calican",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "DA-KB",
+     "name": "Kelly Marie Tran / Benicio Del Toro Lee Jung-jae Manny Jacinto",
+     "sub": "Rose Tico / DJ Sol The Stranger",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Kelly Marie Tran",
+       "character": "Rose Tico",
+       "extra": ""
+      },
+      {
+       "name": "Benicio Del Toro Lee Jung-jae Manny Jacinto",
+       "character": "DJ Sol The Stranger",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "DA-NJ",
+     "name": "Nick Frost / Jude Law",
+     "sub": "SM-33 / Jod Na Nawood",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Nick Frost",
+       "character": "SM-33",
+       "extra": ""
+      },
+      {
+       "name": "Jude Law",
+       "character": "Jod Na Nawood",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "DA-RM",
+     "name": "Manny Jacinto / Rebecca Henderson",
+     "sub": "The Stranger / Vernestra Rwoh",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Manny Jacinto",
+       "character": "The Stranger",
+       "extra": ""
+      },
+      {
+       "name": "Rebecca Henderson",
+       "character": "Vernestra Rwoh",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "DA-SD",
+     "name": "Simon Pegg / Daisy Ridley",
+     "sub": "Unkar Plutt / Rey",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Simon Pegg",
+       "character": "Unkar Plutt",
+       "extra": ""
+      },
+      {
+       "name": "Daisy Ridley",
+       "character": "Rey",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "DA-WG",
+     "name": "Giancarlo Esposito / Werner Herzog",
+     "sub": "Moff Gideon / The Client",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Giancarlo Esposito",
+       "character": "Moff Gideon",
+       "extra": ""
+      },
+      {
+       "name": "Werner Herzog",
+       "character": "The Client",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "TRIO AUTOGRAPHS",
+   "name": "Trio Autographs",
+   "kind": "auto",
+   "cards": [
+    {
+     "no": "TA-CJD",
+     "name": "Carey Jones / Jennifer Beals / David Pasquesi",
+     "sub": "Krrsantan / Garsa Fwip / Twi'lek Majordomo",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Carey Jones",
+       "character": "Krrsantan",
+       "extra": ""
+      },
+      {
+       "name": "Jennifer Beals",
+       "character": "Garsa Fwip",
+       "extra": ""
+      },
+      {
+       "name": "David Pasquesi",
+       "character": "Twi'lek Majordomo",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TA-EMR",
+     "name": "Ewan McGregor / Moses Ingram / Rupert Friend",
+     "sub": "Obi-Wan Kenobi / Reva / The Grand Inquisitor",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ewan McGregor",
+       "character": "Obi-Wan Kenobi",
+       "extra": ""
+      },
+      {
+       "name": "Moses Ingram",
+       "character": "Reva",
+       "extra": ""
+      },
+      {
+       "name": "Rupert Friend",
+       "character": "The Grand Inquisitor",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TA-ENM",
+     "name": "Mary Elizabeth Winstead / Eman Esfandi / Natasha Liu Bordizzo",
+     "sub": "Hera Syndulla / Ezra Bridger / Sabine Wren",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Mary Elizabeth Winstead",
+       "character": "Hera Syndulla",
+       "extra": ""
+      },
+      {
+       "name": "Eman Esfandi",
+       "character": "Ezra Bridger",
+       "extra": ""
+      },
+      {
+       "name": "Natasha Liu Bordizzo",
+       "character": "Sabine Wren",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TA-FVG",
+     "name": "Genevieve O'Reilly / Faye Marsay / Varada Sethu",
+     "sub": "Mon Mothma / Vel Sartha / Cinta Kaz",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Genevieve O'Reilly",
+       "character": "Mon Mothma",
+       "extra": ""
+      },
+      {
+       "name": "Faye Marsay",
+       "character": "Vel Sartha",
+       "extra": ""
+      },
+      {
+       "name": "Varada Sethu",
+       "character": "Cinta Kaz",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TA-FZI",
+     "name": "Ian Whyte / Zubin Varla / Fiona Shaw",
+     "sub": "Vetch / Xanwan / Maarva Andor",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ian Whyte",
+       "character": "Vetch",
+       "extra": ""
+      },
+      {
+       "name": "Zubin Varla",
+       "character": "Xanwan",
+       "extra": ""
+      },
+      {
+       "name": "Fiona Shaw",
+       "character": "Maarva Andor",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TA-HES",
+     "name": "Hayden Christensen / Samuel L. Jackson / Ewan McGregor",
+     "sub": "Anakin Skywalker / Mace Windu / Obi-Wan Kenobi",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Hayden Christensen",
+       "character": "Anakin Skywalker",
+       "extra": ""
+      },
+      {
+       "name": "Samuel L. Jackson",
+       "character": "Mace Windu",
+       "extra": ""
+      },
+      {
+       "name": "Ewan McGregor",
+       "character": "Obi-Wan Kenobi",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TA-JRN",
+     "name": "Robert Timothy Smith / Jude Law / Nick Frost",
+     "sub": "Neel / Jod Na Nawood / SM-33",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Robert Timothy Smith",
+       "character": "Neel",
+       "extra": ""
+      },
+      {
+       "name": "Jude Law",
+       "character": "Jod Na Nawood",
+       "extra": ""
+      },
+      {
+       "name": "Nick Frost",
+       "character": "SM-33",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TA-JSM",
+     "name": "Thundercat / Ming-Na Wen / Jordan Bolger",
+     "sub": "The Modifier / Fennec Shand / Skad",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Thundercat",
+       "character": "The Modifier",
+       "extra": ""
+      },
+      {
+       "name": "Ming-Na Wen",
+       "character": "Fennec Shand",
+       "extra": ""
+      },
+      {
+       "name": "Jordan Bolger",
+       "character": "Skad",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TA-KDA",
+     "name": "Alex Ferns / Kyle Soller / Denise Gough",
+     "sub": "Sergeant Linus Mosk / Syril Karn / Dedra Meero",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Alex Ferns",
+       "character": "Sergeant Linus Mosk",
+       "extra": ""
+      },
+      {
+       "name": "Kyle Soller",
+       "character": "Syril Karn",
+       "extra": ""
+      },
+      {
+       "name": "Denise Gough",
+       "character": "Dedra Meero",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TA-MDN",
+     "name": "Nika Futterman / Michelle Ang / Dee Bradley Baker",
+     "sub": "Asajj Ventress / Omega / Hunter",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Nika Futterman",
+       "character": "Asajj Ventress",
+       "extra": ""
+      },
+      {
+       "name": "Michelle Ang",
+       "character": "Omega",
+       "extra": ""
+      },
+      {
+       "name": "Dee Bradley Baker",
+       "character": "Hunter",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TA-WTN",
+     "name": "Nick Nolte / Taika Waititi / Werner Herzog",
+     "sub": "Kuill / IG-11 / The Client",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Nick Nolte",
+       "character": "Kuill",
+       "extra": ""
+      },
+      {
+       "name": "Taika Waititi",
+       "character": "IG-11",
+       "extra": ""
+      },
+      {
+       "name": "Werner Herzog",
+       "character": "The Client",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "1975 TRIBUTE AUTOGRAPH VARIATION",
+   "name": "1975 Tribute Autograph Variation",
+   "kind": "auto",
+   "cards": [
+    {
+     "no": "TV-AB",
+     "name": "Ahmed Best",
+     "sub": "Jar Jar Binks",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ahmed Best",
+       "character": "Jar Jar Binks",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-AD",
+     "name": "Anthony Daniels",
+     "sub": "C-3PO",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Anthony Daniels",
+       "character": "C-3PO",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-ADR",
+     "name": "Adam Driver",
+     "sub": "Supreme Leader Kylo Ren",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Adam Driver",
+       "character": "Supreme Leader Kylo Ren",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-BW",
+     "name": "Billy Dee Williams",
+     "sub": "Lando Calrissian",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Billy Dee Williams",
+       "character": "Lando Calrissian",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-CF",
+     "name": "Carrie Fisher",
+     "sub": "Leia Organa",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Carrie Fisher",
+       "character": "Leia Organa",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-DB",
+     "name": "David Barclay",
+     "sub": "Jabba The Hutt",
+     "extra": "",
+     "signers": [
+      {
+       "name": "David Barclay",
+       "character": "Jabba The Hutt",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-DG",
+     "name": "Denise Gough",
+     "sub": "Dedra Meero",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Denise Gough",
+       "character": "Dedra Meero",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-DGL",
+     "name": "Domhnall Gleeson",
+     "sub": "General Hux",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Domhnall Gleeson",
+       "character": "General Hux",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-DL",
+     "name": "Diego Luna",
+     "sub": "Cassian Andor",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Diego Luna",
+       "character": "Cassian Andor",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-DP",
+     "name": "David Prowse",
+     "sub": "Darth Vader",
+     "extra": "",
+     "signers": [
+      {
+       "name": "David Prowse",
+       "character": "Darth Vader",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-DY",
+     "name": "Donnie Yen",
+     "sub": "Chirrut Îmwe",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Donnie Yen",
+       "character": "Chirrut Îmwe",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-EE",
+     "name": "Eman Esfandi",
+     "sub": "Ezra Bridger",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Eman Esfandi",
+       "character": "Ezra Bridger",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-EM",
+     "name": "Ewan McGregor",
+     "sub": "Obi-Wan Kenobi",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ewan McGregor",
+       "character": "Obi-Wan Kenobi",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-ES",
+     "name": "Emily Swallow",
+     "sub": "The Armorer",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Emily Swallow",
+       "character": "The Armorer",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-FJ",
+     "name": "Felicity Jones",
+     "sub": "Jyn Erso",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Felicity Jones",
+       "character": "Jyn Erso",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-GC",
+     "name": "Gwendoline Christie",
+     "sub": "Captain Phasma",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Gwendoline Christie",
+       "character": "Captain Phasma",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-GE",
+     "name": "Giancarlo Esposito",
+     "sub": "Moff Gideon",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Giancarlo Esposito",
+       "character": "Moff Gideon",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-GH",
+     "name": "Guy Henry",
+     "sub": "Grand Moff Tarkin",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Guy Henry",
+       "character": "Grand Moff Tarkin",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-GR",
+     "name": "Genevieve O'Reilly",
+     "sub": "Mon Mothma",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Genevieve O'Reilly",
+       "character": "Mon Mothma",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-HC",
+     "name": "Hayden Christensen",
+     "sub": "Anakin Skywalker",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Hayden Christensen",
+       "character": "Anakin Skywalker",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-HF",
+     "name": "Harrison Ford",
+     "sub": "Han Solo",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Harrison Ford",
+       "character": "Han Solo",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-IM",
+     "name": "Ian McDiarmid",
+     "sub": "Emperor Palpatine",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ian McDiarmid",
+       "character": "Emperor Palpatine",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-IS",
+     "name": "Ivanna Sakhno",
+     "sub": "Shin Hati",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ivanna Sakhno",
+       "character": "Shin Hati",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-JOS",
+     "name": "Joonas Suotamo",
+     "sub": "Chewbacca",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Joonas Suotamo",
+       "character": "Chewbacca",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-KS",
+     "name": "Katee Sackhoff",
+     "sub": "Bo-Katan Kryze",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Katee Sackhoff",
+       "character": "Bo-Katan Kryze",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-LAW",
+     "name": "Jude Law",
+     "sub": "Jod Na Nawood",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Jude Law",
+       "character": "Jod Na Nawood",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-LJ",
+     "name": "Lee Jung-jae",
+     "sub": "Sol",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Lee Jung-jae",
+       "character": "Sol",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-LM",
+     "name": "Lars Mikkelsen",
+     "sub": "Grand Admiral Thrawn",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Lars Mikkelsen",
+       "character": "Grand Admiral Thrawn",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-MEW",
+     "name": "Mary Elizabeth Winstead",
+     "sub": "Hera Syndulla",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Mary Elizabeth Winstead",
+       "character": "Hera Syndulla",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-MH",
+     "name": "Mark Hamill",
+     "sub": "Luke Skywalker",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Mark Hamill",
+       "character": "Luke Skywalker",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-MJ",
+     "name": "Manny Jacinto",
+     "sub": "The Stranger",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Manny Jacinto",
+       "character": "The Stranger",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-MQ",
+     "name": "Mike Quinn",
+     "sub": "Nien Nunb",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Mike Quinn",
+       "character": "Nien Nunb",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-MW",
+     "name": "Matthew Wood",
+     "sub": "General Grievous",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Matthew Wood",
+       "character": "General Grievous",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-NB",
+     "name": "Natasha Liu Bordizzo",
+     "sub": "Sabine Wren",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Natasha Liu Bordizzo",
+       "character": "Sabine Wren",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-NP",
+     "name": "Natalie Portman",
+     "sub": "Padmé Amidala",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Natalie Portman",
+       "character": "Padmé Amidala",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-PB",
+     "name": "Paul Blake",
+     "sub": "Greedo",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Paul Blake",
+       "character": "Greedo",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-PP",
+     "name": "Pedro Pascal",
+     "sub": "The Mandalorian",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Pedro Pascal",
+       "character": "The Mandalorian",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-RD",
+     "name": "Rosario Dawson",
+     "sub": "Ahsoka Tano",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Rosario Dawson",
+       "character": "Ahsoka Tano",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-RP",
+     "name": "Ray Park",
+     "sub": "Darth Maul",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Ray Park",
+       "character": "Darth Maul",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-SJ",
+     "name": "Samuel L. Jackson",
+     "sub": "Mace Windu",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Samuel L. Jackson",
+       "character": "Mace Windu",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-SP",
+     "name": "Simon Pegg",
+     "sub": "Unkar Plutt",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Simon Pegg",
+       "character": "Unkar Plutt",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-SS",
+     "name": "Stellan Skarsgård",
+     "sub": "Luthen Rael",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Stellan Skarsgård",
+       "character": "Luthen Rael",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-TM",
+     "name": "Temuera Morrison",
+     "sub": "Boba Fett",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Temuera Morrison",
+       "character": "Boba Fett",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-TR",
+     "name": "Tim Rose",
+     "sub": "Admiral Ackbar",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Tim Rose",
+       "character": "Admiral Ackbar",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-TW",
+     "name": "Taika Waititi",
+     "sub": "IG-11",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Taika Waititi",
+       "character": "IG-11",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-WD",
+     "name": "Warwick Davis",
+     "sub": "Wicket W. Warrick",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Warwick Davis",
+       "character": "Wicket W. Warrick",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    },
+    {
+     "no": "TV-WILL",
+     "name": "Simon Williamson",
+     "sub": "Max Rebo",
+     "extra": "",
+     "signers": [
+      {
+       "name": "Simon Williamson",
+       "character": "Max Rebo",
+       "extra": ""
+      }
+     ],
+     "debut": false
+    }
+   ],
+   "parallels": []
+  }
+ ],
+ "sketch": {
+  "artists": 188,
+  "odds": []
+ },
+ "oddsTable": []
+}
