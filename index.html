@@ -732,6 +732,8 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
 .fr span:last-child{font-size:12px;color:var(--muted)}
 .crow .rd.fl{font-size:20px;line-height:1;text-align:center}
 .crow .ci a{color:inherit}
+.crow .nm a{color:inherit;text-decoration:none}.crow .nm a:hover{text-decoration:underline}
+.crow .nm .tag-rec{margin-left:4px}
 @media (max-width:900px){.tabbar{grid-template-columns:repeat(6,minmax(0,1fr))}}
 </style>
 </head>
@@ -743,6 +745,7 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
   <symbol id="i-sales" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></symbol>
   <symbol id="i-drivers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></symbol>
   <symbol id="i-checklists" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6h11M10 12h11M10 18h11"/><path d="M3 6l1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17"/></symbol>
+  <symbol id="i-sets" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="12" height="16" rx="2"/><path d="M8 21h10a2 2 0 0 0 2-2V7"/></symbol>
   <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
   <symbol id="i-ones" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10l4 6-9 12L3 9z"/><path d="M3 9h18"/><path d="M12 21L9 9l3-6 3 6z"/></symbol>
   <symbol id="i-autos" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16c1.6-3.4 3.4-8 5.2-8 1.8 0-.6 7.4 1.2 7.4 1.6 0 2.6-5 4.3-5 1.5 0 .1 4 1.5 4 1.1 0 2.1-1.4 3.8-2.4"/><path d="M3 20.5h18"/></symbol>
@@ -765,6 +768,12 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
         <a data-nav="drivers" href="#characters"><svg><use href="#i-drivers"/></svg>Characters</a>
         <a data-nav="checklists" href="#checklists"><svg><use href="#i-checklists"/></svg>Checklists</a>
         <a data-nav="releases" href="#releases"><svg><use href="#i-cal"/></svg>Release calendar</a>
+      </div>
+    </nav>
+    <nav aria-label="Collect">
+      <p class="side-h">Collect</p>
+      <div class="side-nav">
+        <a href="/sets"><svg><use href="#i-sets"/></svg>Set checklists</a>
       </div>
     </nav>
     <div class="side-foot">
@@ -1047,6 +1056,13 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
             <p class="lede">Character collection trackers with every parallel, auto and 1/1 — tap a card to mark it owned. Free, and your progress saves on this device.</p>
           </div>
         </div>
+        <div class="card pad sets-cta" id="setsCta" hidden>
+          <div>
+            <h2>Set checklists</h2>
+            <p class="race-meta" style="margin:6px 0 0" id="setsCtaTxt"></p>
+          </div>
+          <a class="btn" href="/sets">Browse set checklists &rarr;</a>
+        </div>
         <div class="toolbar">
           <div class="chips" role="group" aria-label="Filter by franchise" id="clTier"></div>
         </div>
@@ -1071,7 +1087,7 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
 
     <footer class="foot">
       <!-- links:start --><div class="foot-more">
-        <div><p class="side-h">The Index</p><ul><li><a href="#overview">Market overview</a></li><li><a href="#sales">Sales archive</a></li><li><a href="#ones">One of ones</a></li><li><a href="#autos">Autographs</a></li><li><a href="#characters">Characters</a></li><li><a href="#checklists">Checklists</a></li><li><a href="#releases">Release calendar</a></li></ul></div>
+        <div><p class="side-h">The Index</p><ul><li><a href="#overview">Market overview</a></li><li><a href="#sales">Sales archive</a></li><li><a href="#ones">One of ones</a></li><li><a href="#autos">Autographs</a></li><li><a href="#characters">Characters</a></li><li><a href="#checklists">Checklists</a></li><li><a href="#releases">Release calendar</a></li></ul><p class="side-h" style="margin-top:16px">Set checklists</p><ul><li><a href="/sets">All set checklists</a></li><li><a href="/sets/2026-topps-chrome-marvel-studios">2026 Topps Chrome Marvel Studios checklist</a></li><li><a href="/sets/2026-topps-star-wars-masterwork">2026 Topps Star Wars Masterwork checklist</a></li></ul></div>
         <div><p class="side-h">Character collection checklists</p><ul class="cols"><li><a href="/ahsoka-tano-card-checklist">Ahsoka Tano checklist</a></li><li><a href="/bruce-lee-card-checklist">Bruce Lee checklist</a></li><li><a href="/buzz-lightyear-lorcana-card-checklist">Buzz Lightyear — Jungle Ranger checklist</a></li><li><a href="/buzz-lightyear-card-checklist">Buzz Lightyear checklist</a></li><li><a href="/darth-vader-card-checklist">Darth Vader checklist</a></li><li><a href="/deadpool-card-checklist">Deadpool checklist</a></li><li><a href="/elsa-lorcana-card-checklist">Elsa — Ice Maker checklist</a></li><li><a href="/elsa-card-checklist">Elsa checklist</a></li><li><a href="/grogu-card-checklist">Grogu checklist</a></li><li><a href="/harry-potter-card-checklist">Harry Potter checklist</a></li><li><a href="/jurassic-park-card-checklist">Jurassic Park checklist</a></li><li><a href="/lightning-mcqueen-card-checklist">Lightning McQueen checklist</a></li><li><a href="/lord-of-the-rings-card-checklist">Lord of the Rings checklist</a></li><li><a href="/luke-skywalker-card-checklist">Luke Skywalker checklist</a></li><li><a href="/maleficent-lorcana-card-checklist">Maleficent — Monstrous Dragon checklist</a></li><li><a href="/maleficent-card-checklist">Maleficent checklist</a></li><li><a href="/marilyn-monroe-card-checklist">Marilyn Monroe checklist</a></li><li><a href="/mickey-mouse-lorcana-card-checklist">Mickey Mouse — Brave Little Tailor checklist</a></li><li><a href="/mickey-mouse-card-checklist">Mickey Mouse checklist</a></li><li><a href="/spider-man-card-checklist">Spider-Man checklist</a></li><li><a href="/stitch-lorcana-card-checklist">Stitch — Rock Star checklist</a></li><li><a href="/stitch-card-checklist">Stitch checklist</a></li><li><a href="/venom-card-checklist">Venom checklist</a></li><li><a href="/wolverine-card-checklist">Wolverine checklist</a></li></ul></div>
       </div><!-- links:end -->
       <p class="fine">Pop Card Index is an independent market tracker and is not affiliated with, endorsed by, or sponsored by Disney, Lucasfilm, Marvel, Pixar, Ravensburger, Warner Bros., Topps, Fanatics, eBay, PSA, or any other referenced brand. All trademarks are the property of their respective owners. Information is provided for general and educational purposes only and is not financial or investment advice. Some outbound links are affiliate links. &copy; <span id="yr">2026</span> Pop Card Index.</p>
@@ -1568,6 +1584,7 @@ function renderRace(){
     '<h2 class="race-name" id="h-race">'+esc(r.name)+'</h2>'+
     '<p class="race-meta">'+esc([r.maker,r.range].filter(Boolean).join(' · '))+'</p>'+
     watchChips(r)+
+    (r.set?'<div class="btn-row" style="margin-top:14px"><a class="btn" href="/sets/'+esc(r.set)+'">'+esc(r.short||r.name)+' checklist &rarr;</a></div>':'')+
     (next?'':'<p class="race-meta" style="margin:12px 0 0">Nothing newer on the calendar yet &mdash; <a href="#releases">see every release window</a>.</p>');
 }
 /* ---------- franchises: combined value of each franchise's sales on file ---------- */
@@ -1613,7 +1630,7 @@ function calRow(r,next){
   const w=(r.watch||[]).map(id=>byId[id]).filter(Boolean);
   return '<article class="card crow'+(r===next?' next':'')+'">'+
     '<span class="rd fl" aria-hidden="true">'+esc(r.flag||'◆')+'</span>'+
-    '<span><span class="nm">'+esc(r.name)+'</span><span class="ci" style="display:block">'+esc(r.maker)+
+    '<span><span class="nm">'+(r.set?'<a href="/sets/'+esc(r.set)+'">'+esc(r.name)+'</a> <span class="tag-rec">Checklist</span>':esc(r.name))+'</span><span class="ci" style="display:block">'+esc(r.maker)+
       (w.length?' · watch '+w.map(d=>'<a href="'+boardHref(d.id)+'">'+esc(lastName(d.name))+'</a>').join(', '):'')+'</span></span>'+
     '<span class="dt">'+(r===next?'<span class="tag-rec">Next</span>':'')+esc(r.range)+'</span></article>';
 }
@@ -2019,6 +2036,9 @@ function renderDrivers(){
 
 const CV={tier:'all'};
 function renderChecklists(){
+  const sp=(D.releases||[]).filter(r=>r.set);
+  $('#setsCta').hidden=!sp.length;
+  if(sp.length)$('#setsCtaTxt').textContent='Every card, parallel and Topps odds \u2014 '+sp.map(r=>r.name).join(' and ')+'.';
   chips($('#clTier'),TIERS,CV.tier);
   const list=drivers.filter(d=>D.checklistPages[d.id]&&(CV.tier==='all'||tierOf(d)===CV.tier)).sort(byTopSale);
   $('#clCount').textContent=list.length+' collection tracker'+(list.length===1?'':'s');

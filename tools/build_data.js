@@ -70,8 +70,12 @@ const out = {
   })),
   releases: races.map(r => ({
     id: r.id, name: r.name, short: r.short, maker: r.circuit, flag: r.flag || '',
-    date: r.date, range: r.range, watch: r.watch || []
+    date: r.date, range: r.range, watch: r.watch || [],
+    // a set checklist page, once tools/build_sets.js has written it
+    set: r.set && fs.existsSync(path.join(root, 'sets', r.set + '.html')) ? r.set : ''
   })),
+  setPages: fs.existsSync(path.join(root, 'sets')) ? fs.readdirSync(path.join(root, 'sets'))
+    .filter(f => f.endsWith('.html') && f !== 'index.html').map(f => f.replace(/\.html$/, '')).sort() : [],
   checklistPages
 };
 
@@ -93,8 +97,12 @@ if (missing.length) console.warn('checklist pages missing on disk: ' + missing.j
 const li = pairs => pairs.map(([u, label]) => `<li><a href="${u}">${label.replace(/&/g, '&amp;')}</a></li>`).join('');
 const views = [['#overview', 'Market overview'], ['#sales', 'Sales archive'], ['#ones', 'One of ones'], ['#autos', 'Autographs'],
   ['#characters', 'Characters'], ['#checklists', 'Checklists'], ['#releases', 'Release calendar']];
+const setLinks = out.setPages.map(slug => {
+  const f = path.join(root, 'tools', 'data', 'sets', slug + '.json');
+  return ['/sets/' + slug, (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).name : slug) + ' checklist'];
+});
 const block = `<div class="foot-more">
-        <div><p class="side-h">The Index</p><ul>${li(views)}</ul></div>
+        <div><p class="side-h">The Index</p><ul>${li(views)}</ul>${setLinks.length ? `<p class="side-h" style="margin-top:16px">Set checklists</p><ul>${li([['/sets', 'All set checklists']].concat(setLinks))}</ul>` : ''}</div>
         <div><p class="side-h">Character collection checklists</p><ul class="cols">${li(lists)}</ul></div>
       </div>`;
 
