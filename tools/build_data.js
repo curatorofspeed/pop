@@ -37,6 +37,8 @@ new Function('state', 'uid', 'defaultPromos', 'SEED_VERSION', 'console', seedSrc
 );
 
 const races = new Function(slice('const RACES=[', '];') + '];\nreturn RACES;')();
+const setCharsFile = path.join(__dirname, 'data', 'set_characters.json');
+const setChars = fs.existsSync(setCharsFile) ? JSON.parse(fs.readFileSync(setCharsFile, 'utf8')) : {};
 
 const clMatch = html.match(/const CHECKLIST_PAGES=(\{[^}]*\});/);
 if (!clMatch) throw new Error('hub.html: missing CHECKLIST_PAGES');
@@ -68,12 +70,16 @@ const out = {
     driver: f.driver, card: f.card || '', grade: f.grade || '', price: f.price,
     date: f.date || '', source: f.source || ''
   })),
-  releases: races.map(r => ({
-    id: r.id, name: r.name, short: r.short, maker: r.circuit, flag: r.flag || '',
-    date: r.date, range: r.range, watch: r.watch || [],
+  releases: races.map(r => {
     // a set checklist page, once tools/build_sets.js has written it
-    set: r.set && fs.existsSync(path.join(root, 'sets', r.set + '.html')) ? r.set : ''
-  })),
+    const set = r.set && fs.existsSync(path.join(root, 'sets', r.set + '.html')) ? r.set : '';
+    return {
+      id: r.id, name: r.name, short: r.short, maker: r.circuit, flag: r.flag || '', date: r.date, range: r.range,
+      // with a checklist, the characters to watch are the Index characters actually in it; without one, hub.html's picks
+      watch: set && setChars[set] ? setChars[set].map(x => x.id) : (r.watch || []),
+      set
+    };
+  }),
   setPages: fs.existsSync(path.join(root, 'sets')) ? fs.readdirSync(path.join(root, 'sets'))
     .filter(f => f.endsWith('.html') && f !== 'index.html').map(f => f.replace(/\.html$/, '')).sort() : [],
   checklistPages

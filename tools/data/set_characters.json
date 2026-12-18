@@ -1,0 +1,168 @@
+{
+ "2022-marvel-metal-universe-spider-man": [
+  {
+   "id": "spiderman",
+   "cards": 117
+  },
+  {
+   "id": "venom",
+   "cards": 9
+  },
+  {
+   "id": "wolverine",
+   "cards": 3
+  }
+ ],
+ "2023-kakawow-phantom-disney-100": [
+  {
+   "id": "mickey-disney",
+   "cards": 16
+  },
+  {
+   "id": "maleficent",
+   "cards": 10
+  },
+  {
+   "id": "buzz",
+   "cards": 8
+  },
+  {
+   "id": "elsa-disney",
+   "cards": 7
+  },
+  {
+   "id": "mcqueen",
+   "cards": 7
+  }
+ ],
+ "2025-topps-chrome-deadpool": [
+  {
+   "id": "deadpool",
+   "cards": 44
+  },
+  {
+   "id": "wolverine",
+   "cards": 43
+  }
+ ],
+ "2025-topps-chrome-disney": [
+  {
+   "id": "mickey-disney",
+   "cards": 17
+  },
+  {
+   "id": "buzz",
+   "cards": 6
+  },
+  {
+   "id": "stitch-disney",
+   "cards": 4
+  },
+  {
+   "id": "mcqueen",
+   "cards": 4
+  },
+  {
+   "id": "elsa-disney",
+   "cards": 3
+  },
+  {
+   "id": "maleficent",
+   "cards": 1
+  }
+ ],
+ "2025-topps-chrome-star-wars": [
+  {
+   "id": "luke",
+   "cards": 13
+  },
+  {
+   "id": "vader",
+   "cards": 10
+  },
+  {
+   "id": "ahsoka",
+   "cards": 10
+  },
+  {
+   "id": "grogu",
+   "cards": 6
+  }
+ ],
+ "2026-topps-chrome-marvel-comics": [
+  {
+   "id": "spiderman",
+   "cards": 25
+  },
+  {
+   "id": "venom",
+   "cards": 9
+  },
+  {
+   "id": "wolverine",
+   "cards": 8
+  }
+ ],
+ "2026-topps-chrome-marvel-studios": [
+  {
+   "id": "wolverine",
+   "cards": 16
+  },
+  {
+   "id": "spiderman",
+   "cards": 10
+  },
+  {
+   "id": "deadpool",
+   "cards": 10
+  }
+ ],
+ "2026-topps-chrome-star-wars-sapphire": [
+  {
+   "id": "vader",
+   "cards": 6
+  },
+  {
+   "id": "luke",
+   "cards": 5
+  },
+  {
+   "id": "ahsoka",
+   "cards": 4
+  },
+  {
+   "id": "grogu",
+   "cards": 1
+  }
+ ],
+ "2026-topps-star-wars-masterwork": [
+  {
+   "id": "vader",
+   "cards": 10
+  },
+  {
+   "id": "ahsoka",
+   "cards": 10
+  },
+  {
+   "id": "luke",
+   "cards": 7
+  },
+  {
+   "id": "grogu",
+   "cards": 5
+  }
+ ],
+ "disney-lorcana-fabled": [
+  {
+   "id": "stitch-lorcana",
+   "cards": 1
+  },
+  {
+   "id": "maleficent-lorcana",
+   "cards": 1
+  }
+ ],
+ "disney-lorcana-reign-of-jafar": [],
+ "disney-lorcana-whispers-in-the-well": []
+}

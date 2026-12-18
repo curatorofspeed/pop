@@ -383,4 +383,9 @@ for (const cl of Object.values(D.checklistPages)) {
   const r = updateChecklist(file, (perPage[cl] || []).slice().reverse());   /* reversed: the newest set ends up on top */
   console.log(`${cl}: ${(perPage[cl] || []).map(x => x.set.slug + ' ' + x.cards.length + ' cards').join(', ') || 'cleaned'} -> ${r.nSets} sets, ${r.nVar} variations, ${r.nGrail} grails`);
 }
-console.log('sets: ' + sets.map(s => s.slug).join(', ') + ' + sets/index.html');
+/* which Index characters each set holds, most cards first: build_data.js uses it for the release calendar's
+   "characters to watch", so those chips always match the checklist */
+const setChars = Object.fromEntries(sets.map(set => [set.slug,
+  charactersIn(set).sort((a, b) => b.cards.length - a.cards.length).map(x => ({ id: x.d.id, cards: x.cards.length }))]));
+fs.writeFileSync(path.join(__dirname, 'data', 'set_characters.json'), JSON.stringify(setChars, null, 1) + '\n');
+console.log('sets: ' + sets.map(s => s.slug).join(', ') + ' + sets/index.html + tools/data/set_characters.json');
