@@ -287,11 +287,15 @@ def curl_json(args, cache, key, offline):
     return data, False
 
 
-def goldin(query, cache, offline, max_lots=600):
+def goldin(query, cache, offline, max_lots=600, cards_only=True):
+    """Goldin's sold lots for a keyword. cards_only filters to Goldin's Single/Signed Cards item types -- but Goldin
+    filed some older lots (2022) under other types, so the photo search looks without the filter."""
     out, frm = [], 0
     while frm < max_lots:
         body = {"search": {"keyword": query, "size": 100, "from": frm, "hasAnalyticsConsent": False,
-                           "queryType": "Featured", "show_only": "Sold", "item_type": ["Single Cards", "Signed Cards"]}}
+                           "queryType": "Featured", "show_only": "Sold"}}
+        if cards_only:
+            body["search"]["item_type"] = ["Single Cards", "Signed Cards"]
         data, cached = curl_json(["-X", "POST", GOLDIN_API, "-H", "Content-Type: application/json", "-H", "Origin: https://goldin.co",
                                   "-H", "Referer: https://goldin.co/", "--data", json.dumps(body)], cache, "goldin|" + json.dumps(body), offline)
         if not data or "_status" in data:
@@ -320,7 +324,7 @@ class Fanatics:
     blocked = False
 
     @classmethod
-    def search(cls, query, cache, offline, pause):
+    def search(cls, query, cache, offline, pause, categories=r"non-?sports?|entertainment|trading card"):
         if cls.blocked:
             return []
         args = ["-G", FAN_API, "--data-urlencode", "title=" + query, "--data-urlencode", "sort=purchasePrice,desc",
@@ -347,7 +351,7 @@ class Fanatics:
         for r in (data.get("_embedded") or {}).get("SalesRecords") or []:
             if (r.get("paymentStatus") or "").lower() != "paid":
                 continue
-            if not re.search(r"non-?sports?|entertainment|trading card", r.get("category") or "", re.I):
+            if not re.search(categories, r.get("category") or "", re.I):
                 continue
             try:
                 price = float(r.get("purchasePrice"))

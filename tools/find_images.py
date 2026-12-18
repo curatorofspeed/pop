@@ -16,13 +16,14 @@ import fetch_sales as F  # noqa: E402
 ROOT = F.ROOT
 OUT = os.path.join(ROOT, "tools", "data", "sale_images.json")
 QUERIES = {   # what to search for each original character's sales
-    "mickey-lorcana": ["Lorcana Mickey"], "elsa-lorcana": ["Lorcana Elsa"], "stitch-lorcana": ["Lorcana Stitch"],
+    "mickey-lorcana": ["Lorcana Mickey", "Brave Little Tailor"], "elsa-lorcana": ["Lorcana Elsa"], "stitch-lorcana": ["Lorcana Stitch"],
     "maleficent-lorcana": ["Lorcana Maleficent"], "buzz-lorcana": ["Lorcana Buzz Lightyear"],
     "mickey-disney": ["Mickey Mouse", "Walt Disney Mickey"], "stitch-disney": ["Stitch Disney", "Stitch In Costume", "Stitch Superfractor"], "elsa-disney": ["Elsa Disney"],
-    "buzz": ["Buzz Lightyear"], "mcqueen": ["Lightning McQueen"], "harrypotter": ["Harry Potter Radcliffe", "Harry Potter"],
-    "marilyn": ["Marilyn Monroe"], "luke": ["Luke Skywalker", "Mark Hamill"], "vader": ["Darth Vader", "James Earl Jones"],
-    "ahsoka": ["Ahsoka", "Rosario Dawson"], "grogu": ["Grogu"], "spiderman": ["Spider-Man"], "wolverine": ["Wolverine"],
-    "deadpool": ["Deadpool"], "venom": ["Venom"], "maleficent": ["Maleficent"], "brucelee": ["Bruce Lee"],
+    "buzz": ["Buzz Lightyear"], "mcqueen": ["Lightning McQueen"], "harrypotter": ["Harry Potter Radcliffe", "Harry Potter", "Harry Potter Azkaban"],
+    "marilyn": ["Marilyn Monroe", "Forever Linked"], "luke": ["Luke Skywalker", "Mark Hamill"], "vader": ["Darth Vader", "James Earl Jones"],
+    "ahsoka": ["Ahsoka", "Rosario Dawson"], "grogu": ["Grogu"], "spiderman": ["Spider-Man", "Spider-Man Precious Metal Gems"],
+    "wolverine": ["Wolverine", "Wolverine Precious Metal Gems", "Wolverine Hologram"],
+    "deadpool": ["Deadpool", "Deadpool Precious Metal Gems"], "venom": ["Venom", "Venom Precious Metal Gems"], "maleficent": ["Maleficent"], "brucelee": ["Bruce Lee"],
     "lotr": ["Lord of the Rings"], "jurassic": ["Jurassic Park"],
 }
 okimg = lambda u: bool(re.match(r"^https?://[^/]+/[^?#]{4,}", u or ""))
@@ -85,9 +86,9 @@ def main():
     for did, recs in need.items():
         lots = {}
         for q in QUERIES.get(did, [F.base_name(next(x["name"] for x in D["drivers"] if x["id"] == did))]):
-            for lot in F.goldin(q, a.cache, a.offline, max_lots=1000):
+            for lot in F.goldin(q, a.cache, a.offline, max_lots=1000) + F.goldin(q, a.cache, a.offline, max_lots=600, cards_only=False):
                 lots.setdefault(lot["key"], lot)
-            for lot in F.Fanatics.search(q, a.cache, a.offline, a.pause):
+            for lot in F.Fanatics.search(q, a.cache, a.offline, a.pause, categories=r"non-?sports?|entertainment|trading card|card games|tcg"):
                 lots.setdefault(lot["key"], lot)
         for key, e in recs.items():
             if key in found:

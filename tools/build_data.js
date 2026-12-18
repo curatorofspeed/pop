@@ -61,10 +61,14 @@ const ids = new Set(state.drivers.map(d => d.id));
 for (const r of races) for (const id of r.watch || []) if (!ids.has(id)) throw new Error('RACES ' + r.id + ' watches unknown character ' + id);
 for (const id of Object.keys(checklistPages)) if (!ids.has(id)) throw new Error('CHECKLIST_PAGES has unknown character ' + id);
 
-// photos and links for curated sales, found on Goldin / Fanatics by tools/find_images.py (the same sale, never another copy)
+// photos and links for curated sales, found on Goldin / Fanatics by tools/find_images.py: the same sale. An entry
+// marked rep is a stand-in -- another copy of the same card in the same grade, for a top sale whose own photo can't be
+// had (Heritage) -- it brings a note the site shows with the photo, and never the other sale's link
 const imgFile = path.join(__dirname, 'data', 'sale_images.json');
 const saleImg = fs.existsSync(imgFile) ? JSON.parse(fs.readFileSync(imgFile, 'utf8')) : {};
 const imgFor = (did, e) => saleImg[did + '|' + Math.round(Number(e.price)) + '|' + (e.date || '')] || null;
+const urlFor = (did, e) => { const x = imgFor(did, e); return x && !x.rep ? x.url : ''; };
+const noteFor = (did, e) => { const x = imgFor(did, e); return x && x.rep ? x.note || 'Photo of another copy' : ''; };
 
 // sold prices for the characters added from the set checklists (tools/fetch_sales.py, reviewed). Once
 // tools/load_sales.py --post has written them to pop_sales (tools/data/loaded_sales.json), the homepage reads them
@@ -104,13 +108,15 @@ const out = {
     color: d.color || '', tier: d.tier || null, record: d.record || null,
     top10: (d.top10 || []).map(e => ({
       card: e.card || '', grade: e.grade || '', price: e.price, date: e.date || '',
-      source: e.source || '', url: e.url || (imgFor(d.id, e) || {}).url || '', img: e.img || (imgFor(d.id, e) || {}).img || ''
+      source: e.source || '', url: e.url || urlFor(d.id, e), img: e.img || (imgFor(d.id, e) || {}).img || '',
+      ...(e.img || !noteFor(d.id, e) ? {} : { imgNote: noteFor(d.id, e) })
     }))
   })),
   feed: (state.feed || []).map(f => ({
     driver: f.driver, card: f.card || '', grade: f.grade || '', price: f.price,
     date: f.date || '', source: f.source || '',
-    url: f.url || (imgFor(f.driver, f) || {}).url || '', img: f.img || (imgFor(f.driver, f) || {}).img || ''
+    url: f.url || urlFor(f.driver, f), img: f.img || (imgFor(f.driver, f) || {}).img || '',
+    ...(f.img || !noteFor(f.driver, f) ? {} : { imgNote: noteFor(f.driver, f) })
   })),
   releases: races.map(r => {
     // a set checklist page, once tools/build_sets.js has written it

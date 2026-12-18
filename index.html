@@ -448,6 +448,11 @@ time.tick.urgent{color:var(--down)}
 /* ---------- sale detail ---------- */
 .sd{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:start}
 .sd-media{position:sticky;top:84px;overflow:hidden}
+/* a stand-in photo (another copy of the card, same grade): always labelled */
+.repnote{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);z-index:2;padding:3px 9px;border-radius:999px;
+  background:color-mix(in srgb,var(--panel) 88%,transparent);border:1px solid var(--line);color:var(--muted);
+  font:600 10px/1.2 var(--mono,ui-monospace,monospace);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;pointer-events:auto}
+.sd-rep{margin:0;padding:10px 16px 14px;font-size:12.5px;line-height:1.5;color:var(--muted);border-top:1px solid var(--line)}
 .sd-media .media{border-bottom:0}
 .sd-media .media img{padding:22px}
 .sd-info{min-width:0}
@@ -1292,14 +1297,15 @@ function buildSales(){
     const pk=d.id+'|'+e.price;
     if(e.date&&(days[pk]||[]).some(x=>sameSaleDay(x,e.date)))return;
     seen.add(k);(days[pk]||(days[pk]=[])).push(e.date||'');
-    out.push({d,card:e.card||'',raw:e.raw||'',grade:gradeOf(e.card,e.grade),price:e.price,date:e.date||'',source:normSource(e.source),note:srcNote(e.source),url:e.url||'',img:e.img||''});
+    out.push({d,card:e.card||'',raw:e.raw||'',grade:gradeOf(e.card,e.grade),price:e.price,date:e.date||'',source:normSource(e.source),note:srcNote(e.source),url:e.url||'',img:e.img||'',imgNote:e.imgNote||''});
   };
   drivers.forEach(d=>(d.top10||[]).forEach(e=>add(d,e)));
   (D.feed||[]).forEach(f=>add(byId[f.driver],f));
   out.sort((a,b)=>b.price-a.price);
   DATA.sales=out;
   DATA.topByDriver={};DATA.topImgByDriver={};
-  out.forEach(s=>{if(s.img&&!DATA.topImgByDriver[s.d.id])DATA.topImgByDriver[s.d.id]=s;});   /* most valuable card with a photo */
+  out.forEach(s=>{if(s.img&&!s.imgNote&&!DATA.topImgByDriver[s.d.id])DATA.topImgByDriver[s.d.id]=s;});   /* most valuable card with its own photo */
+  out.forEach(s=>{if(s.img&&!DATA.topImgByDriver[s.d.id])DATA.topImgByDriver[s.d.id]=s;});   /* else a labelled stand-in */
   out.forEach(s=>{if(!DATA.topByDriver[s.d.id])DATA.topByDriver[s.d.id]=s;});
 }
 const SB=String(D.supabaseUrl||'').replace(/\/+$/,'');
@@ -1361,7 +1367,7 @@ function renderKPIs(){
 /* the spotlight: the Index's biggest sale, or, if that one has no photo, the biggest photographed card --
    headlined as its franchise's top card only when it really is */
 function renderSpot(){
-  const top=DATA.sales[0], pick=DATA.sales.find(s=>s.img)||top;
+  const top=DATA.sales[0], pick=DATA.sales.find(s=>s.img&&!s.imgNote)||DATA.sales.find(s=>s.img)||top;
   if(!pick)return;   /* the skeleton stays until the data lands */
   const d=pick.d, cl=D.checklistPages[d.id], nm=lastName(d.name), rec=pick===top;
   const franTop=DATA.sales.find(s=>s.d.team===d.team)===pick, poss=d.team+(/s$/i.test(d.team)?'’':'’s');
@@ -1485,7 +1491,8 @@ function renderSaleDetail(id){
   box.innerHTML='<div class="sd" style="--tc:'+tc(d.color)+';--tct:'+tct(d.color)+'">'+
     '<div class="card sd-media"><div class="media sd-art" id="sdArt">'+tileHtml(d,!!s.img)+
       (s.img?'<img src="'+esc(s.img)+'" alt="'+esc(d.name+' — '+c.head)+'" decoding="async" onerror="this.previousElementSibling.hidden=false;this.remove()">':'')+
-      (s.grade?'<span class="badge">'+esc(s.grade)+'</span>':'')+'</div></div>'+
+      (s.grade?'<span class="badge">'+esc(s.grade)+'</span>':'')+(s.img&&s.imgNote?'<span class="repnote">Another copy</span>':'')+'</div>'+
+      (s.img&&s.imgNote?'<p class="sd-rep">'+esc(s.imgNote)+'</p>':'')+'</div>'+
     '<div class="sd-info">'+
       '<a class="team-pill" href="'+boardHref(d.id)+'"><span class="dot"></span>'+esc(d.name)+' · '+esc(d.team)+'</a>'+
       '<h1 id="h-sale" tabindex="-1">'+esc(headline(d,c.head))+'</h1>'+
@@ -1554,6 +1561,7 @@ function saleCard(s,o){
   const d=s.d, board=o&&o.board, one=o&&o.one, au=o&&o.au;
   const open='<a class="media" href="'+saleHref(s)+'" aria-label="'+esc(d.name+': '+s.card+' \u2014 sold for '+money(s.price))+'">';
   return '<article class="card sale'+(one?' one':au?' au':'')+'" style="--tc:'+tc(d.color)+';--tct:'+tct(d.color)+'">'+open+tileHtml(d,!!s.img)+imgHtml(s.img)+
+    (s.img&&s.imgNote?'<span class="repnote" title="'+esc(s.imgNote)+'">Another copy</span>':'')+
     (s.grade?'<span class="badge">'+esc(s.grade)+'</span>':'')+(one?'<span class="badge oo">1/1</span>':au?'<span class="badge au">'+esc(autoBadge(s.card))+'</span>':'')+'</a>'+
     '<div class="sale-b">'+(board?'<p class="sale-t" title="'+esc(s.card)+'">'+esc(shortCard(d,s.card))+'</p>':
     '<a class="sale-d" href="'+boardHref(d.id)+'">'+esc(d.name)+'</a>'+
