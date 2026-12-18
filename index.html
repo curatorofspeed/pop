@@ -2298,11 +2298,16 @@ renderRace();renderCalendar();renderReleases();renderDrivers();renderChecklists(
 (async()=>{
   /* Pop's own sales table: the shared driver_top10 view also carries F1 rows (mergeTop10 drops
      anything that isn't a Pop character), so it's only the fallback */
-  const all=await sbAll('/rest/v1/pop_sales?status=eq.approved&driver_id=not.is.null&price_usd=not.is.null&select=driver_id,title,grade,price_usd,sale_date,source,url,image_url&order=price_usd.desc');
+  /* plus the sold prices for the characters added from the set checklists: a static file the build writes
+     (tools/fetch_sales.py -> tools/build_data.js), same row shape as pop_sales */
+  const [all,extra]=await Promise.all([
+    sbAll('/rest/v1/pop_sales?status=eq.approved&driver_id=not.is.null&price_usd=not.is.null&select=driver_id,title,grade,price_usd,sale_date,source,url,image_url&order=price_usd.desc'),
+    D.extraSales?fetch(D.extraSales).then(r=>r.ok?r.json():null).catch(()=>null):Promise.resolve(null)]);
   ARCHIVE_FULL=Array.isArray(all);
   const top=ARCHIVE_FULL?all:await sbGet('/rest/v1/driver_top10?select=*');
-  if(Array.isArray(top))top.forEach(r=>{if(r)r.image_url=okImg(r.image_url);});
-  mergeTop10(top);
+  const rows=(Array.isArray(top)?top:[]).concat(Array.isArray(extra)?extra:[]);
+  rows.forEach(r=>{if(r)r.image_url=okImg(r.image_url);});
+  mergeTop10(rows);
   DATA.live=top?'live':'curated';
   buildSales();
   renderAll();

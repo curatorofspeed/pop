@@ -61,8 +61,32 @@ const ids = new Set(state.drivers.map(d => d.id));
 for (const r of races) for (const id of r.watch || []) if (!ids.has(id)) throw new Error('RACES ' + r.id + ' watches unknown character ' + id);
 for (const id of Object.keys(checklistPages)) if (!ids.has(id)) throw new Error('CHECKLIST_PAGES has unknown character ' + id);
 
+// photos and links for curated sales, found on Goldin / Fanatics by tools/find_images.py (the same sale, never another copy)
+const imgFile = path.join(__dirname, 'data', 'sale_images.json');
+const saleImg = fs.existsSync(imgFile) ? JSON.parse(fs.readFileSync(imgFile, 'utf8')) : {};
+const imgFor = (did, e) => saleImg[did + '|' + Math.round(Number(e.price)) + '|' + (e.date || '')] || null;
+
+// sold prices for the characters added from the set checklists (tools/fetch_sales.py, reviewed): published as a
+// static file next to the site and merged with the database's rows in the browser, like the curated records
+const stagedFile = path.join(__dirname, 'data', 'staged_sales.json');
+let extraSales = '';
+if (fs.existsSync(stagedFile)) {
+  const staged = JSON.parse(fs.readFileSync(stagedFile, 'utf8'));
+  const rows = [];
+  for (const id of Object.keys(staged).sort()) {
+    if (!state.drivers.some(d => d.id === id)) throw new Error('staged_sales.json: unknown character ' + id);
+    for (const x of staged[id]) rows.push({ driver_id: id, title: x.title, grade: x.grade, price_usd: x.price, sale_date: x.date,
+      source: x.source, url: x.url, image_url: x.img });
+  }
+  const body = JSON.stringify(rows);
+  fs.mkdirSync(path.join(root, 'data'), { recursive: true });
+  fs.writeFileSync(path.join(root, 'data', 'sales.json'), body);
+  extraSales = '/data/sales.json?v=' + require('crypto').createHash('sha1').update(body).digest('hex').slice(0, 10);
+}
+
 const out = {
   generatedFrom: 'hub.html',
+  extraSales,
   seedVersion,
   supabaseUrl: stringConst('SUPABASE_URL'),
   supabaseAnonKey: stringConst('SUPABASE_ANON_KEY'),
@@ -72,12 +96,13 @@ const out = {
     color: d.color || '', tier: d.tier || null, record: d.record || null,
     top10: (d.top10 || []).map(e => ({
       card: e.card || '', grade: e.grade || '', price: e.price, date: e.date || '',
-      source: e.source || '', url: e.url || '', img: e.img || ''
+      source: e.source || '', url: e.url || (imgFor(d.id, e) || {}).url || '', img: e.img || (imgFor(d.id, e) || {}).img || ''
     }))
   })),
   feed: (state.feed || []).map(f => ({
     driver: f.driver, card: f.card || '', grade: f.grade || '', price: f.price,
-    date: f.date || '', source: f.source || ''
+    date: f.date || '', source: f.source || '',
+    url: f.url || (imgFor(f.driver, f) || {}).url || '', img: f.img || (imgFor(f.driver, f) || {}).img || ''
   })),
   releases: races.map(r => {
     // a set checklist page, once tools/build_sets.js has written it
