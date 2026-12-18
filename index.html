@@ -595,9 +595,9 @@ select,.field{font:inherit;color:var(--txt);background:var(--panel);border:1px s
   .search kbd{display:none}
   main{padding:20px 16px 32px}
   .foot{padding:20px 16px calc(96px + env(safe-area-inset-bottom))}
-  .tabbar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--panel);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+  .tabbar{display:grid;grid-template-columns:repeat(7,minmax(40px,auto));justify-content:space-between;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--panel);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
   .tabbar a{display:grid;justify-items:center;gap:3px;padding:6px 2px;text-decoration:none;color:var(--muted);font:600 10px var(--sans);border-radius:10px}
-  .tabbar a{padding:6px 0;font-size:min(10px,2.55vw);letter-spacing:-.01em;white-space:nowrap}   /* seven tabs: "Checklists" fits a 320px phone */
+  .tabbar a{padding:6px 0;font-size:min(10px,2.55vw);letter-spacing:-.01em;white-space:nowrap}   /* seven tabs, each as wide as its label (40px+ to tap): "Characters" and "Checklists" fit a 320px phone */
   .tabbar svg{width:21px;height:21px}
   .tabbar a[aria-current="page"]{color:var(--txt)}
   .tabbar a[aria-current="page"] svg{color:var(--red)}
@@ -740,7 +740,6 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
 .dsets{margin:10px 0 0;font-size:13px;line-height:1.7}.dsets .label{margin-right:6px}.dsets a{color:var(--gold);text-decoration:none;font-weight:600}.dsets a:hover{text-decoration:underline}
 .crow .nm a{color:inherit;text-decoration:none}.crow .nm a:hover{text-decoration:underline}
 .crow .nm .tag-rec{margin-left:4px}
-@media (max-width:900px){.tabbar{grid-template-columns:repeat(6,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -749,6 +748,7 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-overview" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
   <symbol id="i-sales" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></symbol>
+  <symbol id="i-auctions" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2"/><path d="M9 2h6"/></symbol>
   <symbol id="i-drivers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></symbol>
   <symbol id="i-checklists" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6h11M10 12h11M10 18h11"/><path d="M3 6l1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17"/></symbol>
   <symbol id="i-sets" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="12" height="16" rx="2"/><path d="M8 21h10a2 2 0 0 0 2-2V7"/></symbol>
@@ -769,6 +769,7 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
       <div class="side-nav">
         <a data-nav="overview" href="#overview"><svg><use href="#i-overview"/></svg>Overview</a>
         <a data-nav="sales" href="#sales"><svg><use href="#i-sales"/></svg>Sales archive</a>
+        <a data-nav="auctions" href="#auctions"><svg><use href="#i-auctions"/></svg>Live auctions</a>
         <a data-nav="ones" href="#ones"><svg><use href="#i-ones"/></svg>One of ones</a>
         <a data-nav="autos" href="#autos"><svg><use href="#i-autos"/></svg>Autographs</a>
         <a data-nav="drivers" href="#characters"><svg><use href="#i-drivers"/></svg>Characters</a>
@@ -830,6 +831,11 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
             <ol id="holders"></ol>
           </section>
         </div>
+
+        <section class="sec" id="ovAuctionsSec" aria-labelledby="h-ova" hidden>
+          <div class="sec-h"><h2 id="h-ova">On the block</h2><span class="label" id="ovaSub"></span><a class="more" href="#auctions">All live auctions &rarr;</a></div>
+          <div class="card blk" id="ovAuctions"></div>
+        </section>
 
         <section class="sec" aria-labelledby="h-land">
           <div class="sec-h"><h2 id="h-land">Landmark sales</h2><a class="more" href="#sales">Sales archive &rarr;</a></div>
@@ -914,6 +920,38 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
         <div id="sdBody"></div>
       </section>
 
+      <section data-view="lot" aria-labelledby="h-lot" hidden>
+        <a class="back" id="ldBack" href="#auctions">&larr; Live auctions</a>
+        <div id="ldBody"></div>
+      </section>
+
+      <!-- ===== LIVE AUCTIONS ===== -->
+      <section data-view="auctions" aria-labelledby="h-auctions" hidden>
+        <div class="view-head">
+          <div>
+            <p class="eyebrow">On the block right now</p>
+            <h1 id="h-auctions" tabindex="-1">Live auctions</h1>
+            <p class="lede">Live Goldin and eBay lots for the Index&rsquo;s characters, with current bids and closing times. Goldin&rsquo;s bids refresh every few minutes, eBay&rsquo;s about once an hour &mdash; confirm on the auction page before you bid.</p>
+          </div>
+          <a class="btn ghost" id="auctEbay" href="#" target="_blank" rel="noopener sponsored">More auctions on eBay &nearr;</a>
+        </div>
+        <div class="toolbar">
+          <div class="chips" role="group" aria-label="Filter by auction house" id="auctSources"></div>
+          <span class="grow"></span>
+          <label class="vh" for="auctDriver">Filter by character</label>
+          <select id="auctDriver"><option value="all">All characters</option></select>
+          <label class="vh" for="auctSort">Sort auctions</label>
+          <select id="auctSort">
+            <option value="ending">Ending soonest</option>
+            <option value="bid">Highest bid</option>
+            <option value="bids">Most bids</option>
+          </select>
+        </div>
+        <p class="count" id="auctCount" aria-live="polite">Loading auctions&hellip;</p>
+        <div class="grid-cards" id="auctGrid"></div>
+        <div class="center"><button type="button" class="btn ghost more-btn" id="auctMore" hidden>Show more</button></div>
+      </section>
+
       <!-- ===== CHARACTERS ===== -->
       <section data-view="drivers" aria-labelledby="h-drivers" hidden>
         <div class="view-head">
@@ -967,6 +1005,10 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
               </table></div>
             </details>
           </div>
+        </section>
+        <section class="sec" id="dAuctSec" hidden aria-labelledby="h-dauct">
+          <div class="sec-h"><h2 id="h-dauct">Live auctions</h2><a class="more" href="#auctions" id="dAuctAll">All live lots &rarr;</a></div>
+          <div class="grid-cards" id="dAuctions"></div>
         </section>
         <section class="sec" id="dOnesSec" hidden aria-labelledby="h-dones">
           <div class="sec-h"><h2 id="h-dones">One of ones</h2><span class="sec-h-r"><span class="label" id="dOnesSub"></span><a class="more" href="#ones">All 1/1s &rarr;</a></span></div>
@@ -1104,6 +1146,7 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
 <nav class="tabbar" aria-label="Sections">
   <a data-nav="overview" href="#overview"><svg aria-hidden="true"><use href="#i-overview"/></svg>Overview</a>
   <a data-nav="sales" href="#sales"><svg aria-hidden="true"><use href="#i-sales"/></svg>Sales</a>
+  <a data-nav="auctions" href="#auctions"><svg aria-hidden="true"><use href="#i-auctions"/></svg>Auctions</a>
   <a data-nav="ones" href="#ones"><svg aria-hidden="true"><use href="#i-ones"/></svg>1/1s</a>
   <a data-nav="autos" href="#autos"><svg aria-hidden="true"><use href="#i-autos"/></svg>Autos</a>
   <a data-nav="drivers" href="#characters"><svg aria-hidden="true"><use href="#i-drivers"/></svg>Characters</a>
@@ -1242,7 +1285,7 @@ function imgHtml(src){
 function refade(el){if(!el)return;el.classList.remove('refade');void el.offsetWidth;el.classList.add('refade');}
 
 /* ---------- data ---------- */
-const DATA={sales:[],auctions:[],live:'loading',topByDriver:{}};
+const DATA={sales:[],auctions:[],live:'loading',auctLoad:'loading',topByDriver:{}};
 
 /* A few auction-house titles arrive double-encoded (UTF-8 read as Windows-1252, so an en dash
    shows as three characters). Repair those sequences for display; the database rows stay as they are. */
@@ -1422,14 +1465,41 @@ function cardSpec(s){
   return {head:head||t,year,num,serial:ser?ser[1]+'/'+ser[2]:'',run,line,set,
     rookie:/\brookie\b|\bRC\b/i.test(t),auto:/autograph|\bsigned\b|\bauto\b/i.test(t),patch:/patch|race-used|relic|swatch/i.test(t)};
 }
-/* "the same card": driver + year + product/parallel line + card number + print run.
-   Different copies of a /5 share it; a 1/1 Padparadscha and a /5 Red never do. */
+/* "the same card": character + year + card number + print run + the title's own words (set and parallel),
+   read from the whole title in any order. Listings word the same card differently (eBay puts the parallel after
+   the number, Goldin before it), so grades, serials, seller codes and the character's own name are left out;
+   when in doubt two titles stay apart -- a wrong "last copy sold" is worse than none. */
+const CK_STOP=new Set(('psa bgs sgc cgc tag hga csg beckett gem mint mt nm ex vg pristine black label auth authentic dna '+
+  'pop low rare graded slab card cards rc rookie the a an of and with w new hot invest read see look nice sharp centered '+
+  'sp ssp numbered serial serialized topps f1 formula one edition as color match pwcc goldin ebay heritage fanatics nrmt nmmt').split(' '));
+CK_STOP.delete('black');   // a parallel colour ("Black Refractor"), not only "Black Label"
+const CK_GRADE=/\b(?:PSA|BGS|SGC|CGC|TAG|HGA|CSG|Beckett)\b(?:\s*\/\s*DNA)?(?:[\s-]+(?:GEM|MINT|MT|NM|EX|VG|PRISTINE|BLACK LABEL|AUTH(?:ENTIC)?|DNA))*(?:[\s-]+\d{1,2}(?:\.5)?)?(?:\s*\(\s*(?:AUTO|DNA)\s*\d{1,2}\s*\))?/gi;
+function ckRun(t){
+  const m=t.match(/(?:^|[\s(#])(?:\d{1,4})?\s*\/\s*(\d{1,4})(?=[\s),]|$)/);
+  return m?+m[1]:0;
+}
 function compKey(d,card){
   const c=cardSpec({card});
-  if(!d||!c.num||!c.year)return '';
-  /* word order and filler vary between listings ("Sapphire Edition F1" / "F1 Sapphire Edition") */
-  const words=[...new Set(c.line.toLowerCase().replace(/[^a-z0-9]+/g,' ').split(' ').filter(w=>w&&!/^(f1|formula|one|1|edition|card|cards|the)$/.test(w)))].sort().join(' ');
-  return [d.id,c.year,words,c.num.toLowerCase(),c.run].join('|');
+  if(!d||!c.num)return '';
+  let t=' '+String(card||'')+' ';
+  const ym=t.match(/(?<![\/#\d])(?:19[5-9]\d|20[0-3]\d)(?!\d)/);
+  if(!ym)return '';
+  const run=ckRun(t);
+  const numRe=new RegExp('#\\s*'+c.num.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?![A-Za-z0-9])','i');
+  /* titles cut off mid-word ("... - PS", "(#04") leave fragments that aren't part of the card */
+  t=t.replace(/\s[-\u2013\u2014]\s*\S{0,4}\s*$/,' ').replace(/\(#?\d{1,4}\s*$/,' ');
+  t=t.replace(ym[0],' ').replace(numRe,' ').replace(/\bMBA(?:\s+Gold)?(?:\s+Diamond)?(?:\s+Certified)?\b/gi,' ').replace(CK_GRADE,' ').replace(/\bpop\s*\d+\b/gi,' ')
+     .replace(/\(?#?\s*\d{0,4}\s*\/\s*\d{1,4}\)?/g,' ').replace(/#\s*'?\s*d\b/gi,' ').replace(/#\d{1,4}\b/g,' ').replace(/['\u2019]s\b/gi,'');
+  const name=new Set(String(d.name||'').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean));
+  const words=new Set();
+  for(const tok of t.toLowerCase().split(/[^a-z0-9]+/)){
+    if(!tok||/^[a-z]{1,2}\d{3,}$/.test(tok))continue;          // seller codes: Q7872, PI08...
+    for(let w of tok.replace(/([a-z])(\d)/g,'$1 $2').replace(/(\d)([a-z])/g,'$1 $2').split(' ')){
+      if(w==='ref')w='refractor';
+      if(w.length>1&&!CK_STOP.has(w)&&!name.has(w))words.add(w);   // single letters: cut-off words ("NM-M", "- P")
+    }
+  }
+  return [d.id,ym[0],[...words].sort().join(' '),c.num.toLowerCase(),run].join('|');
 }
 function headline(d,head){
   const esc_=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
@@ -1441,7 +1511,7 @@ function headline(d,head){
   return h.length>=8?h:head;
 }
 let currentSale=null,saleFrom='#sales',pendingArt=null;
-const DETAIL={sale:'Sale'};
+const DETAIL={sale:'Sale',lot:'Live lot'};
 const scrollMem={},routeKey=(v,drv,sid)=>v==='driver'?drv:DETAIL[v]?v+'/'+sid:v;
 /* The archive carries each driver's top-10 board. A sale page fetches the driver's full
    approved history (anon can read status=approved rows) so copies, rank and "more" cover
@@ -1521,11 +1591,15 @@ function fillSaleContext(s){
   const key=compKey(d,s.card);
   const comps=key?mine.filter(x=>x!==s&&compKey(x.d,x.card)===key).sort((a,b)=>dateKey(b.date).localeCompare(dateKey(a.date))):[];
   const more=mine.filter(x=>x!==s&&!comps.includes(x)).slice(0,8);
+  /* the same card on the block right now, else the character's other live lots */
+  const liveSame=key?DATA.auctions.filter(a=>compKey(byId[a.driver_id],a.title)===key).sort(byEnd):[];
+  const liveDrv=DATA.auctions.filter(a=>a.driver_id===d.id&&!liveSame.includes(a)).sort(byEnd);
   const ctx=[];
   if(mine.length>1&&rank>0)ctx.push(rank===1?'The biggest of '+mine.length+' '+esc(ln)+' sales on file':'#'+rank+' of '+mine.length+' '+esc(ln)+' sales on file');
   if(all>20&&pct<=25)ctx.push('Top '+pct+'% of all '+all.toLocaleString('en-US')+' sales on the Index');
   if(comps.length){const hi=comps.reduce((a,x)=>x.price>a.price?x:a,comps[0]);
     ctx.push(comps.length+' other cop'+(comps.length===1?'y':'ies')+' of this card on file'+(hi.price!==s.price?' — '+(hi.price>s.price?'top':'next best')+' '+money(hi.price)+(hi.grade?' ('+esc(hi.grade)+')':''):''));}
+  if(liveSame.length)ctx.push('Another copy is live right now'+(Number(liveSame[0].current_bid)>0?' — '+money(Number(liveSame[0].current_bid))+' current bid':''));
   const ul=$('#sdCtx'), rest=$('#sdRest');
   if(!ul||!rest)return;
   ul.innerHTML=ctx.map(x=>'<li>'+x+'</li>').join('');
@@ -1533,6 +1607,8 @@ function fillSaleContext(s){
   rest.innerHTML=
     (comps.length?'<section class="sec" aria-labelledby="h-sdcomp"><div class="sec-h"><h2 id="h-sdcomp">Same card, other copies</h2><span class="label">'+comps.length+' on file</span></div>'+
       '<div class="grid-cards">'+comps.slice(0,8).map(saleCard).join('')+'</div></section>':'')+
+    (liveSame.length||liveDrv.length?'<section class="sec" aria-labelledby="h-sdlive"><div class="sec-h"><h2 id="h-sdlive">'+(liveSame.length?'This card is live now':'Live '+esc(ln)+' auctions')+'</h2><a class="more" href="#auctions" data-auct-go="'+esc(d.id)+'">All live '+esc(ln)+' lots &rarr;</a></div>'+
+      '<div class="grid-cards">'+liveSame.concat(liveDrv).slice(0,4).map(x=>auctionCard(x)).join('')+'</div></section>':'')+
     (more.length?'<section class="sec" aria-labelledby="h-sdmore"><div class="sec-h"><h2 id="h-sdmore">More '+esc(ln)+' cards</h2><a class="more" href="'+boardHref(d.id)+'">Full '+esc(ln)+' board &rarr;</a></div>'+
       '<div class="grid-cards">'+more.map(saleCard).join('')+'</div></section>':'');
 }
@@ -1984,6 +2060,8 @@ function renderDriverBoard(d){
   const links=[];
   if(cl)links.push('<a class="btn" href="/'+esc(cl)+'">Collection checklist</a>');
   if(sales.length>top.length)links.push('<a class="btn ghost" href="#sales" data-sales-go="'+esc(d.id)+'">All '+sales.length+' sales &rarr;</a>');
+  const auctions=DATA.auctions.filter(a=>a.driver_id===d.id).sort(byEnd);
+  if(auctions.length)links.push('<button type="button" class="btn ghost" data-jump="dAuctSec">'+auctions.length+' live lot'+(auctions.length===1?'':'s')+' &darr;</button>');
   $('#dLinks').innerHTML=links.join('');
   $('#dShopName').textContent=nm;
   $('#dEbay').innerHTML=ebayTiles(d,{tag:'board'});
@@ -1997,6 +2075,9 @@ function renderDriverBoard(d){
   $('#dTiles').innerHTML=tiles.map(x=>'<div class="card kpi"><div class="label">'+x[0]+'</div><div class="kpi-v">'+x[1]+'</div><div class="kpi-s">'+x[2]+'</div></div>').join('');
 
   renderSalesChart(d);
+  $('#dAuctSec').hidden=!auctions.length;
+  $('#dAuctions').innerHTML=auctions.slice(0,8).map(a=>auctionCard(a,{board:1})).join('');
+  const aa=$('#dAuctAll');aa.dataset.auctGo=d.id;aa.innerHTML=(auctions.length>8?'All '+auctions.length+' '+esc(nm)+' lots':'All live lots')+' &rarr;';
   renderOnes(d);
   renderAutos(d);
   $('#dTopSub').textContent=top.length?top.length+' biggest on file':'';
@@ -2008,6 +2089,283 @@ function renderDriverBoard(d){
     '<div class="p">'+money(s.price)+'</div></a>').join('');
   $('#dRecentAll').innerHTML=sales.length>top.length+recent.length?'<a href="#sales" data-sales-go="'+esc(d.id)+'">All '+sales.length+' '+esc(nm)+' sales &rarr;</a>':'';
   if(fresh)['#dHead','#dTiles','#dTop10'].forEach(s=>refade($(s)));
+}
+
+/* ---------- live auctions ----------
+   /api/live (api/live.js): Goldin and eBay lots for the Index's characters, matched by the same rules as
+   every sale on file. Goldin's bids are read on each refresh (the edge keeps the answer 3 minutes); eBay's
+   come from an hourly sweep. Lots carry ends_at; one ticker updates every clock on the page once a second
+   and idles while the tab is hidden. */
+const endMs=a=>{const t=a&&a.ends_at?Date.parse(a.ends_at):NaN;return isNaN(t)?null:t;};
+const endKey=a=>{const t=endMs(a);return t!==null?t:Date.parse(String(a&&a.ends_on||'9999-12-31').slice(0,10)+'T23:59:59Z');};
+const byEnd=(a,b)=>endKey(a)-endKey(b)||(Number(b.current_bid)||0)-(Number(a.current_bid)||0);
+function leftText(ms,short){
+  if(ms<=0)return 'Closing now';
+  const t=Math.floor(ms/1000),d=Math.floor(t/86400),h=Math.floor(t%86400/3600),m=Math.floor(t%3600/60),sec=t%60,p=n=>String(n).padStart(2,'0');
+  if(d>=2)return d+'d '+h+'h';
+  if(d===1)return '1d '+h+'h'+(short?'':' '+p(m)+'m');
+  if(h)return h+'h '+p(m)+'m'+(short?'':' '+p(sec)+'s');
+  return m+'m '+p(sec)+'s';
+}
+const closeTime=a=>{const t=endMs(a);return t===null?'':new Date(t).toLocaleString('en-US',{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});};
+function clockHtml(a,short,cls){
+  const t=endMs(a); if(t===null)return '';
+  const left=t-Date.now();
+  return '<time class="tick'+(cls?' '+cls:'')+(left<36e5?' urgent':'')+(left<=0?' done':'')+'" datetime="'+esc(a.ends_at)+'" data-ends="'+t+'"'+(short?' data-short="1"':'')+' title="Closes '+esc(closeTime(a))+'">'+esc(leftText(left,short))+'</time>';
+}
+/* a card's ends line: a ticking clock inside 48 hours, the date wording otherwise */
+function endsLabel(a){
+  const t=endMs(a);
+  return t!==null&&t-Date.now()<1728e5?(t-Date.now()<=0?clockHtml(a,true):'Ends in '+clockHtml(a,true)):esc(endsText(a.ends_on));
+}
+const endsShort=iso=>{const n=daysUntil(iso);return n<=0?'Ends today':n===1?'Ends tomorrow':'Ends '+fmtDate(iso).replace(/,\s*\d{4}$/,'');};
+/* Goldin shows an unbid lot at $0 */
+const bidMoney=a=>Number(a.current_bid)>0?money(Number(a.current_bid)):'No bids yet';
+const liveTitle=a=>Number(a.current_bid)>0?'live at '+money(Number(a.current_bid)):'live, no bids yet';
+const bidsText=a=>{const n=Number(a.bids)||0;return n+' bid'+(n===1?'':'s');};
+let tickT=0;
+function startTicker(){
+  if(tickT)return;
+  tickT=setInterval(()=>{
+    if(document.hidden)return;
+    const now=Date.now();
+    document.querySelectorAll('time.tick[data-ends]').forEach(el=>{
+      const left=+el.dataset.ends-now, txt=leftText(left,!!el.dataset.short);
+      if(el.textContent!==txt)el.textContent=txt;
+      el.classList.toggle('urgent',left<36e5);el.classList.toggle('done',left<=0);
+    });
+  },1000);
+}
+function ebaySearch(name){
+  const q=encodeURIComponent(name?name+' card':'trading card');
+  return wrapEbay('https://www.ebay.com/sch/i.html?_nkw='+q+'&_sacat=183050&LH_Auction=1&_sop=1');
+}
+async function loadLive(){
+  const r=await timeout(fetch('/api/live').catch(()=>null),20000);
+  if(!r||!r.ok)return null;
+  const j=await r.json().catch(()=>null);
+  return j&&Array.isArray(j.lots)?j:null;
+}
+/* an eBay auction is over at its end time; a Goldin lot can run on in extended bidding, so it keeps an hour */
+const keepLive=lots=>lots.filter(a=>{
+  if(!byId[a.driver_id]||!a.url)return false;
+  const t=endMs(a);return t===null||t>Date.now()-(normSource(a.source)==='eBay'?0:36e5);
+});
+
+/* ---------- live bid refresh ----------
+   While a Goldin lot is within 90 minutes of closing (or closed under 30 minutes ago), re-read the feed
+   every 2.5 minutes and update what's on screen; otherwise every 15 minutes (new lots, closed eBay lots),
+   paused while the tab is hidden. eBay lots move with the hourly sweep, so they don't speed it up. */
+const POLL_MS=150e3,POLL_BEFORE=90*60e3,POLL_AFTER=30*60e3,IDLE_MS=15*60e3;
+let pollT=null;
+const liveRefreshed=a=>normSource(a&&a.source)==='Goldin';
+const inPollWindow=a=>{if(!liveRefreshed(a))return false;const t=endMs(a);if(t===null)return false;const d=t-Date.now();return d<POLL_BEFORE&&d>-POLL_AFTER;};
+function schedulePoll(){
+  clearTimeout(pollT);pollT=null;
+  if(DATA.auctions.some(inPollWindow)){pollT=setTimeout(pollBids,POLL_MS);return;}
+  /* nothing closing yet: re-read in 15 minutes, or wake sooner when a Goldin lot enters the window */
+  const now=Date.now(),next=DATA.auctions.filter(liveRefreshed).map(endMs).filter(t=>t!==null&&t-POLL_BEFORE>now).sort((x,y)=>x-y)[0];
+  const soon=next?next-POLL_BEFORE-now+1000:Infinity;
+  pollT=soon<IDLE_MS?setTimeout(schedulePoll,soon):setTimeout(pollBids,IDLE_MS);
+}
+async function pollBids(){
+  if(document.hidden){schedulePoll();return;}
+  const j=await loadLive();
+  if(j){
+    const before=new Map(DATA.auctions.map(a=>[lotId(a),a]));
+    const next=keepLive(j.lots);
+    const changed=next.length!==before.size||next.some(a=>{const b=before.get(lotId(a));return !b||b.current_bid!=a.current_bid||b.bids!=a.bids||b.ends_at!=a.ends_at;});
+    if(changed){DATA.auctions=next;refreshLive(before);}
+  }
+  schedulePoll();
+}
+function refreshLive(before){
+  if(current==='lot'){
+    const a=DATA.auctions.find(x=>lotId(x)===currentSale);
+    if(!a){renderLotDetail(currentSale);}                       /* closed while watching: the ended view takes over */
+    else{
+      const old=before.get(currentSale), bid=$('#ldBid'), bids=$('#ldBids');
+      if(bid&&old&&old.current_bid!=a.current_bid){bid.textContent=bidMoney(a);bid.classList.remove('bump');void bid.offsetWidth;bid.classList.add('bump');}
+      document.title=document.title.replace(/live(?: at \$[\d,]+|, no bids yet)/,liveTitle(a));
+      if(bids)bids.textContent=bidsText(a);
+      if(old&&old.ends_at!=a.ends_at)renderLotDetail(currentSale);   /* extended bidding moved the close */
+      const pl=$('#ldPoll');if(pl)pl.hidden=!inPollWindow(a);
+    }
+  }
+  renderOvAuctions();
+  if(current==='auctions')renderAuctions();
+  if(current==='driver'&&currentDriver)renderDriverBoard(byId[currentDriver]);
+}
+
+/* ---------- every live lot gets a page (#lot/<id>): character + a hash of the listing's link ---------- */
+const lotId=a=>a.lot_id||(a.lot_id=a.driver_id+'-'+hash36(a.url||(a.title+'|'+a.ends_on)));
+const lotHref=a=>'#lot/'+lotId(a);
+function lotEnds(a){
+  if(!a.ends_on)return '';
+  const n=daysUntil(a.ends_on);
+  return (n<=0?'Ends today':n===1?'Ends tomorrow':'Ends in '+n+' days')+' \u00b7 '+fmtDate(a.ends_on);
+}
+function renderLotDetail(id){
+  const box=$('#ldBody');
+  $('#crumb').textContent='Live lot';
+  const a=DATA.auctions.find(x=>lotId(x)===id);
+  if(!a){
+    const loading=DATA.auctLoad==='loading';
+    box.innerHTML='<div class="card sd-empty"'+(loading?' aria-busy="true"':'')+'>'+
+      '<h1 id="h-lot" tabindex="-1">'+(loading?'Loading this lot\u2026':'This auction has ended')+'</h1>'+
+      (loading?'':'<p class="lede" style="margin:10px auto 18px">It has closed or been withdrawn, so it\u2019s no longer in the live feed.</p><a class="btn" href="#auctions">Browse live auctions</a>')+'</div>';
+    document.title=(loading?'Loading lot':'Auction ended')+' \u00b7 Pop Card Index';
+    return;
+  }
+  const d=byId[a.driver_id], s={d,card:a.title,grade:gradeOf(a.title,a.grade),price:Number(a.current_bid)||0,url:a.url,img:a.image_url};
+  const c=cardSpec(s), href=a.url?wrapEbay(a.url):'', src=normSource(a.source)||'Goldin';
+  const cl=D.checklistPages[d.id], ln=lastName(d.name);
+  const spec=[c.year,c.num?'#'+c.num:'',c.run===1?'1/1':c.serial?c.serial:'',s.grade].filter(Boolean).map(x=>'<li>'+esc(x)+'</li>')
+    .concat([c.rookie?'<li class="hl">Rookie</li>':'',c.auto?'<li class="hl">Autograph</li>':'',c.patch?'<li class="hl">Patch</li>':'',c.run===1?'<li class="hl">One of one</li>':'']).join('');
+  box.innerHTML='<div class="sd" style="--tc:'+tc(d.color)+';--tct:'+tct(d.color)+'">'+
+    '<div class="card sd-media"><div class="media sd-art" id="ldArt">'+tileHtml(d,!!s.img)+
+      (s.img?'<img src="'+esc(s.img)+'" alt="'+esc(d.name+' \u2014 '+c.head)+'" decoding="async" onerror="this.previousElementSibling.hidden=false;this.remove()">':'')+
+      (s.grade?'<span class="badge">'+esc(s.grade)+'</span>':'')+'<span class="badge r hot">Live</span></div></div>'+
+    '<div class="sd-info">'+
+      '<a class="team-pill" href="'+boardHref(d.id)+'"><span class="dot"></span>'+esc(d.name)+' \u00b7 '+esc(d.team)+'</a>'+
+      '<h1 id="h-lot" tabindex="-1">'+esc(headline(d,c.head))+'</h1>'+
+      (spec?'<ul class="sd-spec" aria-label="Card details">'+spec+'</ul>':'')+
+      '<div class="card sd-price"><span class="ld-live">Live on '+esc(src)+'</span>'+
+        '<span class="label" style="margin-top:6px">Current bid</span><span class="sd-p" id="ldBid">'+bidMoney(a)+'</span>'+
+        '<span class="sd-when"><span id="ldBids">'+bidsText(a)+'</span>'+(endMs(a)!==null?' \u00b7 <span class="ld-close">Closes in '+clockHtml(a,false)+'</span> \u00b7 '+esc(closeTime(a)):a.ends_on?' \u00b7 <span class="ld-ends">'+esc(lotEnds(a))+'</span>':'')+'</span></div>'+
+      '<p class="ld-poll" id="ldPoll"'+(inPollWindow(a)?'':' hidden')+'><span class="dot" aria-hidden="true"></span>Refreshing every few minutes until the close</p>'+
+      '<ul class="sd-ctx" id="ldCtx" hidden></ul>'+
+      '<div class="btn-row">'+
+        (href?'<a class="btn" href="'+esc(href)+'" target="_blank" rel="noopener'+(isEbay(href)?' sponsored':'')+'">Bid on '+esc(src)+' &nearr;</a>':'')+
+        '<a class="btn ghost" href="'+boardHref(d.id)+'">'+esc(ln)+' board &rarr;</a>'+
+        (cl?'<a class="btn ghost" href="/'+esc(cl)+'">'+esc(ln)+' checklist</a>':'')+
+      '</div>'+
+      (c.head!==s.card?'<p class="sd-title"><span class="label">Listing title</span><br>'+esc(String(a.title||'').trim())+'</p>':'')+
+      '<p class="sd-note">'+(src==='Goldin'?'The Index reads Goldin\u2019s bids every few minutes':'The Index sweeps '+esc(src)+'\u2019s auctions about once an hour')+
+        ', so the bid above can trail the live one. '+esc(src)+' has the live bid and the final close.</p>'+
+    '</div></div>'+ebayPanel(d,{id:'h-ldshop',tag:'lot',card:a.title})+'<div id="ldRest"></div>';
+  document.title=d.name+' \u2014 '+c.head+' \u00b7 '+liveTitle(a)+' | Pop Card Index';
+  fillLotContext(a,s);
+  refade(box);
+  if(!DRV_EXTRA[d.id])loadDriverSales(d.id).then(()=>{if(current==='lot'&&currentSale===id)fillLotContext(a,s);});
+}
+/* what the Index knows that the auction page doesn't: what this exact card has sold for */
+function fillLotContext(a,s){
+  const d=s.d, ln=lastName(d.name);
+  const key=compKey(d,a.title);
+  const sold=allDriverSales(d);
+  const comps=key?sold.filter(x=>compKey(x.d,x.card)===key).sort((x,y)=>dateKey(y.date).localeCompare(dateKey(x.date))):[];
+  const others=DATA.auctions.filter(x=>x!==a&&x.driver_id===d.id).sort(byEnd);
+  const liveRank=DATA.auctions.filter(x=>x.driver_id===d.id).sort((x,y)=>y.current_bid-x.current_bid).indexOf(a)+1;
+  const recent=sold.filter(x=>x.date&&!comps.includes(x)).sort((x,y)=>dateKey(y.date).localeCompare(dateKey(x.date))).slice(0,8);
+  const ctx=[];
+  if(comps.length){
+    const last=comps[0];
+    ctx.push('Last copy sold for <b>'+money(last.price)+'</b>'+(last.grade?' ('+esc(last.grade)+')':'')+(last.date?' on '+esc(fmtDate(last.date)):''));
+    if(comps.length>1){const ps=comps.map(x=>x.price);ctx.push(comps.length+' copies on file, '+money(Math.min(...ps))+' to '+money(Math.max(...ps)));}
+    if(s.price>0&&last.price>0)ctx.push('Current bid is '+Math.round(s.price/last.price*100)+'% of the last sale');
+  }else ctx.push('No completed sale of this exact card on file yet');
+  if(others.length)ctx.push(liveRank===1?'The top live '+esc(ln)+' lot by current bid':'#'+liveRank+' of '+(others.length+1)+' live '+esc(ln)+' lots by current bid');
+  const ul=$('#ldCtx'), rest=$('#ldRest');
+  if(!ul||!rest)return;
+  ul.innerHTML=ctx.map(x=>'<li>'+x+'</li>').join('');
+  ul.hidden=!ctx.length;
+  rest.innerHTML=
+    (comps.length?'<section class="sec" aria-labelledby="h-ldcomp"><div class="sec-h"><h2 id="h-ldcomp">This card has sold for</h2><span class="label">'+comps.length+' on file</span></div>'+
+      '<div class="grid-cards">'+comps.slice(0,8).map(saleCard).join('')+'</div></section>':'')+
+    (others.length?'<section class="sec" aria-labelledby="h-ldmore"><div class="sec-h"><h2 id="h-ldmore">More live '+esc(ln)+' lots</h2><a class="more" href="#auctions" data-auct-go="'+esc(d.id)+'">All live '+esc(ln)+' lots &rarr;</a></div>'+
+      '<div class="grid-cards">'+others.slice(0,4).map(x=>auctionCard(x)).join('')+'</div></section>':'')+
+    (recent.length?'<section class="sec" aria-labelledby="h-ldrec"><div class="sec-h"><h2 id="h-ldrec">Recent '+esc(ln)+' sales</h2><a class="more" href="'+boardHref(d.id)+'">Full '+esc(ln)+' board &rarr;</a></div>'+
+      '<div class="grid-cards">'+recent.map(saleCard).join('')+'</div></section>':'');
+}
+function auctionCard(a,o){
+  const d=byId[a.driver_id], board=o&&o.board, ls=lotLastSale(a), g=gradeOf(a.title,a.grade);
+  return '<article class="card sale" style="--tc:'+tc(d.color)+';--tct:'+tct(d.color)+'">'+
+    '<a class="media" href="'+lotHref(a)+'" aria-label="'+esc(d.name+': '+String(a.title||'').trim()+' \u2014 live, current bid '+bidMoney(a))+'">'+
+    tileHtml(d,!!a.image_url)+imgHtml(a.image_url)+
+    (g&&g!=='Raw'?'<span class="badge">'+esc(g)+'</span>':'')+'<span class="badge r hot">Live</span></a>'+
+    '<div class="sale-b">'+(board?'<p class="sale-t" title="'+esc(a.title)+'">'+esc(shortCard(d,a.title))+'</p>':
+    '<a class="sale-d" href="'+boardHref(d.id)+'">'+esc(d.name)+'</a>'+
+    '<p class="sale-c" title="'+esc(a.title)+'">'+esc(a.title)+'</p>')+
+    (ls?'<p class="sale-x">Last copy sold <b>'+money(ls.price)+'</b>'+(ls.grade?' \u00b7 '+esc(ls.grade):'')+'</p>':'')+
+    '<div class="sale-f"><span><span class="label" style="display:block">Current bid \u00b7 '+esc(normSource(a.source))+'</span><span class="sale-p">'+bidMoney(a)+'</span></span>'+
+    '<span class="sale-m">'+bidsText(a)+'<br><span class="ends">'+endsLabel(a)+'</span></span></div></div></article>';
+}
+/* the most recent sale of the same card as a live lot, if the Index has one */
+function lotLastSale(a){
+  const d=byId[a.driver_id], key=d&&compKey(d,a.title);
+  if(!key)return null;
+  return allDriverSales(d).filter(x=>(x._ck===undefined?(x._ck=compKey(x.d,x.card)):x._ck)===key).sort((x,y)=>dateKey(y.date).localeCompare(dateKey(x.date)))[0]||null;
+}
+/* On the block: feature the biggest bid among the lots closing soonest, then the next five */
+function renderOvAuctions(){
+  const all=DATA.auctions.slice().sort(byEnd);
+  $('#ovAuctionsSec').hidden=!all.length;
+  if(!all.length)return;
+  /* the feature: the biggest bid among lots closing within a day of the first one */
+  const t0=endKey(all[0]);
+  const f=all.filter(a=>endKey(a)<=t0+864e5).sort((a,b)=>b.current_bid-a.current_bid)[0];
+  const rail=all.filter(a=>a!==f).slice(0,5);
+  const d=byId[f.driver_id], c=cardSpec({card:f.title}), grade=gradeOf(f.title,f.grade), href=f.url?wrapEbay(f.url):'';
+  const n=daysUntil(f.ends_on), last=lotLastSale(f);
+  const pct=last&&last.price>0&&Number(f.current_bid)>0?Math.round(Number(f.current_bid)/last.price*100):null;
+  $('#ovaSub').textContent=DATA.auctions.length.toLocaleString('en-US')+' live lots \u00b7 '+moneyShort(DATA.auctions.reduce((t,a)=>t+(Number(a.current_bid)||0),0))+' in current bids';
+  const box=$('#ovAuctions');
+  box.style.setProperty('--tc',tc(d.color));box.style.setProperty('--tct',tct(d.color));
+  box.innerHTML=
+    '<a class="media blk-art" href="'+lotHref(f)+'" aria-label="'+esc(d.name+': '+String(f.title||'').trim()+' \u2014 live, current bid '+bidMoney(f))+'">'+
+      tileHtml(d,!!f.image_url)+imgHtml(f.image_url)+(grade&&grade!=='Raw'?'<span class="badge">'+esc(grade)+'</span>':'')+'<span class="badge r hot">Live</span></a>'+
+    '<div class="blk-info">'+
+      (endMs(f)!==null
+        ?'<p class="blk-clock"><span class="ld-live">Closes in</span>'+clockHtml(f,false)+'<span class="blk-at">'+esc(closeTime(f))+'</span></p>'
+        :'<p class="blk-when">'+(n<=1?'<span class="ld-live">'+esc(endsShort(f.ends_on))+'</span>':esc(endsShort(f.ends_on)))+'<span>'+esc(fmtDate(f.ends_on))+'</span></p>')+
+      '<a class="team-pill" href="'+boardHref(d.id)+'" style="align-self:flex-start"><span class="dot"></span>'+esc(d.name)+' \u00b7 '+esc(d.team)+'</a>'+
+      '<h3 class="blk-name"><a href="'+lotHref(f)+'">'+esc(headline(d,c.head))+'</a></h3>'+
+      '<div class="blk-bid"><span class="label" style="width:100%">Current bid \u00b7 '+esc(normSource(f.source))+'</span><span class="blk-p">'+bidMoney(f)+'</span><span class="blk-n">'+bidsText(f)+'</span></div>'+
+      (last?'<div class="blk-comp"><p>Last copy sold for <b>'+money(last.price)+'</b>'+([last.grade,fmtDate(last.date)].filter(Boolean).length?' <span style="color:var(--muted)">('+esc([last.grade,fmtDate(last.date)].filter(Boolean).join(' \u00b7 '))+')</span>':'')+'</p>'+
+        (pct!=null?'<div class="meter" role="img" aria-label="Current bid is '+pct+'% of the last sale"><i style="width:'+Math.min(100,Math.max(2,pct))+'%"></i></div><p class="label" style="margin:0">'+(pct<100?'Bid at '+pct+'% of the last sale':pct===100?'Bid matches the last sale':(pct-100)+'% above the last sale')+'</p>':'')+'</div>':'')+
+      '<div class="btn-row"><a class="btn" href="'+lotHref(f)+'">View lot &rarr;</a>'+
+        (href?'<a class="btn ghost" href="'+esc(href)+'" target="_blank" rel="noopener'+(isEbay(href)?' sponsored':'')+'">Bid on '+esc(normSource(f.source)||'Goldin')+' &nearr;</a>':'')+'</div>'+
+    '</div>'+
+    (rail.length?'<div class="blk-rail"><p class="label" style="margin:0">Closing next</p><ol>'+rail.map(a=>{
+      const rd=byId[a.driver_id], rn=daysUntil(a.ends_on), rt=endMs(a);
+      return '<li><a class="blk-row" href="'+lotHref(a)+'" style="--tc:'+tc(rd.color)+';--tct:'+tct(rd.color)+'">'+
+        '<span class="blk-th">'+tileHtml(rd,!!a.image_url)+imgHtml(a.image_url)+'</span>'+
+        '<span class="blk-rw"><b>'+esc(lastName(rd.name))+'</b><span>'+esc(headline(rd,cardSpec({card:a.title}).head))+'</span></span>'+
+        '<span class="blk-rb"><b>'+bidMoney(a)+'</b><span'+((rt!==null?rt-Date.now()<864e5:rn<=0)?' class="today"':'')+'>'+(rt!==null?(rt-Date.now()<=0?'':'Ends in ')+clockHtml(a,true):esc(endsShort(a.ends_on)))+'</span></span></a></li>';
+    }).join('')+'</ol></div>':'');
+}
+
+const AV={driver:'all',sort:'ending',source:'all',limit:48};
+function renderAuctions(append){
+  /* sources first (Goldin / eBay), then a character drop-down listing who has lots under that source */
+  const srcN={};DATA.auctions.forEach(a=>{const k=normSource(a.source)||'Other';srcN[k]=(srcN[k]||0)+1;});
+  const srcs=Object.keys(srcN).sort((a,b)=>srcN[b]-srcN[a]);
+  if(AV.source!=='all'&&!srcN[AV.source])AV.source='all';
+  chips($('#auctSources'),srcs.length>1?[['all','All '+DATA.auctions.length.toLocaleString('en-US')]].concat(srcs.map(k=>[k,k+' '+srcN[k].toLocaleString('en-US')])):[],AV.source);
+  const bySrc=DATA.auctions.filter(a=>AV.source==='all'||normSource(a.source)===AV.source);
+  const drvN={};bySrc.forEach(a=>{drvN[a.driver_id]=(drvN[a.driver_id]||0)+1;});
+  const ids=Object.keys(drvN).map(id=>byId[id]).filter(Boolean).sort((a,b)=>a.name.localeCompare(b.name));
+  if(AV.driver!=='all'&&!drvN[AV.driver]&&byId[AV.driver]&&DATA.auctLoad!=='loading')ids.push(byId[AV.driver]);   /* keep a picked character selectable */
+  const sel=$('#auctDriver');
+  sel.innerHTML='<option value="all">All characters ('+ids.length+')</option>'+ids.map(d=>'<option value="'+esc(d.id)+'">'+esc(d.name)+' ('+(drvN[d.id]||0)+')</option>').join('');
+  sel.value=AV.driver;
+  let list=bySrc.filter(a=>AV.driver==='all'||a.driver_id===AV.driver);
+  list=list.slice().sort(AV.sort==='bid'?(a,b)=>b.current_bid-a.current_bid:AV.sort==='bids'?(a,b)=>(b.bids||0)-(a.bids||0):byEnd);
+  const d=byId[AV.driver];
+  $('#auctEbay').href=ebaySearch(d?d.name.split(/\s+[\u2014\u2013]\s+/)[0]:'');
+  if(DATA.auctLoad==='loading'){$('#auctCount').textContent='Loading auctions\u2026';return;}
+  if(!DATA.auctions.length){
+    $('#auctCount').textContent='Live auction feed unavailable';
+    $('#auctGrid').innerHTML='<div class="card empty" style="grid-column:1/-1">The auction feed didn\'t load. Browse <a href="'+esc(ebaySearch(''))+'" target="_blank" rel="noopener sponsored">non-sport card auctions ending soon on eBay &nearr;</a></div>';
+    return;
+  }
+  const bidTotal=list.reduce((a,x)=>a+(Number(x.current_bid)||0),0);
+  $('#auctCount').textContent=list.length.toLocaleString('en-US')+' live lot'+(list.length===1?'':'s')+' \u00b7 '+moneyShort(bidTotal)+' in current bids';
+  $('#auctGrid').innerHTML=list.length?list.slice(0,AV.limit).map(x=>auctionCard(x)).join(''):
+    '<div class="card empty" style="grid-column:1/-1">No live lots match. <button type="button" class="btn ghost" data-reset="auctions">Show all live lots</button></div>';
+  if(!append)refade($('#auctGrid'));
+  $('#auctMore').hidden=list.length<=AV.limit;
 }
 
 /* ---------- filterable views ---------- */
@@ -2064,6 +2422,7 @@ function wireControls(){
     if(b.dataset.reset==='sales'){SV.source='all';SV.tier='all';SV.q='';SV.limit=24;$('#salesQ').value='';renderSales();const c=$('#salesSource .chip');if(c)c.focus();}
     else if(b.dataset.reset==='ones'){OV.kind='all';OV.tier='all';OV.q='';OV.limit=24;$('#onesQ').value='';renderOnesView();const c=$('#onesKinds .chip');if(c)c.focus();}
     else if(b.dataset.reset==='autos'){AUV.kind='all';AUV.tier='all';AUV.q='';AUV.show='all';AUV.limit=24;$('#autosQ').value='';$('#autosShow').value='all';renderAutosView();const c=$('#autosKinds .chip');if(c)c.focus();}
+    else if(b.dataset.reset==='auctions'){AV.driver='all';AV.source='all';AV.limit=48;renderAuctions();}
     else if(b.dataset.reset==='drivers'){DV.tier='all';DV.q='';$('#drvQ').value='';renderDrivers();const c=$('#drvTier .chip');if(c)c.focus();}
   });
   onChip($('#salesSource'),v=>{SV.source=v;SV.limit=24;renderSales();});
@@ -2072,6 +2431,10 @@ function wireControls(){
   $('#salesQ').addEventListener('input',e=>{SV.q=e.target.value.trim();SV.limit=24;renderSales();});
   $('#salesMore').addEventListener('click',()=>{SV.limit+=24;renderSales(true);});
   onChip($('#drvTier'),v=>{DV.tier=v;renderDrivers();});
+  onChip($('#auctSources'),v=>{AV.source=v;AV.limit=48;renderAuctions();});
+  $('#auctDriver').addEventListener('change',e=>{AV.driver=e.target.value;AV.limit=48;renderAuctions();});
+  $('#auctSort').addEventListener('change',e=>{AV.sort=e.target.value;AV.limit=48;renderAuctions();});
+  $('#auctMore').addEventListener('click',()=>{AV.limit+=48;renderAuctions(true);});
   document.addEventListener('click',e=>{
     const k=e.target.closest('#dOnesKinds .chip');
     if(k){ONES.kind=k.dataset.v;ONES.all=false;renderOnes(byId[ONES.driver]);return;}
@@ -2094,6 +2457,8 @@ function wireControls(){
   onChip($('#dChartRange'),v=>{if(!CHART.driver)return;CHART.picked={id:CHART.driver.id,range:v};renderSalesChart(CHART.driver);});
   document.addEventListener('click',e=>{const a=e.target.closest('[data-tier-go]');if(a){DV.tier=a.dataset.tierGo;renderDrivers();}});
   document.addEventListener('click',e=>{
+    const ag=e.target.closest('[data-auct-go]');
+    if(ag&&byId[ag.dataset.auctGo]){AV.driver=ag.dataset.auctGo;AV.source='all';AV.limit=48;renderAuctions();return;}
     const g=e.target.closest('[data-sales-go]');
     if(g&&byId[g.dataset.salesGo]){SV.driver=g.dataset.salesGo;SV.sort='date-desc';SV.limit=24;$('#salesSort').value='date-desc';renderSales();return;}
     if(e.target.closest('[data-clear-drv]')){SV.driver='all';renderSales();return;}
@@ -2180,12 +2545,13 @@ function initSignup(){
 }
 
 /* ---------- router ---------- */
-const VIEWS={overview:'Market overview',sales:'Sales archive',ones:'One of ones',autos:'Autographs',drivers:'Characters',checklists:'Checklists',releases:'Release calendar'};
+const VIEWS={overview:'Market overview',sales:'Sales archive',auctions:'Live auctions',ones:'One of ones',autos:'Autographs',drivers:'Characters',checklists:'Checklists',releases:'Release calendar'};
 const VIEW_ALIAS={characters:'drivers'};
 let current=null,currentDriver=null,pendingMorph=null;
 function resolveRoute(){
   const h=decodeURIComponent((location.hash||'').slice(1)).toLowerCase();
   if(h.startsWith('sale/')&&h.length>5)return {v:'sale',drv:null,sid:h.slice(5)};
+  if(h.startsWith('lot/')&&h.length>4)return {v:'lot',drv:null,sid:h.slice(4)};
   const drv=byId[h]?h:null, hv=VIEW_ALIAS[h]||h;
   return {drv,sid:null,v:drv?'driver':(VIEWS[hv]?hv:(current||'overview'))};
 }
@@ -2226,13 +2592,14 @@ function applyRoute(v,drv,first,sid){
   /* a detail page's back link returns to wherever the visitor came from: a list or board,
      or the other kind of detail page (sale -> live lot -> back to that sale) */
   if(DETAIL[v]&&prev&&prev!==v){
-    const back=$('#sdBack');
+    const back=$(v==='sale'?'#sdBack':'#ldBack');
     back.href=prev==='driver'?boardHref(currentDriver):DETAIL[prev]?'#'+prev+'/'+prevSale:prev==='drivers'?'#characters':'#'+prev;
     back.innerHTML='&larr; '+esc(prev==='driver'?lastName(byId[currentDriver].name)+' board':DETAIL[prev]||VIEWS[prev]);
   }
   current=v;currentDriver=drv;currentSale=sid||null;
   if(drv)renderDriverBoard(byId[drv]);
   if(v==='sale')renderSaleDetail(sid);
+  if(v==='lot')renderLotDetail(sid);
   $$('[data-view]').forEach(s=>{s.hidden=s.dataset.view!==v;});
   $$('[data-nav]').forEach(a=>{if(a.dataset.nav===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   if(DETAIL[v]){
@@ -2296,6 +2663,7 @@ function initMorph(){
 function renderAll(){
   renderStatus();renderKPIs();renderSpot();renderHolders();renderLandmarks();renderFranchises();
   renderRace();renderFind();renderCalendar();renderReleases();renderSales();renderDrivers();renderChecklists();renderOnesView();renderAutosView();
+  renderOvAuctions();renderAuctions();
 }
 $('#yr').textContent=new Date().getFullYear();
 route();
@@ -2321,6 +2689,18 @@ renderRace();renderCalendar();renderReleases();renderDrivers();renderChecklists(
   renderAll();
   if(currentDriver)renderDriverBoard(byId[currentDriver]);
   if(current==='sale')renderSaleDetail(currentSale);
+  if(current==='lot')renderLotDetail(currentSale);
+})();
+/* live auctions load on their own, so a slow auction house never holds up the sales */
+(async()=>{
+  const j=await loadLive();
+  DATA.auctions=j?keepLive(j.lots):[];
+  DATA.auctLoad=j?'ok':'failed';
+  renderOvAuctions();renderAuctions();
+  if(currentDriver)renderDriverBoard(byId[currentDriver]);
+  if(current==='lot')renderLotDetail(currentSale);
+  if(current==='sale')renderSaleDetail(currentSale);
+  startTicker();schedulePoll();
 })();
 })();
 </script>

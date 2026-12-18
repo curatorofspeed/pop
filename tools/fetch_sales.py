@@ -115,7 +115,9 @@ MASK = [r"Falcon (?:and|&) the Winter Soldier", r"Book of Boba Fett", r"Journey 
         r"Thor:? (?:Love (?:and|&) Thunder|Ragnarok|The Dark World)", r"Captain America:? (?:The First Avenger|The Winter Soldier|Civil War|Brave New World)",
         r"(?:Marvel )?(?:Metal Universe|Fleer Ultra|Ultra|Fleer Retro|Upper Deck|Topps Chrome|Topps|SkyBox|Impel)\s+(?:Marvel\s+)?(?:Spider-Man|Deadpool|Venom|Wolverine|Thor|Iron Man|Black Panther|Doctor Strange|Black Widow|Eternals|Loki|Hawkeye|Moon Knight|Ms\. Marvel|She-Hulk|Daredevil|Captain America|Ant-Man)\b(?! #)",
         r"Star Wars:? (?:Andor|Ahsoka|Obi-Wan Kenobi|The Acolyte|Skeleton Crew|The Bad Batch|Rebels|Resistance)\b",
-        r"Inside Out 2?", r"Toy Story \d?", r"Wreck-It Ralph 2"]
+        r"Inside Out 2?", r"Toy Story \d?", r"Wreck-It Ralph 2",
+        # 2025 Topps Chrome Disney parallels named after Mickey: the card's subject is someone else
+        r"Mickey Mouse (?:Red (?:&|and) Black Refractor|Black (?:&|and) White Shimmer)"]
 EVIDENCE = {
     "marvel": r"Marvel|X-Men|Spider|Avengers|Fantastic Four|Guardians|Deadpool|Wolverine|Iron Man|Captain America|\bThor\b|Hulk|Black Panther|Venom|Eternals|\bLoki\b|WandaVision|Daredevil|Defenders|Inhumans|S\.?H\.?I\.?E\.?L\.?D|Shang-Chi|Moon Knight|Hawkeye|Rittenhouse|Fleer Ultra|Metal Universe|Impel|SkyBox Masterpieces|Masterpieces|Thunderbolts",
     "starwars": r"Star Wars|Mandalorian|\bAndor\b|Ahsoka|Clone Wars|Bad Batch|Rogue One|Empire Strikes|Return of the Jedi|Phantom Menace|Attack of the Clones|Revenge of the Sith|Force Awakens|Last Jedi|Rise of Skywalker|Obi-Wan|Boba Fett|Galaxy'?s Edge|\bRebels\b|High Republic|Acolyte|Skeleton Crew|\bSolo\b|Jedi|Sith|Lucasfilm",
