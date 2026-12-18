@@ -184,6 +184,9 @@ const PARTS = require('./page-parts');
 const T = require('../sets/market.js');
 const MK = require('./set-market');
 const MATCH = require('./data/set-match.json');
+const BOXES = require('./data/set-boxes.js');
+/* a set's box art (tools/data/set-boxes.js): its image and where it sits on the colour panel */
+const boxOf = set => BOXES[set.slug] && fs.existsSync(path.join(root, 'img', 'sets', set.slug + '.webp')) ? Object.assign({ img: '/img/sets/' + set.slug + '.webp' }, BOXES[set.slug]) : null;
 const SITE = SHELL.SITE;
 const EBAY_CAMPID = D.ebayCampid || '';
 const ebayUrl = (q, params, tag) => 'https://www.ebay.com/sch/i.html?_nkw=' + encodeURIComponent(q) + (params || '') + '&customid=' + encodeURIComponent(tag) +
@@ -208,7 +211,7 @@ const cardsOf = (set, kind) => set.sections.filter(s => s.kind === kind).reduce(
 const nPars = set => set.matchExact ? 0 : set.sections.reduce((a, s) => a + s.parallels.length, 0);   /* Lorcana: every card has a Cold Foil, not a ladder */
 const allBase = set => set.sections.every(s => s.kind === 'base');     /* Lorcana: every rarity is a "base" section */
 const setMeta = set => ({ short: set.short, name: set.name, upcoming: isUpcoming(set), released: fmtDate(set.release), year: yearOf(set),
-  line: frOf(set).name, maker: set.maker, box: null, match: set.match });
+  line: frOf(set).name, maker: set.maker, box: boxOf(set), match: set.match });
 const ebayQ = set => set.franchise === 'lorcana' ? set.name.replace(/\s+[\u2014\u2013]\s+/, ' ') : set.name;
 const ebayCat = set => set.franchise === 'lorcana' ? '&_sacat=183454' : '&_sacat=183050';
 
@@ -555,6 +558,10 @@ const SETS_CSS = `
 .sx-next{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr);gap:24px;padding:26px;border-left:4px solid var(--lc)}
 .sx-next::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,color-mix(in srgb,var(--lc) 16%,transparent),transparent 60%);pointer-events:none}
 .sx-next>*{position:relative}
+.sx-next.has-box{grid-template-columns:minmax(0,1fr) 220px}
+.sx-next-art{position:relative;display:block;min-height:230px}
+.sx-next-art .box{height:auto;width:100%}
+.sx-next-art .box img{width:100%;height:auto}
 .sx-next h2{font-size:44px;line-height:.9;margin:12px 0 12px}
 .sx-next h2 a{text-decoration:none}
 .sx-next-t{color:var(--muted);margin:0 0 18px;max-width:58ch;text-wrap:pretty}
@@ -590,6 +597,10 @@ const SETS_CSS = `
 .sx-ln{position:absolute;z-index:1;left:16px;top:14px;font:600 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--txt);background:color-mix(in srgb,var(--panel) 80%,transparent);border:1px solid var(--line);border-radius:999px;padding:4px 8px 3px}
 .sx-art > img{position:absolute;right:18px;top:14px;height:calc(100% - 28px);width:auto;max-width:56%;object-fit:contain;filter:drop-shadow(0 12px 16px rgba(0,0,0,.3));transform:rotate(3deg);transition:transform var(--dur-2) var(--ease)}
 .sx:hover .sx-art > img{transform:rotate(1deg) scale(1.04)}
+/* box art (tools/data/set-boxes.js), as on F1 */
+.box{position:absolute;top:var(--oy,50%);left:var(--ox,50%);height:var(--size,82%);transform:translate(-50%,-50%);filter:drop-shadow(0 10px 12px rgba(4,4,10,.32));transition:transform var(--dur-2) var(--ease);pointer-events:none}
+.box img{display:block;height:100%;width:auto;max-width:none;clip-path:var(--shape,none)}
+.sx:hover .box{transform:translate(-50%,-52%) scale(1.04)}
 .sx-b{display:flex;flex-direction:column;gap:6px;padding:14px 16px 16px;flex:1}
 .sx-l{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;min-height:20px}
 .sx-tag{font:700 9.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#16130b;background:#e3b341;border-radius:999px;padding:4px 7px 3px;white-space:nowrap}
@@ -620,6 +631,10 @@ const SETS_CSS = `
 @media (max-width:760px){
   .sx-next{padding:20px;gap:16px}
   .sx-next h2{font-size:34px}
+  .sx-next.has-box{grid-template-columns:minmax(0,1fr)}
+  .sx-next-art{order:-1;min-height:170px;margin:-4px 0 -8px}
+  .sx-next-art .box{width:auto;height:150px}
+  .sx-next-art .box img{width:auto;height:100%}
   .sx-trk{grid-template-columns:minmax(0,1fr)}
   .sx-sort{margin-left:0}
 }
@@ -655,7 +670,7 @@ function indexPage(sets, mk) {
   const facts = [[cardsOf(ns, 'base'), allBase(ns) ? 'cards' : 'base cards'], [nPars(ns), 'parallels'], [ns.sections.filter(s => s.kind === 'insert').length, 'insert sets'],
     [ns.sections.filter(s => s.kind === 'auto').length, 'autograph sets']].filter(f => f[0]);
   const hero = `<div class="sx-hero">
-  <div class="card sx-next" style="--lc:${frOf(ns).color}">
+  <div class="card sx-next${boxOf(ns) ? ' has-box' : ''}" style="--lc:${frOf(ns).color}">
     <div>
       <p class="label">${up ? 'Out next' : 'Just released'} &middot; ${esc(fmtDate(ns.release))}</p>
       <h2><a href="/sets/${ns.slug}">${esc(ns.name)}</a></h2>
@@ -664,6 +679,7 @@ function indexPage(sets, mk) {
       ${up ? `<div class="sx-cd" data-cd="${ns.release}" role="timer" aria-label="Time until release"><div><b>${esc(shortDate(ns.release).replace(/,? \d{4}$/, ''))}</b><span>release day</span></div></div>` : ''}
       <div class="btn-row"><a class="btn" href="/sets/${ns.slug}">See the checklist &rarr;</a><a class="btn ghost" href="${esc(ebayUrl(ebayQ(ns), '', 'sets-hero'))}" target="_blank" rel="noopener sponsored">${up ? 'Pre-orders' : 'Shop it'} on eBay &#8599;</a></div>
     </div>
+    ${boxOf(ns) ? `<a class="sx-next-art" href="/sets/${ns.slug}" tabindex="-1" aria-hidden="true">${T.boxArt(boxOf(ns), '')}</a>` : ''}
   </div>
   <div class="card sx-lbw">
     <div class="sec-h"><h2>Most traded sets</h2><span class="label">verified sales</span></div>
@@ -686,7 +702,7 @@ function indexPage(sets, mk) {
     const total = s.sections.reduce((a, x) => a + x.cards.length, 0);
     const spec = [allBase(s) ? num(total) + ' cards' : num(cardsOf(s, 'base')) + '-card base', nPars(s) ? num(nPars(s)) + ' parallels' : '', (isUpcoming(s) ? 'out ' : 'released ') + shortDate(s.release)].filter(Boolean).join(' &middot; ');
     return `<article class="sx card" data-set="${s.slug}" data-year="${yearOf(s)}" data-line="${s.franchise}" data-order="${i}" data-vol="${Math.round(m.volume)}" data-top="${m.top[0] ? Math.round(m.top[0].p) : 0}" data-n90="${m.sales_90d}" style="--lc:${fr.color}">
-  <div class="sx-art" data-art><span class="sx-yr" aria-hidden="true">${yearOf(s)}</span><span class="sx-ln">${esc(fr.name)}</span>${T.cardArt(m)}</div>
+  <div class="sx-art" data-art><span class="sx-yr" aria-hidden="true">${yearOf(s)}</span><span class="sx-ln">${esc(fr.name)}</span>${boxOf(s) ? T.boxArt(boxOf(s), '') : T.cardArt(m)}</div>
   <div class="sx-b">
     <p class="sx-l"><span class="label">${esc(s.maker)}</span>${tag}</p>
     <h3 class="sx-n"><a class="stretch" href="/sets/${s.slug}">${esc(s.name.replace(/^\d{4} /, ''))}</a></h3>
