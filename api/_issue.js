@@ -252,7 +252,7 @@ function renderIssue(issue, opts = {}) {
   parts.push(`
   <tr><td class="px" style="padding:26px 28px 0">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-      <td><a href="${esc(site(''))}" style="text-decoration:none;font:800 24px/1 ${F.head};letter-spacing:.01em"><span style="color:${C.txt}">POP</span> <span style="color:${C.red}">CARD INDEX</span></a></td>
+      <td><a href="${esc(site(''))}" style="text-decoration:none"><img src="${SITE}/img/logo-email.png" width="240" height="44" alt="Pop Card Index" style="display:block;width:240px;height:44px;border:0"></a></td>
       <td align="right" style="font:600 10px/1.5 ${F.mono};letter-spacing:.16em;text-transform:uppercase;color:${C.muted}">The Weekly Index<br>${esc(dateLine)}</td>
     </tr></table>
     <div style="width:44px;height:3px;background:${C.red};border-radius:2px;margin-top:14px;font-size:0;line-height:0">&nbsp;</div>
@@ -366,7 +366,7 @@ function renderIssue(issue, opts = {}) {
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="color-scheme" content="dark"><meta name="supported-color-schemes" content="dark">
 <title>${esc(subjectFor(issue))}${web ? ' | Pop Card Index' : ''}</title>
-${web ? `<meta name="description" content="${esc(pre)}"><link rel="canonical" href="${SITE}/newsletter"><link rel="icon" href="/icon.svg" type="image/svg+xml">` : ''}
+${web ? `<meta name="description" content="${esc(pre)}"><link rel="canonical" href="${SITE}/newsletter"><link rel="icon" href="/favicon.ico?v=star1" sizes="48x48"><link rel="icon" href="/icon.svg?v=star1" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=star1"><meta property="og:image" content="${SITE}/og-image.png">` : ''}
 <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700;800&amp;family=Sora:wght@400;600;700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
 <style>:root{color-scheme:dark}body{margin:0;padding:0;background:${C.bg}}a{color:${C.gold}}@media (max-width:620px){.wrap{border-radius:0!important;border-left:0!important;border-right:0!important}.px{padding-left:16px!important;padding-right:16px!important}.pc{width:78px!important}.pc div+div{font-size:15px!important}.rt{font-size:14px!important}}</style>
 </head>

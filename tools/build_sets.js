@@ -188,7 +188,7 @@ a{color:inherit}[hidden]{display:none!important}
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .top-in{max-width:1180px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.brand{font:800 22px/.9 var(--disp);text-transform:uppercase;text-decoration:none;letter-spacing:.5px}.brand .red{color:var(--red)}
+.brand{font:800 22px/.9 var(--disp);text-transform:uppercase;text-decoration:none;letter-spacing:.5px}.brand .red{color:var(--red)}.brand-logo{display:block;width:142px;height:26px;color:var(--txt)}
 .crumb{font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.crumb a{text-decoration:none}.crumb a:hover{color:var(--txt)}.crumb b{color:var(--txt)}
 .theme{margin-left:auto;display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--panel)}
 .theme button{border:0;background:none;color:var(--muted);font:600 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px;cursor:pointer}
@@ -259,7 +259,11 @@ function page({ title, desc, canonical, crumb, body, script }) {
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="https://www.popcardindex.com${canonical}">
 ${THEME_HEAD}
-<link rel="icon" type="image/svg+xml" href="/icon.svg">
+<link rel="icon" href="/favicon.ico?v=star1" sizes="48x48">
+<link rel="icon" href="/icon.svg?v=star1" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=star1">
+<link rel="manifest" href="/site.webmanifest?v=star1">
+<meta property="og:image" content="https://www.popcardindex.com/og-image.png"><meta name="twitter:image" content="https://www.popcardindex.com/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
 <style>${CSS}</style>
@@ -267,7 +271,7 @@ ${THEME_HEAD}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="top-in">
-  <a class="brand" href="/">Pop <span class="red">Card Index</span></a>
+  <a class="brand" href="/" aria-label="Pop Card Index home"><svg class="brand-logo" viewBox="0 0 523 96" aria-hidden="true"><use href="/img/logo.svg#logo"/></svg></a>
   <div class="crumb">${crumb}</div>
   <div class="theme" role="group" aria-label="Theme"><button type="button" data-theme-set="light" aria-pressed="true">Light</button><button type="button" data-theme-set="tron" aria-pressed="false">Dark</button></div>
 </div></header>
