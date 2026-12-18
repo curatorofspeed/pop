@@ -140,15 +140,26 @@ def load_data():
     return D, new
 
 
+def db_rows(D, select):
+    """Every pop_sales row the site can read (its public key), a page at a time: the API stops at 1,000 rows a request."""
+    out, off = [], 0
+    while True:
+        url = D["supabaseUrl"].rstrip("/") + f"/rest/v1/pop_sales?select={select}&order=id&limit=1000&offset={off}"
+        r = subprocess.run(["curl", "-s", "-m", "30", url, "-H", "apikey: " + D["supabaseAnonKey"],
+                            "-H", "Authorization: Bearer " + D["supabaseAnonKey"]], capture_output=True, text=True)
+        rows = json.loads(r.stdout)
+        if not isinstance(rows, list):
+            sys.exit("could not read pop_sales: " + r.stdout[:200])
+        out += rows
+        if len(rows) < 1000:
+            return out
+        off += 1000
+
+
 def existing_sales(D):
     """Every sale the Index already has: the database's rows (read with the site's public key) and the curated
     records in index-data.js. A staged lot with the same link, or the same price within two days, is skipped."""
-    url = D["supabaseUrl"].rstrip("/") + "/rest/v1/pop_sales?select=url,price_usd,sale_date&limit=10000"
-    r = subprocess.run(["curl", "-s", "-m", "30", url, "-H", "apikey: " + D["supabaseAnonKey"],
-                        "-H", "Authorization: Bearer " + D["supabaseAnonKey"]], capture_output=True, text=True)
-    rows = json.loads(r.stdout)
-    if not isinstance(rows, list):
-        sys.exit("could not read pop_sales: " + r.stdout[:200])
+    rows = db_rows(D, "url,price_usd,sale_date")
     urls = {x["url"] for x in rows if x.get("url")}
     seen = [(round(float(x["price_usd"])), x.get("sale_date") or "") for x in rows if x.get("price_usd") is not None]
     for d in D["drivers"]:
@@ -394,9 +405,9 @@ def main():
     for lot in pool.values():
         t = lot["title"]
         p = round(lot["price"])
-        if lot["url"] in have_urls or any(p == hp and lot["date"] and hd and same_day(lot["date"], hd) for hp, hd in have):
-            dropped["already"] += 1
-            continue
+        # already on the Index (database or curated records): it keeps its place in the character's top 10 below,
+        # so a re-run doesn't fill the board with the next sales down, but it isn't staged again
+        already = lot["url"] in have_urls or any(p == hp and lot["date"] and hd and same_day(lot["date"], hd) for hp, hd in have)
         if JUNK.search(t) or COMIC.search(t):
             dropped["junk"] += 1
             continue
@@ -413,19 +424,25 @@ def main():
         if len(named) >= 3 or ENSEMBLE.search(t):   # an ensemble card (triple autographs, autograph books): nobody's in particular
             dropped["ensemble"] = dropped.get("ensemble", 0) + 1
             continue
-        lot = dict(lot, grade=lot["grade"] or grade_of(t), named=named)
+        lot = dict(lot, grade=lot["grade"] or grade_of(t), named=named, already=already)
         per.setdefault(d["id"], []).append(lot)
     staged = {}
     for cid, lots in per.items():
         lots.sort(key=lambda x: -x["price"])
-        uniq = []   # the same card at the same price within two days is one sale listed twice
+        # one row per character, title and price (pop_sales has that unique key): the same card at the same price is
+        # one sale listed twice, or two copies that sold alike -- either way the Index keeps one
+        uniq = []
         for x in lots:
-            if any(u["title"].lower() == x["title"].lower() and round(u["price"]) == round(x["price"]) and u["date"] and x["date"]
-                   and same_day(u["date"], x["date"]) for u in uniq):
+            if any(u["title"].lower() == x["title"].lower() and round(u["price"], 2) == round(x["price"], 2) for u in uniq):
                 dropped["twice"] = dropped.get("twice", 0) + 1
                 continue
             uniq.append(x)
-        staged[cid] = uniq[:KEEP]
+        dropped["already"] += sum(1 for x in uniq[:KEEP] if x["already"])
+        keep = [x for x in uniq[:KEEP] if not x["already"]]
+        for x in keep:
+            x.pop("already", None)
+        if keep:
+            staged[cid] = keep
     out = os.path.join(ROOT, "tools", "data", "staged_sales.json")
     json.dump(staged, open(out, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     with open(out.replace(".json", "_review.txt"), "w", encoding="utf-8") as f:

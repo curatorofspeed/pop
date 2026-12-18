@@ -158,7 +158,7 @@
        1,013  2026-11-13  goldin   PSA 9          2024 Topps Chrome Disney Black Wave #126 Eeyore (#7/10) - PSA MINT 9
          810  2026-12-17  goldin   PSA 10         2024 Topps Chrome Disney Red & Black Refractor #126 Eeyore (#07/28) - PSA GEM MT 10 - Pop 5
          750  2026-08-09  fanatics PSA 10         2023 Topps Chrome Disney 100 Pink Refractor Eeyore /399 #29 PSA 10 GEM MINT
-         750  2026-10-25  fanatics PSA 10         2023 Topps Chrome Disney 100 Pink Refractor Eeyore /399 #29 PSA 10 GEM MINT
+         690  2026-10-11  fanatics PSA 10         2023 Topps Chrome Disney 100 Pink Refractor Eeyore /399 #29 PSA 10 GEM MINT
 
 == goofy (disney)
       15,000  2026-09-13  fanatics PSA 10         2025 Topps Chrome Disney Mickey & Friends MLB Home Goofy 1/1 #24 PSA 10 GEM MINT
@@ -425,9 +425,6 @@
           44  2026-09-27  fanatics PSA 10         2025 Topps Chrome Disney Pink Refractor Timon /250 #98 PSA 10 GEM MINT
           32  2026-01-09  goldin   PSA 8          2024 Topps Chrome Disney Lion King 30th Anniversary Orange Refractor #LK-6 Timon (#01/25) - PSA NM-MT 8
           25  2026-04-24  fanatics CGC Authentic  2025 Topps Chrome Disney Timon #98 CGC AUTH
-          25  2026-04-27  fanatics CGC Authentic  2025 Topps Chrome Disney Timon #98 CGC AUTH
-          25  2026-04-21  fanatics CGC Authentic  2025 Topps Chrome Disney Timon #98 CGC AUTH
-          25  2026-04-30  fanatics CGC Authentic  2025 Topps Chrome Disney Timon #98 CGC AUTH
 
 == tinker-bell (disney)
        4,950  2026-12-17  goldin   PSA 10         2025 Topps Chrome Disney Sapphire Edition Padparadscha #159 Tinker Bell (#1/1) - PSA GEM MT 10
@@ -515,11 +512,11 @@
          288  2026-12-13  fanatics PSA 10         2024 Topps Chrome Marvel Black Wave Baron Zemo /10 #38 PSA 10 GEM MINT
          235  2026-06-18  goldin   PSA 10         2024 Topps Chrome Marvel Black Wave #38 Baron Zemo (#08/10) - PSA GEM MT 10 - Pop 3
          132  2022-07-24  fanatics PSA 10         1990 Impel Marvel Universe Baron Zemo #53 PSA 10 GEM MINT
-         132  2022-07-10  fanatics PSA 10         1990 Impel Marvel Universe Baron Zemo #53 PSA 10 GEM MINT
-         132  2022-07-17  fanatics PSA 10         1990 Impel Marvel Universe Baron Zemo #53 PSA 10 GEM MINT
           99  2026-12-12  fanatics PSA 10         1990 Impel Marvel Universe Baron Zemo #53 PSA 10 GEM MINT
           62  2022-10-30  fanatics PSA 10         1990 Impel Marvel Universe Baron Zemo #53 PSA 10 GEM MINT
           56  2022-12-25  fanatics PSA 10         1990 Impel Marvel Universe Baron Zemo #53 PSA 10 GEM MINT
+          55  2026-08-30  fanatics PSA 10         1990 Impel Marvel Universe Baron Zemo #53 PSA 10 GEM MINT
+          49  2022-12-04  fanatics PSA 10         1990 Impel Marvel Universe Baron Zemo #53 PSA 10 GEM MINT
 
 == beast-marvel (marvel)
          372  2026-11-01  fanatics PSA 9          1980 Marvel Terrabusi La Bestia Beast #69 PSA 9 MINT
@@ -970,11 +967,11 @@
          215  2021-03-29  fanatics PSA 10         1995 Marvel Masterpieces Lizard #130 PSA 10 GEM MINT
          202  2021-04-04  fanatics PSA 10         1992 Marvel Masterpieces Lizard #41 PSA 10 GEM MINT
          199  2026-09-03  fanatics PSA 10         2024 Topps Chrome Marvel Sapphire Edition Yellow Lizard /75 #128 PSA 10 GEM MINT
-         199  2026-08-25  fanatics PSA 10         2024 Topps Chrome Marvel Sapphire Edition Yellow Lizard /75 #128 PSA 10 GEM MINT
          176  2025-10-19  goldin   PSA 10         2022 Marvel Metal Universe Spider-Man Platinum Portraits #6 Lizard - PSA GEM MT 10
          108  2022-10-30  fanatics PSA 10         1990 Impel Marvel Universe Lizard #67 PSA 10 GEM MINT
           94  2023-06-04  fanatics PSA 10         1992 Skybox Marvel Masterpieces Lizard #41 PSA 10 GEM MINT
           66  2021-04-25  fanatics PSA 10         1992 Marvel Masterpieces Lizard #41 PSA 10 GEM MINT
+          36  2020-08-27  fanatics PSA 10         1991 Marvel Universe Spider-Man Vs. Lizard #112 PSA 10 GEM MINT   [also: spiderman]
 
 == loki (marvel)
        7,500  2026-03-15  goldin   Raw            2025 Topps Marvel Cinematic Chrome Sapphire Edition Dual Autographs Padparadscha #DA-HOH Anthony Hopkins (Odin)/Tom Hiddleston (Loki) Dual-Signed Card (#1/1) Unused Redemption Card
@@ -1390,12 +1387,12 @@
        7,500  2025-08-03  goldin   PSA Authentic  2025 Topps Chrome Marvel Topps Patrimony SuperFractor #TP-4 Thanos (#1/1) - PSA Authentic
        5,151  2026-02-26  goldin   PSA Authentic  2025 Topps Chrome Marvel Topps Patrimony SuperFractor #TP-4 Thanos (#1/1) - PSA Authentic
        4,200  2026-12-06  fanatics PSA 10         2024 Topps Chrome Marvel Sapphire Edition Black Thanos /10 #72 PSA 10 GEM MINT
-       4,200  2026-11-15  fanatics PSA 10         2024 Topps Chrome Marvel Sapphire Edition Black Thanos /10 #72 PSA 10 GEM MINT
        3,550  2021-03-27  fanatics PSA 10         1992 Marvel Masterpieces Thanos #83 PSA 10 GEM MINT
        2,363  2026-08-31  fanatics PSA 10         1992 Skybox Marvel Masterpieces Battle Spectra Silver Surfer Vs. Thanos #2-D PSA 10 GEM MINT   [also: silver-surfer]
        1,700  2026-06-22  fanatics PSA 10         1992 Skybox Marvel Masterpieces Battle Spectra Silver Surfer Vs. Thanos PSA 10 GEM MINT   [also: silver-surfer]
        1,605  2026-12-17  goldin   PSA 9          2026 Topps Finest Fantastic Four Tribute Finest '96 SuperFractor #086 Thanos (#1/1) - PSA MINT 9
        1,075  2021-05-04  fanatics PSA 10         1990 Marvel Universe Thanos #79 PSA 10 GEM MINT
+       1,020  2026-05-17  fanatics PSA 9          2025 Topps Chrome Marvel Sapphire Edition Selections Red Thanos 1/5 #SS9 PSA 9 MINT
 
 == the-thing (marvel)
        1,038  2021-02-24  fanatics PSA 10         1992 Marvel Universe Hologram The Thing #H-2 PSA 10 GEM MINT
@@ -1723,7 +1720,6 @@
           50  2026-09-20  fanatics CGC 10         2024 Star Wars Star Wars Chrome Galactic Gear Count Dooku #GG-16 CGC 10 GEM MINT
           31  2026-08-09  fanatics CGC Authentic  2026 Topps Star Wars Smugglers Outpost Cortosis Metal Count Dooku #C-17 CGC AUTH
           25  2026-01-15  fanatics CGC Authentic  2024 Topps Chrome Star Wars Galaxy Count Dooku #60 CGC AUTH
-          25  2026-01-30  fanatics CGC Authentic  2024 Topps Chrome Star Wars Galaxy Count Dooku #60 CGC AUTH
           25  2025-10-09  fanatics CGC Authentic  2025 Topps Chrome Star Wars '75 Tribute Count Dooku /75 #TB-13 CGC AUTH
 
 == darth-maul (starwars)
@@ -1772,7 +1768,6 @@
           46  2024-02-11  fanatics MBA Authentic  2023 Topps Chrome Star Wars Galaxy Kyber Crystals Ezra Bridger #KCD-11 MBA AUTH
           25  2026-02-22  fanatics CGC Authentic  2025 Topps Chrome Star Wars Black Pulsar Refractor Ezra Bridger /10 #39 CGC AUTH
           25  2026-04-27  fanatics CGC Authentic  2025 Topps Chrome Star Wars Ezra Bridger #39 CGC AUTH
-          25  2026-04-22  fanatics CGC Authentic  2025 Topps Chrome Star Wars Ezra Bridger #39 CGC AUTH
 
 == fennec-shand (starwars)
          275  2026-12-17  goldin   PSA 10         2022 Topps Chrome Star Wars The Mandalorian Beskar Edition Dual Autograph #DA-MW Boba Fett/Fennec Shand Dual-Signed By Temuera Morrison, Ming-Na Wen (#10/25) - PSA GEM MT 10 - Pop 3
@@ -1864,8 +1859,8 @@
           47  2021-03-27  fanatics PSA 9          1980 Topps Star Wars Empire Strikes Back Bounty Hunter IG-88 #324 PSA 9 MINT
           47  2022-08-28  fanatics SGC 9.5        1996 Topps Star Wars Finest Refractor IG-88 #89 SGC 9.5 MINT+
           45  2026-12-14  fanatics CGC 10         1996 Finest Star Wars IG-88 #89 CGC 10 GEM MINT
-          45  2026-11-06  fanatics CGC 10         1996 Finest Star Wars IG-88 #89 CGC 10 GEM MINT
           36  2021-03-27  fanatics PSA 9          1980 Topps Star Wars Empire Strikes Back IG-88 #276 PSA 9 MINT
+          31  2023-01-29  fanatics PSA 8          1980 Topps Star Wars Empire Strikes Back Sticker Stormtrooper IG-88 #31 PSA 8
 
 == jabba-the-hutt (starwars)
          264  2022-05-15  fanatics PSA 8          2019 Topps Star Wars Masterwork Film Cel Relic Jabba the Hutt 1/1 #JH6 PSA 8
@@ -1905,8 +1900,6 @@
 
 == jod-na-nawood (starwars)
           25  2026-04-24  fanatics CGC Authentic  2025 Topps Chrome Star Wars Rainbow Refractor Jod Na Nawood #65 CGC AUTH
-          25  2026-04-21  fanatics CGC Authentic  2025 Topps Chrome Star Wars Rainbow Refractor Jod Na Nawood #65 CGC AUTH
-          25  2026-04-17  fanatics CGC Authentic  2025 Topps Chrome Star Wars Rainbow Refractor Jod Na Nawood #65 CGC AUTH
 
 == jyn-erso (starwars)
        5,000  2026-12-17  goldin   TAG 9          2024 Topps Chrome Black Star Wars Duality of Galaxy Autographs SuperFractor #BFA-FJ Felicity Jones (Jyn Erso) Signed Card (#1/1) - TAG MINT 9
@@ -1998,7 +1991,6 @@
           50  2026-09-20  fanatics CGC 10         2023 Topps Chrome Black Star Wars Blue Refractor Maz Kanata /75 #3 CGC 10 GEM
           28  2024-05-12  fanatics PSA 10         2023 Topps Chrome Star Wars Galaxy Women Of Star Wars Wave Maz Kanata /35 PSA 10
           25  2025-12-14  fanatics PSA 10         2019 Topps Star Wars Living Maz Kanata #43 PSA 10 GEM MINT
-          25  2022-09-18  fanatics PSA 10         2019 Topps Star Wars Living Maz Kanata #43 PSA 10 GEM MINT
 
 == moff-gideon (starwars)
        1,250  2025-08-29  goldin   PSA 10         2022 Topps Chrome Star Wars The Mandalorian Beskar Edition-Dual Autograph-Red Refractor #PG Pedro Pacal, Giancarlo Esposito Dual-Signed Card (#1/5) - PSA GEM MT 10
@@ -2181,8 +2173,6 @@
          101  2026-06-14  fanatics CGC Authentic  2025 Topps Chrome Star Wars Acolyte Superfractor The Stranger Vs The Jedi 1/1 #AC-11 CGC AUTH
           35  2026-04-19  fanatics CGC Authentic  2025 Topps Chrome Star Wars Acolyte The Stranger Vs The Jedi #AC-11 CGC AUTH
           25  2026-04-18  fanatics CGC Authentic  2025 Topps Chrome Star Wars Acolyte The Stranger Vs The Jedi #AC-11 CGC AUTH
-          25  2026-04-22  fanatics CGC Authentic  2025 Topps Chrome Star Wars Acolyte The Stranger Vs The Jedi #AC-11 CGC AUTH
-          25  2026-04-25  fanatics CGC Authentic  2025 Topps Chrome Star Wars Acolyte The Stranger Vs The Jedi #AC-11 CGC AUTH
 
 == yoda (starwars)
        5,160  2026-08-30  fanatics PSA 10         1984 Star Wars Kellogg's Canada Yoda On Luke's Back #16 PSA 10 GEM MINT

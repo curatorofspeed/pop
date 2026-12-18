@@ -62,10 +62,7 @@ def main():
     D, _ = F.load_data()
     urls, _have = F.existing_sales(D)
     # the database's rows, to skip curated records that already borrow a photo from their database twin
-    import subprocess
-    k = D["supabaseAnonKey"]
-    rows = json.loads(subprocess.run(["curl", "-s", D["supabaseUrl"] + "/rest/v1/pop_sales?select=driver_id,title,price_usd,sale_date,image_url&status=eq.approved&limit=10000",
-                                      "-H", "apikey: " + k, "-H", "Authorization: Bearer " + k], capture_output=True, text=True).stdout)
+    rows = F.db_rows(D, "driver_id,title,price_usd,sale_date,image_url")
 
     def has_twin(did, e):
         p = round(float(e["price"]))

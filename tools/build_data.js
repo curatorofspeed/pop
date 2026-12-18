@@ -66,22 +66,30 @@ const imgFile = path.join(__dirname, 'data', 'sale_images.json');
 const saleImg = fs.existsSync(imgFile) ? JSON.parse(fs.readFileSync(imgFile, 'utf8')) : {};
 const imgFor = (did, e) => saleImg[did + '|' + Math.round(Number(e.price)) + '|' + (e.date || '')] || null;
 
-// sold prices for the characters added from the set checklists (tools/fetch_sales.py, reviewed): published as a
-// static file next to the site and merged with the database's rows in the browser, like the curated records
+// sold prices for the characters added from the set checklists (tools/fetch_sales.py, reviewed). Once
+// tools/load_sales.py --post has written them to pop_sales (tools/data/loaded_sales.json), the homepage reads them
+// from the database; any not yet loaded are published as a static file the homepage merges with the database's rows
 const stagedFile = path.join(__dirname, 'data', 'staged_sales.json');
+const loadedFile = path.join(__dirname, 'data', 'loaded_sales.json');
+const salesFile = path.join(root, 'data', 'sales.json');
 let extraSales = '';
 if (fs.existsSync(stagedFile)) {
   const staged = JSON.parse(fs.readFileSync(stagedFile, 'utf8'));
+  const loaded = new Set(fs.existsSync(loadedFile) ? JSON.parse(fs.readFileSync(loadedFile, 'utf8')).loads.flatMap(l => l.keys || []) : []);
   const rows = [];
   for (const id of Object.keys(staged).sort()) {
     if (!state.drivers.some(d => d.id === id)) throw new Error('staged_sales.json: unknown character ' + id);
-    for (const x of staged[id]) rows.push({ driver_id: id, title: x.title, grade: x.grade, price_usd: x.price, sale_date: x.date,
-      source: x.source, url: x.url, image_url: x.img });
+    for (const x of staged[id]) {
+      if (loaded.has(id + '|' + x.title + '|' + Math.round(Number(x.price) * 100) / 100)) continue;
+      rows.push({ driver_id: id, title: x.title, grade: x.grade, price_usd: x.price, sale_date: x.date, source: x.source, url: x.url, image_url: x.img });
+    }
   }
-  const body = JSON.stringify(rows);
-  fs.mkdirSync(path.join(root, 'data'), { recursive: true });
-  fs.writeFileSync(path.join(root, 'data', 'sales.json'), body);
-  extraSales = '/data/sales.json?v=' + require('crypto').createHash('sha1').update(body).digest('hex').slice(0, 10);
+  if (rows.length) {
+    const body = JSON.stringify(rows);
+    fs.mkdirSync(path.dirname(salesFile), { recursive: true });
+    fs.writeFileSync(salesFile, body);
+    extraSales = '/data/sales.json?v=' + require('crypto').createHash('sha1').update(body).digest('hex').slice(0, 10);
+  } else if (fs.existsSync(salesFile)) fs.unlinkSync(salesFile);
 }
 
 const out = {
