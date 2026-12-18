@@ -7,6 +7,7 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
 const PORT = Number(process.argv[2] || process.env.PORT || 8143);
+const VERCEL = JSON.parse(fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8'));
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json',
   '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon' };
 
@@ -17,7 +18,10 @@ function sendFile(res, file) {
 
 http.createServer(async (req, res) => {
   const url = new URL(req.url, `http://localhost:${PORT}`);
-  const p = decodeURIComponent(url.pathname);
+  let p = decodeURIComponent(url.pathname);
+  // vercel.json rewrites with a plain source path (e.g. /newsletter -> /api/newsletter)
+  const rw = (VERCEL.rewrites || []).find(r => r.source === p);
+  if (rw) { const to = new URL(rw.destination, url); p = to.pathname; to.searchParams.forEach((v, k) => url.searchParams.set(k, v)); }
   const fn = p.match(/^\/api\/([a-z0-9-]+)$/);
   if (fn) {
     const file = path.join(ROOT, 'api', fn[1] + '.js');
@@ -26,6 +30,8 @@ http.createServer(async (req, res) => {
       setHeader: (k, v) => res.setHeader(k, v),
       status(c) { res.statusCode = c; return shim; },
       json(b) { res.setHeader('Content-Type', 'application/json'); res.end(JSON.stringify(b)); },
+      send(b) { res.end(typeof b === 'string' || Buffer.isBuffer(b) ? b : JSON.stringify(b)); },
+      end(b) { res.end(b); },
     };
     try { await require(file)({ method: req.method, query: Object.fromEntries(url.searchParams), headers: req.headers }, shim); }
     catch (e) { res.statusCode = 500; res.end(String(e.stack || e)); }

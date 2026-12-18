@@ -4,6 +4,15 @@
   "functions": {
     "api/live.js": {
       "maxDuration": 30
+    },
+    "api/newsletter.js": {
+      "maxDuration": 30
     }
-  }
+  },
+  "rewrites": [
+    {
+      "source": "/newsletter",
+      "destination": "/api/newsletter"
+    }
+  ]
 }
