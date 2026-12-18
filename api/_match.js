@@ -31,6 +31,8 @@ for (const d of R.characters) {
   const sorted = words.slice().sort((a, b) => b.length - a.length);
   cands.push({
     d, short,
+    // a plain text search first: a name the title doesn't contain can't match, so its patterns are skipped
+    lc: short ? ['22'] : sorted.map(w => w.toLowerCase()),
     re: new RegExp('(?<![A-Za-z0-9])(?:' + sorted.map(esc).join('|') + ')(?![A-Za-z0-9])', 'gi'),
     ex: R.exclude[d.id] ? rx(R.exclude[d.id]) : null,
     need: R.needs[d.id] ? rx(R.needs[d.id]) : null,
@@ -46,7 +48,9 @@ function spansOf(re, s) {
 
 function hitsOf(title) {
   const hits = [];
+  const tl = title.toLowerCase();
   for (const c of cands) {
+    if (!c.lc.some(w => tl.includes(w))) continue;
     if (c.no.test(title)) continue;
     if (c.ex && c.ex.test(title)) continue;
     const spans = spansOf(c.short ? SHORT_22 : c.re, title);
@@ -69,9 +73,10 @@ function hitsOf(title) {
 
 function assign(title) {
   let hits = hitsOf(title);
+  if (!hits.length) return { d: null, named: [] };
   let masked = title;
   for (const m of MASK) masked = masked.replace(m, x => ' '.repeat(x.length));
-  if (hits.length && masked !== title) {
+  if (masked !== title) {
     const mh = hitsOf(masked);
     // with the set and film titles blanked out, who is left is the card's subject; if nobody is, the only
     // name was the set's ("The Mandalorian Beskar Edition ... Uncertain Negotiation") and the card is nobody's

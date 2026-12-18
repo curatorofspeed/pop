@@ -932,7 +932,7 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
           <div>
             <p class="eyebrow">On the block right now</p>
             <h1 id="h-auctions" tabindex="-1">Live auctions</h1>
-            <p class="lede">Live Goldin and eBay lots for the Index&rsquo;s characters, with current bids and closing times. Goldin&rsquo;s bids refresh every few minutes, eBay&rsquo;s about once an hour &mdash; confirm on the auction page before you bid.</p>
+            <p class="lede">Live Goldin and eBay lots for the Index&rsquo;s characters, with current bids and closing times. Goldin&rsquo;s bids refresh about every 10 minutes, eBay&rsquo;s about once an hour &mdash; confirm on the auction page before you bid.</p>
           </div>
           <a class="btn ghost" id="auctEbay" href="#" target="_blank" rel="noopener sponsored">More auctions on eBay &nearr;</a>
         </div>
@@ -2094,7 +2094,7 @@ function renderDriverBoard(d){
 
 /* ---------- live auctions ----------
    /api/live (api/live.js): Goldin and eBay lots for the Index's characters, matched by the same rules as
-   every sale on file. Goldin's bids are read on each refresh (the edge keeps the answer 3 minutes); eBay's
+   every sale on file. Goldin's bids are read on each refresh (the edge keeps the answer 10 minutes); eBay's
    come from an hourly sweep. Lots carry ends_at; one ticker updates every clock on the page once a second
    and idles while the tab is hidden. */
 const endMs=a=>{const t=a&&a.ends_at?Date.parse(a.ends_at):NaN;return isNaN(t)?null:t;};
@@ -2155,9 +2155,9 @@ const keepLive=lots=>lots.filter(a=>{
 
 /* ---------- live bid refresh ----------
    While a Goldin lot is within 90 minutes of closing (or closed under 30 minutes ago), re-read the feed
-   every 2.5 minutes and update what's on screen; otherwise every 15 minutes (new lots, closed eBay lots),
+   every 5 minutes and update what's on screen; otherwise every 15 minutes (new lots, closed eBay lots),
    paused while the tab is hidden. eBay lots move with the hourly sweep, so they don't speed it up. */
-const POLL_MS=150e3,POLL_BEFORE=90*60e3,POLL_AFTER=30*60e3,IDLE_MS=15*60e3;
+const POLL_MS=300e3,POLL_BEFORE=90*60e3,POLL_AFTER=30*60e3,IDLE_MS=15*60e3;
 let pollT=null;
 const liveRefreshed=a=>normSource(a&&a.source)==='Goldin';
 const inPollWindow=a=>{if(!liveRefreshed(a))return false;const t=endMs(a);if(t===null)return false;const d=t-Date.now();return d<POLL_BEFORE&&d>-POLL_AFTER;};
@@ -2234,7 +2234,7 @@ function renderLotDetail(id){
       '<div class="card sd-price"><span class="ld-live">Live on '+esc(src)+'</span>'+
         '<span class="label" style="margin-top:6px">Current bid</span><span class="sd-p" id="ldBid">'+bidMoney(a)+'</span>'+
         '<span class="sd-when"><span id="ldBids">'+bidsText(a)+'</span>'+(endMs(a)!==null?' \u00b7 <span class="ld-close">Closes in '+clockHtml(a,false)+'</span> \u00b7 '+esc(closeTime(a)):a.ends_on?' \u00b7 <span class="ld-ends">'+esc(lotEnds(a))+'</span>':'')+'</span></div>'+
-      '<p class="ld-poll" id="ldPoll"'+(inPollWindow(a)?'':' hidden')+'><span class="dot" aria-hidden="true"></span>Refreshing every few minutes until the close</p>'+
+      '<p class="ld-poll" id="ldPoll"'+(inPollWindow(a)?'':' hidden')+'><span class="dot" aria-hidden="true"></span>Updating about every 10 minutes until the close</p>'+
       '<ul class="sd-ctx" id="ldCtx" hidden></ul>'+
       '<div class="btn-row">'+
         (href?'<a class="btn" href="'+esc(href)+'" target="_blank" rel="noopener'+(isEbay(href)?' sponsored':'')+'">Bid on '+esc(src)+' &nearr;</a>':'')+
@@ -2242,7 +2242,7 @@ function renderLotDetail(id){
         (cl?'<a class="btn ghost" href="/'+esc(cl)+'">'+esc(ln)+' checklist</a>':'')+
       '</div>'+
       (c.head!==s.card?'<p class="sd-title"><span class="label">Listing title</span><br>'+esc(String(a.title||'').trim())+'</p>':'')+
-      '<p class="sd-note">'+(src==='Goldin'?'The Index reads Goldin\u2019s bids every few minutes':'The Index sweeps '+esc(src)+'\u2019s auctions about once an hour')+
+      '<p class="sd-note">'+(src==='Goldin'?'The Index reads Goldin\u2019s bids about every 10 minutes':'The Index sweeps '+esc(src)+'\u2019s auctions about once an hour')+
         ', so the bid above can trail the live one. '+esc(src)+' has the live bid and the final close.</p>'+
     '</div></div>'+ebayPanel(d,{id:'h-ldshop',tag:'lot',card:a.title})+'<div id="ldRest"></div>';
   document.title=d.name+' \u2014 '+c.head+' \u00b7 '+liveTitle(a)+' | Pop Card Index';
