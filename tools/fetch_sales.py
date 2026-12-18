@@ -16,7 +16,7 @@ each lot is given to exactly one character:
 Only characters from tools/data/characters.json get rows; a lot that belongs to one of the original 24 is skipped.
 Writes tools/data/staged_sales.json (top 10 by price per character) and a review listing next to it.
 Responses are cached in --cache so a re-run doesn't hit the sites again (--offline: cache only)."""
-import argparse, hashlib, json, os, re, subprocess, sys, time
+import argparse, hashlib, json, math, os, re, subprocess, sys, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
@@ -296,6 +296,16 @@ def curl_json(args, cache, key, offline):
     return data, False
 
 
+def paid_price(bid, premium):
+    """What the buyer paid at Goldin: the winning bid plus Goldin's buyer's premium, rounded half-up to the dollar
+    (the same rule as F1's radar, paid_price in f1_radar_worker.py). None when there's no positive premium."""
+    try:
+        bp, bid = float(premium), float(bid)
+    except (TypeError, ValueError):
+        return None
+    return int(math.floor(bid * (100 + bp) / 100 + 0.5)) if bp > 0 and bid > 0 else None
+
+
 def goldin(query, cache, offline, max_lots=600, cards_only=True):
     """Goldin's sold lots for a keyword. cards_only filters to Goldin's Single/Signed Cards item types -- but Goldin
     filed some older lots (2022) under other types, so the photo search looks without the filter."""
@@ -317,8 +327,13 @@ def goldin(query, cache, offline, max_lots=600, cards_only=True):
             if l.get("status") != "Completed_Sold" or l.get("current_price") is None or not l.get("meta_slug"):
                 continue
             lid, img = l.get("lot_id"), l.get("primary_image_name")
+            # sold prices are what the buyer paid (winning bid + buyer's premium), as on F1 since Dec 18 2026
+            bid = float(l["current_price"])
+            paid = paid_price(bid, l.get("buyer_premium"))
             out.append({"source": "goldin", "key": "goldin:" + l["meta_slug"], "title": (l.get("title") or "").strip(),
-                        "price": float(l["current_price"]), "date": (l.get("end_timestamp") or "")[:10] or None,
+                        "price": paid if paid is not None else bid, "bid": bid if paid is not None else None,
+                        "premium": float(l["buyer_premium"]) if paid is not None else None,
+                        "date": (l.get("end_timestamp") or "")[:10] or None,
                         "url": "https://goldin.co/item/" + l["meta_slug"],
                         "img": f"{GOLDIN_IMG}/{lid}/{img}@1x" if lid and img else None, "grade": None})
         frm += 100

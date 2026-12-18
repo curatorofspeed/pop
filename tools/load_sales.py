@@ -75,11 +75,12 @@ def main():
     for cid in sorted(staged):
         for rank, x in enumerate(sorted(staged[cid], key=lambda x: -x["price"]), 1):
             rows.append({"id": nid, "driver_id": cid, "title": x["title"], "grade": x["grade"], "price_usd": x["price"],
-                         "sale_date": x["date"], "source": x["source"], "url": x["url"], "image_url": x["img"], "rank": rank})
+                         "sale_date": x["date"], "source": x["source"], "url": x["url"], "image_url": x["img"], "rank": rank,
+                         "price_original": x.get("bid"), "buyer_premium": x.get("premium")})
             nid += 1
     os.makedirs(a.out, exist_ok=True)
     if not a.post:
-        cols = ["driver_id", "title", "grade", "price_usd", "sale_date", "source", "url", "image_url", "rank"]
+        cols = ["driver_id", "title", "grade", "price_usd", "sale_date", "source", "url", "image_url", "rank", "price_original", "buyer_premium"]
         for i in range(0, len(rows), 400):
             sql = ("insert into pop_sales (" + ", ".join(cols) + ", status) values\n" +
                    ",\n".join("(" + ", ".join(q(r[c]) for c in cols) + ", 'approved')" for r in rows[i:i + 400]) + ";\n")

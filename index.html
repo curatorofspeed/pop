@@ -1575,7 +1575,8 @@ function renderSaleDetail(id){
       '<h1 id="h-sale" tabindex="-1">'+esc(headline(d,c.head))+'</h1>'+
       (spec?'<ul class="sd-spec" aria-label="Card details">'+spec+'</ul>':'')+
       '<div class="card sd-price"><span class="label">Sold for</span><span class="sd-p">'+money(s.price)+'</span>'+
-        '<span class="sd-when">'+esc([fmtDate(s.date),s.source,s.note].filter(Boolean).join(' · '))+'</span></div>'+
+        '<span class="sd-when">'+esc([fmtDate(s.date),s.source,s.note].filter(Boolean).join(' · '))+'</span>'+
+        '<span class="sd-when" id="sdBp" hidden></span></div>'+
       '<ul class="sd-ctx" id="sdCtx" hidden></ul>'+
       '<div class="btn-row">'+
         (href?'<a class="btn" href="'+esc(href)+'" target="_blank" rel="noopener'+(isEbay(href)?' sponsored':'')+'">View the original sale on '+esc(src)+' &nearr;</a>':'')+
@@ -1586,6 +1587,12 @@ function renderSaleDetail(id){
       '<p class="sd-note">Price as reported by '+esc(src)+(href?'; the original listing has the full photos and description':'')+'.</p>'+
     '</div></div>'+ebayPanel(d,{id:'h-sdshop',tag:'sale',card:s.card})+'<div id="sdRest"></div>';
   document.title=d.name+' — '+c.head+' · '+money(s.price)+' | Pop Card Index';
+  /* Goldin prices are what the buyer paid (winning bid + buyer's premium), as on F1; say so, as Goldin does */
+  if(SB&&s.url&&/goldin/i.test(s.source||''))sbGet('/rest/v1/pop_sales?url=eq.'+encodeURIComponent(s.url)+'&select=price_original,buyer_premium&limit=1').then(rows=>{
+    const r=rows&&rows[0], el=$('#sdBp'), bp=r&&+r.buyer_premium, bid=r&&+r.price_original;
+    if(!el||currentSale!==id||!bp||!bid)return;
+    el.textContent='Includes Goldin\u2019s '+bp+'% buyer\u2019s premium \u00b7 winning bid '+money(bid);el.hidden=false;
+  });
   fillSaleContext(s);
   refade(box);
   /* the driver's full history lands after first paint: refresh only the context, never the hero */
