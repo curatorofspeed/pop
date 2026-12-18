@@ -1,13 +1,17 @@
 #!/usr/bin/env node
 /* Set checklists from tools/data/sets/<slug>.json (written by tools/topps_checklist.py):
 
-     node tools/build_sets.js && node tools/build_data.js
+     node tools/build_sets.js && node tools/build_data.js      (or tools/build.sh)
 
-   1. sets/<slug>.html — the full set checklist (every card, parallel and its odds)
-   2. sets/index.html  — the list of set checklists
+   1. sets/<slug>.html — the full set checklist (every card, parallel and its odds) in the homepage's
+      shell and F1 Card Index's set page layout: header with the market line, photo rail, tabs
+      (Parallels, Base cards, Autographs, Relics, Inserts, Characters, Market, Set info), tick-offs.
+   2. sets/index.html  — /sets: the sets with what each one's cards sell for, the next release.
    3. each character checklist page (<name>-card-checklist.html) gets a section per set with
       that character's cards × every parallel, between <!--set:<slug>--> markers, so a re-run
       replaces it; header counts, the spectrum and the grail board are recounted.
+   The market numbers come from pop_sales (read with the public key) and the hand-entered records,
+   matched to a set by tools/data/set-match.json; the pages refresh them live (sets/market.js).
    Run build_data.js afterwards so the homepage links the new pages. */
 const fs = require('fs');
 const path = require('path');
@@ -169,216 +173,599 @@ function updateChecklist(file, sets) {
   return { nSets, nVar, nGrail };
 }
 
-/* ---------- set pages ---------- */
+/* ---------- set pages: the homepage shell and F1 Card Index's set page layout ----------
+   Header (eyebrow, facts, actions, market line), photo rail (top-sale photos, characters on the Index,
+   the eBay panel), and section tabs: Parallels, Base cards, Autographs, Relics, Inserts, Characters,
+   Market, Set info. Runtime: sets/set-page.js (tabs, search, tick-offs saved on the device, copy link,
+   photo viewer) and sets/market.js (live market numbers). Without JavaScript every section shows,
+   stacked. Shell: tools/site-shell.js (read from index.html); layout CSS: tools/page-parts.js. */
+const SHELL = require('./site-shell');
+const PARTS = require('./page-parts');
+const T = require('../sets/market.js');
+const MK = require('./set-market');
+const MATCH = require('./data/set-match.json');
+const SITE = SHELL.SITE;
 const EBAY_CAMPID = D.ebayCampid || '';
-const ebay = (q, slug) => 'https://www.ebay.com/sch/i.html?_nkw=' + encodeURIComponent(q) + '&customid=' + encodeURIComponent('set-' + slug) +
+const ebayUrl = (q, params, tag) => 'https://www.ebay.com/sch/i.html?_nkw=' + encodeURIComponent(q) + (params || '') + '&customid=' + encodeURIComponent(tag) +
   (EBAY_CAMPID ? '&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=' + encodeURIComponent(EBAY_CAMPID) + '&toolid=10001' : '');
 const slugify = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const KIND = { base: 'Base set', insert: 'Insert', auto: 'Autographs', relic: 'Relics' };
+const shortDate = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const jsonScript = (id, o) => `<script type="application/json" id="${id}">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
+const NOW = Date.now();
+/* franchise = the set's "line": its colour runs through the page (eyebrow bar, photo panel, /sets card) */
+const FR = {
+  marvel: { name: 'Marvel', color: '#e2323b' },
+  starwars: { name: 'Star Wars', color: '#d9a72b' },
+  disney: { name: 'Disney', color: '#2f6fd6' },
+  lorcana: { name: 'Disney Lorcana', color: '#8a4fd6' }
+};
+const frOf = set => FR[set.franchise] || { name: set.franchise, color: '#8a968f' };
+/* the set's own year ("2025 Topps Chrome Deadpool" came out in 2026); Lorcana sets carry none: their release year */
+const yearOf = set => (String(set.name).match(/^(?:19|20)\d{2}\b/) || [set.release.slice(0, 4)])[0];
+const isUpcoming = set => set.release > TODAY;
+const isNew = set => !isUpcoming(set) && NOW - Date.parse(set.release + 'T12:00:00Z') < 120 * 864e5;
+const cardsOf = (set, kind) => set.sections.filter(s => s.kind === kind).reduce((a, s) => a + s.cards.length, 0);
+const nPars = set => set.matchExact ? 0 : set.sections.reduce((a, s) => a + s.parallels.length, 0);   /* Lorcana: every card has a Cold Foil, not a ladder */
+const allBase = set => set.sections.every(s => s.kind === 'base');     /* Lorcana: every rarity is a "base" section */
+const setMeta = set => ({ short: set.short, name: set.name, upcoming: isUpcoming(set), released: fmtDate(set.release), year: yearOf(set),
+  line: frOf(set).name, maker: set.maker, box: null, match: set.match });
+const ebayQ = set => set.franchise === 'lorcana' ? set.name.replace(/\s+[\u2014\u2013]\s+/, ' ') : set.name;
+const ebayCat = set => set.franchise === 'lorcana' ? '&_sacat=183454' : '&_sacat=183050';
 
-const CSS = `
-:root{--bg:#eef1f0;--panel:#fff;--panel2:#f4f7f6;--line:#dbe2df;--teal:#0b7b71;--gold:#8c6319;--txt:#17201e;--muted:#5a665f;--red:#ED1C24;--btn-ink:#fff;
-  --shadow:0 1px 2px rgba(16,24,20,.05),0 10px 26px -18px rgba(16,24,20,.22);--r:14px;
-  --disp:'Saira Condensed','Arial Narrow',system-ui,sans-serif;--sans:'Sora',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'JetBrains Mono',ui-monospace,Menlo,monospace}
-html[data-theme="tron"]{--bg:#000409;--panel:#04121b;--panel2:#071a24;--line:#0c3a44;--teal:#22e9ff;--gold:#ffd23f;--txt:#d6faff;--muted:#7fa9b2;--btn-ink:#021016;--shadow:0 14px 32px -20px rgba(0,0,0,.85)}
-*{box-sizing:border-box}html{color-scheme:light}html[data-theme="tron"]{color-scheme:dark}
-body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
-a{color:inherit}[hidden]{display:none!important}
-.skip{position:absolute;left:12px;top:-80px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-weight:600;z-index:9}.skip:focus{top:12px}
-:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top-in{max-width:1180px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.brand{font:800 22px/.9 var(--disp);text-transform:uppercase;text-decoration:none;letter-spacing:.5px}.brand .red{color:var(--red)}.brand-logo{display:block;width:142px;height:26px;color:var(--txt)}
-.crumb{font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.crumb a{text-decoration:none}.crumb a:hover{color:var(--txt)}.crumb b{color:var(--txt)}
-.theme{margin-left:auto;display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--panel)}
-.theme button{border:0;background:none;color:var(--muted);font:600 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px;cursor:pointer}
-.theme button[aria-pressed="true"]{background:var(--txt);color:var(--bg)}
-main{max-width:1180px;margin:0 auto;padding:28px 24px 48px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
-.eyebrow{font:600 11px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0}
-h1{font:800 clamp(34px,5vw,56px)/.95 var(--disp);text-transform:uppercase;margin:8px 0 12px;letter-spacing:.3px}
-h2{font:800 24px/1 var(--disp);text-transform:uppercase;margin:0;letter-spacing:.3px}
-.lede{color:var(--muted);max-width:760px;margin:0}
-.when{display:inline-flex;align-items:center;gap:8px;margin:14px 0 0;font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:var(--panel)}
-.when i{width:8px;height:8px;border-radius:50%;background:var(--gold)}
-.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:22px 0}
-.kpi{padding:14px 16px}.kpi .l{font:600 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.kpi b{display:block;font:700 26px/1.1 var(--mono);margin-top:8px;font-variant-numeric:tabular-nums}
-.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.btn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 16px;border-radius:10px;border:1px solid var(--txt);background:var(--txt);color:var(--bg);font-weight:600;text-decoration:none}
-.btn.ghost{background:var(--panel);color:var(--txt);border-color:var(--line)}.btn:hover{filter:brightness(1.08)}
-.sec{margin-top:30px}.sec-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}.sec-h .l{font:600 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.chars{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
-.ch{padding:14px 16px;border-top:3px solid var(--tc)}.ch b{display:block;font-size:15px}.ch span{display:block;font-size:12px;color:var(--muted);margin:2px 0 10px}
-.ch a{font:600 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--gold);text-decoration:none;margin-right:12px}.ch a:hover{text-decoration:underline}
-.jump{display:flex;flex-wrap:wrap;gap:6px}
-.jump a{font:600 11px var(--sans);text-decoration:none;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 11px;color:var(--muted)}.jump a:hover{color:var(--txt);border-color:var(--muted)}
-.jump a b{color:var(--txt);font-family:var(--mono);margin-left:4px}
-.filter{display:flex;gap:10px;align-items:center;margin:16px 0 4px;flex-wrap:wrap}
-.filter input[type=search]{flex:1;min-width:220px;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--txt);padding:0 14px;font:inherit;font-size:16px}
-.filter label{font-size:13px;color:var(--muted);display:inline-flex;gap:6px;align-items:center}.filter input[type=checkbox]{width:18px;height:18px;accent-color:var(--gold)}
-.count{font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:6px 0 0}
-.ss{margin-top:22px;padding:18px 20px}
-.ss .sec-h{margin-bottom:8px}.ss h2{font-size:22px}
-.pars{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
-.par{display:inline-flex;align-items:center;gap:6px;font-size:12px;border:1px solid var(--line);border-radius:8px;padding:4px 8px;background:var(--panel2)}
-.par i{width:14px;height:14px;border-radius:4px;flex:0 0 auto}.par em{font:600 10.5px var(--mono);font-style:normal;color:var(--muted)}.par .oo{font:700 9.5px var(--mono);color:var(--gold)}
-table{width:100%;border-collapse:collapse;font-size:13px}
-th{text-align:left;font:600 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--line)}
-td{padding:7px 8px;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent);vertical-align:top}
-td.no{font:600 12px var(--mono);white-space:nowrap;color:var(--muted);width:1%}
-td .s{display:block;color:var(--muted);font-size:12px}
-tr.ours td{background:color-mix(in srgb,var(--gold) 9%,transparent)}
-.tag{display:inline-block;font:700 9px var(--mono);letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line);border-radius:4px;padding:1px 5px;margin-left:6px;vertical-align:1px;color:var(--muted)}
-.tag.us{border-color:var(--gold);color:var(--gold);text-decoration:none}
-.scroll{overflow-x:auto}
-details{margin-top:12px}summary{cursor:pointer;font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
-.odds td:not(:first-child),.odds th:not(:first-child){text-align:right;font-family:var(--mono);white-space:nowrap}
-.note{font-size:12px;color:var(--muted);max-width:820px}
-.foot{max-width:1180px;margin:0 auto;padding:20px 24px 40px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
-.foot nav{display:flex;flex-wrap:wrap;gap:8px 16px;margin-bottom:12px}.foot nav a{text-decoration:none;font:600 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase}.foot nav a:hover{color:var(--gold)}
-.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
-.li{display:block;padding:18px 20px;text-decoration:none}.li:hover{border-color:var(--muted)}.li b{display:block;font:800 22px/1 var(--disp);text-transform:uppercase;margin:8px 0}.li span{color:var(--muted);font-size:13px}
-@media (max-width:980px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:560px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.top-in,main{padding-left:16px;padding-right:16px}.ss{padding:14px 12px}td{padding:6px 5px}.hide-s{display:none}}
-@media print{.top,.filter,.jump,.btns{display:none}}
-`;
-const THEME_HEAD = `<script>(function(){var t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'tron':'light';try{var s=JSON.parse(localStorage.getItem('popCardIndex:v1')||'{}');if(s.theme==='tron'||s.theme==='light')t=s.theme;}catch(e){}document.documentElement.setAttribute('data-theme',t);})();</script>`;
-const THEME_JS = `(function(){var bs=document.querySelectorAll('[data-theme-set]');function set(t,save){document.documentElement.setAttribute('data-theme',t);bs.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.themeSet===t))});if(save){try{var k='popCardIndex:v1',s=JSON.parse(localStorage.getItem(k)||'{}');s.theme=t;localStorage.setItem(k,JSON.stringify(s));localStorage.removeItem('popcl:theme')}catch(e){}}}
-set(document.documentElement.getAttribute('data-theme')==='tron'?'tron':'light');bs.forEach(function(b){b.onclick=function(){set(b.dataset.themeSet,true)}})})();`;
-function page({ title, desc, canonical, crumb, body, script }) {
-  return `<!DOCTYPE html>
-<html lang="en" data-theme="light">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>${esc(title)}</title>
-<meta name="description" content="${esc(desc)}">
-<link rel="canonical" href="https://www.popcardindex.com${canonical}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Pop Card Index">
-<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
-<meta property="og:url" content="https://www.popcardindex.com${canonical}">
-${THEME_HEAD}
-<link rel="icon" href="/favicon.ico?v=star1" sizes="48x48">
-<link rel="icon" href="/icon.svg?v=star1" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=star1">
-<link rel="manifest" href="/site.webmanifest?v=star1">
-<meta property="og:image" content="https://www.popcardindex.com/og-image.png"><meta name="twitter:image" content="https://www.popcardindex.com/og-image.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-<style>${CSS}</style>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="top-in">
-  <a class="brand" href="/" aria-label="Pop Card Index home"><svg class="brand-logo" viewBox="0 0 523 96" aria-hidden="true"><use href="/img/logo.svg#logo"/></svg></a>
-  <div class="crumb">${crumb}</div>
-  <div class="theme" role="group" aria-label="Theme"><button type="button" data-theme-set="light" aria-pressed="true">Light</button><button type="button" data-theme-set="tron" aria-pressed="false">Dark</button></div>
-</div></header>
-<main id="main">
-${body}
-</main>
-<footer class="foot">
-  <nav aria-label="Site pages"><a href="/">Market overview</a><a href="/#sales">Sales archive</a><a href="/#checklists">Character checklists</a><a href="/sets">Set checklists</a><a href="/#releases">Release calendar</a></nav>
-  Pop Card Index is an independent market tracker and is not affiliated with, endorsed by, or sponsored by Topps, Fanatics, Disney, Lucasfilm, Marvel, eBay or any other referenced brand. All trademarks are the property of their respective owners. Some outbound links are affiliate links; we may earn a commission.
-</footer>
-<script>${THEME_JS}${script || ''}</script>
-</body>
-</html>
-`;
+const SETPAGE_CSS = `
+/* ---------- set checklist page (F1 Card Index's layout) ---------- */
+.setpage a:not([class]){color:var(--teal);text-decoration:none}
+.setpage a:not([class]):hover{text-decoration:underline}
+.setpage .back{display:inline-flex;align-items:center;min-height:24px;font:600 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none;margin:0 0 12px}
+.setpage .back:hover{color:var(--gold)}
+.setpage .blurb{font-size:15px;line-height:1.6;margin:16px 0 8px;max-width:75ch;text-wrap:pretty}
+.setpage .config{font-size:13px;color:var(--muted);margin:0 0 10px;max-width:80ch;text-wrap:pretty}
+.setpage h2{font:700 22px/1.05 var(--disp);text-transform:uppercase;letter-spacing:.5px;margin:38px 0 14px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;text-wrap:balance}
+.setpage h2 .d,.setpage h3.grp .d{font:600 10px var(--mono);letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.setpage h3.grp{font:700 18px/1.1 var(--disp);text-transform:uppercase;letter-spacing:.4px;margin:0 0 10px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.setpage h3.grp .shop{margin-left:auto}
+.grp-sec{margin:26px 0 0;scroll-margin-top:84px}
+.setpage .sp-panel > .grp-sec:first-child,.setpage .sp-panel > .jump:first-child + .grp-sec{margin-top:0}
+.setpage .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+.setpage .scroll{overflow-x:auto}
+.setpage table{width:100%;border-collapse:collapse;font-size:14px}
+.setpage th,.setpage td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.setpage th{background:var(--panel2);font:600 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.setpage tr:last-child td{border-bottom:none}
+.setpage tbody tr:hover{background:var(--panel2)}
+.setpage .num{font:600 12px var(--mono);color:var(--muted);width:1%;white-space:nowrap}
+.setpage .pr{font:700 13px var(--mono);color:var(--gold);white-space:nowrap;font-variant-numeric:tabular-nums}
+.setpage .odds{color:var(--muted);font-size:13px}
+.setpage .r{text-align:right}
+.setpage td .s{display:block;color:var(--muted);font-size:12.5px;margin-top:1px}
+.us-l{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.setpage tr.ours td{background:color-mix(in srgb,var(--gold) 8%,transparent)}
+.setpage tr.ours.got td,.setpage tr.got td{background:color-mix(in srgb,var(--up) 9%,transparent)}
+.ctag{display:inline-block;font:700 9px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line);border-radius:5px;padding:2px 6px 1px;margin-left:7px;vertical-align:1px;color:var(--muted);white-space:nowrap}
+.ctag.debut{color:var(--btn-ink);background:var(--up);border-color:var(--up)}
+a.ctag{border-color:color-mix(in srgb,var(--gold) 60%,var(--line));color:var(--gold);text-decoration:none;margin:0}
+a.ctag:hover{background:color-mix(in srgb,var(--gold) 12%,transparent)}
+.setpage .shop{font:600 12px var(--sans);white-space:nowrap;color:var(--gold);text-decoration:none}
+.setpage .shop:hover{text-decoration:underline}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:9px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.pars{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.par{display:inline-flex;align-items:center;gap:6px;font-size:12px;border:1px solid var(--line);border-radius:8px;padding:4px 8px;background:var(--panel)}
+.par i{width:13px;height:13px;border-radius:4px;flex:0 0 auto;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.par em{font:600 10.5px var(--mono);font-style:normal;color:var(--muted)}
+.par .oo{font:700 9.5px var(--mono);color:var(--gold)}
+.jump{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}
+.setpage .jump a{font:600 12px var(--sans);text-decoration:none;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 11px;color:var(--muted);white-space:nowrap}
+.setpage .jump a:hover{color:var(--txt);border-color:var(--muted)}
+.setpage .jump a b{color:var(--txt);font-family:var(--mono);margin-left:5px;font-weight:600}
+.chgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:10px;margin-top:8px}
+.setpage .ch{position:relative;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--tc,var(--line));border-radius:var(--r);box-shadow:var(--shadow);padding:14px 16px}
+.setpage .ch .nm{font:700 18px/1.1 var(--disp);text-transform:uppercase;letter-spacing:.4px;margin:0 0 2px}
+.setpage .ch .st{font-size:12.5px;color:var(--muted);margin:6px 0 8px;line-height:1.6}
+.setpage .ch .st b{color:var(--txt)}
+.setpage .ch a{font:600 12px var(--sans);color:var(--gold);text-decoration:none;margin-right:12px;white-space:nowrap}
+.setpage .ch a:hover{text-decoration:underline}
+.setpage .card{padding:18px 20px;margin:0 0 16px}
+.setpage .card h2{margin:0 0 12px}
+.info-dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px 22px;margin:0}
+.info-dl dt{font:600 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.info-dl dd{margin:4px 0 0;font-weight:600}
+.info-links{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.setpage details.panel > summary{cursor:pointer;padding:12px 16px;font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);list-style-position:inside}
+.setpage details.panel[open] > summary{border-bottom:1px solid var(--line)}
+.oddsx td:not(:first-child),.oddsx th:not(:first-child){text-align:right;font-family:var(--mono);white-space:nowrap}
+.setpage .note{font-size:12.5px;color:var(--muted);margin-top:10px;max-width:84ch;text-wrap:pretty}
+.setpage .set-foot{margin:30px 0 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;max-width:90ch}
+.setpage .set-foot a{color:var(--gold);text-decoration:none}
+.sp-keys .more{margin-top:10px}
+.setpage .sp-keys li a{font-weight:600}
+.sp-keys li span{color:var(--muted)}
+/* the eBay panel */
+.setpage .eshop{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--lc,var(--gold));border-radius:var(--r);box-shadow:var(--shadow);padding:18px 20px 20px;margin:22px 0 0}
+.setpage .eshop-h{display:flex;justify-content:space-between;align-items:baseline;gap:6px 16px;flex-wrap:wrap;margin:0 0 12px}
+.setpage .eshop-h b{font:700 20px/1.05 var(--disp);text-transform:uppercase;letter-spacing:.4px}
+.setpage .eshop-h span{font:600 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.setpage .eshop-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:10px}
+.setpage .eshop-t{position:relative;display:flex;flex-direction:column;gap:3px;min-height:72px;padding:12px 34px 12px 14px;border-radius:12px;background:var(--panel2);border:1px solid var(--line);border-top:3px solid var(--lc,var(--gold));color:var(--txt);text-decoration:none;transition:transform .15s,border-color .15s}
+.setpage .eshop-t b{font-weight:700;font-size:14.5px}
+.setpage .eshop-t span{font-size:12px;line-height:1.35;color:var(--muted)}
+.setpage .eshop-t i{position:absolute;top:10px;right:12px;font-style:normal;font-weight:700;color:var(--gold)}
+.setpage .eshop-t:hover{transform:translateY(-2px);border-color:var(--gold);border-top-color:var(--lc,var(--gold))}
+/* the market tab */
+.media{position:relative;display:block;aspect-ratio:4/5;background:var(--panel2);border-bottom:1px solid var(--line);overflow:hidden}
+.media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:12px;transition:transform var(--dur-2) var(--ease)}
+.tile{position:absolute;inset:0;display:grid;place-items:center;font:800 40px var(--disp);letter-spacing:1px;color:var(--tc,var(--muted));background:linear-gradient(160deg,color-mix(in srgb,var(--tc,var(--muted)) 14%,var(--panel2)),var(--panel2))}
+.setpage .smk .sec-h{margin-bottom:8px}
+.setpage .smk .sec-h h2{margin:0}
+.smk-lede{color:var(--muted);margin:0 0 14px;max-width:72ch;font-size:13.5px;text-wrap:pretty}
+.smk-k{margin-bottom:4px}
+.smk-k .kpi{padding:14px 16px;margin:0}
+.smk-k .kpi-v{font-size:22px;margin:8px 0 2px}
+.smk-h{font:700 16px/1 var(--disp);text-transform:uppercase;letter-spacing:.4px;margin:22px 0 10px}
+.smk-h span{font:600 10px var(--mono);letter-spacing:.12em;color:var(--muted);margin-left:8px}
+.smk-g{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(156px,1fr);gap:10px;overflow-x:auto;scroll-snap-type:x proximity;padding:2px 2px 10px;scrollbar-width:thin}
+.setpage .smk-c{display:flex;flex-direction:column;overflow:hidden;text-decoration:none;color:var(--txt);scroll-snap-align:start;border-top:3px solid var(--tc,var(--line));transition:border-color var(--dur-1) var(--ease);padding:0;margin:0}
+.smk-c:hover{border-color:var(--gold);border-top-color:var(--tc,var(--gold))}
+.smk-c:hover .media img{transform:scale(1.04)}
+.smk-c .b{display:flex;flex-direction:column;gap:2px;padding:10px 12px 12px}
+.smk-c .p{font:700 16px var(--mono);font-variant-numeric:tabular-nums}
+.smk-c .w{font-weight:600;font-size:13px}
+.smk-c .t{font-size:12px;line-height:1.35;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.smk-c .m{font:600 9.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.setpage .smk-l{list-style:none;margin:0;padding:4px 16px}
+.setpage .smk-l li a{display:grid;grid-template-columns:100px minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--txt)}
+.setpage .smk-l li:first-child a{border-top:0}
+.smk-l li a:hover .who b{color:var(--gold)}
+.smk-p{font:700 14px var(--mono);font-variant-numeric:tabular-nums}
+.smk-d{font:600 10px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.smk-none{color:var(--muted);margin:0;padding:16px 18px;border:1px dashed var(--line);border-radius:var(--r)}
+@media (max-width:760px){
+  .smk-k{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .setpage .smk-l li a{grid-template-columns:84px minmax(0,1fr)}
+  .smk-d{grid-column:2}
+  .setpage .eshop{padding:16px}
+  .setpage .eshop-g{display:flex;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px 2px;scroll-snap-type:x proximity}
+  .setpage .eshop-g::-webkit-scrollbar{display:none}
+  .setpage .eshop-t{flex:0 0 150px;scroll-snap-align:start}
+  .setpage th,.setpage td{padding:9px 10px}
+  .setpage .hide-s{display:none}
+  .jump{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px 6px;padding:0 16px 2px}
+  .jump::-webkit-scrollbar{display:none}
 }
+@media (prefers-reduced-motion:reduce){.setpage .eshop-t:hover{transform:none}}
+${PARTS.LAYOUT_CSS}`;
 
+const TABS = [['parallels', 'Parallels'], ['base', 'Base cards'], ['autos', 'Autographs'], ['relics', 'Relics'], ['inserts', 'Inserts'],
+  ['chars', 'Characters'], ['market', 'Market'], ['info', 'Set info']];
+const KIND_TAB = { base: 'base', insert: 'inserts', auto: 'autos', relic: 'relics' };
+
+/* the parallel chip (its odds in the tooltip) */
 function parChip(p, channels) {
-  const odds = channels.map(c => p.odds[c] && p.odds[c] !== '-' ? (channels.length > 1 ? c + ' ' : '') + p.odds[c] : '').filter(Boolean);
+  const odds = channels.map(c => p.odds[c] && p.odds[c] !== '-' ? (channels.length > 1 ? c + ' ' : '') + oddsFix(p.odds[c]) : '').filter(Boolean);
   return '<span class="par" title="' + esc(p.name + (odds.length ? ' \u2014 ' + odds.join(', ') : '')) + '"><i style="background:' + swatch(p.name) + '"></i>' + esc(verLabel(p)) +
     (p.oneOfOne ? '<span class="oo">1/1</span>' : p.run ? '<span class="oo">/' + p.run + '</span>' : '') + (odds[0] ? '<em>' + esc(odds[0].replace(/^Hobby /, '')) + '</em>' : '') + '</span>';
 }
-function setPage(set) {
-  const chars = charactersIn(set);
-  const ours = new Map();
-  chars.forEach(({ d, cards }) => cards.forEach(({ c }) => { (ours.get(c) || ours.set(c, []).get(c)).push(d); }));
-  const count = k => set.sections.filter(s => s.kind === k).reduce((a, s) => a + s.cards.length, 0);
-  const released = set.release <= TODAY;
-  const nPar = set.sections.reduce((a, s) => a + s.parallels.length, 0);
-  const hasRuns = set.sections.some(s => s.parallels.some(p => p.run && p.run > 1));
-  const kpis = [['Base cards', count('base')], ['Insert cards', count('insert')], ['Autographs', count('auto')], ['Relics', count('relic')],
-    ['Parallels', nPar], ['Sketch artists', set.sketch.artists]].filter(x => x[1]);
-  const secId = s => 's-' + slugify(s.name);
-  const charCards = chars.map(({ d, cards }) => {
-    const nVar = cards.reduce((a, { sec }) => a + versions(sec).length, 0);
-    const cl = D.checklistPages[d.id];
-    return '<div class="card ch" style="--tc:' + esc(d.color || '#8a968f') + '"><b>' + esc(d.name) + '</b><span>' + cards.length + ' card' + (cards.length === 1 ? '' : 's') + ' \u00b7 ' + nVar + ' variations to chase</span>' +
-      (cl ? '<a href="/' + cl + '">Checklist &rarr;</a>' : '') + '<a href="/#' + d.id + '">Market board &rarr;</a></div>';
-  }).join('');
-  const sections = set.sections.map(s => {
-    const cols = s.kind === 'auto' ? ['#', 'Signer', 'Character', ''] : ['#', 'Card', s.cards.some(c => c.extra) ? 'From' : '', ''];
-    const rows = s.cards.map(c => {
-      const us = ours.get(c) || [];
-      const txt = [c.no, c.name, c.sub, c.extra].concat(us.map(d => d.name)).join(' ').toLowerCase();
-      const ch = c.sub;
-      return '<tr' + (us.length ? ' class="ours"' : '') + ' data-txt="' + esc(txt) + '"><td class="no">' + esc(c.no) + '</td>' +
-        '<td>' + esc(c.name) + (c.debut ? '<span class="tag">Debut</span>' : '') + (s.kind !== 'auto' && ch ? '<span class="s">' + esc(ch) + '</span>' : '') + '</td>' +
-        '<td' + (s.kind === 'auto' ? '' : ' class="hide-s"') + '>' + (s.kind === 'auto' ? esc(c.sub) + (c.extra ? '<span class="s">' + esc(c.extra) + '</span>' : '') : esc(c.extra)) + '</td>' +
-        '<td>' + us.map(d => '<a class="tag us" href="/' + (D.checklistPages[d.id] || '#' + d.id) + '">' + esc(baseName(d.name)) + '</a>').join('') + '</td></tr>';
-    }).join('');
-    const pars = versions(s);
-    return '<section class="card ss" id="' + secId(s) + '" aria-labelledby="h-' + secId(s) + '"><div class="sec-h"><h2 id="h-' + secId(s) + '">' + esc(s.name) + '</h2><span class="l">' + KIND[s.kind] + ' \u00b7 ' + s.cards.length + ' card' + (s.cards.length === 1 ? '' : 's') + '</span></div>' +
-      '<div class="pars" aria-label="Versions">' + pars.map(p => parChip(p, set.channels)).join('') + '</div>' +
-      '<div class="scroll"><table><thead><tr>' + cols.map((c, i) => '<th' + (i === 2 && s.kind !== 'auto' ? ' class="hide-s"' : '') + '>' + c + '</th>').join('') + '</tr></thead><tbody>' + rows + '</tbody></table></div></section>';
-  }).join('');
-  const sketch = set.sketch.artists ? '<section class="card ss" id="s-sketch-cards"><div class="sec-h"><h2>Sketch cards</h2><span class="l">One of one \u00b7 ' + set.sketch.artists + ' artists</span></div>' +
-    '<div class="pars">' + set.sketch.odds.map(p => parChip(p, set.channels)).join('') + '</div><p class="note">Hand-drawn one-of-ones from ' + set.sketch.artists + ' artists. Topps lists the artists, not the characters they drew.</p></section>' : '';
-  const oddsTable = '<details><summary>Full odds sheet (' + set.oddsTable.length + ' rows)</summary><div class="scroll"><table class="odds"><thead><tr><th>Card</th>' + set.channels.map(c => '<th>' + esc(c) + '</th>').join('') + '</tr></thead><tbody>' +
-    set.oddsTable.map(r => '<tr><td>' + esc(r.name) + '</td>' + set.channels.map(c => '<td>' + esc(r.odds[c]) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div></details>';
-  const total = set.sections.reduce((a, s) => a + s.cards.length, 0);
-  const body = `
-<p class="eyebrow">Set checklist \u00b7 ${esc(set.maker)}</p>
-<h1>${esc(set.name)}</h1>
-<p class="lede">${esc(set.about)}</p>
-<p class="when"><i></i>${released ? 'Released' : 'Releases'} ${esc(fmtDate(set.release))}</p>
-<div class="kpis">${kpis.map(([l, v]) => '<div class="card kpi"><div class="l">' + l + '</div><b>' + v.toLocaleString('en-US') + '</b></div>').join('')}</div>
-<div class="btns"><a class="btn" href="${esc(ebay(set.name, set.slug))}" target="_blank" rel="noopener sponsored">Shop ${esc(set.short)} on eBay &nearr;</a>${set.checklist ? `<a class="btn ghost" href="${esc(set.checklist)}" target="_blank" rel="noopener">${esc(set.checklistLabel || set.maker + ' checklist (PDF)')} &nearr;</a>` : ''}${set.odds ? `<a class="btn ghost" href="${esc(set.odds)}" target="_blank" rel="noopener">Odds (PDF) &nearr;</a>` : ''}${set.page ? `<a class="btn ghost" href="${esc(set.page)}" target="_blank" rel="noopener">${esc(set.pageLabel || set.maker + ' release page')} &nearr;</a>` : ''}</div>
-${chars.length ? `<section class="sec" aria-labelledby="h-chars"><div class="sec-h"><h2 id="h-chars">Characters on the Index</h2><span class="l">Their cards are highlighted below and on their checklists</span></div><div class="chars">${charCards}</div></section>` : ''}
-<section class="sec" aria-labelledby="h-all"><div class="sec-h"><h2 id="h-all">The checklist</h2><span class="l">${total.toLocaleString('en-US')} cards \u00b7 ${set.sections.length} sets</span></div>
-<nav class="jump" aria-label="Jump to a set">${set.sections.map(s => '<a href="#' + secId(s) + '">' + esc(s.name) + '<b>' + s.cards.length + '</b></a>').join('')}${sketch ? '<a href="#s-sketch-cards">Sketch cards</a>' : ''}</nav>
-<div class="filter"><input id="cq" type="search" aria-label="Filter cards" placeholder="Filter by character, signer, card number or film\u2026" autocomplete="off"><label><input type="checkbox" id="cours"> Index characters only</label></div>
-<p class="count" id="ccount" aria-live="polite">${total.toLocaleString('en-US')} cards</p>
-${sections}${sketch}
-</section>
-${set.oddsTable.length ? `<section class="sec" aria-labelledby="h-odds"><div class="sec-h"><h2 id="h-odds">Odds</h2><span class="l">Per pack \u00b7 ${set.channels.join(', ')}</span></div>
-<p class="note">Odds are ${esc(set.maker)}\u2019s published pack odds. ${hasRuns ? 'Print runs are shown where the odds sheet prints them; ' : esc(set.maker) + ' doesn\u2019t publish print runs for this release, so '}only SuperFractors, printing plates and the one-of-ones ${esc(set.maker)} names are marked 1/1${hasRuns ? ' when no number is printed' : ''}. ${esc(set.maker)} notes that actual contents and odds may vary from the sheet.${set.oddsNote ? ' ' + esc(set.oddsNote) : ''}</p>
-${oddsTable}</section>` : ''}
-<section class="sec" aria-labelledby="h-src"><div class="sec-h"><h2 id="h-src">Source</h2></div>
-<p class="note">${esc(set.sourceNote || ('Card list from ' + (set.checklistNote || set.maker + '\u2019s official checklist') + '.' + (set.oddsTable.length ? '' : ' No odds sheet is available to us for this release, so parallels aren\u2019t listed.')))}</p></section>`;
-  const script = `
-(function(){var q=document.getElementById('cq'),o=document.getElementById('cours'),n=document.getElementById('ccount'),rows=[].slice.call(document.querySelectorAll('tr[data-txt]')),secs=[].slice.call(document.querySelectorAll('.ss[id^="s-"]'));
-function go(){var v=q.value.trim().toLowerCase(),only=o.checked,c=0;rows.forEach(function(r){var ok=(!v||r.dataset.txt.indexOf(v)>=0)&&(!only||r.classList.contains('ours'));r.hidden=!ok;if(ok)c++;});
-secs.forEach(function(s){var t=s.querySelectorAll('tr[data-txt]');if(!t.length)return;s.hidden=![].some.call(t,function(r){return !r.hidden});});n.textContent=c.toLocaleString('en-US')+' card'+(c===1?'':'s')+(v||only?' match':'');}
-q.addEventListener('input',go);o.addEventListener('change',go);})();`;
-  const desc = `${set.name} checklist: all ${total} cards` + (set.oddsTable.length ? ', every parallel with odds' : '') + (chars.length ? `, plus ${chars.map(x => baseName(x.d.name)).join(', ')} cards to chase.` : '.');
-  return page({
-    title: `${set.name} Checklist — Every Card${nPar ? (set.oddsTable.length ? ', Parallel & Odds' : ' & Parallel') : ''} | Pop Card Index`, desc, canonical: '/sets/' + set.slug,
-    crumb: '<a href="/">The Index</a> &nbsp;/&nbsp; <a href="/sets">Set checklists</a> &nbsp;/&nbsp; <b>' + esc(set.short) + '</b>', body, script
-  });
-}
-function indexPage(sets) {
-  const body = `
-<p class="eyebrow">Every card, every parallel</p>
-<h1>Set checklists</h1>
-<p class="lede">Full checklists for the releases the Index tracks \u2014 base sets, inserts, autographs and relics, with every parallel and Topps\u2019 published odds. Each character\u2019s cards also land on their own collection checklist.</p>
-<section class="sec"><div class="list">${sets.slice().sort((a, b) => b.release.localeCompare(a.release)).map(s => {
-    const total = s.sections.reduce((a, x) => a + x.cards.length, 0);
-    return '<a class="card li" href="/sets/' + s.slug + '"><span class="eyebrow">' + (s.release <= TODAY ? 'Released ' : 'Releases ') + esc(fmtDate(s.release)) + '</span><b>' + esc(s.name) + '</b><span>' + total.toLocaleString('en-US') + ' cards \u00b7 ' + s.sections.length + ' sets \u00b7 ' +
-      charactersIn(s).map(x => esc(baseName(x.d.name))).join(', ') + '</span></a>';
-  }).join('')}</div></section>`;
-  return page({ title: 'Set Checklists — Pop Card Index', desc: 'Full pop-culture card set checklists with every parallel and Topps odds.', canonical: '/sets', crumb: '<a href="/">The Index</a> &nbsp;/&nbsp; <b>Set checklists</b>', body });
+/* "Topps’" not "Topps’s"; odds sheets print "6 PER BOX" */
+const poss = n => /s$/i.test(n) ? n + '\u2019' : n + '\u2019s';
+const oddsFix = o => String(o == null ? '' : o).replace(/\bPER BOX\b/gi, 'per box').replace(/\bPER PACK\b/gi, 'per pack');
+const oddsText = (p, channels) => channels.map(c => p.odds[c] && p.odds[c] !== '-' ? (channels.length > 1 ? c + ' ' : '') + oddsFix(p.odds[c]) : '').filter(Boolean).join(' \u00b7 ');
+const runText = p => p.oneOfOne ? '1/1' : p.run ? '/' + p.run : '\u2014';
+
+function eshopPanel(set) {
+  const tag = 'set-' + set.slug, q = ebayQ(set), cat = ebayCat(set), lorcana = set.franchise === 'lorcana';
+  const hasAuto = set.sections.some(s => s.kind === 'auto');
+  const tiles = [
+    ['Ending soon', 'Auctions closing next', ebayUrl(q, cat + '&LH_Auction=1&_sop=1', tag)],
+    lorcana ? ['Booster boxes', 'Sealed boxes and cases', ebayUrl(q + ' booster (box,case)', '&_sop=15', tag)]
+            : ['Hobby boxes', 'Sealed boxes and cases', ebayUrl(q + ' hobby (box,case)', '&_sop=15', tag)],
+    lorcana ? ['Enchanted', 'The rarest pulls', ebayUrl(q + ' enchanted', cat, tag)]
+            : hasAuto ? ['Autographs', 'Signed cards from the set', ebayUrl(q + ' (auto,autograph)', cat, tag)] : ['Graded', 'PSA, BGS and CGC slabs', ebayUrl(q + ' (PSA,BGS,CGC)', cat, tag)],
+    lorcana ? ['Graded', 'PSA, BGS and CGC slabs', ebayUrl(q + ' (PSA,BGS,CGC)', cat, tag)]
+            : ['SuperFractors & 1/1s', 'One-of-ones', ebayUrl(q + ' (superfractor,1/1)', cat, tag)],
+    ['Buy It Now', 'Newest listings first', ebayUrl(q, cat + '&LH_BIN=1&_sop=10', tag)],
+    ['Sold prices', 'What they actually sold for', ebayUrl(q, cat + '&LH_Sold=1&LH_Complete=1&_sop=13', tag)]
+  ];
+  return `<div class="eshop"><div class="eshop-h"><b>Shop ${esc(set.short)} on eBay</b><span>Affiliate links · we may earn a commission</span></div><div class="eshop-g">` +
+    tiles.map(([t, sub, u]) => `<a class="eshop-t" href="${esc(u)}" target="_blank" rel="noopener sponsored"><b>${esc(t)}</b><span>${esc(sub)}</span><i aria-hidden="true">↗</i></a>`).join('') + `</div></div>`;
 }
 
+function spHead(set, m) {
+  const fr = frOf(set), nAuto = cardsOf(set, 'auto'), nIns = cardsOf(set, 'insert'), np = nPars(set);
+  const facts = [
+    allBase(set) ? ['i-cards', `<b>${num(cardsOf(set, 'base'))}</b> cards`] : ['i-cards', `<b>${num(cardsOf(set, 'base'))}</b> base cards`],
+    nIns ? ['i-layers', `<b>${num(nIns)}</b> insert cards`] : null,
+    nAuto ? ['i-pen', `<b>${num(nAuto)}</b> autographs`] : null,
+    np ? ['i-layers', `<b>${num(np)}</b> parallels`] : null,
+    ['i-cal', (isUpcoming(set) ? 'Out ' : 'Released ') + esc(shortDate(set.release))]
+  ].filter(Boolean);
+  const src = set.checklist ? [set.checklist, set.checklistLabel || poss(set.maker) + ' checklist'] : set.page ? [set.page, set.pageLabel || poss(set.maker) + ' release page'] : null;
+  const strip = T.headStrip(m);
+  return `<header class="sp-head">
+  <a class="back" href="/sets">&larr; All set checklists</a>
+  <p class="sp-eyebrow"><i aria-hidden="true"></i>${esc(fr.name)} &middot; ${esc(set.maker)}</p>
+  <h1>${esc(set.name)}</h1>
+  <ul class="sp-facts">${facts.map(([ic, h]) => `<li><svg aria-hidden="true"><use href="#${ic}"/></svg>${h}</li>`).join('')}</ul>
+  <div class="sp-actions">
+    <a class="btn" href="${esc(ebayUrl(ebayQ(set), '', 'set-' + set.slug))}" target="_blank" rel="noopener sponsored">Shop on eBay &#8599;</a>
+    <button type="button" class="btn ghost" data-copy><svg aria-hidden="true"><use href="#i-link"/></svg>Copy link</button>
+    <span class="sp-got" id="spGot" hidden></span>
+    ${src ? `<a class="sp-src" href="${esc(src[0])}" target="_blank" rel="noopener">${esc(src[1])} &#8599;</a>` : ''}
+  </div>
+  <p class="sp-mkt" id="spMkt"${strip ? '' : ' hidden'}>${strip}</p>
+  <p class="blurb">${esc(set.about)}</p>
+</header>`;
+}
+function spRail(set, m, chars) {
+  const list = chars.slice().sort((a, b) => b.cards.length - a.cards.length);
+  const keys = list.slice(0, 8).map(({ d, cards }) => {
+    const cl = D.checklistPages[d.id];
+    return `<li><a href="/${cl ? esc(cl) : '#' + esc(d.id)}">${esc(baseName(d.name))}</a> <span>&middot; ${cards.length} card${cards.length === 1 ? '' : 's'}</span></li>`;
+  }).join('');
+  return `<aside class="sp-rail" aria-label="Photos, characters and eBay">
+  <figure class="sp-gal" id="spGal">${T.gallery(m, setMeta(set), byId)}</figure>
+  ${keys ? `<div class="sp-keys"><h2 class="sp-rh">On the Index</h2><ul>${keys}</ul>${list.length > 8 ? `<a class="more" href="#panel-chars" data-go="chars">All ${list.length} characters &rarr;</a>` : ''}</div>` : ''}
+  ${eshopPanel(set)}
+</aside>`;
+}
+
+/* one checklist section: heading, its versions, the card table */
+function sectionHtml(set, s, ours, tab, withHead) {
+  const id = 's-' + slugify(s.name);
+  const auto = s.kind === 'auto', hasExtra = !auto && s.cards.some(c => c.extra);
+  const rows = s.cards.map(c => {
+    const us = ours.get(c) || [];
+    /* the characters on the Index sit with the name they belong to (the card, or an autograph's character), linked to their checklist */
+    const chips = us.length ? '<span class="us-l nk">' + us.map(d => '<a class="ctag" href="/' + esc(D.checklistPages[d.id] || '#' + d.id) + '">' + esc(baseName(d.name)) + '</a>').join('') + '</span>' : '';
+    const name = auto ? esc(c.name) : esc(c.name) + (c.debut ? '<span class="ctag debut">Debut</span>' : '') + (c.sub ? '<span class="s">' + esc(c.sub) + '</span>' : '') + chips;
+    const third = auto ? esc(c.sub) + (c.extra ? '<span class="s">' + esc(c.extra) + '</span>' : '') + chips : esc(c.extra || '');
+    return '<tr' + (us.length ? ' class="ours"' : '') + '><td class="num">#' + esc(c.no) + '</td><td>' + name + '</td>' +
+      (auto || hasExtra ? '<td' + (auto ? '' : ' class="hide-s odds"') + '>' + third + '</td>' : '') + '</tr>';
+  }).join('');
+  const cols = auto ? ['#', 'Signer', 'Character'] : ['#', 'Card'].concat(hasExtra ? [set.franchise === 'lorcana' ? 'Artist' : 'From'] : []);
+  const vs = versions(s);
+  const pars = vs.length > 1 || (vs[0] && !vs[0].implied) ? '<div class="pars" aria-label="Versions">' + vs.map(p => parChip(p, set.channels)).join('') + '</div>' : '';
+  const shop = `<a class="shop" href="${esc(ebayUrl(ebayQ(set) + ' ' + s.name.replace(/\s*\((?:Hobby|Value Box|Mega Box)[^)]*\)/g, '').replace(/[\u2014\u2013]/g, ' '), ebayCat(set), 'set-' + set.slug))}" target="_blank" rel="noopener sponsored">Shop ↗</a>`;
+  return `<section class="grp-sec" id="${id}" data-grp="${esc(s.name)}" data-tab="${tab}" aria-label="${esc(s.name)}">` +
+    (withHead ? `<h3 class="grp">${esc(s.name)} <span class="d">${s.cards.length} card${s.cards.length === 1 ? '' : 's'}${vs.length > 1 ? ' \u00b7 ' + vs.length + ' versions' : ''}</span>${shop}</h3>` : '') +
+    pars + `<div class="panel scroll"><table><thead><tr>${cols.map((c, i) => '<th' + (i === 2 && hasExtra ? ' class="hide-s"' : '') + '>' + c + '</th>').join('')}</tr></thead><tbody>${rows}</tbody></table></div></section>`;
+}
+/* the parallel ladder of the base set(s): one table per distinct ladder */
+function ladders(set) {
+  const groups = [];
+  set.sections.filter(s => s.kind === 'base').forEach(s => {
+    const ps = versions(s).filter(p => p.name !== 'Base');
+    if (ps.length < 2) return;
+    const sig = ps.map(p => p.name + '|' + p.run + '|' + JSON.stringify(p.odds)).join(';');
+    const g = groups.find(x => x.sig === sig);
+    if (g) g.names.push(s.name); else groups.push({ sig, names: [s.name], ps });
+  });
+  return groups.map(g => {
+    const grp = g.names.length > 1 ? g.names.slice(0, -1).join(', ') + ' & ' + g.names[g.names.length - 1] : g.names[0];
+    return `<section class="grp-sec" id="p-${slugify(grp)}" data-grp="${esc(grp)}" data-tab="parallels" aria-label="${esc(grp)} parallels">` +
+      (groups.length > 1 || g.names.length > 1 ? `<h3 class="grp">${esc(grp)} <span class="d">${g.ps.length} parallels</span></h3>` : '') +
+      `<div class="panel scroll"><table><thead><tr><th>Parallel</th><th># / Run</th><th>Odds</th><th></th></tr></thead><tbody>` +
+      g.ps.map(p => `<tr><td><i class="sw" style="background:${swatch(p.name)}" aria-hidden="true"></i>${esc(verLabel(p))}</td><td class="pr">${runText(p)}</td><td class="odds">${esc(oddsText(p, set.channels) || '\u2014')}</td>` +
+        `<td class="r"><a class="shop" href="${esc(ebayUrl(ebayQ(set) + ' ' + p.name.replace(/\s*\(.*?\)/g, '') + (p.run ? ' /' + p.run : ''), ebayCat(set), 'set-' + set.slug))}" target="_blank" rel="noopener sponsored">Shop ↗</a></td></tr>`).join('') +
+      `</tbody></table></div></section>`;
+  }).join('\n');
+}
+
+function spBody(set, m, chars) {
+  const ours = new Map();
+  chars.forEach(({ d, cards }) => cards.forEach(({ c }) => { (ours.get(c) || ours.set(c, []).get(c)).push(d); }));
+  const nodes = [];
+  const lad = ladders(set);
+  if (lad) {
+    nodes.push(`<h2 data-tab="parallels">Parallel ladder <span class="d">${set.sections.find(s => s.kind === 'base' && versions(s).length > 2) ? 'every version of a base card' : ''}</span></h2>`);
+    nodes.push(`<p class="config" data-tab="parallels">${set.oddsTable.length ? `Odds are ${esc(poss(set.maker))} published pack odds${set.channels.length > 1 ? ' by box type' : ''}; print runs where the odds sheet prints them, 1/1 for SuperFractors, printing plates and the one-of-ones ${esc(set.maker)} names.` : 'The versions each base card comes in.'}</p>`);
+    nodes.push(lad);
+  }
+  for (const kind of ['base', 'auto', 'relic', 'insert']) {
+    const secs = set.sections.filter(s => s.kind === kind);
+    if (!secs.length) continue;
+    const tab = KIND_TAB[kind], n = secs.reduce((a, s) => a + s.cards.length, 0);
+    const title = kind === 'base' ? (allBase(set) ? 'The cards' : 'Base set') : kind === 'auto' ? 'Autographs' : kind === 'relic' ? 'Relics' : 'Inserts';
+    nodes.push(`<h2 data-tab="${tab}">${title} <span class="d">${num(n)} card${n === 1 ? '' : 's'}${secs.length > 1 ? ' \u00b7 ' + secs.length + ' sets' : ''}</span></h2>`);
+    if (secs.length >= 5) nodes.push(`<nav class="jump" data-tab="${tab}" aria-label="Jump to a set">${secs.map(s => `<a href="#s-${slugify(s.name)}">${esc(s.name)}<b>${s.cards.length}</b></a>`).join('')}</nav>`);
+    secs.forEach(s => nodes.push(sectionHtml(set, s, ours, tab, secs.length > 1 || kind !== 'base')));
+  }
+  /* characters on the Index */
+  if (chars.length) {
+    const list = chars.slice().sort((a, b) => b.cards.length - a.cards.length || a.d.name.localeCompare(b.d.name));
+    nodes.push(`<h2 data-tab="chars">Characters on the Index <span class="d">${list.length} in this set</span></h2>`);
+    nodes.push(`<p class="config" data-tab="chars">Their cards are marked in the checklist, and every one of them — with each version — is on the character\u2019s own collection checklist.</p>`);
+    nodes.push(`<div class="chgrid" data-tab="chars">${list.map(({ d, cards }) => {
+      const nVar = cards.reduce((a, { sec }) => a + versions(sec).length, 0), cl = D.checklistPages[d.id];
+      return `<div class="ch" style="--tc:${esc(d.color || '#8a968f')}"><p class="nm">${esc(baseName(d.name))}</p><p class="st"><b>${cards.length}</b> card${cards.length === 1 ? '' : 's'} \u00b7 <b>${nVar}</b> versions to chase</p>` +
+        (cl ? `<a href="/${esc(cl)}">Checklist &rarr;</a>` : '') + `<a href="/#${esc(d.id)}">Market board &rarr;</a></div>`;
+    }).join('')}</div>`);
+  }
+  /* the market */
+  nodes.push(`<section class="smk" data-tab="market" aria-labelledby="smk-h"><div class="sec-h"><h2 id="smk-h">The market</h2><a class="more" href="/#sales">Sales archive &rarr;</a></div>` +
+    `<p class="smk-lede">What cards from this set have actually sold for: verified sales from Goldin, eBay, Fanatics and more, Goldin\u2019s at the price the buyer paid. Each one opens its sale page on the Index.</p>` +
+    `<div id="smkBody">${T.marketBody(m, setMeta(set), byId)}</div>` +
+    `<p class="note">A sale counts toward this set when its listing title starts with ${set.match.year ? 'the year and ' : ''}names the product${set.match.none.length ? ' \u2014 sister products that share the name, like ' + set.match.none.filter(w => !/\d/.test(w)).slice(0, 3).map(w => w.replace(/\b\w/g, c => c.toUpperCase())).join(', ') + ', are left out' : ''} \u2014 and it sold after the set came out.</p></section>`);
+  /* set info */
+  const total = set.sections.reduce((a, s) => a + s.cards.length, 0);
+  const links = [set.checklist ? [set.checklist, set.checklistLabel || set.maker + ' checklist (PDF)'] : null, set.odds ? [set.odds, 'Odds (PDF)'] : null,
+    set.page ? [set.page, set.pageLabel || set.maker + ' release page'] : null].filter(Boolean);
+  nodes.push(`<h2 data-tab="info">About this release</h2>`);
+  nodes.push(`<div class="card" data-tab="info"><dl class="info-dl"><div><dt>Maker</dt><dd>${esc(set.maker)}</dd></div><div><dt>${isUpcoming(set) ? 'Out' : 'Released'}</dt><dd>${esc(fmtDate(set.release))}</dd></div>` +
+    `<div><dt>${set.channels.length > 1 ? 'Box types' : 'Format'}</dt><dd>${esc(set.channels.join(', '))}</dd></div><div><dt>Cards</dt><dd>${num(total)} in ${set.sections.length} set${set.sections.length === 1 ? '' : 's'}</dd></div>` +
+    (set.sketch.artists ? `<div><dt>Sketch cards</dt><dd>${set.sketch.artists} artists</dd></div>` : '') + `</dl>` +
+    (links.length ? `<div class="info-links">${links.map(([u, l]) => `<a class="btn ghost" href="${esc(u)}" target="_blank" rel="noopener">${esc(l)} &#8599;</a>`).join('')}</div>` : '') + `</div>`);
+  if (set.sketch.artists) {
+    nodes.push(`<section class="grp-sec" id="s-sketch-cards" data-grp="Sketch cards" data-tab="info"><h3 class="grp">Sketch cards <span class="d">One of one \u00b7 ${set.sketch.artists} artists</span></h3>` +
+      (set.sketch.odds.length ? `<div class="pars">${set.sketch.odds.map(p => parChip(p, set.channels)).join('')}</div>` : '') +
+      `<p class="config">Hand-drawn one-of-ones from ${set.sketch.artists} artists. ${esc(set.maker)} lists the artists, not the characters they drew.</p></section>`);
+  }
+  if (set.oddsTable.length) {
+    const hasRuns = set.sections.some(s => s.parallels.some(p => p.run && p.run > 1));
+    nodes.push(`<h2 data-tab="info">Odds <span class="d">per pack \u00b7 ${esc(set.channels.join(', '))}</span></h2>`);
+    nodes.push(`<p class="config" data-tab="info">Odds are ${esc(poss(set.maker))} published pack odds. ${hasRuns ? 'Print runs are shown where the odds sheet prints them; ' : esc(set.maker) + ' doesn\u2019t publish print runs for this release, so '}only SuperFractors, printing plates and the one-of-ones ${esc(set.maker)} names are marked 1/1${hasRuns ? ' when no number is printed' : ''}. ${esc(set.maker)} notes that actual contents and odds may vary from the sheet.${set.oddsNote ? ' ' + esc(set.oddsNote) : ''}</p>`);
+    nodes.push(`<details class="panel" data-tab="info"><summary>Full odds sheet (${set.oddsTable.length} rows)</summary><div class="scroll"><table class="oddsx"><thead><tr><th>Card</th>${set.channels.map(c => '<th>' + esc(c) + '</th>').join('')}</tr></thead><tbody>` +
+      set.oddsTable.map(r => '<tr><td>' + esc(r.name) + '</td>' + set.channels.map(c => '<td>' + esc(oddsFix(r.odds[c])) + '</td>').join('') + '</tr>').join('') + `</tbody></table></div></details>`);
+  }
+  nodes.push(`<p class="note" data-tab="info">${esc(set.sourceNote || ('Card list from ' + (set.checklistNote || poss(set.maker) + ' official checklist') + '.' + (set.oddsTable.length ? '' : ' No odds sheet is available to us for this release, so print runs and odds aren\u2019t listed.')))}</p>`);
+  /* every tab */
+  nodes.push(`<div data-nl-signup data-tab="all"></div>`);
+  nodes.push(`<p class="set-foot" data-tab="all">Checklist compiled by <a href="/">Pop Card Index</a> from ${esc(poss(set.maker))} published checklist${set.oddsTable.length ? ' and odds' : ''}; verify before you buy. Some links are eBay affiliate links \u2014 we may earn a commission at no extra cost to you.</p>`);
+
+  const present = new Set(nodes.map(h => (h.match(/^<[a-zA-Z][\w-]*\b[^>]*?\sdata-tab="([^"]+)"/) || [])[1]).filter(Boolean));
+  const tabs = TABS.filter(([id]) => present.has(id)).map(([id, label]) => id === 'base' && allBase(set) ? [id, 'Cards', 'cards'] : [id, label]);
+  return `<div class="sp-body">
+  <div class="sp-tabs" role="tablist" aria-label="Checklist sections" hidden>${tabs.map(([id, label, noun]) =>
+    `<button type="button" role="tab" class="sp-tab" id="tab-${id}" data-tab="${id}"${noun ? ` data-noun="${noun}"` : ''} aria-controls="panel-${id}" aria-selected="false" tabindex="-1">${label}</button>`).join('')}</div>
+  <div class="sp-tools" hidden>
+    <div class="sp-search"><svg aria-hidden="true"><use href="#i-search"/></svg><label class="vh" for="spQ">Search this section</label><input id="spQ" type="search" autocomplete="off" spellcheck="false" placeholder="Search…"></div>
+    <button type="button" class="chip" id="spOnly" aria-pressed="false">Checked only</button>
+    <button type="button" class="chip" id="spOurs" aria-pressed="false" hidden>On the Index</button>
+    <span class="sp-count" id="spCount" aria-live="polite"></span>
+  </div>
+  <p class="sp-empty" id="spEmpty" hidden></p>
+${nodes.join('\n')}
+</div>`;
+}
+
+function setPage(set, mk) {
+  const chars = charactersIn(set), m = mk.bySet[set.slug].m;
+  const total = set.sections.reduce((a, s) => a + s.cards.length, 0), np = nPars(set);
+  const canonical = `${SITE}/sets/${set.slug}`;
+  const title = `${set.name} Checklist — Every Card${np ? (set.oddsTable.length ? ', Parallel & Odds' : ' & Parallel') : ''} | Pop Card Index`;
+  const desc = `${set.name} checklist: all ${total} cards` + (set.oddsTable.length ? ', every parallel with odds' : '') +
+    (chars.length ? `, plus ${chars.slice().sort((a, b) => b.cards.length - a.cards.length).slice(0, 6).map(x => baseName(x.d.name)).join(', ')} cards to chase` : '') +
+    (m.sales ? ` and ${num(m.sales)} verified sales.` : '.');
+  return SHELL.open({
+      title, desc, canonical, css: SETPAGE_CSS, current: '/sets', bodyAttrs: `data-set="${set.slug}"`,
+      crumbs: [['Set checklists', '/sets'], [set.short, '']],
+      jsonld: { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Pop Card Index', item: SITE + '/' },
+        { '@type': 'ListItem', position: 2, name: 'Set checklists', item: SITE + '/sets' },
+        { '@type': 'ListItem', position: 3, name: set.name, item: canonical }] }
+    }) + PARTS.ICONS +
+    `\n<div class="setpage sp" style="--lc:${frOf(set).color}">\n` +
+    spHead(set, m) + '\n' + spRail(set, m, chars) + '\n' + spBody(set, m, chars) +
+    `\n</div>\n` + PARTS.VIEWER + '\n' +
+    jsonScript('setx', { sets: { [set.slug]: setMeta(set) }, x: { [set.slug]: mk.bySet[set.slug].x } }) +
+    SHELL.close({ scripts: ['<script src="/sets/market.js" defer></script>', '<script src="/sets/set-page.js" defer></script>'] });
+}
+
+/* ---------- /sets ---------- */
+const SETS_CSS = `
+.sx-hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:12px;margin-top:12px}
+.sx-next{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr);gap:24px;padding:26px;border-left:4px solid var(--lc)}
+.sx-next::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,color-mix(in srgb,var(--lc) 16%,transparent),transparent 60%);pointer-events:none}
+.sx-next>*{position:relative}
+.sx-next h2{font-size:44px;line-height:.9;margin:12px 0 12px}
+.sx-next h2 a{text-decoration:none}
+.sx-next-t{color:var(--muted);margin:0 0 18px;max-width:58ch;text-wrap:pretty}
+.sx-cd{display:flex;gap:8px;margin:0 0 20px;min-height:58px}
+.sx-cd div{display:grid;justify-items:center;align-content:center;min-width:64px;padding:8px 10px 7px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.sx-cd b{font:700 26px/1 var(--mono);font-variant-numeric:tabular-nums}
+.sx-cd span{font:600 9.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+.sx-next-f{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;margin:-6px 0 18px;padding:0;font-size:13px;color:var(--muted)}
+.sx-next-f b{font:700 15px var(--mono);color:var(--txt)}
+.sx-lbw{padding:18px 18px 14px;display:flex;flex-direction:column}
+.sx-lbw .sec-h{margin-bottom:2px}
+.sx-lb{list-style:none;margin:6px 0 0;padding:0}
+.sx-lb li a{display:grid;grid-template-columns:28px minmax(0,1fr) auto;align-items:center;gap:10px;padding:11px 4px;border-top:1px solid var(--line);text-decoration:none}
+.sx-lb li a:hover .who b{color:var(--gold)}
+.rank{font:600 11px var(--mono);color:var(--muted);text-align:center}
+.rank.pod{font-weight:700;color:var(--txt);border-radius:5px;padding:3px 0}
+.rank.p1{background:color-mix(in srgb,var(--gold) 26%,transparent)}
+.rank.p2{background:color-mix(in srgb,#9aa6ad 34%,transparent)}
+.rank.p3{background:color-mix(in srgb,#b8733d 28%,transparent)}
+.price{font:700 14px var(--mono);font-variant-numeric:tabular-nums}
+.sx-lbn{margin:auto 0 0;padding-top:12px;font-size:12px;color:var(--muted)}
+.kpi-v.txt{font:800 30px/1.02 var(--disp);text-transform:uppercase;letter-spacing:.3px;margin:10px 0 4px}
+.kpi-s a{color:inherit;text-decoration:none}
+.kpi-s a:hover{text-decoration:underline}
+.sx-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 14px}
+.sx-sort{display:inline-flex;align-items:center;gap:8px;margin-left:auto}
+.sx-sort select{font:600 12px var(--sans);color:var(--txt);background:var(--panel);border:1px solid var(--field-line);border-radius:10px;padding:7px 10px}
+.sx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(262px,1fr));gap:12px}
+.sx{position:relative;display:flex;flex-direction:column;overflow:hidden;transition:border-color var(--dur-1) var(--ease)}
+.sx:hover{border-color:color-mix(in srgb,var(--lc) 60%,var(--line))}
+.sx-art{position:relative;height:172px;overflow:hidden;border-bottom:1px solid var(--line);background:linear-gradient(150deg,color-mix(in srgb,var(--lc) 28%,var(--panel2)),var(--panel2) 72%)}
+.sx-yr{position:absolute;left:14px;bottom:-16px;font:800 84px/1 var(--disp);letter-spacing:-1px;color:color-mix(in srgb,var(--lc) 45%,transparent);pointer-events:none}
+.sx-ln{position:absolute;z-index:1;left:16px;top:14px;font:600 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--txt);background:color-mix(in srgb,var(--panel) 80%,transparent);border:1px solid var(--line);border-radius:999px;padding:4px 8px 3px}
+.sx-art > img{position:absolute;right:18px;top:14px;height:calc(100% - 28px);width:auto;max-width:56%;object-fit:contain;filter:drop-shadow(0 12px 16px rgba(0,0,0,.3));transform:rotate(3deg);transition:transform var(--dur-2) var(--ease)}
+.sx:hover .sx-art > img{transform:rotate(1deg) scale(1.04)}
+.sx-b{display:flex;flex-direction:column;gap:6px;padding:14px 16px 16px;flex:1}
+.sx-l{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;min-height:20px}
+.sx-tag{font:700 9.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#16130b;background:#e3b341;border-radius:999px;padding:4px 7px 3px;white-space:nowrap}
+.sx-tag.up{background:transparent;color:var(--txt);border:1px solid var(--line)}
+.sx-n{font:800 25px/.95 var(--disp);text-transform:uppercase;letter-spacing:.4px;margin:2px 0 0;text-wrap:balance}
+.sx-n a{text-decoration:none}
+.sx-s{font-size:12.5px;color:var(--muted);margin:0}
+.sx-kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:6px 0 0;padding:10px 0 0;border-top:1px solid var(--line)}
+.sx-kv div{min-width:0}
+.sx-kv dt{font:600 9.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.sx-kv dd{margin:3px 0 0;font:700 15px var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.sx-top{position:relative;z-index:1;font-size:12px;line-height:1.4;color:var(--muted);text-decoration:none;margin-top:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sx-top b{color:var(--txt);font-weight:600}
+.sx-top:hover{color:var(--txt)}
+.sx-top span{color:var(--gold);font:600 10px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.sx-none{margin:6px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+.sx-e{position:relative;z-index:1;align-self:flex-start;margin-top:auto;padding-top:10px;font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);text-decoration:none}
+.sx-e:hover{text-decoration:underline}
+.sx-empty{color:var(--muted);margin:16px 0 0}
+.linkish{background:none;border:0;padding:0;color:var(--gold);font:inherit;text-decoration:underline;cursor:pointer}
+.sx-trk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 28px;align-items:center;margin-top:36px}
+.sx-trk h2{margin:8px 0 8px}
+.sx-trk p{margin:0;color:var(--muted);max-width:56ch}
+.sx-trk-l{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.sx-note{font-size:12px;color:var(--muted);margin:28px 0 0;max-width:92ch;text-wrap:pretty}
+.sx-note a{color:var(--gold)}
+@media (max-width:1120px){.sx-hero{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:760px){
+  .sx-next{padding:20px;gap:16px}
+  .sx-next h2{font-size:34px}
+  .sx-trk{grid-template-columns:minmax(0,1fr)}
+  .sx-sort{margin-left:0}
+}
+@media (max-width:540px){
+  .sx-grid{grid-template-columns:minmax(0,1fr)}
+  .sx-art{height:124px}
+  .sx-yr{font-size:66px;bottom:-12px}
+  .sx-art > img{top:10px;height:calc(100% - 20px)}
+  .sx-b{padding:12px 14px 14px;gap:5px}
+  .sx-n{font-size:22px}
+  .sx-cd div{min-width:54px;padding:7px 8px 6px}
+  .sx-cd b{font-size:21px}
+  .sx-tools .chips{width:100%}
+}
+`;
+function indexPage(sets, mk) {
+  /* newest first */
+  const order = sets.slice().sort((a, b) => b.release.localeCompare(a.release) || a.name.localeCompare(b.name));
+  const metaAll = {}; order.forEach(s => { metaAll[s.slug] = setMeta(s); });
+  const mOf = s => mk.bySet[s.slug].m;
+  const ranked = order.filter(s => mOf(s).sales).sort((a, b) => mOf(b).volume - mOf(a).volume);
+  const tot = ranked.reduce((a, s) => ({ v: a.v + mOf(s).volume, n: a.n + mOf(s).sales }), { v: 0, n: 0 });
+  const best = T.mergeTop(ranked.map(s => mOf(s).top.slice(0, 1)), 1)[0];
+  const bestSet = best && ranked.find(s => mOf(s).top[0] && T.sameSale(mOf(s).top[0], best));
+  const years = [...new Set(order.map(yearOf))].sort((a, b) => b - a);
+  const span = years[years.length - 1] + ' – ' + years[0];
+  const frs = Object.keys(FR).filter(k => order.some(s => s.franchise === k));
+
+  /* hero: the next release out (or the newest), and the most traded sets */
+  const ns = order.filter(isUpcoming).sort((a, b) => a.release.localeCompare(b.release))[0] || order.find(isNew) || order[0];
+  const up = isUpcoming(ns);
+  const firstSentence = t => { const m = String(t || '').match(/^.*?[.!?](?=\s|$)/); return m ? m[0] : String(t || ''); };
+  const facts = [[cardsOf(ns, 'base'), allBase(ns) ? 'cards' : 'base cards'], [nPars(ns), 'parallels'], [ns.sections.filter(s => s.kind === 'insert').length, 'insert sets'],
+    [ns.sections.filter(s => s.kind === 'auto').length, 'autograph sets']].filter(f => f[0]);
+  const hero = `<div class="sx-hero">
+  <div class="card sx-next" style="--lc:${frOf(ns).color}">
+    <div>
+      <p class="label">${up ? 'Out next' : 'Just released'} &middot; ${esc(fmtDate(ns.release))}</p>
+      <h2><a href="/sets/${ns.slug}">${esc(ns.name)}</a></h2>
+      <p class="sx-next-t">${esc(firstSentence(ns.about))}</p>
+      <ul class="sx-next-f">${facts.map(([v, l]) => `<li><b>${num(v)}</b> ${l}</li>`).join('')}</ul>
+      ${up ? `<div class="sx-cd" data-cd="${ns.release}" role="timer" aria-label="Time until release"><div><b>${esc(shortDate(ns.release).replace(/,? \d{4}$/, ''))}</b><span>release day</span></div></div>` : ''}
+      <div class="btn-row"><a class="btn" href="/sets/${ns.slug}">See the checklist &rarr;</a><a class="btn ghost" href="${esc(ebayUrl(ebayQ(ns), '', 'sets-hero'))}" target="_blank" rel="noopener sponsored">${up ? 'Pre-orders' : 'Shop it'} on eBay &#8599;</a></div>
+    </div>
+  </div>
+  <div class="card sx-lbw">
+    <div class="sec-h"><h2>Most traded sets</h2><span class="label">verified sales</span></div>
+    <ol class="sx-lb" id="sxLb">${T.leaders(ranked.map(s => ({ slug: s.slug, m: mOf(s) })), metaAll)}</ol>
+    <p class="sx-lbn">Every verified sale whose listing names the set. Sort the grid below by <b>Most traded</b> for the full ranking.</p>
+  </div>
+</div>`;
+
+  const kpi = (l, v, s, k, cls) => `<div class="card kpi"><p class="label">${l}</p><p class="kpi-v${cls ? ' ' + cls : ''}"${k ? ` data-k="${k}"` : ''}>${v}</p><p class="kpi-s"${k ? ` data-k="${k}v"` : ''}>${s}</p></div>`;
+  const kpis = `<div class="kpis">` +
+    kpi('Sets covered', order.length, esc(span) + ' &middot; ' + frs.map(k => esc(FR[k].name.replace(/^Disney Lorcana$/, 'Lorcana'))).join(', ').replace(/, ([^,]*)$/, ' &amp; $1')) +
+    `<div class="card kpi"><p class="label">Tracked across sets</p><p class="kpi-v" data-k="vol">${T.moneyShort(tot.v)}</p><p class="kpi-s" data-k="n">${num(tot.n)} verified sales</p></div>` +
+    kpi('Most traded set', ranked[0] ? esc(ranked[0].short) : '—', ranked[0] ? T.moneyShort(mOf(ranked[0]).volume) + ' &middot; ' + num(mOf(ranked[0]).sales) + ' sales' : '', 'topset', 'txt') +
+    kpi('Highest sale', best ? T.money(best.p) : '—', best ? `<a href="${esc(T.saleHref(best))}"><b>${esc(baseName((byId[best.d] || { name: best.d }).name))}</b> &middot; ${esc(bestSet ? bestSet.short : '')}</a>` : '', 'best') +
+    `</div>`;
+
+  const cards = order.map((s, i) => {
+    const m = mOf(s), fr = frOf(s);
+    const tag = isUpcoming(s) ? `<span class="sx-tag up">Out ${esc(shortDate(s.release).replace(/,? \d{4}$/, ''))}</span>` : isNew(s) ? '<span class="sx-tag">New</span>' : '';
+    const total = s.sections.reduce((a, x) => a + x.cards.length, 0);
+    const spec = [allBase(s) ? num(total) + ' cards' : num(cardsOf(s, 'base')) + '-card base', nPars(s) ? num(nPars(s)) + ' parallels' : '', (isUpcoming(s) ? 'out ' : 'released ') + shortDate(s.release)].filter(Boolean).join(' &middot; ');
+    return `<article class="sx card" data-set="${s.slug}" data-year="${yearOf(s)}" data-line="${s.franchise}" data-order="${i}" data-vol="${Math.round(m.volume)}" data-top="${m.top[0] ? Math.round(m.top[0].p) : 0}" data-n90="${m.sales_90d}" style="--lc:${fr.color}">
+  <div class="sx-art" data-art><span class="sx-yr" aria-hidden="true">${yearOf(s)}</span><span class="sx-ln">${esc(fr.name)}</span>${T.cardArt(m)}</div>
+  <div class="sx-b">
+    <p class="sx-l"><span class="label">${esc(s.maker)}</span>${tag}</p>
+    <h3 class="sx-n"><a class="stretch" href="/sets/${s.slug}">${esc(s.name.replace(/^\d{4} /, ''))}</a></h3>
+    <p class="sx-s">${spec}</p>
+    <div class="sx-m" data-m>${T.cardMarket(m, metaAll[s.slug], byId)}</div>
+    <a class="sx-e" href="${esc(ebayUrl(ebayQ(s), '', 'sets-idx-' + s.slug))}" target="_blank" rel="noopener sponsored">Shop on eBay &#8599;</a>
+  </div>
+</article>`;
+  }).join('\n');
+
+  const chips = (attr, label, opts) => `<div class="chips" role="group" aria-label="${label}">` +
+    opts.map(([v, t], i) => `<button class="chip" type="button" data-${attr}="${v}" aria-pressed="${i === 0}">${t}</button>`).join('') + `</div>`;
+  const grid = `<section class="sec" aria-labelledby="h-all">
+  <div class="sec-h"><h2 id="h-all">All sets</h2><span class="label" id="sxCount">${order.length} sets</span></div>
+  <div class="sx-tools noprint">
+    ${chips('fy', 'Filter by year', [['all', 'All years']].concat(years.map(y => [y, y])))}
+    ${chips('fl', 'Filter by franchise', [['all', 'All franchises']].concat(frs.map(k => [k, FR[k].name.replace(/^Disney Lorcana$/, 'Lorcana')])))}
+    <label class="sx-sort"><span class="label">Sort</span><select id="sxSort"><option value="new">Newest first</option><option value="vol">Most traded</option><option value="top">Highest sale</option><option value="hot">Busiest, last 90 days</option></select></label>
+  </div>
+  <div class="sx-grid" id="sxGrid">
+${cards}
+  </div>
+  <p class="sx-empty" id="sxEmpty" hidden>No sets match those filters. <button type="button" class="linkish" id="sxReset">Show every set</button></p>
+</section>`;
+
+  /* collection checklists: the characters with the most cards in these sets */
+  const nCards = {};
+  order.forEach(s => charactersIn(s).forEach(({ d, cards }) => { nCards[d.id] = (nCards[d.id] || 0) + cards.length; }));
+  const pages = D.checklistPages || {};
+  const trackIds = Object.keys(nCards).filter(id => pages[id] && byId[id]).sort((a, b) => nCards[b] - nCards[a]).slice(0, 10);
+  const tracker = `<section class="card pad sx-trk" aria-labelledby="h-trk">
+  <div><p class="label">Collection checklists</p><h2 id="h-trk">Track your own run</h2><p>Every card and parallel from these sets for ${Object.keys(pages).length} characters: tick what you own and see what\u2019s left to chase. Saved on your device, no sign-up.</p></div>
+  <div class="sx-trk-l">${trackIds.map(id => `<a class="chip" href="/${esc(pages[id])}">${esc(baseName(byId[id].name))}</a>`).join('')}<a class="more" href="/#checklists">All character checklists &rarr;</a></div>
+</section>`;
+
+  const body = `<div class="view-head">
+  <div>
+    <p class="eyebrow">Every set on the Index &middot; ${esc(span)}</p>
+    <h1 id="h-sets" tabindex="-1">Set checklists</h1>
+    <p class="lede">Every card, every parallel and the published odds for ${order.length} pop-culture releases \u2014 Topps Chrome, Masterwork, Disney Lorcana and more \u2014 and what each set\u2019s cards actually sell for.</p>
+  </div>
+  <span class="status" id="sxLive" data-state="curated"><i></i>As of ${esc(T.fmtDate(TODAY))}</span>
+</div>
+${kpis}
+${hero}
+${grid}
+<div data-nl-signup></div>
+${tracker}
+<p class="sx-note">How sets are counted: a sale belongs to a set when its listing title starts with the year and names the product (\u201c2025 Topps Chrome Disney \u2026\u201d) and it sold after the set came out; sister products that share the name, like Sapphire Edition, Chrome Black or Mint, are left out. Prices are as reported by the auction house or marketplace, with Goldin\u2019s buyer\u2019s premium included; hand-verified record sales are included. Release dates for upcoming sets are the maker\u2019s and can move. <a href="/#releases">Release calendar</a>.</p>
+${jsonScript('setx', { sets: metaAll, x: Object.fromEntries(order.map(s => [s.slug, mk.bySet[s.slug].x])) })}`;
+
+  const canonical = `${SITE}/sets`;
+  const desc = `Checklists for ${order.length} pop-culture card sets from ${span.replace(' – ', ' to ')} \u2014 every card, parallel and the published odds \u2014 plus what each set\u2019s cards sell for: ${T.moneyShort(tot.v)} across ${num(tot.n)} verified sales.`;
+  return SHELL.open({
+    title: 'Pop Culture Card Set Checklists & Values \u2014 Topps Chrome, Star Wars, Marvel, Lorcana | Pop Card Index',
+    desc, canonical, css: SETS_CSS, crumbs: [['Set checklists', '']], current: '/sets',
+    jsonld: { '@context': 'https://schema.org', '@graph': [
+      { '@type': 'CollectionPage', name: 'Pop Culture Trading Card Set Checklists', url: canonical, description: desc,
+        mainEntity: { '@type': 'ItemList', numberOfItems: order.length, itemListElement: order.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.name, url: `${SITE}/sets/${s.slug}` })) } },
+      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Pop Card Index', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Set checklists', item: canonical }] }
+    ] }
+  }) + body + SHELL.close({ scripts: ['<script src="/sets/market.js" defer></script>'] });
+}
+const num = n => Math.round(Number(n) || 0).toLocaleString('en-US');
+
 /* ---------- run ---------- */
+(async () => {
 const sets = fs.readdirSync(dataDir).filter(f => f.endsWith('.json')).sort().map(f => JSON.parse(fs.readFileSync(path.join(dataDir, f), 'utf8')));
+for (const set of sets) {
+  if (!MATCH[set.slug]) throw new Error('tools/data/set-match.json has no rule for ' + set.slug);
+  /* no sale from before a set came out is its sale ("2026 Masterwork" sold in July 2026 was last year's set) */
+  const from = new Date(Date.parse(set.release + 'T12:00:00Z') - 30 * 864e5).toISOString().slice(0, 10);
+  set.match = Object.assign({ none: [] }, MATCH[set.slug], { from });
+}
+const mk = await MK.setMarket(sets);
 fs.mkdirSync(path.join(root, 'sets'), { recursive: true });
-for (const set of sets) fs.writeFileSync(path.join(root, 'sets', set.slug + '.html'), setPage(set));
-fs.writeFileSync(path.join(root, 'sets', 'index.html'), indexPage(sets));
+for (const set of sets) fs.writeFileSync(path.join(root, 'sets', set.slug + '.html'), setPage(set, mk));
+fs.writeFileSync(path.join(root, 'sets', 'index.html'), indexPage(sets, mk));
+console.log('market: ' + sets.map(s => s.slug + ' ' + mk.bySet[s.slug].m.sales).join(', '));
 
 const perPage = {};
 for (const set of sets) for (const x of charactersIn(set)) {
@@ -402,3 +789,4 @@ const setChars = Object.fromEntries(sets.map(set => [set.slug,
   charactersIn(set).sort((a, b) => b.cards.length - a.cards.length).map(x => ({ id: x.d.id, cards: x.cards.length }))]));
 fs.writeFileSync(path.join(__dirname, 'data', 'set_characters.json'), JSON.stringify(setChars, null, 1) + '\n');
 console.log('sets: ' + sets.map(s => s.slug).join(', ') + ' + sets/index.html + tools/data/set_characters.json');
+})().catch(e => { console.error(e); process.exit(1); });
