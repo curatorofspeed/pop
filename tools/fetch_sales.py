@@ -161,6 +161,13 @@ def existing_sales(D):
     records in index-data.js. A staged lot with the same link, or the same price within two days, is skipped."""
     rows = db_rows(D, "url,price_usd,sale_date")
     urls = {x["url"] for x in rows if x.get("url")}
+    # sales taken off the Index on purpose (duplicates, tools/data/removed_sales.json): never staged again
+    removed = os.path.join(ROOT, "tools", "data", "removed_sales.json")
+    if os.path.exists(removed):
+        rec = json.load(open(removed, encoding="utf-8"))
+        urls |= set(rec.get("urls") or [])
+        # some rows have no link (Fanatics gives none now and then): those are known by title and price
+        urls |= {f"title:{(r.get('title') or '').strip().lower()}|{round(float(r['price_usd']), 2)}" for r in rec.get("db_rows") or []}
     seen = [(round(float(x["price_usd"])), x.get("sale_date") or "") for x in rows if x.get("price_usd") is not None]
     for d in D["drivers"]:
         for e in d.get("top10") or []:
@@ -411,7 +418,7 @@ def main():
         p = round(lot["price"])
         # already on the Index (database or curated records): it keeps its place in the character's top 10 below,
         # so a re-run doesn't fill the board with the next sales down, but it isn't staged again
-        already = lot["url"] in have_urls or any(p == hp and lot["date"] and hd and same_day(lot["date"], hd) for hp, hd in have)
+        already = lot["url"] in have_urls or f"title:{t.strip().lower()}|{round(lot['price'], 2)}" in have_urls or any(p == hp and lot["date"] and hd and same_day(lot["date"], hd) for hp, hd in have)
         if JUNK.search(t) or COMIC.search(t):
             dropped["junk"] += 1
             continue
