@@ -26,32 +26,40 @@ const TODAY = new Date().toISOString().slice(0, 10);
 /* which Pop characters a card shows: its subject (and alias) on base/insert/relic cards, the
    characters signed for on autographs — never the film title, or every "Deadpool & Wolverine"
    cast autograph would land on both boards */
-const ALIASES = { spiderman: ['Peter Parker'], wolverine: ['Logan'] };
+const ALIASES = { spiderman: ['Peter Parker'], wolverine: ['Logan'], 'darth-maul': ['Maul'] };
 /* a different person under the character's name: not their card */
 const EXCLUDE = { spiderman: /Spider-Man 2099/i, venom: /Anti-Venom|She-Venom|Kid Venom|Agent Venom/i, wolverine: /Laura Kinney|X-23/i,
   deadpool: /Lady Deadpool|Deadpool 2099/i };
+const rx = w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 function matcher(d) {
   const words = [baseName(d.name)].concat(ALIASES[d.id] || []);
-  return new RegExp('\\b(?:' + words.map(w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')\\b', 'i');
+  /* names that are numbers or two letters ("22") only match a card that is exactly that name */
+  if (words.every(w => w.length <= 2 || /^\d+$/.test(w))) return { test: f => words.some(w => String(f).trim().toLowerCase() === w.toLowerCase()) };
+  return new RegExp('(?<![A-Za-z0-9])(?:' + words.map(rx).join('|') + ')(?![A-Za-z0-9])', 'i');
 }
 function cardFields(c) {
   return c.signers ? c.signers.map(s => s.character) : [c.name, c.sub];
 }
+/* every Index character on a card: the subject (and alias) of base/insert/relic cards, the characters signed for on
+   autographs -- never the film title. When two names match the same text the more specific one wins: "Spider-Man
+   Noir" is Spider-Man Noir's card, not Spider-Man's; "She-Hulk" is not the Hulk's. */
 function charactersIn(set) {
-  const out = [];
   const fr = set.franchises || [set.franchise];
-  for (const d of D.drivers) {
-    if (!fr.includes(d.tier)) continue;
-    const re = matcher(d), cards = [];
-    const ex = EXCLUDE[d.id];
-    /* Lorcana characters on the Index are single cards ("Stitch \u2014 Rock Star"): only that exact card counts */
-    const exact = set.matchExact ? String(d.name).toLowerCase().replace(/\s+[\u2014\u2013-]\s+/, ' \u2014 ') : null;
-    if (exact) { set.sections.forEach(sec => sec.cards.forEach(c => { if (String(c.name).toLowerCase() === exact) cards.push({ sec, c }); }));
-      if (cards.length) out.push({ d, cards }); continue; }
-    set.sections.forEach(sec => sec.cards.forEach(c => { if (cardFields(c).some(f => re.test(f || '') && !(ex && ex.test(f)))) cards.push({ sec, c }); }));
-    if (cards.length) out.push({ d, cards });
+  const cands = D.drivers.filter(d => fr.includes(d.tier)).map(d => ({ d, re: matcher(d), ex: EXCLUDE[d.id], base: baseName(d.name).toLowerCase() }));
+  const found = new Map();
+  const add = (d, sec, c) => { const l = found.get(d) || found.set(d, []).get(d); if (!l.some(x => x.c === c)) l.push({ sec, c }); };
+  if (set.matchExact) {   /* Lorcana characters on the Index are single cards ("Stitch \u2014 Rock Star"): only that exact card counts */
+    set.sections.forEach(sec => sec.cards.forEach(c => cands.forEach(x => {
+      if (String(c.name).toLowerCase() === String(x.d.name).toLowerCase().replace(/\s+[\u2014\u2013-]\s+/, ' \u2014 ')) add(x.d, sec, c);
+    })));
+  } else {
+    set.sections.forEach(sec => sec.cards.forEach(c => cardFields(c).forEach(f => {
+      if (!f) return;
+      const hits = cands.filter(x => x.re.test(f) && !(x.ex && x.ex.test(f)));
+      hits.filter(x => !hits.some(y => y !== x && y.base.length > x.base.length && y.base.includes(x.base))).forEach(x => add(x.d, sec, c));
+    })));
   }
-  return out;
+  return D.drivers.filter(d => found.has(d)).map(d => ({ d, cards: found.get(d) }));
 }
 
 /* ---------- parallels ---------- */
@@ -380,7 +388,8 @@ for (const cl of Object.values(D.checklistPages)) {
   if (!fs.existsSync(file)) continue;
   const had = /<!--set:/.test(fs.readFileSync(file, 'utf8'));
   if (!perPage[cl] && !had) continue;
-  const r = updateChecklist(file, (perPage[cl] || []).slice().reverse());   /* reversed: the newest set ends up on top */
+  /* each set is inserted at the top of the page, so going oldest to newest leaves the newest release first */
+  const r = updateChecklist(file, (perPage[cl] || []).slice().sort((a, b) => a.set.release.localeCompare(b.set.release)));
   console.log(`${cl}: ${(perPage[cl] || []).map(x => x.set.slug + ' ' + x.cards.length + ' cards').join(', ') || 'cleaned'} -> ${r.nSets} sets, ${r.nVar} variations, ${r.nGrail} grails`);
 }
 /* which Index characters each set holds, most cards first: build_data.js uses it for the release calendar's

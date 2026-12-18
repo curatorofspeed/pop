@@ -44,6 +44,15 @@ const clMatch = html.match(/const CHECKLIST_PAGES=(\{[^}]*\});/);
 if (!clMatch) throw new Error('hub.html: missing CHECKLIST_PAGES');
 const checklistPages = new Function('return ' + clMatch[1])();
 
+// characters added from the set checklists (tools/add_characters.js): no curated sales, a generated checklist page
+const extraFile = path.join(__dirname, 'data', 'characters.json');
+const extra = fs.existsSync(extraFile) ? JSON.parse(fs.readFileSync(extraFile, 'utf8')) : [];
+for (const c of extra) {
+  if (state.drivers.some(d => d.id === c.id)) throw new Error('characters.json: id clashes with the seed: ' + c.id);
+  state.drivers.push({ id: c.id, name: c.name, abbr: c.abbr, team: c.team, number: null, color: c.color, tier: c.tier, record: null, top10: [] });
+  checklistPages[c.id] = c.checklist;
+}
+
 if (!Array.isArray(state.drivers) || state.drivers.length < 10) throw new Error('seed produced too few characters');
 if (!Array.isArray(races) || races.length < 5) throw new Error('RACES looks wrong');
 if (races.some((r, i) => i && r.date < races[i - 1].date)) throw new Error('RACES must be in date order');
@@ -76,10 +85,22 @@ const out = {
     return {
       id: r.id, name: r.name, short: r.short, maker: r.circuit, flag: r.flag || '', date: r.date, range: r.range,
       // with a checklist, the characters to watch are the Index characters actually in it; without one, hub.html's picks
-      watch: set && setChars[set] ? setChars[set].map(x => x.id) : (r.watch || []),
+      watch: set && setChars[set] ? setChars[set].slice(0, 6).map(x => x.id) : (r.watch || []),   // the six with the most cards
       set
     };
   }),
+  // the set checklists each character is in (from tools/build_sets.js), newest set first, for the character boards
+  setsByCharacter: (() => {
+    const names = {}, by = {};
+    for (const f of fs.existsSync(path.join(__dirname, 'data', 'sets')) ? fs.readdirSync(path.join(__dirname, 'data', 'sets')) : []) {
+      const s = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'sets', f), 'utf8'));
+      names[s.slug] = { short: s.short, release: s.release };
+    }
+    for (const [slug, list] of Object.entries(setChars)) for (const x of list) (by[x.id] = by[x.id] || []).push(slug);
+    for (const id in by) by[id] = by[id].filter(sl => names[sl] && fs.existsSync(path.join(root, 'sets', sl + '.html')))
+      .sort((a, b) => names[b].release.localeCompare(names[a].release)).map(sl => [sl, names[sl].short]);
+    return by;
+  })(),
   setPages: fs.existsSync(path.join(root, 'sets')) ? fs.readdirSync(path.join(root, 'sets'))
     .filter(f => f.endsWith('.html') && f !== 'index.html').map(f => f.replace(/\.html$/, '')).sort() : [],
   checklistPages
