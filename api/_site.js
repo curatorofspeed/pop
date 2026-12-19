@@ -100,6 +100,7 @@ function shortCard(d,card){
     .replace(/\bTopps\s+(?=(?:Chrome|Dynasty|Finest|Eccellenza|Paddock|Lights|Turbo|Sapphire|Formula|F1)\b)/gi,'')
     .replace(/\b(?:Formula\s*(?:1|One)|F1)\b/gi,'')
     .replace(/\b(?:Authentic\s+)?Autograph(?:s|ed)?\b/gi,'Auto')
+    .replace(/\bAuto(?:\s+Auto)+\b/gi,'Auto')   /* "Relic Auto Autograph" */
     .replace(/\bSigned\s+(Rookie\s+)?((?:Race-Used\s+)?(?:Patch|Relic)\s+)?Cards?\b/gi,(m,r,pt)=>(pt||'')+(r?'RC':''))
     .replace(/\bRookie\s+Cards?\b/gi,'RC')
     .replace(/\bCards?\s*$/i,'')

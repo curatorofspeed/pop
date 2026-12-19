@@ -100,7 +100,7 @@ NEEDS = {
 # a different person under the character's name
 EXCLUDE = {
     "spiderman": r"Spider-Man 2099|Spider-Man Noir|Spider-Man India|Spider-Ham|Spider-Gwen",
-    "venom": r"Anti-Venom|She-Venom|Kid Venom|Agent Venom", "wolverine": r"Laura Kinney|X-23|Old Man Logan",
+    "venom": r"Anti-Venom|She-Venom|Kid Venom|Agent Venom", "wolverine": r"Laura Kinney|X-23|Old Man Logan|Daniel Logan",
     "deadpool": r"Lady Deadpool|Deadpool 2099|Dogpool|Kidpool", "hulk": r"Red Hulk|She-Hulk|Hulkling|Maestro|Hulk Hogan",
     "thor": r"Thor Odinson Jane|Jane Foster|Throg", "yoda": r"Baby Yoda", "captain-america": r"Captain America: Sam",
     "black-panther": r"Wakanda Forever", "iron-man": r"Iron Man 2020|Iron Man Armor Wars",
