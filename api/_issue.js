@@ -394,4 +394,5 @@ function renderText(issue) {
   return out.join('\n');
 }
 
-module.exports = { buildIssue, renderIssue, renderText, subjectFor, preheaderFor, weekKey, SITE };
+/* siteSales + dbRows: also how tools/build_character_pages.js gets the homepage's own sale list */
+module.exports = { buildIssue, renderIssue, renderText, subjectFor, preheaderFor, weekKey, SITE, siteSales, dbRows };

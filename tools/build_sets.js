@@ -9,7 +9,8 @@
    2. sets/index.html  — /sets: the sets with what each one's cards sell for, the next release.
    3. each character checklist page (<name>-card-checklist.html) gets a section per set with
       that character's cards × every parallel, between <!--set:<slug>--> markers, so a re-run
-      replaces it; header counts, the spectrum and the grail board are recounted.
+      replaces it; tools/character-page.js then rederives the page's spectrum, grail board and facts
+      (the page itself is tools/build_character_pages.js, which build.sh runs first).
    The market numbers come from pop_sales (read with the public key) and the hand-entered records,
    matched to a set by tools/data/set-match.json; the pages refresh them live (sets/market.js).
    Run build_data.js afterwards so the homepage links the new pages. */
@@ -109,7 +110,11 @@ function swatch(name) {
 }
 const verLabel = p => p.name + (p.only ? ' (' + p.only + ' only)' : '');
 
-/* ---------- character checklist pages ---------- */
+/* ---------- character checklist pages ----------
+   One <section class="set"> per set: a header (name, release, variations, ticks), then each of the
+   character's cards with a card header (number, name, kind, an eBay search) and a row per variation.
+   A row's data-k ("<set>|<card · parallel>") is the key the page saves a tick under: it must not change,
+   so the full label stays in data-k and data-txt while the row shows just the parallel. */
 function cardTitle(sec, c) {
   if (sec.kind === 'base') return '#' + c.no;
   if (sec.kind === 'auto') return c.no + ' ' + c.name + ' Auto';
@@ -120,57 +125,49 @@ function rowLabel(sec, c, p) {
   if (sec.kind === 'base') return t + ' ' + verLabel(p);
   return p.name === 'Base' ? t + (p.only ? ' (' + p.only + ' only)' : '') : t + ' \u00b7 ' + verLabel(p);
 }
+const KIND_TAG = { base: 'Base', insert: 'Insert', auto: 'Auto', relic: 'Relic' };
+function cardHead(set, sec, c) {
+  const no = /^\d+$/.test(String(c.no)) ? '#' + c.no : c.no;
+  const name = sec.kind === 'base' ? c.name : sec.name;
+  const sub = sec.kind === 'base' ? (c.sub || c.extra || '') : sec.kind === 'auto' ? c.name + (c.sub ? ' as ' + c.sub : '') : c.name;
+  const q = set.name + ' ' + c.name + (sec.kind === 'auto' ? ' auto' : '') + ' ' + c.no;
+  const cat = set.matchExact ? '&_sacat=183454' : '&_sacat=183050';
+  return '<div class="cardhead"><span class="cardno">' + esc(no) + '</span><span class="cardname">' + esc(name) +
+    (sub && sub !== name ? '<span class="cardsub">' + esc(sub) + '</span>' : '') + '</span>' +
+    (c.debut ? '<span class="cardtag rc">Debut</span>' : '') + '<span class="cardtag">' + KIND_TAG[sec.kind] + '</span>' +
+    '<a class="ebc" href="' + esc(ebayUrl(q, cat, 'cl-card')) + '" target="_blank" rel="noopener sponsored" aria-label="' + esc('Search eBay for ' + set.name + ' ' + name + ' ' + no) + '">\u2197</a></div>';
+}
 function checklistSection(set, cards) {
-  const year = set.release.slice(0, 4);
-  const blocks = [], spec = [], grails = [];
+  const blocks = [];
   let n = 0;
   for (const { sec, c } of cards) {
     const vs = versions(sec), bows = [], rows = [];
     for (const p of vs) {
       const label = rowLabel(sec, c, p), k = set.name + '|' + label, sw = swatch(p.name);
       const kind = sec.kind === 'base' ? (p.name === 'Base' ? 'base' : 'parallel') : sec.kind === 'relic' ? 'insert' : sec.kind;
-      const ex = sec.kind === 'base' ? '' : '<span class="ex">' + (sec.kind === 'relic' ? 'relic' : sec.kind) + '</span>';
       const pr = p.oneOfOne ? '1/1' : p.run ? '/' + p.run : '\u2014';
-      const grail = p.oneOfOne || (p.run && p.run <= 5);
       const txt = [label, sec.name, set.name, c.sub, c.extra].filter(Boolean).join(' ').toLowerCase();
       bows.push('<i style="background:' + sw + '"></i>');
       rows.push('<div class="row" data-k="' + esc(k) + '" data-kind="' + kind + '" data-txt="' + esc(txt) + '"><span class="tick">\u25cb</span><i class="sw" style="background:' + sw + '"></i>' +
-        '<span class="nm">' + esc(label) + ex + '</span><span class="pr">' + pr + '</span></div>');
-      spec.push('<i data-k="' + esc(k) + '" style="background:' + sw + '"></i>');
-      if (grail) grails.push('<div class="gr" data-k="' + esc(k) + '"><i class="sw" style="background:' + sw + '"></i><span class="t"><b>' + esc(label) + '</b><span>' + esc(set.name) + ' \u00b7 ' + pr + '</span></span><span class="st">MISSING</span></div>');
+        '<span class="nm">' + esc(verLabel(p)) + '</span><span class="pr">' + pr + '</span></div>');
       n++;
     }
-    blocks.push('<div class="card"><div class="rainbow">' + bows.join('') + '</div><div class="rows">' + rows.join('') + '</div></div>');
+    blocks.push('<div class="card">' + cardHead(set, sec, c) + '<div class="rainbow">' + bows.join('') + '</div><div class="rows">' + rows.join('') + '</div></div>');
   }
-  const section = '<section class="set open" data-set="' + esc(set.name) + '"><button class="sethead" type="button"><span class="caret">\u25b6</span><span class="t"><span class="name">' + esc(set.name) + '</span>' +
-    '<span class="meta">' + year + ' \u00b7 ' + n + ' variations</span></span><span class="cnt"><b>0</b>/' + n + '</span></button>' +
-    '<div class="setbar"><i></i></div><div class="setbody"><p style="margin:2px 0 10px;font-size:12px"><a href="/sets/' + set.slug + '" style="color:var(--gold)">Full ' + esc(set.name) + ' checklist &rarr;</a></p>' + blocks.join('') + '</div></section>';
-  return { section, spec: spec.join(''), grails: grails.join(''), n };
+  const when = new Date(set.release + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+  return '<section class="set open" data-set="' + esc(set.name) + '"><button class="sethead" type="button"><span class="caret" aria-hidden="true">\u25b6</span><span class="t"><span class="name">' + esc(set.name) + '</span>' +
+    '<span class="meta">' + (set.release > TODAY ? 'Out ' : '') + when + ' \u00b7 ' + n + ' variation' + (n === 1 ? '' : 's') + '</span></span><span class="cnt"><b>0</b>/' + n + '</span></button>' +
+    '<div class="setbar"><i></i></div><div class="setbody"><p class="full"><a href="/sets/' + set.slug + '">Full ' + esc(set.name) + ' checklist &rarr;</a></p>' + blocks.join('') + '</div></section>';
 }
 function wrapMark(slug, html) { return '<!--set:' + slug + '-->' + html + '<!--/set:' + slug + '-->'; }
-function stripMarks(s) { return s.replace(/<!--set:([a-z0-9-]+)-->[\s\S]*?<!--\/set:\1-->/g, ''); }
 function updateChecklist(file, sets) {
-  let s = stripMarks(fs.readFileSync(file, 'utf8'));
-  for (const { set, cards } of sets) {
-    const x = checklistSection(set, cards);
-    s = s.replace('<main id="sets">', '<main id="sets">' + wrapMark(set.slug, x.section));
-    s = s.replace('<div id="spectrum">', '<div id="spectrum">' + wrapMark(set.slug, x.spec));
-    const g = s.match(/(<section id="grails">[\s\S]*?<div class="gsub">[^<]*<\/div>\s*)/);
-    if (!g) throw new Error(file + ': no grail board');
-    s = s.replace(g[1], g[1] + wrapMark(set.slug, x.grails));
-  }
-  /* recount the header from what's on the page now */
-  const main = s.slice(s.indexOf('<main id="sets">'), s.indexOf('</main>'));
-  const nSets = (main.match(/<section class="set[ "]/g) || []).length;
-  const nVar = (main.match(/<div class="row" /g) || []).length;
-  const grail = s.slice(s.indexOf('<section id="grails">'));
-  const nGrail = (grail.slice(0, grail.indexOf('</section>')).match(/<div class="gr" /g) || []).length;
-  s = s.replace(/(<div class="sub">[^<·]*·\s*)\d+ sets? · \d+ variations(<\/div>)/, `$1${nSets} sets · ${nVar} variations$2`)
-       .replace(/(<b id="rSets">)\d+(<\/b>)/, `$1${nSets}$2`)
-       .replace(/(<b id="rVar">)\d+(<\/b>)/, `$1${nVar}$2`)
-       .replace(/(<b id="rGrail">)\d+(<\/b>)/, `$1${nGrail}$2`);
-  fs.writeFileSync(file, s);
-  return { nSets, nVar, nGrail };
+  let s = fs.readFileSync(file, 'utf8');
+  if (s.indexOf(CP.SETS_OPEN) < 0) throw new Error(file + ': not in the checklist layout yet: run tools/build_character_pages.js first');
+  s = s.replace(/<!--set:([a-z0-9-]+)-->[\s\S]*?<!--\/set:\1-->/g, '');
+  for (const { set, cards } of sets) s = s.replace(CP.SETS_OPEN, CP.SETS_OPEN + wrapMark(set.slug, checklistSection(set, cards)));
+  const r = CP.finish(s);
+  fs.writeFileSync(file, r.html);
+  return r;
 }
 
 /* ---------- set pages: the homepage shell and F1 Card Index's set page layout ----------
@@ -184,6 +181,7 @@ const PARTS = require('./page-parts');
 const T = require('../sets/market.js');
 const MK = require('./set-market');
 const MATCH = require('./data/set-match.json');
+const CP = require('./character-page');
 const BOXES = require('./data/set-boxes.js');
 /* a set's box art (tools/data/set-boxes.js): its image and where it sits on the colour panel */
 const boxOf = set => BOXES[set.slug] && fs.existsSync(path.join(root, 'img', 'sets', set.slug + '.webp')) ? Object.assign({ img: '/img/sets/' + set.slug + '.webp' }, BOXES[set.slug]) : null;

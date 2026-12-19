@@ -215,7 +215,8 @@ const ICONS = '<link rel="icon" href="/favicon.ico?v=star1" sizes="48x48">\n<lin
 /* <head> … </head> plus the opening of the shell, up to and including <main> */
 function open({ title, desc, canonical, css = '', jsonld = null, head = '', crumbs = [], current = '/sets', bodyAttrs = '' }) {
   const ld = jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>\n` : '';
-  const aside = current ? ASIDE.replace(`<a href="${current}">`, `<a href="${current}" aria-current="page">`) : ASIDE;
+  /* the sidebar's own links can carry a data-nav (the homepage's hash links): mark the current one either way */
+  const aside = current ? ASIDE.replace(new RegExp('<a((?: data-nav="[^"]*")?) href="' + current.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '">'), `<a$1 href="${current}" aria-current="page">`) : ASIDE;
   const crumb = [['The Index', '/']].concat(crumbs).map(([t, h], i, a) =>
     i === a.length - 1 ? `<b>${esc(t)}</b>` : `<a href="${esc(h)}">${esc(t)}</a>`).join(' &nbsp;/&nbsp; ');
   return `<!DOCTYPE html>

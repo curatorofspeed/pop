@@ -201,6 +201,22 @@
       `<p class="sp-gal-cap"><b>${money(top.p)}</b>${pics.length > 1 ? '<span class="sp-gal-n">Top ' + pics.length + ' sales</span>' : ''}<span class="sp-gal-t">${esc(baseName(td.name))} · ${esc(shortTitle(top.t, td.name, set.name))}</span></p>` +
       (pics.length > 1 ? `<div class="sp-gal-ths">${pics.slice(1).map((s, i) => item(s, i + 1)).join('')}</div>` : '');
   }
+  /* a character checklist page's photo rail: its biggest sales with photos, or its badge until one is logged */
+  function charGallery(top, w) {
+    const pics = (top || []).filter(s => s.img).slice(0, 4);
+    if (pics.length) return gallery({ top: pics }, { box: null, name: '' }, { [pics[0].d]: w });
+    return `<div class="sp-gal-empty"><span class="sp-gal-yr" aria-hidden="true">${esc(w.abbr || '')}</span><span class="sp-gal-ln">${esc(w.name || '')}</span></div>` +
+      `<p class="sp-gal-cap">Photos of ${esc(w.name)}’s biggest sales will show here once they’re logged.</p>`;
+  }
+  /* its Top values list: each sale links to the sale's own page on the Index */
+  function topValues(top, w) {
+    return (top || []).slice(0, 10).map((s, i) => {
+      const g = s.g && !/^raw$/i.test(s.g) ? s.g : grade(s.t), meta = [g, fmtDate(s.dt), srcName(s.src)].filter(Boolean).join(' · ');
+      return `<a class="tv" href="${esc(saleHref(s))}"><span class="rk">${i + 1}</span>` +
+        (s.img ? `<img class="th" src="${esc(s.img)}" alt="" loading="lazy" decoding="async">` : '<span class="th" aria-hidden="true"></span>') +
+        `<span class="t"><b>${esc(s.t)}</b><span>${esc(meta)}</span></span><span class="pz">${money(s.p)}</span></a>`;
+    }).join('');
+  }
   function headStrip(m) {
     if (!m || !m.sales) return '';
     const top = m.top[0];
@@ -208,8 +224,9 @@
       (top ? ` · record <b>${money(top.p)}</b>` : '') + ` <a href="#panel-market" data-go="market">See the market &rarr;</a>`;
   }
   const T = { esc, inSet, restFilter, SELECT, fromRow, sameSale, mergeTop, stats, saleHref, hash36, shortTitle, money, moneyShort, num, fmtDate, srcName, tc, okImg,
-    saleCard, saleRow, marketBody, cardMarket, cardArt, leaders, gallery, headStrip, boxArt };
+    saleCard, saleRow, marketBody, cardMarket, cardArt, leaders, gallery, headStrip, boxArt , charGallery, topValues};
   if (typeof module === 'object' && module.exports) { module.exports = T; return; }
+  window.POPCI_T = T;                                  /* the character checklist pages draw their photos and top values with these */
 
   /* ================= browser ================= */
   const $ = (s, r) => (r || document).querySelector(s);

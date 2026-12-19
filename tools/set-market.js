@@ -89,4 +89,4 @@ async function setMarket(sets) {
   return { D, bySet };
 }
 
-module.exports = { setMarket, siteData };
+module.exports = { setMarket, siteData, curatedSales, approvedSales, withTwins };

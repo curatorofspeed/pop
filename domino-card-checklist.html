@@ -1,369 +1,743 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Domino Card Checklist &amp; Collection Tracker — Every Parallel | Pop Card Index</title>
 <meta name="description" content="Every Domino card in one checklist: all parallels, inserts, autographs and 1/1s — with a collection tracker and verified record sales.">
 <link rel="canonical" href="https://www.popcardindex.com/domino-card-checklist">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pop Card Index">
+<meta property="og:title" content="Domino Card Checklist &amp; Collection Tracker — Every Parallel | Pop Card Index">
+<meta property="og:description" content="Every Domino card in one checklist: all parallels, inserts, autographs and 1/1s — with a collection tracker and verified record sales.">
+<meta property="og:url" content="https://www.popcardindex.com/domino-card-checklist">
+<meta property="og:image" content="https://www.popcardindex.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.popcardindex.com/og-image.png">
+<script>(function(){var t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'tron':'light';try{var s=JSON.parse(localStorage.getItem('popCardIndex:v1')||'{}');if(s.theme==='tron'||s.theme==='light')t=s.theme;}catch(e){}document.documentElement.setAttribute('data-theme',t);})();</script>
 <link rel="icon" href="/favicon.ico?v=star1" sizes="48x48">
 <link rel="icon" href="/icon.svg?v=star1" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=star1">
 <link rel="manifest" href="/site.webmanifest?v=star1">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Pop Card Index">
-<meta property="og:title" content="Domino Card Checklist &amp; Collection Tracker">
-<meta property="og:description" content="Every Domino parallel, insert, auto and 1/1 — trackable.">
-<meta property="og:url" content="https://www.popcardindex.com/domino-card-checklist">
-<meta name="twitter:card" content="summary_large_image">
-<meta property="og:image" content="https://www.popcardindex.com/og-image.png"><meta name="twitter:image" content="https://www.popcardindex.com/og-image.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Domino Card Checklist & Collection Tracker", "url": "https://www.popcardindex.com/domino-card-checklist", "isPartOf": {"@type": "WebSite", "name": "Pop Card Index", "url": "https://www.popcardindex.com/"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Sora:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-<style>/* palette — shared with the Pop Card Index */
-html[data-theme="dark"]{
-    --bg:#0c0d0e;--panel:#15171a;--panel2:#1b1e22;--line:#2a2e33;--carbon:#0e0f11;
-    --teal:#c4cdd2;--teal-dim:#4a5258;--gold:#d9b878;
-    --up:#39e08a;--down:#ff5d5d;--txt:#eef1f3;--muted:#828c93;--accent:#c4cdd2;--btn-ink:#0c0d0e;
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef1f0;--panel:#ffffff;--panel2:#f4f7f6;--line:#dbe2df;
+  --teal:#0b7b71;--gold:#8c6319;--up:#107d39;--down:#dc2626;--ink:#2f4fb8;
+  --txt:#17201e;--muted:#5a665f;--btn-ink:#ffffff;--red:#ED1C24;
+  --shadow:0 1px 2px rgba(16,24,20,.05),0 10px 26px -18px rgba(16,24,20,.22);
+  --r:14px;--side-w:248px;--field-line:#7f8a84;
+  --ease:cubic-bezier(.2,.7,.2,1);--dur-1:120ms;--dur-2:220ms;
+  --disp:'Saira Condensed','Arial Narrow','Helvetica Neue Condensed',system-ui,sans-serif;
+  --sans:'Sora',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+}
+html[data-theme="tron"]{
+  --field-line:#3f6e78;--bg:#000409;--panel:#04121b;--panel2:#071a24;--line:#0c3a44;
+  --teal:#22e9ff;--gold:#ffd23f;--up:#39e08a;--down:#ff5d5d;--ink:#9db4ff;
+  --txt:#d6faff;--muted:#5f8f99;--btn-ink:#021016;
+  --shadow:0 0 0 1px rgba(34,233,255,.03),0 14px 32px -20px rgba(0,0,0,.85);
+}
+*{box-sizing:border-box}
+html{color-scheme:light}
+html[data-theme="tron"]{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+button{font:inherit}
+[hidden]{display:none!important}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-weight:600}
+.skip:focus{top:12px}
+/* ---------- shell (index.html) ---------- */
+.app{display:grid;grid-template-columns:var(--side-w) minmax(0,1fr);min-height:100vh}
+.side{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--panel);border-right:1px solid var(--line);padding:24px 14px 18px;display:flex;flex-direction:column;gap:22px}
+.brand{text-decoration:none;display:block;padding:0 8px}
+.pop-logo{display:block;width:100%;max-width:216px;height:auto;aspect-ratio:523/96;color:var(--txt);margin:6px 0 14px}
+.m-logo{display:block;height:24px;width:131px;color:var(--txt)}
+.tag{display:block;font:600 10px/1.2 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.side-h{font:600 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:0 10px 6px;margin:0}
+.side-nav{display:grid;gap:2px}
+.side-nav a{display:flex;align-items:center;gap:11px;padding:9px 10px;border-radius:10px;text-decoration:none;font-weight:500;color:var(--muted)}
+.side-nav a:hover{background:var(--panel2);color:var(--txt)}
+.side-nav a[aria-current="page"]{background:var(--panel2);color:var(--txt);font-weight:600;box-shadow:inset 3px 0 0 var(--red)}
+.side-nav svg{width:18px;height:18px;flex:none}
+.side-foot{margin-top:auto;display:grid;gap:12px}
+.theme{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:3px}
+.theme button{font:600 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;border:0;background:transparent;color:var(--muted);padding:8px;border-radius:7px;cursor:pointer}
+.theme button[aria-pressed="true"]{background:var(--panel);color:var(--txt);box-shadow:var(--shadow)}
+.col{min-width:0;display:flex;flex-direction:column}
+.top{position:sticky;top:0;z-index:20;padding:12px 32px;background:var(--bg);background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;gap:16px;max-width:1216px;margin:0 auto;width:100%}
+.m-brand{display:none;text-decoration:none}
+.crumb{font:600 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.crumb b{color:var(--txt);font-weight:600}
+.crumb a{color:inherit;text-decoration:none}
+.crumb a:hover{color:var(--txt);text-decoration:underline}
+.search{position:relative;margin-left:auto;width:min(380px,100%);flex:none}
+.search input{width:100%;font:inherit;color:var(--txt);background:var(--panel);border:1px solid var(--field-line);border-radius:10px;padding:9px 40px 9px 36px}
+.search .mag{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--muted);pointer-events:none}
+.search kbd{position:absolute;right:10px;top:50%;transform:translateY(-50%);font:600 11px var(--mono);color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:1px 6px;background:var(--panel2)}
+.qres{position:absolute;left:0;right:0;top:calc(100% + 6px);background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:6px;list-style:none;margin:0;max-height:60vh;overflow:auto;z-index:5}
+.qres a{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:center;padding:7px;border-radius:8px;text-decoration:none}
+.qres a:hover,.qres a:focus-visible{background:var(--panel2)}
+.qempty{padding:10px;color:var(--muted)}
+.abbr{display:grid;place-items:center;height:32px;border-radius:7px;background:var(--panel2);border-left:3px solid var(--tc,var(--line));font:700 10px var(--mono);letter-spacing:.04em}
+.who{min-width:0}
+.who b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.who>span{display:block;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+main{padding:28px 32px 48px;max-width:1280px;width:100%;margin:0 auto;flex:1}
+/* ---------- type + components (index.html) ---------- */
+.view-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.eyebrow{font:600 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+h1{font:800 clamp(34px,5vw,50px)/.92 var(--disp);text-transform:uppercase;letter-spacing:.5px;margin:0;text-wrap:balance}
+h1:focus{outline:none}
+.lede{color:var(--muted);margin:10px 0 0;max-width:62ch;text-wrap:pretty}
+h2{font:700 22px/1.05 var(--disp);text-transform:uppercase;letter-spacing:.5px;margin:0;text-wrap:balance}
+.label{font:600 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.sec{margin-top:36px}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.more{display:inline-flex;align-items:center;min-height:24px;font:600 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);text-decoration:none;white-space:nowrap}
+.more:hover{text-decoration:underline}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.pad{padding:20px}
+.status{display:inline-flex;align-items:center;gap:8px;font:600 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:7px 12px;background:var(--panel)}
+.status i{width:7px;height:7px;border-radius:50%;background:var(--muted)}
+.status[data-state="live"] i{background:var(--up);box-shadow:0 0 0 3px color-mix(in srgb,var(--up) 22%,transparent)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.kpi{padding:16px 18px}
+.kpi-v{font:700 28px/1.1 var(--mono);margin:10px 0 4px;letter-spacing:-.5px;font-variant-numeric:tabular-nums}
+.kpi-s{font-size:12px;color:var(--muted)}
+.kpi-s b{color:var(--gold);font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 13px var(--sans);background:var(--gold);color:var(--btn-ink);border:1px solid var(--gold);border-radius:10px;padding:11px 16px;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--txt);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--muted);filter:none}
+.btn-row{display:flex;gap:8px;flex-wrap:wrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px;max-width:100%}
+.chip{display:inline-flex;align-items:center;gap:7px;font:600 12px var(--sans);padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--txt);text-decoration:none;cursor:pointer;white-space:nowrap}
+.chip:hover{border-color:var(--muted)}
+.chip[aria-pressed="true"]{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+.stretch::after{content:"";position:absolute;inset:0;border-radius:var(--r)}
+.fine{font-size:12px;line-height:1.6;color:var(--muted);margin:0;max-width:78ch;text-wrap:pretty}
+.fine a{color:var(--gold)}
+.foot{border-top:1px solid var(--line);padding:24px 32px 40px;max-width:1280px;margin:0 auto;width:100%}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:12px}
+.foot-more{display:grid;grid-template-columns:210px minmax(0,1fr);gap:22px;margin:4px 0 20px;padding-top:18px;border-top:1px solid var(--line)}
+.foot-more p.side-h{padding:0 0 8px}
+.foot-more ul{list-style:none;margin:0;padding:0}
+.foot-more .cols{columns:180px;column-gap:20px}
+.foot-more a{display:inline-flex;align-items:center;min-height:24px;font-size:12px;color:var(--muted);text-decoration:none}
+.foot-more a:hover{color:var(--gold)}
+.foot-nav a{display:inline-flex;align-items:center;min-height:24px;font:600 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+.foot-nav a:hover{color:var(--gold)}
+.tabbar{display:none}
+/* the Weekly Index signup box (site-shell.js fills [data-nl-signup]) */
+.nlbox{margin:36px 0 8px;padding:20px 22px;border-left:4px solid var(--gold)}
+.nlbox h2{margin:4px 0 6px}
+.nlbox .lede{margin:0;max-width:64ch}
+.nl-form{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.nl-form input[type=email]{flex:1;min-width:210px;font:inherit;color:var(--txt);background:var(--panel2);border:1px solid var(--field-line);border-radius:10px;padding:10px 12px}
+.hp{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);border:0;opacity:0}
+.nl-msg{font-size:13px;margin:10px 0 0;min-height:1.2em}
+.nl-msg[data-tone="ok"]{color:var(--up)}
+.nl-msg[data-tone="err"]{color:var(--down)}
+.nlbox .fine{margin-top:6px}
+@media (max-width:700px){.foot-more{grid-template-columns:minmax(0,1fr);gap:14px}}
+@media (max-width:1120px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){
+  .app{grid-template-columns:minmax(0,1fr)}
+  .side{display:none}
+  .top{padding:10px 16px;padding-top:calc(10px + env(safe-area-inset-top))}
+  .top-in{flex-wrap:wrap;gap:10px}
+  .m-brand{display:block}
+  .crumb{display:none}
+  .search{order:3;width:100%;margin-left:0}
+  .search kbd{display:none}
+  main{padding:20px 16px 32px}
+  .foot{padding:20px 16px calc(96px + env(safe-area-inset-bottom))}
+  .tabbar{display:grid;grid-template-columns:repeat(7,minmax(40px,auto));justify-content:space-between;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--panel);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+  .tabbar a{display:grid;justify-items:center;gap:3px;text-decoration:none;color:var(--muted);font:600 10px var(--sans);border-radius:10px;padding:6px 0;font-size:min(10px,2.55vw);letter-spacing:-.01em;white-space:nowrap}
+  .tabbar svg{width:21px;height:21px}
+  .tabbar a[aria-current="page"]{color:var(--txt)}
+  .tabbar a[aria-current="page"] svg{color:var(--red)}
+}
+@media (max-width:760px){input:not([type=checkbox]):not([type=radio]),select,textarea{font-size:16px!important}}
+@media (max-width:540px){
+  .kpi{padding:14px}
+  .kpi-v{font-size:22px}
+  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;padding-bottom:2px;scroll-padding-inline:16px}
+  .chips::-webkit-scrollbar{display:none}
+}
+@media (max-width:900px) and (max-height:500px) and (orientation:landscape){
+  .top{position:static}
+  .tabbar{padding-top:3px}
+  .tabbar a{grid-auto-flow:column;align-items:center;justify-content:center;gap:6px;padding:5px 2px;font-size:11px}
+  .tabbar svg{width:17px;height:17px}
+}
+@supports (padding:max(0px)){
+  @media (max-width:900px){
+    .top,main,.foot{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+    .tabbar{padding-left:max(4px,env(safe-area-inset-left));padding-right:max(4px,env(safe-area-inset-right))}
   }
-  html[data-theme="tron"]{
-    --bg:#000409;--panel:#04121b;--panel2:#071a24;--line:#0c3a44;--carbon:#02080d;
-    --teal:#22e9ff;--teal-dim:#0a7d8a;--gold:#ffd23f;
-    --up:#39e08a;--down:#ff5d5d;--txt:#d6faff;--muted:#5f8f99;--accent:#22e9ff;--btn-ink:#021016;
-  }
-  html[data-theme="light"]{
-    --bg:#eef1f0;--panel:#ffffff;--panel2:#f4f7f6;--line:#dbe2df;--carbon:#e7ebea;
-    --teal:#0d9488;--teal-dim:#8fd3cb;--gold:#a9781f;
-    --up:#15a34a;--down:#dc2626;--txt:#17201e;--muted:#5a665f;--accent:#0d9488;--btn-ink:#ffffff;
-  }
-html:not([data-theme]){--bg:#eef1f0;--panel:#ffffff;--panel2:#f4f7f6;--line:#dbe2df;--carbon:#e7ebea;--teal:#0d9488;--teal-dim:#8fd3cb;--gold:#a9781f;--up:#15a34a;--down:#dc2626;--txt:#17201e;--muted:#5a665f;--accent:#0d9488;--btn-ink:#ffffff;}
-
-*{--dim:var(--teal-dim)}
-:root{ --dim:var(--teal-dim); }
-*{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--txt);font-family:'Sora',system-ui,sans-serif;font-size:15px;line-height:1.45}
-.mono{font-family:'JetBrains Mono',monospace}
-a{color:var(--teal);text-decoration:none}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:4px}
-.wrap{max-width:880px;margin:0 auto;padding:0 14px 90px}
-.sitenav{display:flex;gap:15px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);font-size:11.5px;flex-wrap:wrap}
-.sitenav a{color:var(--muted);font-weight:600;letter-spacing:.1em;text-transform:uppercase}
-.sitenav a:hover{color:var(--txt)}
-.sitenav .brand{font-family:'Saira Condensed',sans-serif;color:var(--txt);font-size:16px;font-weight:800;letter-spacing:.08em}
-.sitenav .spacer{flex:1}
-.themesw{display:flex;gap:5px}
-.themesw button{width:15px;height:15px;border-radius:50%;border:1px solid var(--line)}
-.themesw button.on{outline:2px solid var(--teal);outline-offset:1px}
-header{padding:20px 0 14px;border-bottom:1px solid var(--line)}
-.brandrow{display:flex;align-items:center;gap:12px}
-.n12{flex:0 0 auto;width:46px;height:46px;border-radius:10px;display:grid;place-items:center;
-  font-family:'JetBrains Mono',monospace;font-weight:700;font-size:17px;color:var(--btn-ink)}
-h1{font-family:'Saira Condensed',sans-serif;font-weight:800;font-size:clamp(26px,6.4vw,42px);letter-spacing:.015em;line-height:1;text-transform:uppercase}
-h1 .dot{color:var(--teal);font-style:normal}
-.sub{color:var(--muted);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-top:4px;font-weight:500}
-.readout{display:flex;gap:22px;margin:18px 0 12px;flex-wrap:wrap}
-.readout div{display:flex;flex-direction:column;gap:2px}
-.readout b{font-family:'JetBrains Mono',monospace;font-size:26px;font-weight:700;line-height:1}
-.readout span{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-.readout .own b{color:var(--teal)} .readout .grail b{color:var(--gold)}
-#spectrum{display:flex;height:14px;border-radius:7px;overflow:hidden;background:var(--panel);gap:1px}
-#spectrum i{flex:1 1 0;min-width:0;opacity:.16;transition:opacity .25s}
+}
+@media (prefers-contrast:more){
+  :root{--muted:#3d4843;--line:#8a978f}
+  html[data-theme="tron"]{--muted:#8fbac4;--line:#3f8391}
+}
+@media (prefers-reduced-transparency:reduce){.top{background:var(--bg);-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media print{
+  :root,html[data-theme="tron"]{--bg:#fff;--panel:#fff;--panel2:#fff;--line:#c9d1cd;--field-line:#7f8a84;--txt:#000;--muted:#3d4843;--gold:#6e4d12;--up:#0b5e2a;--down:#a31b1b;--shadow:none}
+  .side,.top,.tabbar,.skip,.foot-more,.btn-row,.more,.chips,.noprint,.nlbox{display:none!important}
+  .app{display:block}
+  main,.foot{padding:0;max-width:none}
+  .card{box-shadow:none;break-inside:avoid}
+  a{text-decoration:none}
+}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.stretch:focus-visible{outline:none}
+.stretch:focus-visible::after{outline:2px solid var(--gold);outline-offset:2px}
+main:focus,main:focus-visible{outline:none}
+::selection{background:var(--gold);color:var(--btn-ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (forced-colors:active){a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,.stretch:focus-visible::after{outline-color:CanvasText}}
+/* ---------- set page layout: header, photo rail, tabs (sets/set-page.js) ---------- */
+.sp{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "rail" "body";gap:20px;align-items:start}
+.sp-head{grid-area:head;min-width:0}
+.sp-rail{grid-area:rail;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-content:start}
+.sp-body{grid-area:body;min-width:0}
+.sp-eyebrow{display:flex;align-items:center;gap:10px;margin:0 0 10px;font:600 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.sp-eyebrow i{width:22px;height:4px;border-radius:2px;background:var(--lc,var(--red));transform:skewX(-20deg)}
+.sp-head h1{margin:0 0 14px}
+.sp-facts{list-style:none;display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 16px;padding:0;font-size:13.5px;color:var(--muted)}
+.sp-facts li{display:inline-flex;align-items:center;gap:7px}
+.sp-facts svg{width:16px;height:16px;flex:none}
+.sp-facts b{color:var(--txt);font-weight:600}
+.sp-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 14px}
+.sp-actions .btn svg{width:15px;height:15px}
+.sp-got{font:600 10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--up);border:1px solid color-mix(in srgb,var(--up) 45%,var(--line));border-radius:999px;padding:7px 11px}
+.sp-src{font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:6px 4px}
+.sp-src:hover{color:var(--gold)}
+.sp-mkt{margin:0 0 12px;padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--lc,var(--gold));border-radius:12px;font-size:13.5px;color:var(--muted);text-wrap:pretty}
+.sp-mkt .label{margin-right:6px}
+.sp-mkt b{color:var(--txt);font:700 13.5px var(--mono)}
+.setpage .sp-mkt a{color:var(--gold);font-weight:600;text-decoration:none;white-space:nowrap}
+.setpage .sp-mkt a:hover{text-decoration:underline}
+.sp-head .blurb{margin:4px 0 0}
+.sp-head .card.blurb{margin:8px 0 0}
+/* photo rail */
+.sp-gal{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+.box{position:absolute;top:var(--oy,50%);left:var(--ox,50%);height:var(--size,82%);transform:translate(-50%,-50%);filter:drop-shadow(0 10px 12px rgba(4,4,10,.32));transition:transform var(--dur-2) var(--ease);pointer-events:none}
+.box img{display:block;height:100%;width:auto;max-width:none;clip-path:var(--shape,none)}
+.sp-gal-stage{position:relative;height:220px;overflow:hidden;background:linear-gradient(150deg,color-mix(in srgb,var(--lc) 26%,var(--panel2)),var(--panel2) 72%)}
+.sp-gal-credit{position:absolute;right:10px;bottom:8px;font:600 9px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.sp-gal-cap .sp-gal-n:first-child{margin-left:0}
+.sp-gal-rec{margin-left:auto;font-size:12px}
+.sp-gal-cap .sp-gal-rec b{font-size:13px}
+.sp-gal-th{position:relative}
+.sp-gal-pr{position:absolute;left:50%;bottom:5px;transform:translateX(-50%);padding:2px 6px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--txt);font:700 10px var(--mono);white-space:nowrap}
+.sp-gal-main{position:relative;display:block;width:100%;height:clamp(240px,34vh,340px);padding:16px;border:0;border-radius:0;cursor:zoom-in;background:linear-gradient(150deg,color-mix(in srgb,var(--lc) 26%,var(--panel2)),var(--panel2) 72%)}
+.sp-gal-main img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 12px 16px rgba(0,0,0,.28));transition:transform var(--dur-2) var(--ease)}
+.sp-gal-main:hover img{transform:scale(1.03)}
+.sp-gal-cap{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin:0;padding:10px 14px 12px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+.sp-gal-cap b{color:var(--txt);font:700 16px var(--mono)}
+.sp-gal-n{margin-left:auto;font:600 9.5px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.sp-gal-t{flex-basis:100%;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sp-gal-ths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0 14px 14px}
+.sp-gal-th{height:104px;padding:6px 6px 22px;border:1px solid var(--line);border-radius:8px;background:var(--panel2);cursor:zoom-in}
+.sp-gal-th img{width:100%;height:100%;object-fit:contain}
+.sp-gal-th:hover{border-color:var(--gold)}
+.sp-gal-empty{position:relative;height:200px;overflow:hidden;background:linear-gradient(150deg,color-mix(in srgb,var(--lc) 28%,var(--panel2)),var(--panel2) 72%)}
+.sp-gal-yr{position:absolute;left:14px;bottom:-18px;font:800 96px/1 var(--disp);letter-spacing:-1px;color:color-mix(in srgb,var(--lc) 45%,transparent)}
+.sp-gal-ln{position:absolute;left:16px;top:14px;font:600 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--txt);background:color-mix(in srgb,var(--panel) 80%,transparent);border:1px solid var(--line);border-radius:999px;padding:4px 8px 3px}
+.setpage .sp-rh{display:block;margin:0 0 10px;font:700 16px/1 var(--disp);text-transform:uppercase;letter-spacing:.4px}
+.sp-keys{display:none;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:14px 16px}
+.sp-keys ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:12.5px;line-height:1.45}
+.sp-keys li{position:relative;padding-left:14px}
+.sp-keys li::before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:2px;background:var(--lc,var(--red))}
+.setpage .sp-rail .eshop{margin:0}
+/* tabs, search, check-offs */
+.sp-tabs{display:flex;gap:2px;margin:0 0 14px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.sp-tabs::-webkit-scrollbar{display:none}
+.sp-tab{flex:none;margin-bottom:-1px;padding:10px 12px 11px;border:0;border-bottom:2px solid transparent;background:none;color:var(--muted);font:600 13.5px var(--sans);white-space:nowrap;cursor:pointer}
+.sp-tab:hover{color:var(--txt)}
+.sp-tab[aria-selected="true"]{color:var(--txt);border-bottom-color:var(--red)}
+.sp-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:0 0 12px}
+.sp-search{position:relative;flex:1 1 240px;max-width:440px}
+.sp-search input{width:100%;font:inherit;color:var(--txt);background:var(--panel);border:1px solid var(--field-line);border-radius:10px;padding:9px 12px 9px 36px}
+.sp-search svg{position:absolute;left:12px;top:50%;width:16px;height:16px;transform:translateY(-50%);color:var(--muted);pointer-events:none}
+.sp-count{margin-left:auto;font:600 10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.sp-empty{margin:0 0 12px;padding:14px 16px;border:1px dashed var(--line);border-radius:12px;color:var(--muted)}
+.sp-panel{outline:none}
+.setpage .sp-panel > h2:first-child,.setpage .sp-panel > .card:first-child,.setpage .sp-panel > .smk:first-child{margin-top:0}
+.sp-hide{display:none!important}
+.setpage th.ck,.setpage td.ck{width:42px;padding-right:0}
+.setpage .ck-box{width:18px;height:18px;margin:0;vertical-align:-4px;accent-color:var(--up);cursor:pointer}
+.setpage li > .ck-box{margin:0 10px 0 0}
+.setpage tr.got td,.setpage li.got{background:color-mix(in srgb,var(--up) 9%,transparent)}
+/* photo viewer */
+.sp-lb{width:min(92vw,560px);max-width:none;padding:0;border:0;background:transparent;color:var(--txt)}
+.sp-lb::backdrop{background:rgba(0,0,0,.78)}
+.sp-lb-in{position:relative;padding:18px 18px 16px;background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.sp-lb img{display:block;width:100%;height:min(62vh,560px);object-fit:contain;background:var(--panel2);border-radius:10px}
+.sp-lb-cap{display:grid;justify-items:center;gap:2px;margin:12px 0 0;text-align:center}
+.sp-lb-p{font:700 22px var(--mono)}
+.sp-lb-t{font-weight:600}
+.sp-lb-m,.sp-lb-n{font:600 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.sp-lb-go{margin:8px 0 4px;color:var(--gold);font-weight:600;text-decoration:none}
+.sp-lb-go:hover{text-decoration:underline}
+.sp-lb-x,.sp-lb-nav{position:absolute;display:grid;place-items:center;width:40px;height:40px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--panel);color:var(--txt);cursor:pointer;box-shadow:var(--shadow)}
+.sp-lb-x{top:10px;right:10px;z-index:1}
+.sp-lb-nav{top:calc(18px + min(62vh,560px) / 2 - 20px)}
+.sp-lb-prev{left:8px}
+.sp-lb-next{right:8px}
+.sp-lb-x svg,.sp-lb-nav svg{width:18px;height:18px}
+.sp-toast{position:fixed;left:50%;bottom:24px;z-index:60;transform:translateX(-50%);padding:10px 16px;border-radius:999px;background:var(--txt);color:var(--bg);font:600 13px var(--sans);box-shadow:var(--shadow)}
+@media (max-width:900px){.sp-toast{bottom:calc(84px + env(safe-area-inset-bottom))}}
+@media (min-width:1240px){
+  .sp{grid-template-columns:300px minmax(0,1fr);grid-template-areas:"rail head" "rail body";column-gap:32px;row-gap:18px}
+  /* the column scrolls with the page (no scrollbar of its own); only the eBay panel stays in view */
+  .sp-rail{display:block;align-self:stretch}
+  .sp-keys{display:block;margin-top:12px}
+  .setpage .sp-rail .eshop{position:sticky;top:76px;margin-top:12px;padding:14px 16px 16px}
+  .setpage .sp-rail .eshop-h b{font-size:16px}
+  .setpage .sp-rail .eshop-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+  .setpage .sp-rail .eshop-t{min-height:0;padding:8px 26px 8px 10px;border-top-width:2px}
+  .setpage .sp-rail .eshop-t b{font-size:12.5px}
+  .setpage .sp-rail .eshop-t span{display:none}
+  .setpage .sp-rail .eshop-t i{top:7px;right:9px}
+}
+/* ---------- character checklist: the homepage's look (light/dark), the character's colour as accent ---------- */
+:where(.ck-app *){margin:0;padding:0}
+:where(.ck-app) button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.ck-app{--teal:#b23455;--teal-ink:#ffffff;--teal-tx:#b23455}
+html[data-theme="tron"] .ck-app{--teal-tx:#c97188}
+.setpage .back{display:inline-flex;align-items:center;min-height:24px;font:600 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none;margin:0 0 12px}
+.setpage .back:hover{color:var(--gold)}
+/* progress: owned, tracked, numbered, 1/1s, and the spectrum — one segment per variation */
+.ck-progress{padding:16px 18px 14px}
+.readout{display:flex;gap:10px 26px;margin:0 0 12px;flex-wrap:wrap}
+.readout div{display:flex;flex-direction:column;gap:4px}
+.readout b{font:700 26px/1 var(--mono);font-variant-numeric:tabular-nums}
+.readout span{font:600 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.readout .own b{color:var(--teal-tx)}
+.readout .grail b{color:var(--gold)}
+#spectrum{display:flex;height:14px;border-radius:7px;overflow:hidden;background:var(--panel2)}
+#spectrum i{flex:1 1 0;min-width:0;opacity:.18;transition:opacity .25s}
 #spectrum i.on{opacity:1}
-.speclabel{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-top:6px}
-.controls{position:sticky;top:0;z-index:30;background:linear-gradient(var(--bg) 82%,transparent);padding:12px 0 14px}
-#q{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:9px;color:var(--txt);padding:10px 13px;font:500 14px 'Sora';margin-bottom:9px}
-#q::placeholder{color:var(--dim)}
-.chips{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none}
-.chips::-webkit-scrollbar{display:none}
-.chip{flex:0 0 auto;padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--muted);font-size:12.5px;font-weight:700;letter-spacing:.03em}
-.chip.on{background:var(--teal);border-color:var(--teal);color:var(--btn-ink)}
-.set{margin-top:18px;border:1px solid var(--line);border-radius:13px;background:var(--panel);overflow:hidden}
-.sethead{width:100%;text-align:left;padding:14px;display:flex;align-items:center;gap:12px}
+.speclabel{margin-top:8px;font:600 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+/* eBay panel (same as the set pages) */
+.setpage .eshop{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--lc,var(--gold));border-radius:var(--r);box-shadow:var(--shadow);padding:18px 20px 20px}
+.setpage .eshop-h{display:flex;justify-content:space-between;align-items:baseline;gap:6px 16px;flex-wrap:wrap;margin:0 0 12px}
+.setpage .eshop-h b{font:700 20px/1.05 var(--disp);text-transform:uppercase;letter-spacing:.4px}
+.setpage .eshop-h span{font:600 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.setpage .eshop-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:10px}
+.setpage .eshop-t{position:relative;display:flex;flex-direction:column;gap:3px;min-height:72px;padding:12px 34px 12px 14px;border-radius:12px;background:var(--panel2);border:1px solid var(--line);border-top:3px solid var(--lc,var(--gold));color:var(--txt);text-decoration:none;transition:transform .15s,border-color .15s}
+.setpage .eshop-t b{font-weight:700;font-size:14.5px}
+.setpage .eshop-t span{font-size:12px;line-height:1.35;color:var(--muted)}
+.setpage .eshop-t i{position:absolute;top:10px;right:12px;font-style:normal;font-weight:700;color:var(--gold)}
+.setpage .eshop-t:hover{transform:translateY(-2px);border-color:var(--gold);border-top-color:var(--lc,var(--gold))}
+/* checklist: search + filters (stay in view while scrolling on desktop) */
+.controls{position:sticky;top:66px;z-index:15;padding:2px 0 14px;background:linear-gradient(var(--bg) 84%,transparent)}
+#ckQ{width:100%;margin-bottom:9px;padding:10px 13px;background:var(--panel);border:1px solid var(--field-line);border-radius:10px;color:var(--txt);font:500 14px var(--sans)}
+#ckQ::placeholder{color:var(--muted)}
+.ck-app .chips{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.ck-app .chips::-webkit-scrollbar{display:none}
+.ck-app .chip{flex:0 0 auto;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--txt);font:600 12px var(--sans)}
+.ck-app .chip:hover{border-color:var(--muted)}
+.ck-app .chip[aria-pressed="true"]{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+.ck-count{min-height:1em;margin-top:8px;font:600 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.ck-count:empty{display:none}
+/* sets */
+.set{margin-top:14px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);box-shadow:var(--shadow);overflow:hidden}
+.set:first-child{margin-top:0}
+.sethead{width:100%;display:flex;align-items:center;gap:12px;padding:14px 16px;text-align:left}
 .sethead .t{flex:1;min-width:0}
-.sethead .name{font-family:'Saira Condensed',sans-serif;font-weight:700;font-size:17px;letter-spacing:.03em;text-transform:uppercase}
-.sethead .meta{font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
-.sethead .cnt{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--muted);white-space:nowrap}
-.sethead .cnt b{color:var(--teal);font-weight:700}
+.sethead .name{font:700 18px/1.05 var(--disp);letter-spacing:.4px;text-transform:uppercase}
+.sethead .meta{display:block;margin-top:4px;font:600 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.sethead .cnt{font:600 12px var(--mono);color:var(--muted);white-space:nowrap}
+.sethead .cnt b{color:var(--teal-tx);font-weight:700}
 .setbar{height:3px;background:var(--panel2)}
-.setbar i{display:block;height:100%;background:var(--teal);width:0;transition:width .3s}
-.caret{color:var(--dim);transition:transform .2s;font-size:12px}
+.setbar i{display:block;width:0;height:100%;background:var(--teal);transition:width .3s}
+.caret{font-size:11px;color:var(--muted);transition:transform .2s}
 .set.open .caret{transform:rotate(90deg)}
 .setbody{display:none;border-top:1px solid var(--line)}
 .set.open .setbody{display:block}
-.card{border-bottom:1px solid var(--line)}
-.card:last-child{border-bottom:0}
-.cardhead{display:flex;align-items:baseline;gap:9px;padding:12px 14px 8px}
-.cardno{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:13px;color:var(--teal);background:color-mix(in srgb,var(--teal) 12%,transparent);padding:2px 7px;border-radius:6px}
-.cardname{font-family:'Saira Condensed',sans-serif;font-weight:600;font-size:15.5px;letter-spacing:.02em;text-transform:uppercase;flex:1;min-width:0}
-.cardtag{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:2px 7px;border-radius:5px;white-space:nowrap}
-.cardtag.rc{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 45%,transparent)}
-.rainbow{display:flex;gap:2px;height:6px;margin:0 14px 8px;border-radius:3px;overflow:hidden}
-.rainbow i{flex:1;opacity:.18}
+.setbody .full{display:block;padding:10px 16px 0;font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.setbody .full a{color:var(--gold);text-decoration:none}
+.setbody .full a:hover{text-decoration:underline}
+/* a card inside a set (the checklist's .card — not the site's .card panel) */
+.ck-app .set .card{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none}
+.ck-app .set .card:last-child{border-bottom:0}
+.cardhead{display:flex;align-items:baseline;gap:9px;padding:12px 16px 8px}
+.cardno{flex:0 0 auto;padding:2px 7px;border-radius:6px;background:color-mix(in srgb,var(--teal) 14%,transparent);color:var(--teal-tx);font:700 12px var(--mono)}
+.cardname{flex:1;min-width:0;font:600 16px/1.1 var(--disp);letter-spacing:.3px;text-transform:uppercase}
+.cardsub{display:block;margin-top:3px;font:500 12px/1.35 var(--sans);letter-spacing:0;text-transform:none;color:var(--muted)}
+.cardtag{padding:2px 7px;border:1px solid var(--line);border-radius:5px;color:var(--muted);font:600 9.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.cardtag.rc{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 45%,var(--line))}
+.ebc{display:inline-flex;align-items:center;justify-content:center;min-width:24px;min-height:24px;padding:2px 4px;color:var(--muted);font-size:14px;text-decoration:none}
+.ebc:hover{color:var(--gold)}
+.rainbow{display:flex;gap:2px;height:6px;margin:0 16px 8px;border-radius:3px;overflow:hidden}
+.set .card:not(:has(.cardhead)) .rainbow{margin-top:12px}
+.rainbow i{flex:1;opacity:.2}
 .rainbow i.on{opacity:1}
-.rows{padding:0 8px 10px}
+.rows{padding:0 10px 10px}
 .row{display:flex;align-items:center;gap:10px;padding:8px 6px;border-radius:8px;cursor:pointer}
 .row:hover{background:var(--panel2)}
-.row .sw{flex:0 0 auto;width:17px;height:17px;border-radius:5px;border:1px solid rgba(255,255,255,.14)}
+.row:focus-visible,.gr:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.row .sw{flex:0 0 auto;width:17px;height:17px;border-radius:5px;border:1px solid var(--line)}
 .row .nm{flex:1;min-width:0;font-size:13.5px;font-weight:500;color:var(--muted)}
-.row .ex{font-size:9.5px;letter-spacing:.1em;color:var(--dim);text-transform:uppercase;margin-left:6px}
-.row .pr{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--dim);white-space:nowrap;min-width:44px;text-align:right}
-.row .go{color:var(--dim);font-size:13px;padding:4px 6px}
+.row .ex{margin-left:6px;font:600 9px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.row .pr{min-width:44px;font:600 12px var(--mono);color:var(--muted);text-align:right;white-space:nowrap}
+.row.own{background:color-mix(in srgb,var(--teal) 10%,transparent)}
 .row.own .nm{color:var(--txt);font-weight:700}
-.row.own{background:color-mix(in srgb,var(--teal) 8%,transparent)}
-.row.own .tick{color:var(--teal)}
-.tick{width:14px;text-align:center;color:var(--dim);font-size:13px}
-#grails,#topvalues{margin-top:26px}
-h2{font-family:'Saira Condensed',sans-serif;font-weight:700;font-size:21px;letter-spacing:.03em;text-transform:uppercase;margin-bottom:4px}
-h2 .dot{color:var(--gold)}
-.gsub{color:var(--muted);font-size:12px;margin-bottom:10px}
-.gr{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);margin-bottom:7px;cursor:pointer}
-.gr .sw{width:15px;height:15px;border-radius:4px;flex:0 0 auto}
-.gr .t{flex:1;min-width:0;font-size:12.5px}
-.gr .t b{display:block;font-size:13px}
-.gr .t span{color:var(--muted);font-size:11px}
-.gr .st{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.1em;color:var(--dim)}
-.gr.own{border-color:color-mix(in srgb,var(--gold) 50%,transparent)}
+.row.own .tick{color:var(--teal-tx)}
+.tick{width:14px;text-align:center;font-size:13px;color:var(--muted)}
+.empty{padding:30px 14px;text-align:center;color:var(--muted);font-size:13px}
+/* section headings */
+.ck-app h2{margin:0 0 4px;font:700 22px/1.05 var(--disp);letter-spacing:.5px;text-transform:uppercase}
+.ck-app h2 .dot{color:var(--gold)}
+.gsub{max-width:75ch;margin-bottom:10px;font-size:12.5px;color:var(--muted)}
+/* top values + grail board */
+.gr,.tv{display:flex;align-items:center;gap:11px;margin-bottom:7px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--txt);text-decoration:none}
+.gr{cursor:pointer}
+.gr .sw{flex:0 0 auto;width:15px;height:15px;border-radius:4px}
+.gr .t,.tv .t{flex:1;min-width:0;font-size:12.5px}
+.gr .t b,.tv .t b{display:block;font-size:13px;line-height:1.3}
+.gr .t span,.tv .t span{font-size:11px;color:var(--muted)}
+.gr .st{font:600 10px var(--mono);letter-spacing:.1em;color:var(--muted)}
+.gr.own{border-color:color-mix(in srgb,var(--gold) 50%,var(--line))}
 .gr.own .st{color:var(--gold)}
-.pulse{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--teal);background:color-mix(in srgb,var(--teal) 7%,transparent);border:1px solid color-mix(in srgb,var(--teal) 25%,transparent);border-radius:8px;padding:8px 11px;margin-bottom:10px}
-.tv{display:flex;align-items:center;gap:11px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);margin-bottom:7px}
-.tv .rk{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:13px;color:var(--dim);min-width:22px}
-.tv:first-of-type .rk,.tv:nth-of-type(2) .rk{color:var(--gold)}
-.tv .th{width:44px;height:60px;border-radius:5px;object-fit:cover;background:var(--panel2);border:1px solid var(--line);flex:0 0 auto}
-.tv .t{flex:1;min-width:0;font-size:12.5px}
-.tv .t b{display:block;font-size:13px;line-height:1.3}
-.tv .t span{color:var(--muted);font-size:11px}
-.tv .pz{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:15px;color:var(--gold);white-space:nowrap}
-.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}
-.tb{padding:9px 14px;border:1px solid var(--line);border-radius:9px;background:var(--panel);font-weight:700;font-size:12.5px;color:var(--muted)}
-.tb.prime{background:var(--teal);border-color:var(--teal);color:var(--btn-ink)}
-footer{margin-top:26px;color:var(--dim);font-size:11.5px;line-height:1.6}
-footer b{color:var(--muted)}
-.footnav{display:flex;flex-wrap:wrap;gap:9px 15px;margin-bottom:14px}
-.footnav a.cur{color:var(--gold);text-decoration:underline}
-.footnav a{color:var(--muted);font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;font-weight:600}
-.empty{padding:30px 14px;text-align:center;color:var(--dim);font-size:13px}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
-</style>
+a.tv:hover{border-color:var(--gold)}
+.tv .rk{min-width:22px;font:700 13px var(--mono);color:var(--muted)}
+.tv:first-child .rk,.tv:nth-child(2) .rk,.tv:nth-child(3) .rk{color:var(--gold)}
+.tv .th{flex:0 0 auto;width:38px;height:50px;border-radius:6px;background:var(--panel2);object-fit:contain}
+.tv .t b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tv .pz{font:700 15px var(--mono);color:var(--gold);white-space:nowrap}
+.pulse{margin-bottom:10px;padding:8px 11px;border:1px solid color-mix(in srgb,var(--teal) 30%,var(--line));border-radius:8px;background:color-mix(in srgb,var(--teal) 8%,transparent);color:var(--teal-tx);font:600 11px var(--mono)}
+/* tools + provenance */
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.tb{padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--txt);font:700 12.5px var(--sans);cursor:pointer}
+.tb:hover{border-color:var(--muted)}
+.tb.prime{background:var(--teal);border-color:var(--teal);color:var(--teal-ink)}
+.ck-prov{max-width:90ch;margin-top:28px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.6}
+.ck-prov b{color:var(--txt)}
+.ck-app .nlbox{margin-top:28px}
+@media (max-width:900px){.controls{position:static;padding-top:0;background:none}}
+@media (max-width:760px){
+  .setpage .eshop{padding:16px}
+  .setpage .eshop-g{display:flex;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px 2px;scroll-snap-type:x proximity}
+  .setpage .eshop-g::-webkit-scrollbar{display:none}
+  .setpage .eshop-t{flex:0 0 150px;scroll-snap-align:start}
+  .readout b{font-size:22px}
+  .cardhead{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){.setpage .eshop-t:hover{transform:none}#spectrum i,.setbar i,.caret{transition:none}}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Domino Card Checklist & Collection Tracker","url":"https://www.popcardindex.com/domino-card-checklist","isPartOf":{"@type":"WebSite","name":"Pop Card Index","url":"https://www.popcardindex.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Pop Card Index","item":"https://www.popcardindex.com/"},{"@type":"ListItem","position":2,"name":"Checklists","item":"https://www.popcardindex.com/#checklists"},{"@type":"ListItem","position":3,"name":"Domino","item":"https://www.popcardindex.com/domino-card-checklist"}]}]}</script>
 </head>
-<body>
-<div class="wrap">
-  <nav class="sitenav">
-    <a class="brand" href="/" aria-label="Pop Card Index home"><svg viewBox="0 0 523 96" aria-hidden="true" style="display:block;width:120px;height:22px;color:var(--txt)"><use href="/img/logo.svg#logo"/></svg></a>
-    <a href="/">Index</a><a href="/#checklists">Checklists</a><a href="/#domino">Price Guide</a>
-    <span class="spacer"></span>
-    <span class="themesw">
-      <button data-theme="light" title="Light" style="background:#eef1f0"></button>
-      <button data-theme="dark" title="Dark" style="background:#0c0d0e"></button>
-      <button data-theme="tron" title="Tron" style="background:#22e9ff"></button>
-    </span>
-  </nav>
-
-  <header>
-    <div class="brandrow">
-      <div class="n12" style="background:linear-gradient(160deg,#b23455,color-mix(in srgb,#b23455 55%, #000))">DOM</div>
-      <div>
-        <h1>DOMINO<i class="dot">·</i>INDEX</h1>
-        <div class="sub">Marvel · 2 sets · 45 variations</div>
+<body class="shell" data-character="domino">
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-overview" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+  <symbol id="i-sales" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></symbol>
+  <symbol id="pci-logo" viewBox="44 28 523 96"><polygon fill="currentColor" points="124.0000,79.0000 94.6185,85.6185 88.0000,115.0000 81.3815,85.6185 52.0000,79.0000 81.3815,72.3815 88.0000,43.0000 94.6185,72.3815"/><polygon fill="#ff414c" points="136.0000,52.0000 122.9416,54.9416 120.0000,68.0000 117.0584,54.9416 104.0000,52.0000 117.0584,49.0584 120.0000,36.0000 122.9416,49.0584"/><path fill="currentColor" transform="translate(151.0 103) scale(0.07 -0.07)" d="M445 488Q445 395 395.0 339.0Q345 283 264 283H189Q184 283 184 278V12Q184 7 180.5 3.5Q177 0 172 0H55Q50 0 46.5 3.5Q43 7 43 12V689Q43 694 46.5 697.5Q50 701 55 701H257Q312 701 355.0 674.0Q398 647 421.5 598.5Q445 550 445 488ZM304 485Q304 529 284.5 554.0Q265 579 233 579H189Q184 579 184 574V398Q184 393 189 393H233Q265 393 284.5 417.5Q304 442 304 485Z"/><path fill="currentColor" transform="translate(183.55 103) scale(0.07 -0.07)" d="M34 190V510Q34 600 89.0 654.0Q144 708 236 708Q328 708 383.5 654.0Q439 600 439 510V190Q439 100 383.5 46.0Q328 -8 236 -8Q144 -8 89.0 46.0Q34 100 34 190ZM298 184V516Q298 548 281.0 567.5Q264 587 236 587Q208 587 191.5 567.5Q175 548 175 516V184Q175 152 191.5 132.5Q208 113 236 113Q264 113 281.0 132.5Q298 152 298 184Z"/><path fill="currentColor" transform="translate(216.659375 103) scale(0.07 -0.07)" d="M445 488Q445 395 395.0 339.0Q345 283 264 283H189Q184 283 184 278V12Q184 7 180.5 3.5Q177 0 172 0H55Q50 0 46.5 3.5Q43 7 43 12V689Q43 694 46.5 697.5Q50 701 55 701H257Q312 701 355.0 674.0Q398 647 421.5 598.5Q445 550 445 488ZM304 485Q304 529 284.5 554.0Q265 579 233 579H189Q184 579 184 574V398Q184 393 189 393H233Q265 393 284.5 417.5Q304 442 304 485Z"/><path fill="#ff414c" transform="translate(264.0 103) scale(0.07 -0.07)" d="M34 189V513Q34 602 88.5 655.0Q143 708 233 708Q324 708 378.5 655.0Q433 602 433 513V502Q433 497 429.5 493.5Q426 490 421 490L304 485Q292 485 292 496V522Q292 551 276.0 569.0Q260 587 233 587Q207 587 191.0 569.0Q175 551 175 522V177Q175 148 191.0 130.5Q207 113 233 113Q260 113 276.0 130.5Q292 148 292 177V204Q292 209 295.5 212.5Q299 216 304 216L421 211Q426 211 429.5 207.5Q433 204 433 199V189Q433 99 378.0 45.5Q323 -8 233 -8Q143 -8 88.5 45.5Q34 99 34 189Z"/><path fill="#ff414c" transform="translate(295.7796875 103) scale(0.07 -0.07)" d="M325 11 309 107Q309 112 303 112H176Q170 112 170 107L154 11Q153 0 141 0H24Q11 0 14 13L161 689Q163 700 174 700H309Q320 700 322 689L468 13L469 9Q469 0 458 0H338Q326 0 325 11ZM194 221H284Q289 221 288 226L241 499Q240 502 238.0 502.0Q236 502 235 499L190 226Q190 221 194 221Z"/><path fill="#ff414c" transform="translate(329.5203125 103) scale(0.07 -0.07)" d="M306 10 229 286Q227 290 224 290H190Q185 290 185 285V12Q185 7 181.5 3.5Q178 0 173 0H56Q51 0 47.5 3.5Q44 7 44 12V688Q44 693 47.5 696.5Q51 700 56 700H258Q313 700 356.0 673.5Q399 647 422.5 599.0Q446 551 446 489Q446 430 423.5 385.0Q401 340 361 315Q359 314 358.0 312.5Q357 311 358 309L450 14L451 10Q451 0 440 0H320Q309 0 306 10ZM185 574V403Q185 398 190 398H235Q266 398 285.5 422.5Q305 447 305 488Q305 530 285.5 554.5Q266 579 235 579H190Q185 579 185 574Z"/><path fill="#ff414c" transform="translate(362.490625 103) scale(0.07 -0.07)" d="M44 12V688Q44 693 47.5 696.5Q51 700 56 700H237Q328 700 383.0 647.0Q438 594 438 506V194Q438 106 383.0 53.0Q328 0 237 0H56Q51 0 47.5 3.5Q44 7 44 12ZM190 121 235 122Q262 123 279.0 145.0Q296 167 297 203V497Q297 535 280.0 557.0Q263 579 234 579H190Q185 579 185 574V126Q185 121 190 121Z"/><path fill="#ff414c" transform="translate(409.8109375 103) scale(0.07 -0.07)" d="M44 12V688Q44 693 47.5 696.5Q51 700 56 700H173Q178 700 181.5 696.5Q185 693 185 688V12Q185 7 181.5 3.5Q178 0 173 0H56Q51 0 47.5 3.5Q44 7 44 12Z"/><path fill="#ff414c" transform="translate(425.9109375 103) scale(0.07 -0.07)" d="M342 700H458Q463 700 466.5 696.5Q470 693 470 688V12Q470 7 466.5 3.5Q463 0 458 0H326Q316 0 313 10L189 397Q188 400 185.5 399.5Q183 399 183 396L184 12Q184 7 180.5 3.5Q177 0 172 0H56Q51 0 47.5 3.5Q44 7 44 12V688Q44 693 47.5 696.5Q51 700 56 700H187Q197 700 200 690L325 303Q326 300 328.5 300.5Q331 301 331 304L330 688Q330 693 333.5 696.5Q337 700 342 700Z"/><path fill="#ff414c" transform="translate(461.890625 103) scale(0.07 -0.07)" d="M44 12V688Q44 693 47.5 696.5Q51 700 56 700H237Q328 700 383.0 647.0Q438 594 438 506V194Q438 106 383.0 53.0Q328 0 237 0H56Q51 0 47.5 3.5Q44 7 44 12ZM190 121 235 122Q262 123 279.0 145.0Q296 167 297 203V497Q297 535 280.0 557.0Q263 579 234 579H190Q185 579 185 574V126Q185 121 190 121Z"/><path fill="#ff414c" transform="translate(495.0015625 103) scale(0.07 -0.07)" d="M399 579H190Q185 579 185 574V416Q185 411 190 411H310Q315 411 318.5 407.5Q322 404 322 399V302Q322 297 318.5 293.5Q315 290 310 290H190Q185 290 185 285V126Q185 121 190 121H399Q404 121 407.5 117.5Q411 114 411 109V12Q411 7 407.5 3.5Q404 0 399 0H56Q51 0 47.5 3.5Q44 7 44 12V688Q44 693 47.5 696.5Q51 700 56 700H399Q404 700 407.5 696.5Q411 693 411 688V591Q411 586 407.5 582.5Q404 579 399 579Z"/><path fill="#ff414c" transform="translate(525.6609375 103) scale(0.07 -0.07)" d="M26 14 162 347Q163 350 162 353L26 686Q25 688 25 692Q25 700 35 700H155Q165 700 168 690L235 498Q236 495 238.0 495.0Q240 495 241 498L308 690Q311 700 321 700H440Q447 700 449.0 696.0Q451 692 449 686L313 353Q312 350 313 347L449 14Q450 12 450 8Q450 0 440 0H321Q311 0 308 10L241 201Q240 204 238.0 204.0Q236 204 235 201L167 10Q164 0 154 0H35Q28 0 26.0 4.0Q24 8 26 14Z"/></symbol>
+  <symbol id="i-auctions" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2"/><path d="M9 2h6"/></symbol>
+  <symbol id="i-drivers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></symbol>
+  <symbol id="i-checklists" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6h11M10 12h11M10 18h11"/><path d="M3 6l1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17"/></symbol>
+  <symbol id="i-sets" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="12" height="16" rx="2"/><path d="M8 21h10a2 2 0 0 0 2-2V7"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-ones" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10l4 6-9 12L3 9z"/><path d="M3 9h18"/><path d="M12 21L9 9l3-6 3 6z"/></symbol>
+  <symbol id="i-autos" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16c1.6-3.4 3.4-8 5.2-8 1.8 0-.6 7.4 1.2 7.4 1.6 0 2.6-5 4.3-5 1.5 0 .1 4 1.5 4 1.1 0 2.1-1.4 3.8-2.4"/><path d="M3 20.5h18"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+</svg>
+<div class="app">
+  <aside class="side">
+    <a class="brand" href="/">
+      <svg class="pop-logo" viewBox="0 0 523 96" role="img" aria-label="Pop Card Index"><use href="#pci-logo"/></svg>
+      <span class="tag">Pop-culture card market</span>
+    </a>
+    <nav aria-label="The Index">
+      <p class="side-h">The Index</p>
+      <div class="side-nav">
+        <a data-nav="overview" href="/#overview"><svg><use href="#i-overview"/></svg>Overview</a>
+        <a data-nav="sales" href="/#sales"><svg><use href="#i-sales"/></svg>Sales archive</a>
+        <a data-nav="auctions" href="/#auctions"><svg><use href="#i-auctions"/></svg>Live auctions</a>
+        <a data-nav="ones" href="/#ones"><svg><use href="#i-ones"/></svg>One of ones</a>
+        <a data-nav="autos" href="/#autos"><svg><use href="#i-autos"/></svg>Autographs</a>
+        <a data-nav="drivers" href="/#characters"><svg><use href="#i-drivers"/></svg>Characters</a>
+        <a data-nav="checklists" href="/#checklists" aria-current="page"><svg><use href="#i-checklists"/></svg>Checklists</a>
+        <a data-nav="releases" href="/#releases"><svg><use href="#i-cal"/></svg>Release calendar</a>
+      </div>
+    </nav>
+    <nav aria-label="Collect">
+      <p class="side-h">Collect</p>
+      <div class="side-nav">
+        <a href="/sets"><svg><use href="#i-sets"/></svg>Set checklists</a>
+      </div>
+    </nav>
+    <div class="side-foot">
+      <div class="theme" role="group" aria-label="Theme">
+        <button type="button" data-theme-set="light" aria-pressed="true">Light</button>
+        <button type="button" data-theme-set="tron" aria-pressed="false">Dark</button>
       </div>
     </div>
+  </aside>
+  <div class="col">
+    <header class="top"><div class="top-in">
+      <a class="m-brand" href="/" aria-label="Pop Card Index"><svg class="m-logo" viewBox="0 0 523 96" aria-hidden="true"><use href="#pci-logo"/></svg></a>
+      <div class="crumb"><a href="/">The Index</a> &nbsp;/&nbsp; <a href="/#checklists">Checklists</a> &nbsp;/&nbsp; <b>Domino</b></div>
+      <div class="search" role="search">
+        <svg class="mag" aria-hidden="true"><use href="#i-search"/></svg>
+        <label class="vh" for="q">Search characters</label>
+        <input id="q" type="search" placeholder="Search characters or franchises…" autocomplete="off" spellcheck="false" aria-controls="qres" aria-expanded="false">
+        <kbd aria-hidden="true">/</kbd>
+        <ul class="qres" id="qres" hidden></ul>
+      </div>
+    </div></header>
+
+    <main id="main" tabindex="-1">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-cards" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="12" height="15" rx="2"/><path d="M8 3h10a2 2 0 0 1 2 2v12"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5z"/><path d="m2 13 10 5 10-5"/><path d="m2 18 10 5 10-5" opacity=".5"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16c1.6-3.4 3.4-8 5.2-8 1.8 0-.6 7.4 1.2 7.4 1.6 0 2.6-5 4.3-5 1.5 0 .1 4 1.5 4 1.1 0 2.1-1.4 3.8-2.4"/><path d="M3 20.5h18"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-prev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></symbol>
+</svg>
+<div class="ck-app">
+<div class="setpage sp ck" style="--lc:#b23455">
+<header class="sp-head">
+  <a class="back" href="/#checklists">&larr; All character checklists</a>
+  <p class="sp-eyebrow"><i aria-hidden="true"></i>Card checklist · Marvel</p>
+  <h1>Domino</h1>
+  <ul class="sp-facts" id="ckFacts"><li><svg aria-hidden="true"><use href="#i-cards"/></svg><b>45</b> variations</li><li><svg aria-hidden="true"><use href="#i-layers"/></svg><b>2</b> sets</li><li><svg aria-hidden="true"><use href="#i-ones"/></svg><b>3</b> one-of-ones</li></ul><!--/facts-->
+  <div class="sp-actions">
+    <a class="btn" href="/#domino">Market board &rarr;</a>
+    <a class="btn ghost" href="#panel-grails" data-go="grails">Grail board</a>
+    <button type="button" class="btn ghost" data-copy><svg aria-hidden="true"><use href="#i-link"/></svg>Copy link</button>
+  </div>
+  <div class="card ck-progress">
     <div class="readout">
-      <div><b id="rSets">2</b><span>Sets</span></div>
-      <div><b id="rVar">45</b><span>Variations</span></div>
-      <div class="own"><b id="rOwn">0</b><span>Owned</span></div>
-      <div class="grail"><b id="rGrail">3</b><span>Grails</span></div>
+      <div class="own"><b id="rOwn">0</b><span>owned</span></div>
+      <div><b id="rTot">45</b><span>variations tracked</span></div>
+      <div><b id="rNum">0</b><span>numbered owned</span></div>
+      <div class="grail"><b id="rOne">0</b><span>1-of-1s owned</span></div>
     </div>
-    <div id="spectrum"><!--set:2026-topps-chrome-marvel-comics--><i data-k="2026 Topps Chrome Marvel Comics|#30 Base" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i data-k="2026 Topps Chrome Marvel Comics|30 Characters I Clawed Chrome Variation" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i data-k="2026 Topps Chrome Marvel Comics|XF-05 X-Force 35th Anniversary" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><!--/set:2026-topps-chrome-marvel-comics--><!--set:2025-topps-chrome-deadpool--><i data-k="2025 Topps Chrome Deadpool|#4 Base" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Refractor" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Prism Refractor (Hobby only)" style="background:linear-gradient(135deg,#4a5258,#e6f0ff)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Mini Diamonds" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Yellow Wave" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Pink Shimmer" style="background:linear-gradient(135deg,#4a5258,#e6f0ff)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Purple Wave" style="background:linear-gradient(135deg,#5a1e8a,#a06cf0)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Aqua Refractor" style="background:linear-gradient(135deg,#0f6b73,#3fd6d6)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Green Lava (Hobby only)" style="background:linear-gradient(135deg,#12603f,#39e08a)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Green/Aqua RayWave Refractor" style="background:linear-gradient(135deg,#0f6b73,#3fd6d6)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Dogpool Refractor" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Green Refractor" style="background:linear-gradient(135deg,#12603f,#39e08a)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Purple Mini Diamonds" style="background:linear-gradient(135deg,#5a1e8a,#a06cf0)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Gold Lava (Hobby only)" style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Gold RayWave" style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><i data-k="2025 Topps Chrome Deadpool|#4 TVA Takeover Refractor (Hobby only)" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Human Torch Lava (Red &amp; Orange)" style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Blue Mini Diamonds" style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Orange Shimmer" style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Wolverine Yellow &amp; Blue X-Fractor" style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Black Lava (Hobby only)" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Black Refractor" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Deadpool Red &amp; Black Wave" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Red Refractor" style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><i data-k="2025 Topps Chrome Deadpool|#4 SuperFractor" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i><i data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Gold Refractor" style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><i data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Orange Shimmer" style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><i data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Wolverine Yellow &amp; Blue X-Fractor" style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><i data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Black Refractor" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Deadpool Red &amp; Black Wave" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Red Refractor" style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><i data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · SuperFractor" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Refractor" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Gold Refractor" style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Orange Shimmer" style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Wolverine Yellow &amp; Blue X-Fractor" style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Black Refractor" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Deadpool Red &amp; Black Wave" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Red Refractor" style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · SuperFractor" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i><!--/set:2025-topps-chrome-deadpool--></div>
-    <div class="speclabel">Master spectrum — one segment per variation, lit when owned</div>
-  </header>
-
-  <div class="controls">
-    <input id="q" type="search" placeholder="Search parallels, sets, inserts…" autocomplete="off">
-    <div class="chips">
-      <button class="chip on" data-f="all">All</button>
-      <button class="chip" data-f="base">Base</button>
-      <button class="chip" data-f="parallel">Parallels</button>
-      <button class="chip" data-f="insert">Inserts</button>
-      <button class="chip" data-f="auto">Autos</button>
-      <button class="chip" data-f="owned">Owned</button>
-      <button class="chip" data-f="missing">Missing</button>
-    </div>
+    <div id="spectrum" aria-hidden="true"><i data-k="2026 Topps Chrome Marvel Comics|#30 Base" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i data-k="2026 Topps Chrome Marvel Comics|30 Characters I Clawed Chrome Variation" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i data-k="2026 Topps Chrome Marvel Comics|XF-05 X-Force 35th Anniversary" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Base" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Refractor" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Prism Refractor (Hobby only)" style="background:linear-gradient(135deg,#4a5258,#e6f0ff)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Mini Diamonds" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Yellow Wave" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Pink Shimmer" style="background:linear-gradient(135deg,#4a5258,#e6f0ff)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Purple Wave" style="background:linear-gradient(135deg,#5a1e8a,#a06cf0)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Aqua Refractor" style="background:linear-gradient(135deg,#0f6b73,#3fd6d6)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Green Lava (Hobby only)" style="background:linear-gradient(135deg,#12603f,#39e08a)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Green/Aqua RayWave Refractor" style="background:linear-gradient(135deg,#0f6b73,#3fd6d6)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Dogpool Refractor" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Green Refractor" style="background:linear-gradient(135deg,#12603f,#39e08a)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Purple Mini Diamonds" style="background:linear-gradient(135deg,#5a1e8a,#a06cf0)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Gold Lava (Hobby only)" style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Gold RayWave" style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><i data-k="2025 Topps Chrome Deadpool|#4 TVA Takeover Refractor (Hobby only)" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Human Torch Lava (Red &amp; Orange)" style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Blue Mini Diamonds" style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Orange Shimmer" style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Wolverine Yellow &amp; Blue X-Fractor" style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Black Lava (Hobby only)" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Black Refractor" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Deadpool Red &amp; Black Wave" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i data-k="2025 Topps Chrome Deadpool|#4 Red Refractor" style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><i data-k="2025 Topps Chrome Deadpool|#4 SuperFractor" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i><i data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Gold Refractor" style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><i data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Orange Shimmer" style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><i data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Wolverine Yellow &amp; Blue X-Fractor" style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><i data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Black Refractor" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Deadpool Red &amp; Black Wave" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Red Refractor" style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><i data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · SuperFractor" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Refractor" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Gold Refractor" style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Orange Shimmer" style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Wolverine Yellow &amp; Blue X-Fractor" style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Black Refractor" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Deadpool Red &amp; Black Wave" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Red Refractor" style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><i data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · SuperFractor" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i></div><!--/spectrum-->
+    <div class="speclabel">The full chase — one segment per variation, lit when it’s yours. Tap a parallel below to tick it; saved on this device.</div>
   </div>
-
-  <main id="sets"><!--set:2026-topps-chrome-marvel-comics--><section class="set open" data-set="2026 Topps Chrome Marvel Comics"><button class="sethead" type="button"><span class="caret">▶</span><span class="t"><span class="name">2026 Topps Chrome Marvel Comics</span><span class="meta">2026 · 3 variations</span></span><span class="cnt"><b>0</b>/3</span></button><div class="setbar"><i></i></div><div class="setbody"><p style="margin:2px 0 10px;font-size:12px"><a href="/sets/2026-topps-chrome-marvel-comics" style="color:var(--gold)">Full 2026 Topps Chrome Marvel Comics checklist &rarr;</a></p><div class="card"><div class="rainbow"><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i></div><div class="rows"><div class="row" data-k="2026 Topps Chrome Marvel Comics|#30 Base" data-kind="base" data-txt="#30 base characters i 2026 topps chrome marvel comics"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">#30 Base</span><span class="pr">—</span></div></div></div><div class="card"><div class="rainbow"><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i></div><div class="rows"><div class="row" data-k="2026 Topps Chrome Marvel Comics|30 Characters I Clawed Chrome Variation" data-kind="insert" data-txt="30 characters i clawed chrome variation characters i clawed chrome variation 2026 topps chrome marvel comics"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">30 Characters I Clawed Chrome Variation<span class="ex">insert</span></span><span class="pr">—</span></div></div></div><div class="card"><div class="rainbow"><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i></div><div class="rows"><div class="row" data-k="2026 Topps Chrome Marvel Comics|XF-05 X-Force 35th Anniversary" data-kind="insert" data-txt="xf-05 x-force 35th anniversary x-force 35th anniversary 2026 topps chrome marvel comics"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">XF-05 X-Force 35th Anniversary<span class="ex">insert</span></span><span class="pr">—</span></div></div></div></div></section><!--/set:2026-topps-chrome-marvel-comics--><!--set:2025-topps-chrome-deadpool--><section class="set open" data-set="2025 Topps Chrome Deadpool"><button class="sethead" type="button"><span class="caret">▶</span><span class="t"><span class="name">2025 Topps Chrome Deadpool</span><span class="meta">2026 · 42 variations</span></span><span class="cnt"><b>0</b>/42</span></button><div class="setbar"><i></i></div><div class="setbody"><p style="margin:2px 0 10px;font-size:12px"><a href="/sets/2025-topps-chrome-deadpool" style="color:var(--gold)">Full 2025 Topps Chrome Deadpool checklist &rarr;</a></p><div class="card"><div class="rainbow"><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i style="background:linear-gradient(135deg,#4a5258,#e6f0ff)"></i><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i style="background:linear-gradient(135deg,#4a5258,#e6f0ff)"></i><i style="background:linear-gradient(135deg,#5a1e8a,#a06cf0)"></i><i style="background:linear-gradient(135deg,#0f6b73,#3fd6d6)"></i><i style="background:linear-gradient(135deg,#12603f,#39e08a)"></i><i style="background:linear-gradient(135deg,#0f6b73,#3fd6d6)"></i><i style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i style="background:linear-gradient(135deg,#12603f,#39e08a)"></i><i style="background:linear-gradient(135deg,#5a1e8a,#a06cf0)"></i><i style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><i style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><i style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><i style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><i style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><i style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><i style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><i style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i></div><div class="rows"><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Base" data-kind="base" data-txt="#4 base comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">#4 Base</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Refractor" data-kind="parallel" data-txt="#4 refractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><span class="nm">#4 Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Prism Refractor (Hobby only)" data-kind="parallel" data-txt="#4 prism refractor (hobby only) comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#4a5258,#e6f0ff)"></i><span class="nm">#4 Prism Refractor (Hobby only)</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Mini Diamonds" data-kind="parallel" data-txt="#4 mini diamonds comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">#4 Mini Diamonds</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Yellow Wave" data-kind="parallel" data-txt="#4 yellow wave comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><span class="nm">#4 Yellow Wave</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Pink Shimmer" data-kind="parallel" data-txt="#4 pink shimmer comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#4a5258,#e6f0ff)"></i><span class="nm">#4 Pink Shimmer</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Purple Wave" data-kind="parallel" data-txt="#4 purple wave comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#5a1e8a,#a06cf0)"></i><span class="nm">#4 Purple Wave</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Aqua Refractor" data-kind="parallel" data-txt="#4 aqua refractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0f6b73,#3fd6d6)"></i><span class="nm">#4 Aqua Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Green Lava (Hobby only)" data-kind="parallel" data-txt="#4 green lava (hobby only) comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#12603f,#39e08a)"></i><span class="nm">#4 Green Lava (Hobby only)</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Green/Aqua RayWave Refractor" data-kind="parallel" data-txt="#4 green/aqua raywave refractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0f6b73,#3fd6d6)"></i><span class="nm">#4 Green/Aqua RayWave Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Dogpool Refractor" data-kind="parallel" data-txt="#4 dogpool refractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><span class="nm">#4 Dogpool Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Green Refractor" data-kind="parallel" data-txt="#4 green refractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#12603f,#39e08a)"></i><span class="nm">#4 Green Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Purple Mini Diamonds" data-kind="parallel" data-txt="#4 purple mini diamonds comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#5a1e8a,#a06cf0)"></i><span class="nm">#4 Purple Mini Diamonds</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Gold Lava (Hobby only)" data-kind="parallel" data-txt="#4 gold lava (hobby only) comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><span class="nm">#4 Gold Lava (Hobby only)</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Gold RayWave" data-kind="parallel" data-txt="#4 gold raywave comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><span class="nm">#4 Gold RayWave</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 TVA Takeover Refractor (Hobby only)" data-kind="parallel" data-txt="#4 tva takeover refractor (hobby only) comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><span class="nm">#4 TVA Takeover Refractor (Hobby only)</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Human Torch Lava (Red &amp; Orange)" data-kind="parallel" data-txt="#4 human torch lava (red &amp; orange) comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><span class="nm">#4 Human Torch Lava (Red &amp; Orange)</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Blue Mini Diamonds" data-kind="parallel" data-txt="#4 blue mini diamonds comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><span class="nm">#4 Blue Mini Diamonds</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Orange Shimmer" data-kind="parallel" data-txt="#4 orange shimmer comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><span class="nm">#4 Orange Shimmer</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Wolverine Yellow &amp; Blue X-Fractor" data-kind="parallel" data-txt="#4 wolverine yellow &amp; blue x-fractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><span class="nm">#4 Wolverine Yellow &amp; Blue X-Fractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Black Lava (Hobby only)" data-kind="parallel" data-txt="#4 black lava (hobby only) comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><span class="nm">#4 Black Lava (Hobby only)</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Black Refractor" data-kind="parallel" data-txt="#4 black refractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><span class="nm">#4 Black Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Deadpool Red &amp; Black Wave" data-kind="parallel" data-txt="#4 deadpool red &amp; black wave comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><span class="nm">#4 Deadpool Red &amp; Black Wave</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Red Refractor" data-kind="parallel" data-txt="#4 red refractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><span class="nm">#4 Red Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 SuperFractor" data-kind="parallel" data-txt="#4 superfractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i><span class="nm">#4 SuperFractor</span><span class="pr">1/1</span></div></div></div><div class="card"><div class="rainbow"><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><i style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><i style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><i style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><i style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i></div><div class="rows"><div class="row" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold" data-kind="insert" data-txt="cb-17 comic book gold comic book gold 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">CB-17 Comic Book Gold<span class="ex">insert</span></span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Gold Refractor" data-kind="insert" data-txt="cb-17 comic book gold · gold refractor comic book gold 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><span class="nm">CB-17 Comic Book Gold · Gold Refractor<span class="ex">insert</span></span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Orange Shimmer" data-kind="insert" data-txt="cb-17 comic book gold · orange shimmer comic book gold 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><span class="nm">CB-17 Comic Book Gold · Orange Shimmer<span class="ex">insert</span></span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Wolverine Yellow &amp; Blue X-Fractor" data-kind="insert" data-txt="cb-17 comic book gold · wolverine yellow &amp; blue x-fractor comic book gold 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><span class="nm">CB-17 Comic Book Gold · Wolverine Yellow &amp; Blue X-Fractor<span class="ex">insert</span></span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Black Refractor" data-kind="insert" data-txt="cb-17 comic book gold · black refractor comic book gold 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><span class="nm">CB-17 Comic Book Gold · Black Refractor<span class="ex">insert</span></span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Deadpool Red &amp; Black Wave" data-kind="insert" data-txt="cb-17 comic book gold · deadpool red &amp; black wave comic book gold 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><span class="nm">CB-17 Comic Book Gold · Deadpool Red &amp; Black Wave<span class="ex">insert</span></span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Red Refractor" data-kind="insert" data-txt="cb-17 comic book gold · red refractor comic book gold 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><span class="nm">CB-17 Comic Book Gold · Red Refractor<span class="ex">insert</span></span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · SuperFractor" data-kind="insert" data-txt="cb-17 comic book gold · superfractor comic book gold 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i><span class="nm">CB-17 Comic Book Gold · SuperFractor<span class="ex">insert</span></span><span class="pr">1/1</span></div></div></div><div class="card"><div class="rainbow"><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><i style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><i style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><i style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><i style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i></div><div class="rows"><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons" data-kind="insert" data-txt="di-3 deadpool icons deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">DI-3 Deadpool Icons<span class="ex">insert</span></span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Refractor" data-kind="insert" data-txt="di-3 deadpool icons · refractor deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><span class="nm">DI-3 Deadpool Icons · Refractor<span class="ex">insert</span></span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Gold Refractor" data-kind="insert" data-txt="di-3 deadpool icons · gold refractor deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><span class="nm">DI-3 Deadpool Icons · Gold Refractor<span class="ex">insert</span></span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Orange Shimmer" data-kind="insert" data-txt="di-3 deadpool icons · orange shimmer deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><span class="nm">DI-3 Deadpool Icons · Orange Shimmer<span class="ex">insert</span></span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Wolverine Yellow &amp; Blue X-Fractor" data-kind="insert" data-txt="di-3 deadpool icons · wolverine yellow &amp; blue x-fractor deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><span class="nm">DI-3 Deadpool Icons · Wolverine Yellow &amp; Blue X-Fractor<span class="ex">insert</span></span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Black Refractor" data-kind="insert" data-txt="di-3 deadpool icons · black refractor deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><span class="nm">DI-3 Deadpool Icons · Black Refractor<span class="ex">insert</span></span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Deadpool Red &amp; Black Wave" data-kind="insert" data-txt="di-3 deadpool icons · deadpool red &amp; black wave deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><span class="nm">DI-3 Deadpool Icons · Deadpool Red &amp; Black Wave<span class="ex">insert</span></span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Red Refractor" data-kind="insert" data-txt="di-3 deadpool icons · red refractor deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><span class="nm">DI-3 Deadpool Icons · Red Refractor<span class="ex">insert</span></span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · SuperFractor" data-kind="insert" data-txt="di-3 deadpool icons · superfractor deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i><span class="nm">DI-3 Deadpool Icons · SuperFractor<span class="ex">insert</span></span><span class="pr">1/1</span></div></div></div></div></section><!--/set:2025-topps-chrome-deadpool--></main>
-
-  <section id="topvalues">
-    <h2>Top Values<i class="dot">.</i></h2>
-    <div class="gsub">Verified record sales for Domino — auction-house results and eBay sold data.</div>
-    <div class="pulse" id="tvPulse">Loading live sales…</div>
-    <div id="tvBoard"></div>
-  </section>
-
-  <section id="grails">
-    <h2>Grail Board<i class="dot">.</i></h2>
-    <div class="gsub">1/1s and ≤/5 parallels — the chase.</div>
-  <!--set:2026-topps-chrome-marvel-comics--><!--/set:2026-topps-chrome-marvel-comics--><!--set:2025-topps-chrome-deadpool--><div class="gr" data-k="2025 Topps Chrome Deadpool|#4 SuperFractor"><i class="sw" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i><span class="t"><b>#4 SuperFractor</b><span>2025 Topps Chrome Deadpool · 1/1</span></span><span class="st">MISSING</span></div><div class="gr" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · SuperFractor"><i class="sw" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i><span class="t"><b>CB-17 Comic Book Gold · SuperFractor</b><span>2025 Topps Chrome Deadpool · 1/1</span></span><span class="st">MISSING</span></div><div class="gr" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · SuperFractor"><i class="sw" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i><span class="t"><b>DI-3 Deadpool Icons · SuperFractor</b><span>2025 Topps Chrome Deadpool · 1/1</span></span><span class="st">MISSING</span></div><!--/set:2025-topps-chrome-deadpool--></section>
-
-  <div class="tools">
-    <button class="tb prime" id="tExport">Export collection</button>
-    <button class="tb" id="tImport">Import</button>
-    <button class="tb" id="tReset">Reset</button>
+</header>
+<aside class="sp-rail" aria-label="Photos and eBay">
+  <figure class="sp-gal" id="spGal"><button type="button" class="sp-gal-main" data-i="0" data-img="https://cdn-vault.fanaticscollect.com/2026/9/2/bt/9/medium/v5864009_20260902125339156M_61.jpg" data-href="/#sale/domino-1515zex" data-p="$7,942" data-cap="Domino · Topps Chrome Marvel X-Force 35th Anniversary #XF-05" data-m="Fanatics · CGC 10 · Oct 15, 2026" aria-label="Enlarge photo: Domino, Topps Chrome Marvel X-Force 35th Anniversary #XF-05, sold for $7,942"><img src="https://cdn-vault.fanaticscollect.com/2026/9/2/bt/9/medium/v5864009_20260902125339156M_61.jpg" alt="" decoding="async"></button><p class="sp-gal-cap"><b>$7,942</b><span class="sp-gal-n">Top 4 sales</span><span class="sp-gal-t">Domino · Topps Chrome Marvel X-Force 35th Anniversary #XF-05</span></p><div class="sp-gal-ths"><button type="button" class="sp-gal-th" data-i="1" data-img="https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202607-2115-2037-b79a978c-9f96-4a85-9254-1ffe80bb47cb/4927a6b2-e506-4bf0-b6c0-a5faed679177@1x" data-href="/#sale/domino-1iz79vo" data-p="$6,710" data-cap="Domino · Topps Chrome Marvel Superfractor #67 (#1/1)" data-m="Goldin · PSA 9 · Sep 10, 2026" aria-label="Enlarge photo: Domino, Topps Chrome Marvel Superfractor #67 (#1/1), sold for $6,710"><img src="https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202607-2115-2037-b79a978c-9f96-4a85-9254-1ffe80bb47cb/4927a6b2-e506-4bf0-b6c0-a5faed679177@1x" alt="" loading="lazy" decoding="async"></button><button type="button" class="sp-gal-th" data-i="2" data-img="https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202302-1715-1925-a93f464c-b1a1-4aa6-9f67-2a69460dda9b/0495375e-b03b-4624-abec-f9fbb3f2f667@1x" data-href="/#sale/domino-1kvwukr" data-p="$5,100" data-cap="Domino · Fleer Retro Marvel Precious Metal Gems (PMG) Green #7 (#02/10)" data-m="Goldin · BGS 9 · Mar 9, 2023" aria-label="Enlarge photo: Domino, Fleer Retro Marvel Precious Metal Gems (PMG) Green #7 (#02/10), sold for $5,100"><img src="https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202302-1715-1925-a93f464c-b1a1-4aa6-9f67-2a69460dda9b/0495375e-b03b-4624-abec-f9fbb3f2f667@1x" alt="" loading="lazy" decoding="async"></button><button type="button" class="sp-gal-th" data-i="3" data-img="https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202302-0900-0525-d52fd2e3-3f02-47b2-89a7-53e705f6031d/05edf787-8aba-4106-92c4-22d83a243ab3@1x" data-href="/#sale/domino-1xsq503" data-p="$3,912" data-cap="Domino · Marvel Fleer Retro Precious Metal Gems Green #7 (#06/10)" data-m="Goldin · PSA 8 · Apr 14, 2023" aria-label="Enlarge photo: Domino, Marvel Fleer Retro Precious Metal Gems Green #7 (#06/10), sold for $3,912"><img src="https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202302-0900-0525-d52fd2e3-3f02-47b2-89a7-53e705f6031d/05edf787-8aba-4106-92c4-22d83a243ab3@1x" alt="" loading="lazy" decoding="async"></button></div></figure>
+  <div class="eshop"><div class="eshop-h"><b>Shop Domino on eBay</b><span>Affiliate links · we may earn a commission</span></div><div class="eshop-g"><a class="eshop-t" href="https://www.ebay.com/sch/i.html?_nkw=Domino%20marvel&amp;_sacat=183050&amp;LH_Auction=1&amp;_sop=1&amp;customid=cl-domino&amp;mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339157397&amp;toolid=10001" target="_blank" rel="noopener sponsored"><b>Ending soon</b><span>Auctions closing next</span><i aria-hidden="true">↗</i></a><a class="eshop-t" href="https://www.ebay.com/sch/i.html?_nkw=Domino%20marvel&amp;_sacat=183050&amp;LH_BIN=1&amp;_sop=10&amp;customid=cl-domino&amp;mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339157397&amp;toolid=10001" target="_blank" rel="noopener sponsored"><b>Buy It Now</b><span>Newest listings first</span><i aria-hidden="true">↗</i></a><a class="eshop-t" href="https://www.ebay.com/sch/i.html?_nkw=Domino%20marvel%20(auto%2Cautograph%2Csigned)&amp;_sacat=183050&amp;customid=cl-domino&amp;mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339157397&amp;toolid=10001" target="_blank" rel="noopener sponsored"><b>Autographs</b><span>Signed Domino cards</span><i aria-hidden="true">↗</i></a><a class="eshop-t" href="https://www.ebay.com/sch/i.html?_nkw=Domino%20marvel%20(superfractor%2C1%2F1%2Cpadparadscha)&amp;_sacat=183050&amp;customid=cl-domino&amp;mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339157397&amp;toolid=10001" target="_blank" rel="noopener sponsored"><b>SuperFractors &amp; 1/1s</b><span>One-of-ones</span><i aria-hidden="true">↗</i></a><a class="eshop-t" href="https://www.ebay.com/sch/i.html?_nkw=Domino%20marvel%20(PSA%2CBGS%2CCGC)&amp;_sacat=183050&amp;customid=cl-domino&amp;mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339157397&amp;toolid=10001" target="_blank" rel="noopener sponsored"><b>Graded</b><span>PSA, BGS and CGC slabs</span><i aria-hidden="true">↗</i></a><a class="eshop-t" href="https://www.ebay.com/sch/i.html?_nkw=Domino%20marvel&amp;_sacat=183050&amp;LH_Sold=1&amp;LH_Complete=1&amp;_sop=13&amp;customid=cl-domino&amp;mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339157397&amp;toolid=10001" target="_blank" rel="noopener sponsored"><b>Sold prices</b><span>What they actually sold for</span><i aria-hidden="true">↗</i></a></div></div>
+</aside>
+<div class="sp-body">
+  <div class="sp-tabs" role="tablist" aria-label="Checklist sections" hidden><button type="button" role="tab" class="sp-tab" id="tab-list" data-tab="list" aria-controls="panel-list" aria-selected="false" tabindex="-1">Checklist</button><button type="button" role="tab" class="sp-tab" id="tab-values" data-tab="values" aria-controls="panel-values" aria-selected="false" tabindex="-1">Top values</button><button type="button" role="tab" class="sp-tab" id="tab-grails" data-tab="grails" aria-controls="panel-grails" aria-selected="false" tabindex="-1">Grail board</button></div>
+<div class="controls" data-tab="list">
+  <label class="vh" for="ckQ">Search Domino’s checklist</label>
+  <input id="ckQ" type="search" placeholder="Search set, card, parallel… (e.g. superfractor, auto, sketch)" autocomplete="off" spellcheck="false">
+  <div class="chips" role="group" aria-label="Show">
+    <button type="button" class="chip" data-f="all" aria-pressed="true">All</button>
+    <button type="button" class="chip" data-f="num" aria-pressed="false">Numbered</button>
+    <button type="button" class="chip" data-f="25" aria-pressed="false">/25 &amp; under</button>
+    <button type="button" class="chip" data-f="one" aria-pressed="false">1-of-1</button>
+    <button type="button" class="chip" data-f="hit" aria-pressed="false">Autos &amp; relics</button>
+    <button type="button" class="chip" data-f="own" aria-pressed="false">Owned</button>
+    <button type="button" class="chip" data-f="need" aria-pressed="false">Needed</button>
   </div>
+  <p class="ck-count" id="ckCount" aria-live="polite"></p>
+</div>
+<div id="sets" data-tab="list"><!--set:2026-topps-chrome-marvel-comics--><section class="set open" data-set="2026 Topps Chrome Marvel Comics"><button class="sethead" type="button"><span class="caret" aria-hidden="true">▶</span><span class="t"><span class="name">2026 Topps Chrome Marvel Comics</span><span class="meta">Jul 2026 · 3 variations</span></span><span class="cnt"><b>0</b>/3</span></button><div class="setbar"><i></i></div><div class="setbody"><p class="full"><a href="/sets/2026-topps-chrome-marvel-comics">Full 2026 Topps Chrome Marvel Comics checklist &rarr;</a></p><div class="card"><div class="cardhead"><span class="cardno">#30</span><span class="cardname">Domino</span><span class="cardtag">Base</span><a class="ebc" href="https://www.ebay.com/sch/i.html?_nkw=2026%20Topps%20Chrome%20Marvel%20Comics%20Domino%2030&amp;_sacat=183050&amp;customid=cl-card&amp;mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339157397&amp;toolid=10001" target="_blank" rel="noopener sponsored" aria-label="Search eBay for 2026 Topps Chrome Marvel Comics Domino #30">↗</a></div><div class="rainbow"><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i></div><div class="rows"><div class="row" data-k="2026 Topps Chrome Marvel Comics|#30 Base" data-kind="base" data-txt="#30 base characters i 2026 topps chrome marvel comics"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">Base</span><span class="pr">—</span></div></div></div><div class="card"><div class="cardhead"><span class="cardno">#30</span><span class="cardname">Characters I Clawed Chrome Variation<span class="cardsub">Domino</span></span><span class="cardtag">Insert</span><a class="ebc" href="https://www.ebay.com/sch/i.html?_nkw=2026%20Topps%20Chrome%20Marvel%20Comics%20Domino%2030&amp;_sacat=183050&amp;customid=cl-card&amp;mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339157397&amp;toolid=10001" target="_blank" rel="noopener sponsored" aria-label="Search eBay for 2026 Topps Chrome Marvel Comics Characters I Clawed Chrome Variation #30">↗</a></div><div class="rainbow"><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i></div><div class="rows"><div class="row" data-k="2026 Topps Chrome Marvel Comics|30 Characters I Clawed Chrome Variation" data-kind="insert" data-txt="30 characters i clawed chrome variation characters i clawed chrome variation 2026 topps chrome marvel comics"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">Base</span><span class="pr">—</span></div></div></div><div class="card"><div class="cardhead"><span class="cardno">XF-05</span><span class="cardname">X-Force 35th Anniversary<span class="cardsub">Domino</span></span><span class="cardtag">Insert</span><a class="ebc" href="https://www.ebay.com/sch/i.html?_nkw=2026%20Topps%20Chrome%20Marvel%20Comics%20Domino%20XF-05&amp;_sacat=183050&amp;customid=cl-card&amp;mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339157397&amp;toolid=10001" target="_blank" rel="noopener sponsored" aria-label="Search eBay for 2026 Topps Chrome Marvel Comics X-Force 35th Anniversary XF-05">↗</a></div><div class="rainbow"><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i></div><div class="rows"><div class="row" data-k="2026 Topps Chrome Marvel Comics|XF-05 X-Force 35th Anniversary" data-kind="insert" data-txt="xf-05 x-force 35th anniversary x-force 35th anniversary 2026 topps chrome marvel comics"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">Base</span><span class="pr">—</span></div></div></div></div></section><!--/set:2026-topps-chrome-marvel-comics--><!--set:2025-topps-chrome-deadpool--><section class="set open" data-set="2025 Topps Chrome Deadpool"><button class="sethead" type="button"><span class="caret" aria-hidden="true">▶</span><span class="t"><span class="name">2025 Topps Chrome Deadpool</span><span class="meta">Apr 2026 · 42 variations</span></span><span class="cnt"><b>0</b>/42</span></button><div class="setbar"><i></i></div><div class="setbody"><p class="full"><a href="/sets/2025-topps-chrome-deadpool">Full 2025 Topps Chrome Deadpool checklist &rarr;</a></p><div class="card"><div class="cardhead"><span class="cardno">#4</span><span class="cardname">Domino</span><span class="cardtag">Base</span><a class="ebc" href="https://www.ebay.com/sch/i.html?_nkw=2025%20Topps%20Chrome%20Deadpool%20Domino%204&amp;_sacat=183050&amp;customid=cl-card&amp;mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339157397&amp;toolid=10001" target="_blank" rel="noopener sponsored" aria-label="Search eBay for 2025 Topps Chrome Deadpool Domino #4">↗</a></div><div class="rainbow"><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i style="background:linear-gradient(135deg,#4a5258,#e6f0ff)"></i><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i style="background:linear-gradient(135deg,#4a5258,#e6f0ff)"></i><i style="background:linear-gradient(135deg,#5a1e8a,#a06cf0)"></i><i style="background:linear-gradient(135deg,#0f6b73,#3fd6d6)"></i><i style="background:linear-gradient(135deg,#12603f,#39e08a)"></i><i style="background:linear-gradient(135deg,#0f6b73,#3fd6d6)"></i><i style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i style="background:linear-gradient(135deg,#12603f,#39e08a)"></i><i style="background:linear-gradient(135deg,#5a1e8a,#a06cf0)"></i><i style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><i style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><i style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><i style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><i style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><i style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><i style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><i style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i></div><div class="rows"><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Base" data-kind="base" data-txt="#4 base comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">Base</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Refractor" data-kind="parallel" data-txt="#4 refractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><span class="nm">Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Prism Refractor (Hobby only)" data-kind="parallel" data-txt="#4 prism refractor (hobby only) comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#4a5258,#e6f0ff)"></i><span class="nm">Prism Refractor (Hobby only)</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Mini Diamonds" data-kind="parallel" data-txt="#4 mini diamonds comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">Mini Diamonds</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Yellow Wave" data-kind="parallel" data-txt="#4 yellow wave comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><span class="nm">Yellow Wave</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Pink Shimmer" data-kind="parallel" data-txt="#4 pink shimmer comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#4a5258,#e6f0ff)"></i><span class="nm">Pink Shimmer</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Purple Wave" data-kind="parallel" data-txt="#4 purple wave comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#5a1e8a,#a06cf0)"></i><span class="nm">Purple Wave</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Aqua Refractor" data-kind="parallel" data-txt="#4 aqua refractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0f6b73,#3fd6d6)"></i><span class="nm">Aqua Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Green Lava (Hobby only)" data-kind="parallel" data-txt="#4 green lava (hobby only) comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#12603f,#39e08a)"></i><span class="nm">Green Lava (Hobby only)</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Green/Aqua RayWave Refractor" data-kind="parallel" data-txt="#4 green/aqua raywave refractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0f6b73,#3fd6d6)"></i><span class="nm">Green/Aqua RayWave Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Dogpool Refractor" data-kind="parallel" data-txt="#4 dogpool refractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><span class="nm">Dogpool Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Green Refractor" data-kind="parallel" data-txt="#4 green refractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#12603f,#39e08a)"></i><span class="nm">Green Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Purple Mini Diamonds" data-kind="parallel" data-txt="#4 purple mini diamonds comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#5a1e8a,#a06cf0)"></i><span class="nm">Purple Mini Diamonds</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Gold Lava (Hobby only)" data-kind="parallel" data-txt="#4 gold lava (hobby only) comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><span class="nm">Gold Lava (Hobby only)</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Gold RayWave" data-kind="parallel" data-txt="#4 gold raywave comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><span class="nm">Gold RayWave</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 TVA Takeover Refractor (Hobby only)" data-kind="parallel" data-txt="#4 tva takeover refractor (hobby only) comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><span class="nm">TVA Takeover Refractor (Hobby only)</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Human Torch Lava (Red &amp; Orange)" data-kind="parallel" data-txt="#4 human torch lava (red &amp; orange) comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><span class="nm">Human Torch Lava (Red &amp; Orange)</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Blue Mini Diamonds" data-kind="parallel" data-txt="#4 blue mini diamonds comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><span class="nm">Blue Mini Diamonds</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Orange Shimmer" data-kind="parallel" data-txt="#4 orange shimmer comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><span class="nm">Orange Shimmer</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Wolverine Yellow &amp; Blue X-Fractor" data-kind="parallel" data-txt="#4 wolverine yellow &amp; blue x-fractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><span class="nm">Wolverine Yellow &amp; Blue X-Fractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Black Lava (Hobby only)" data-kind="parallel" data-txt="#4 black lava (hobby only) comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><span class="nm">Black Lava (Hobby only)</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Black Refractor" data-kind="parallel" data-txt="#4 black refractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><span class="nm">Black Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Deadpool Red &amp; Black Wave" data-kind="parallel" data-txt="#4 deadpool red &amp; black wave comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><span class="nm">Deadpool Red &amp; Black Wave</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 Red Refractor" data-kind="parallel" data-txt="#4 red refractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><span class="nm">Red Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|#4 SuperFractor" data-kind="parallel" data-txt="#4 superfractor comic accurate 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i><span class="nm">SuperFractor</span><span class="pr">1/1</span></div></div></div><div class="card"><div class="cardhead"><span class="cardno">CB-17</span><span class="cardname">Comic Book Gold<span class="cardsub">Domino</span></span><span class="cardtag">Insert</span><a class="ebc" href="https://www.ebay.com/sch/i.html?_nkw=2025%20Topps%20Chrome%20Deadpool%20Domino%20CB-17&amp;_sacat=183050&amp;customid=cl-card&amp;mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339157397&amp;toolid=10001" target="_blank" rel="noopener sponsored" aria-label="Search eBay for 2025 Topps Chrome Deadpool Comic Book Gold CB-17">↗</a></div><div class="rainbow"><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><i style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><i style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><i style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><i style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i></div><div class="rows"><div class="row" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold" data-kind="insert" data-txt="cb-17 comic book gold comic book gold 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">Base</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Gold Refractor" data-kind="insert" data-txt="cb-17 comic book gold · gold refractor comic book gold 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><span class="nm">Gold Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Orange Shimmer" data-kind="insert" data-txt="cb-17 comic book gold · orange shimmer comic book gold 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><span class="nm">Orange Shimmer</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Wolverine Yellow &amp; Blue X-Fractor" data-kind="insert" data-txt="cb-17 comic book gold · wolverine yellow &amp; blue x-fractor comic book gold 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><span class="nm">Wolverine Yellow &amp; Blue X-Fractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Black Refractor" data-kind="insert" data-txt="cb-17 comic book gold · black refractor comic book gold 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><span class="nm">Black Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Deadpool Red &amp; Black Wave" data-kind="insert" data-txt="cb-17 comic book gold · deadpool red &amp; black wave comic book gold 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><span class="nm">Deadpool Red &amp; Black Wave</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · Red Refractor" data-kind="insert" data-txt="cb-17 comic book gold · red refractor comic book gold 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><span class="nm">Red Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · SuperFractor" data-kind="insert" data-txt="cb-17 comic book gold · superfractor comic book gold 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i><span class="nm">SuperFractor</span><span class="pr">1/1</span></div></div></div><div class="card"><div class="cardhead"><span class="cardno">DI-3</span><span class="cardname">Deadpool Icons<span class="cardsub">Domino</span></span><span class="cardtag">Insert</span><a class="ebc" href="https://www.ebay.com/sch/i.html?_nkw=2025%20Topps%20Chrome%20Deadpool%20Domino%20DI-3&amp;_sacat=183050&amp;customid=cl-card&amp;mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339157397&amp;toolid=10001" target="_blank" rel="noopener sponsored" aria-label="Search eBay for 2025 Topps Chrome Deadpool Deadpool Icons DI-3">↗</a></div><div class="rainbow"><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><i style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><i style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><i style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><i style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><i style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><i style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i></div><div class="rows"><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons" data-kind="insert" data-txt="di-3 deadpool icons deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">Base</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Refractor" data-kind="insert" data-txt="di-3 deadpool icons · refractor deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(120deg,#39414a,#a8bcc9 45%,#39414a 70%,#7fd0c8)"></i><span class="nm">Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Gold Refractor" data-kind="insert" data-txt="di-3 deadpool icons · gold refractor deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#7a5a10,#e6b65c)"></i><span class="nm">Gold Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Orange Shimmer" data-kind="insert" data-txt="di-3 deadpool icons · orange shimmer deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#b34700,#ff8a3d)"></i><span class="nm">Orange Shimmer</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Wolverine Yellow &amp; Blue X-Fractor" data-kind="insert" data-txt="di-3 deadpool icons · wolverine yellow &amp; blue x-fractor deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#12386a,#4a90e0)"></i><span class="nm">Wolverine Yellow &amp; Blue X-Fractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Black Refractor" data-kind="insert" data-txt="di-3 deadpool icons · black refractor deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><span class="nm">Black Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Deadpool Red &amp; Black Wave" data-kind="insert" data-txt="di-3 deadpool icons · deadpool red &amp; black wave deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#0e0e0e,#454545)"></i><span class="nm">Deadpool Red &amp; Black Wave</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · Red Refractor" data-kind="insert" data-txt="di-3 deadpool icons · red refractor deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#7a0d0d,#ff4d4d)"></i><span class="nm">Red Refractor</span><span class="pr">—</span></div><div class="row" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · SuperFractor" data-kind="insert" data-txt="di-3 deadpool icons · superfractor deadpool icons 2025 topps chrome deadpool"><span class="tick">○</span><i class="sw" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i><span class="nm">SuperFractor</span><span class="pr">1/1</span></div></div></div></div></section><!--/set:2025-topps-chrome-deadpool--></div><!--/sets-->
+<p class="empty" id="ckEmpty" data-tab="list" hidden></p>
+<div class="tools" data-tab="list">
+  <button type="button" class="tb prime" id="tWant">Copy want list</button>
+  <button type="button" class="tb" id="tExport">Export JSON</button>
+  <button type="button" class="tb" id="tImport">Import</button>
+  <button type="button" class="tb" id="tReset">Reset</button>
+</div>
+<section id="topvalues" data-tab="values" aria-labelledby="h-tv">
+  <h2 id="h-tv">Top values<span class="dot">.</span></h2>
+  <div class="gsub">The biggest recorded Domino sales on the Index — auction-house results and eBay sold prices.</div>
+  <div class="pulse" id="tvPulse">10 verified sales on file · record $7,942</div>
+  <div id="tvBoard"><a class="tv" href="/#sale/domino-1515zex"><span class="rk">1</span><img class="th" src="https://cdn-vault.fanaticscollect.com/2026/9/2/bt/9/medium/v5864009_20260902125339156M_61.jpg" alt="" loading="lazy" decoding="async"><span class="t"><b>2026 Topps Chrome Marvel X-Force 35th Anniversary Domino #XF-05 CGC 10 PRISTINE</b><span>CGC 10 · Oct 15, 2026 · Fanatics</span></span><span class="pz">$7,942</span></a><a class="tv" href="/#sale/domino-1iz79vo"><span class="rk">2</span><img class="th" src="https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202607-2115-2037-b79a978c-9f96-4a85-9254-1ffe80bb47cb/4927a6b2-e506-4bf0-b6c0-a5faed679177@1x" alt="" loading="lazy" decoding="async"><span class="t"><b>2024 Topps Chrome Marvel Superfractor #67 Domino (#1/1) - PSA MINT 9</b><span>PSA 9 · Sep 10, 2026 · Goldin</span></span><span class="pz">$6,710</span></a><a class="tv" href="/#sale/domino-1kvwukr"><span class="rk">3</span><img class="th" src="https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202302-1715-1925-a93f464c-b1a1-4aa6-9f67-2a69460dda9b/0495375e-b03b-4624-abec-f9fbb3f2f667@1x" alt="" loading="lazy" decoding="async"><span class="t"><b>2013 Fleer Retro Marvel Precious Metal Gems (PMG) Green #7 Domino (#02/10) – BGS MINT 9 – Pop 2</b><span>BGS 9 · Mar 9, 2023 · Goldin</span></span><span class="pz">$5,100</span></a><a class="tv" href="/#sale/domino-1xsq503"><span class="rk">4</span><img class="th" src="https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202302-0900-0525-d52fd2e3-3f02-47b2-89a7-53e705f6031d/05edf787-8aba-4106-92c4-22d83a243ab3@1x" alt="" loading="lazy" decoding="async"><span class="t"><b>2013 Marvel Fleer Retro Precious Metal Gems Green #7 Domino (#06/10) - PSA NM-MT 8</b><span>PSA 8 · Apr 14, 2023 · Goldin</span></span><span class="pz">$3,912</span></a><a class="tv" href="/#sale/domino-bgnd2p"><span class="rk">5</span><img class="th" src="https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202412-1918-2612-ee5b5a84-2329-48ca-a320-08ce18ea3cae/26486877-6d4d-4d4d-be35-0d169973ea04@1x" alt="" loading="lazy" decoding="async"><span class="t"><b>2024 Topps Chrome Marvel SuperFractor #67 Domino (#1/1) - PSA NM-MT 8</b><span>PSA 8 · Mar 2, 2025 · Goldin</span></span><span class="pz">$1,525</span></a><a class="tv" href="/#sale/domino-fl1c6h"><span class="rk">6</span><img class="th" src="https://dilxwvfkfup17.cloudfront.net/eyJpdiI6InVLNTkzRzJNS0tUMHZLNzR4WTFqWlE9PSIsInZhbHVlIjoicWdxRWJyR0pzNURPU1V4MU5iY3J6QXJ0UHlyajhoNGZGWW54RnF0dUhabGsxcVdkanBnQ1oveHBXdng1K1R1UnZhRUpsakM4YWxaYVVIZko5cFZxOXc9PSIsIm1hYyI6IjcwMzE3OGMwMjRkZjkwZTQyNmVhNjRhZGI2Nzg1NzRhMTQzMWFiNDRjOThjODI0Mjk3YzY1YjY5NDlhMzM5ZmEiLCJ0YWciOiIifQ==" alt="" loading="lazy" decoding="async"><span class="t"><b>2013 Fleer Retro Marvel Precious Metal Gems PMG Blue Domino /50 #7 PSA 7 NRMT</b><span>PSA 7 · May 8, 2022 · Fanatics</span></span><span class="pz">$552</span></a><a class="tv" href="/#sale/domino-zhak4h"><span class="rk">7</span><img class="th" src="https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202302-0900-0530-eba2b711-54e0-4c5a-baa3-e63b033e7796/23d672da-1bf7-490f-9a82-41d8d5b8dc7b@1x" alt="" loading="lazy" decoding="async"><span class="t"><b>2013 Marvel Fleer Retro Precious Metal Gems Blue #7 Domino (#23/50) - PSA NM-MT 8</b><span>PSA 8 · Mar 31, 2023 · Goldin</span></span><span class="pz">$457</span></a><a class="tv" href="/#sale/domino-1nd0h5t"><span class="rk">8</span><img class="th" src="https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202302-0900-2148-ed0e1fef-f2b9-4a63-a044-b345858cd891/1886e4fb-99ef-459d-83a9-553bdb659542@1x" alt="" loading="lazy" decoding="async"><span class="t"><b>2013 Marvel Fleer Retro Precious Metal Gems Red #7 Domino (#094/100) - PSA MINT 9</b><span>PSA 9 · Apr 28, 2023 · Goldin</span></span><span class="pz">$311</span></a><a class="tv" href="/#sale/domino-13x7dbp"><span class="rk">9</span><img class="th" src="https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202302-0900-0530-08b527be-4f6f-458f-99a6-9777f2d9beec/9c97e354-00a4-474f-ae3b-70ce6cb001f4@1x" alt="" loading="lazy" decoding="async"><span class="t"><b>2013 Marvel Fleer Retro Precious Metal Gems Blue #7 Domino (#44/50) - PSA NM-MT 8</b><span>PSA 8 · May 26, 2023 · Goldin</span></span><span class="pz">$274</span></a><a class="tv" href="/#sale/domino-12s2uca"><span class="rk">10</span><img class="th" src="https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202605-1814-1223-cf4da96a-b57c-4fb8-a9de-0879640077bd/8751d045-f271-44fb-bf72-e102994444b4@1x" alt="" loading="lazy" decoding="async"><span class="t"><b>2024 Topps Chrome Marvel Black Wave #67 Domino (#03/10) - PSA GEM MT 10 - Pop 1</b><span>PSA 10 · Jun 18, 2026 · Goldin</span></span><span class="pz">$250</span></a></div>
+</section>
+<section id="grails" data-tab="grails" aria-labelledby="h-gr">
+  <h2 id="h-gr">Grail board<span class="dot">.</span></h2>
+  <div class="gsub">Every Domino one-of-one and /5-or-rarer parallel. The endgame — tap one you own to tick it.</div>
+  <div id="graillist"><div class="gr" data-k="2025 Topps Chrome Deadpool|#4 SuperFractor"><i class="sw" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i><span class="t"><b>#4 SuperFractor</b><span>2025 Topps Chrome Deadpool · 1/1</span></span><span class="st">MISSING</span></div><div class="gr" data-k="2025 Topps Chrome Deadpool|CB-17 Comic Book Gold · SuperFractor"><i class="sw" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i><span class="t"><b>CB-17 Comic Book Gold · SuperFractor</b><span>2025 Topps Chrome Deadpool · 1/1</span></span><span class="st">MISSING</span></div><div class="gr" data-k="2025 Topps Chrome Deadpool|DI-3 Deadpool Icons · SuperFractor"><i class="sw" style="background:conic-gradient(from 0deg,#ff5d5d,#e6b65c,#39e08a,#00d2be,#3671c6,#b06cf0,#ff5d5d)"></i><span class="t"><b>DI-3 Deadpool Icons · SuperFractor</b><span>2025 Topps Chrome Deadpool · 1/1</span></span><span class="st">MISSING</span></div></div><!--/graillist-->
+</section>
+<div data-tab="all" data-nl-signup></div>
+<p class="ck-prov" data-tab="all"><b>How this checklist is made:</b> every card comes from the makers’ published set checklists (Topps, Upper Deck, Ravensburger, Kakawow) — the full lists are on the <a href="/sets">set checklist pages</a>. Top values are the biggest recorded sales on the Index (Goldin, eBay, Fanatics, Heritage and more).<br><br>
+  Your ticks are saved on this device only; Export JSON to back them up or move them to another browser. Outbound eBay links contain an affiliate campaign ID.</p>
+</div>
+</div>
+</div>
+<dialog class="sp-lb" id="spLb" aria-label="Card photo"><div class="sp-lb-in">
+<button type="button" class="sp-lb-x" aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+<img alt="">
+<button type="button" class="sp-lb-nav sp-lb-prev" aria-label="Previous photo"><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
+<button type="button" class="sp-lb-nav sp-lb-next" aria-label="Next photo"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
+<p class="sp-lb-cap"><b class="sp-lb-p"></b><span class="sp-lb-t"></span><span class="sp-lb-m"></span><a class="sp-lb-go" href="/#sales">Open the sale page &rarr;</a><span class="sp-lb-n"></span></p>
+</div></dialog>
+<script type="application/json" id="ckx">{"who":{"id":"domino","name":"Domino","abbr":"DOM","color":"#b23455","team":"Marvel"},"top":[{"d":"domino","t":"2026 Topps Chrome Marvel X-Force 35th Anniversary Domino #XF-05 CGC 10 PRISTINE","p":7942,"dt":"2026-10-15","img":"https://cdn-vault.fanaticscollect.com/2026/9/2/bt/9/medium/v5864009_20260902125339156M_61.jpg","u":"https://sales-history.fanaticscollect.com/item/c7132470-279c-4e1a-a091-d57bf3763fc7","src":"Fanatics","g":"CGC 10"},{"d":"domino","t":"2024 Topps Chrome Marvel Superfractor #67 Domino (#1/1) - PSA MINT 9","p":6710,"dt":"2026-09-10","img":"https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202607-2115-2037-b79a978c-9f96-4a85-9254-1ffe80bb47cb/4927a6b2-e506-4bf0-b6c0-a5faed679177@1x","u":"https://goldin.co/item/2024-topps-chrome-marvel-superfractor-67-domino-1-1-psa-mint-9ckctq","src":"Goldin","g":"PSA 9"},{"d":"domino","t":"2013 Fleer Retro Marvel Precious Metal Gems (PMG) Green #7 Domino (#02/10) – BGS MINT 9 – Pop 2","p":5100,"dt":"2023-03-09","img":"https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202302-1715-1925-a93f464c-b1a1-4aa6-9f67-2a69460dda9b/0495375e-b03b-4624-abec-f9fbb3f2f667@1x","u":"https://goldin.co/item/2013-fleer-retro-marvel-pmg-green-7-domino-02-10-bgs-mint-9y2pu8","src":"Goldin","g":"BGS 9"},{"d":"domino","t":"2013 Marvel Fleer Retro Precious Metal Gems Green #7 Domino (#06/10) - PSA NM-MT 8","p":3912,"dt":"2023-04-14","img":"https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202302-0900-0525-d52fd2e3-3f02-47b2-89a7-53e705f6031d/05edf787-8aba-4106-92c4-22d83a243ab3@1x","u":"https://goldin.co/item/2013-marvel-fleer-retro-precious-metal-gems-green-7-domino-06-10-psa-nr8h30","src":"Goldin","g":"PSA 8"},{"d":"domino","t":"2024 Topps Chrome Marvel SuperFractor #67 Domino (#1/1) - PSA NM-MT 8","p":1525,"dt":"2025-03-02","img":"https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202412-1918-2612-ee5b5a84-2329-48ca-a320-08ce18ea3cae/26486877-6d4d-4d4d-be35-0d169973ea04@1x","u":"https://goldin.co/item/2024-topps-chrome-marvel-superfractor-67-domino-1-19y70l","src":"Goldin","g":"PSA 8"},{"d":"domino","t":"2013 Fleer Retro Marvel Precious Metal Gems PMG Blue Domino /50 #7 PSA 7 NRMT","p":552,"dt":"2022-05-08","img":"https://dilxwvfkfup17.cloudfront.net/eyJpdiI6InVLNTkzRzJNS0tUMHZLNzR4WTFqWlE9PSIsInZhbHVlIjoicWdxRWJyR0pzNURPU1V4MU5iY3J6QXJ0UHlyajhoNGZGWW54RnF0dUhabGsxcVdkanBnQ1oveHBXdng1K1R1UnZhRUpsakM4YWxaYVVIZko5cFZxOXc9PSIsIm1hYyI6IjcwMzE3OGMwMjRkZjkwZTQyNmVhNjRhZGI2Nzg1NzRhMTQzMWFiNDRjOThjODI0Mjk3YzY1YjY5NDlhMzM5ZmEiLCJ0YWciOiIifQ==","u":"https://sales-history.fanaticscollect.com/item/292ccdec-6f23-11ed-b191-0a58a9feac02","src":"Fanatics","g":"PSA 7"},{"d":"domino","t":"2013 Marvel Fleer Retro Precious Metal Gems Blue #7 Domino (#23/50) - PSA NM-MT 8","p":457,"dt":"2023-03-31","img":"https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202302-0900-0530-eba2b711-54e0-4c5a-baa3-e63b033e7796/23d672da-1bf7-490f-9a82-41d8d5b8dc7b@1x","u":"https://goldin.co/item/2013-marvel-fleer-retro-precious-metal-gems-blue-7-domino-23-50-psa-nmdyybn","src":"Goldin","g":"PSA 8"},{"d":"domino","t":"2013 Marvel Fleer Retro Precious Metal Gems Red #7 Domino (#094/100) - PSA MINT 9","p":311,"dt":"2023-04-28","img":"https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202302-0900-2148-ed0e1fef-f2b9-4a63-a044-b345858cd891/1886e4fb-99ef-459d-83a9-553bdb659542@1x","u":"https://goldin.co/item/2013-marvel-fleer-retro-precious-metal-gems-red-7-domino-094-100-psa-m8fjel","src":"Goldin","g":"PSA 9"},{"d":"domino","t":"2013 Marvel Fleer Retro Precious Metal Gems Blue #7 Domino (#44/50) - PSA NM-MT 8","p":274,"dt":"2023-05-26","img":"https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202302-0900-0530-08b527be-4f6f-458f-99a6-9777f2d9beec/9c97e354-00a4-474f-ae3b-70ce6cb001f4@1x","u":"https://goldin.co/item/2013-marvel-fleer-retro-precious-metal-gems-blue-7-domino-44-50-psa-nmip9i6","src":"Goldin","g":"PSA 8"},{"d":"domino","t":"2024 Topps Chrome Marvel Black Wave #67 Domino (#03/10) - PSA GEM MT 10 - Pop 1","p":250,"dt":"2026-06-18","img":"https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202605-1814-1223-cf4da96a-b57c-4fb8-a9de-0879640077bd/8751d045-f271-44fb-bf72-e102994444b4@1x","u":"https://goldin.co/item/2024-topps-chrome-marvel-black-wave-67-domino-03-10-psa-gem-mt-10xonip","src":"Goldin","g":"PSA 10"}],"count":10}</script>
+    </main>
 
-  <footer>
-    <div class="footnav">
-    <a href="/">Market Overview</a>
-    <a href="/#sales">Sales Archive</a>
-    <a href="/#checklists">All Checklists</a>
-    <a href="/#releases">Release Calendar</a>
-    <a href="/darth-vader-card-checklist">Darth Vader Checklist</a>
-    <a href="/luke-skywalker-card-checklist">Luke Skywalker Checklist</a>
-    <a href="/grogu-card-checklist">Grogu Checklist</a>
-    <a href="/ahsoka-tano-card-checklist">Ahsoka Tano Checklist</a>
-    <a href="/spider-man-card-checklist">Spider-Man Checklist</a>
-    <a href="/wolverine-card-checklist">Wolverine Checklist</a>
-    <a href="/deadpool-card-checklist">Deadpool Checklist</a>
-    <a href="/venom-card-checklist">Venom Checklist</a>
-    <a href="/mickey-mouse-card-checklist">Mickey Mouse Checklist</a>
-    <a href="/mickey-mouse-lorcana-card-checklist">Mickey (Lorcana) Checklist</a>
-    <a href="/stitch-card-checklist">Stitch Checklist</a>
-    <a href="/stitch-lorcana-card-checklist">Stitch (Lorcana) Checklist</a>
-    <a href="/elsa-card-checklist">Elsa Checklist</a>
-    <a href="/elsa-lorcana-card-checklist">Elsa (Lorcana) Checklist</a>
-    <a href="/buzz-lightyear-card-checklist">Buzz Lightyear Checklist</a>
-    <a href="/buzz-lightyear-lorcana-card-checklist">Buzz (Lorcana) Checklist</a>
-    <a href="/maleficent-card-checklist">Maleficent Checklist</a>
-    <a href="/maleficent-lorcana-card-checklist">Maleficent (Lorcana) Checklist</a>
-    <a href="/lightning-mcqueen-card-checklist">Lightning McQueen Checklist</a>
-    <a href="/harry-potter-card-checklist">Harry Potter Checklist</a>
-    <a href="/lord-of-the-rings-card-checklist">Lord of the Rings Checklist</a>
-    <a href="/jurassic-park-card-checklist">Jurassic Park Checklist</a>
-    <a href="/marilyn-monroe-card-checklist">Marilyn Monroe Checklist</a>
-    <a href="/bruce-lee-card-checklist">Bruce Lee Checklist</a>
-    </div>
-    <b>Pop Card Index</b> — checklist coverage is compiled from public set listings and is updated as
-    new products drop. Collection state is stored in your browser only; nothing is uploaded.
-    Sold prices come from verified auction-house and eBay results. Some links are affiliate links.
-  </footer>
+    <footer class="foot">
+      <!-- links:start --><div class="foot-more">
+        <div><p class="side-h">The Index</p><ul><li><a href="/#overview">Market overview</a></li><li><a href="/#sales">Sales archive</a></li><li><a href="/#ones">One of ones</a></li><li><a href="/#autos">Autographs</a></li><li><a href="/#characters">Characters</a></li><li><a href="/#checklists">Checklists</a></li><li><a href="/#releases">Release calendar</a></li></ul><p class="side-h" style="margin-top:16px">Set checklists</p><ul><li><a href="/sets">All set checklists</a></li><li><a href="/sets/2022-marvel-metal-universe-spider-man">2022 Marvel Metal Universe Spider-Man checklist</a></li><li><a href="/sets/2023-kakawow-phantom-disney-100">2023 Kakawow Phantom Disney 100 Years of Wonder checklist</a></li><li><a href="/sets/2025-topps-chrome-deadpool">2025 Topps Chrome Deadpool checklist</a></li><li><a href="/sets/2025-topps-chrome-disney">2025 Topps Chrome Disney checklist</a></li><li><a href="/sets/2025-topps-chrome-star-wars">2025 Topps Chrome Star Wars checklist</a></li><li><a href="/sets/2026-topps-chrome-marvel-comics">2026 Topps Chrome Marvel Comics checklist</a></li><li><a href="/sets/2026-topps-chrome-marvel-studios">2026 Topps Chrome Marvel Studios checklist</a></li><li><a href="/sets/2026-topps-chrome-star-wars-sapphire">2026 Topps Chrome Star Wars Sapphire Edition checklist</a></li><li><a href="/sets/2026-topps-star-wars-masterwork">2026 Topps Star Wars Masterwork checklist</a></li><li><a href="/sets/disney-lorcana-fabled">Disney Lorcana — Fabled checklist</a></li><li><a href="/sets/disney-lorcana-reign-of-jafar">Disney Lorcana — Reign of Jafar checklist</a></li><li><a href="/sets/disney-lorcana-whispers-in-the-well">Disney Lorcana — Whispers in the Well checklist</a></li></ul></div>
+        <div><p class="side-h">Character collection checklists</p><ul class="cols"><li><a href="/22-card-checklist">22 checklist</a></li><li><a href="/adam-warlock-card-checklist">Adam Warlock checklist</a></li><li><a href="/admiral-ackbar-card-checklist">Admiral Ackbar checklist</a></li><li><a href="/agatha-harkness-card-checklist">Agatha Harkness checklist</a></li><li><a href="/ahsoka-tano-card-checklist">Ahsoka Tano checklist</a></li><li><a href="/aladdin-card-checklist">Aladdin checklist</a></li><li><a href="/alberto-scorfano-card-checklist">Alberto Scorfano checklist</a></li><li><a href="/alice-card-checklist">Alice checklist</a></li><li><a href="/america-chavez-card-checklist">America Chavez checklist</a></li><li><a href="/anakin-skywalker-card-checklist">Anakin Skywalker checklist</a></li><li><a href="/ant-man-card-checklist">Ant-Man checklist</a></li><li><a href="/ariel-card-checklist">Ariel checklist</a></li><li><a href="/asajj-ventress-card-checklist">Asajj Ventress checklist</a></li><li><a href="/bail-organa-card-checklist">Bail Organa checklist</a></li><li><a href="/baloo-card-checklist">Baloo checklist</a></li><li><a href="/bambi-card-checklist">Bambi checklist</a></li><li><a href="/baron-zemo-card-checklist">Baron Zemo checklist</a></li><li><a href="/baylan-skoll-card-checklist">Baylan Skoll checklist</a></li><li><a href="/baymax-card-checklist">Baymax checklist</a></li><li><a href="/bb-8-card-checklist">BB-8 checklist</a></li><li><a href="/beast-disney-card-checklist">Beast checklist</a></li><li><a href="/beast-marvel-card-checklist">Beast checklist</a></li><li><a href="/belle-card-checklist">Belle checklist</a></li><li><a href="/benjamin-clawhauser-card-checklist">Benjamin Clawhauser checklist</a></li><li><a href="/bix-caleen-card-checklist">Bix Caleen checklist</a></li><li><a href="/black-bolt-card-checklist">Black Bolt checklist</a></li><li><a href="/black-cat-card-checklist">Black Cat checklist</a></li><li><a href="/black-panther-card-checklist">Black Panther checklist</a></li><li><a href="/black-widow-card-checklist">Black Widow checklist</a></li><li><a href="/blade-card-checklist">Blade checklist</a></li><li><a href="/bo-katan-kryze-card-checklist">Bo-Katan Kryze checklist</a></li><li><a href="/boba-fett-card-checklist">Boba Fett checklist</a></li><li><a href="/bossk-card-checklist">Bossk checklist</a></li><li><a href="/bruce-lee-card-checklist">Bruce Lee checklist</a></li><li><a href="/bullseye-card-checklist">Bullseye checklist</a></li><li><a href="/buzz-lightyear-lorcana-card-checklist">Buzz Lightyear — Jungle Ranger checklist</a></li><li><a href="/buzz-lightyear-card-checklist">Buzz Lightyear checklist</a></li><li><a href="/c-3po-card-checklist">C-3PO checklist</a></li><li><a href="/cad-bane-card-checklist">Cad Bane checklist</a></li><li><a href="/captain-america-card-checklist">Captain America checklist</a></li><li><a href="/captain-hook-card-checklist">Captain Hook checklist</a></li><li><a href="/captain-marvel-card-checklist">Captain Marvel checklist</a></li><li><a href="/captain-phasma-card-checklist">Captain Phasma checklist</a></li><li><a href="/captain-silvo-card-checklist">Captain Silvo checklist</a></li><li><a href="/captain-typho-card-checklist">Captain Typho checklist</a></li><li><a href="/carl-fredricksen-card-checklist">Carl Fredricksen checklist</a></li><li><a href="/carnage-card-checklist">Carnage checklist</a></li><li><a href="/cassian-andor-card-checklist">Cassian Andor checklist</a></li><li><a href="/chameleon-card-checklist">Chameleon checklist</a></li><li><a href="/cheshire-cat-card-checklist">Cheshire Cat checklist</a></li><li><a href="/chewbacca-card-checklist">Chewbacca checklist</a></li><li><a href="/chirrut-imwe-card-checklist">Chirrut Îmwe checklist</a></li><li><a href="/chopper-card-checklist">Chopper checklist</a></li><li><a href="/cinderella-card-checklist">Cinderella checklist</a></li><li><a href="/cinta-kaz-card-checklist">Cinta Kaz checklist</a></li><li><a href="/clea-card-checklist">Clea checklist</a></li><li><a href="/clone-captain-rex-card-checklist">Clone Captain Rex checklist</a></li><li><a href="/cobb-vanth-card-checklist">Cobb Vanth checklist</a></li><li><a href="/colonel-ward-card-checklist">Colonel Ward checklist</a></li><li><a href="/colossus-card-checklist">Colossus checklist</a></li><li><a href="/count-dooku-card-checklist">Count Dooku checklist</a></li><li><a href="/cyclops-card-checklist">Cyclops checklist</a></li><li><a href="/d-o-card-checklist">D-O checklist</a></li><li><a href="/daisy-duck-card-checklist">Daisy Duck checklist</a></li><li><a href="/daredevil-card-checklist">Daredevil checklist</a></li><li><a href="/darth-maul-card-checklist">Darth Maul checklist</a></li><li><a href="/darth-vader-card-checklist">Darth Vader checklist</a></li><li><a href="/deadpool-card-checklist">Deadpool checklist</a></li><li><a href="/dedra-meero-card-checklist">Dedra Meero checklist</a></li><li><a href="/doctor-doom-card-checklist">Doctor Doom checklist</a></li><li><a href="/doctor-octopus-card-checklist">Doctor Octopus checklist</a></li><li><a href="/doctor-strange-card-checklist">Doctor Strange checklist</a></li><li><a href="/domino-card-checklist">Domino checklist</a></li><li><a href="/donald-duck-card-checklist">Donald Duck checklist</a></li><li><a href="/drash-card-checklist">Drash checklist</a></li><li><a href="/dryden-vos-card-checklist">Dryden Vos checklist</a></li><li><a href="/dumbo-card-checklist">Dumbo checklist</a></li><li><a href="/eedy-karn-card-checklist">Eedy Karn checklist</a></li><li><a href="/eeyore-card-checklist">Eeyore checklist</a></li><li><a href="/electro-card-checklist">Electro checklist</a></li><li><a href="/elektra-card-checklist">Elektra checklist</a></li><li><a href="/elsa-lorcana-card-checklist">Elsa — Ice Maker checklist</a></li><li><a href="/elsa-card-checklist">Elsa checklist</a></li><li><a href="/embo-card-checklist">Embo checklist</a></li><li><a href="/emperor-palpatine-card-checklist">Emperor Palpatine checklist</a></li><li><a href="/eve-card-checklist">EVE checklist</a></li><li><a href="/ezra-bridger-card-checklist">Ezra Bridger checklist</a></li><li><a href="/falcon-card-checklist">Falcon checklist</a></li><li><a href="/fennec-shand-card-checklist">Fennec Shand checklist</a></li><li><a href="/finn-card-checklist">Finn checklist</a></li><li><a href="/flash-card-checklist">Flash checklist</a></li><li><a href="/galactus-card-checklist">Galactus checklist</a></li><li><a href="/gambit-card-checklist">Gambit checklist</a></li><li><a href="/gamora-card-checklist">Gamora checklist</a></li><li><a href="/general-grievous-card-checklist">General Grievous checklist</a></li><li><a href="/general-hux-card-checklist">General Hux checklist</a></li><li><a href="/general-pryde-card-checklist">General Pryde checklist</a></li><li><a href="/ghost-spider-card-checklist">Ghost-Spider checklist</a></li><li><a href="/goofy-card-checklist">Goofy checklist</a></li><li><a href="/grand-admiral-thrawn-card-checklist">Grand Admiral Thrawn checklist</a></li><li><a href="/grandmaster-card-checklist">Grandmaster checklist</a></li><li><a href="/greef-karga-card-checklist">Greef Karga checklist</a></li><li><a href="/green-goblin-card-checklist">Green Goblin checklist</a></li><li><a href="/grogu-card-checklist">Grogu checklist</a></li><li><a href="/groot-card-checklist">Groot checklist</a></li><li><a href="/hamm-card-checklist">Hamm checklist</a></li><li><a href="/han-solo-card-checklist">Han Solo checklist</a></li><li><a href="/happy-hogan-card-checklist">Happy Hogan checklist</a></li><li><a href="/harry-potter-card-checklist">Harry Potter checklist</a></li><li><a href="/hawkeye-card-checklist">Hawkeye checklist</a></li><li><a href="/hera-syndulla-card-checklist">Hera Syndulla checklist</a></li><li><a href="/hiro-hamada-card-checklist">Hiro Hamada checklist</a></li><li><a href="/hobgoblin-card-checklist">Hobgoblin checklist</a></li><li><a href="/hulk-card-checklist">Hulk checklist</a></li><li><a href="/human-torch-card-checklist">Human Torch checklist</a></li><li><a href="/ig-88-card-checklist">IG-88 checklist</a></li><li><a href="/ikaris-card-checklist">Ikaris checklist</a></li><li><a href="/invisible-woman-card-checklist">Invisible Woman checklist</a></li><li><a href="/iron-fist-card-checklist">Iron Fist checklist</a></li><li><a href="/iron-man-card-checklist">Iron Man checklist</a></li><li><a href="/ironheart-card-checklist">Ironheart checklist</a></li><li><a href="/jabba-the-hutt-card-checklist">Jabba the Hutt checklist</a></li><li><a href="/jack-jack-parr-card-checklist">Jack-Jack Parr checklist</a></li><li><a href="/jar-jar-binks-card-checklist">Jar Jar Binks checklist</a></li><li><a href="/jawa-card-checklist">Jawa checklist</a></li><li><a href="/jessica-jones-card-checklist">Jessica Jones checklist</a></li><li><a href="/jessie-card-checklist">Jessie checklist</a></li><li><a href="/jiminy-cricket-card-checklist">Jiminy Cricket checklist</a></li><li><a href="/jod-na-nawood-card-checklist">Jod Na Nawood checklist</a></li><li><a href="/joe-gardner-card-checklist">Joe Gardner checklist</a></li><li><a href="/joy-card-checklist">Joy checklist</a></li><li><a href="/judy-hopps-card-checklist">Judy Hopps checklist</a></li><li><a href="/juggernaut-card-checklist">Juggernaut checklist</a></li><li><a href="/jurassic-park-card-checklist">Jurassic Park checklist</a></li><li><a href="/jyn-erso-card-checklist">Jyn Erso checklist</a></li><li><a href="/k-2so-card-checklist">K-2SO checklist</a></li><li><a href="/kanan-jarrus-card-checklist">Kanan Jarrus checklist</a></li><li><a href="/kate-bishop-card-checklist">Kate Bishop checklist</a></li><li><a href="/kaydel-connix-card-checklist">Kaydel Connix checklist</a></li><li><a href="/kingpin-card-checklist">Kingpin checklist</a></li><li><a href="/kleya-marki-card-checklist">Kleya Marki checklist</a></li><li><a href="/knull-card-checklist">Knull checklist</a></li><li><a href="/koska-reeves-card-checklist">Koska Reeves checklist</a></li><li><a href="/kylo-ren-card-checklist">Kylo Ren checklist</a></li><li><a href="/l3-37-card-checklist">L3-37 checklist</a></li><li><a href="/lady-card-checklist">Lady checklist</a></li><li><a href="/lady-tremaine-card-checklist">Lady Tremaine checklist</a></li><li><a href="/lando-calrissian-card-checklist">Lando Calrissian checklist</a></li><li><a href="/leia-organa-card-checklist">Leia Organa checklist</a></li><li><a href="/li-shang-card-checklist">Li Shang checklist</a></li><li><a href="/lightning-mcqueen-card-checklist">Lightning McQueen checklist</a></li><li><a href="/lizard-card-checklist">Lizard checklist</a></li><li><a href="/loki-card-checklist">Loki checklist</a></li><li><a href="/lord-of-the-rings-card-checklist">Lord of the Rings checklist</a></li><li><a href="/luca-paguro-card-checklist">Luca Paguro checklist</a></li><li><a href="/luke-cage-card-checklist">Luke Cage checklist</a></li><li><a href="/luke-skywalker-card-checklist">Luke Skywalker checklist</a></li><li><a href="/luthen-rael-card-checklist">Luthen Rael checklist</a></li><li><a href="/modok-card-checklist">M.O.D.O.K. checklist</a></li><li><a href="/mace-windu-card-checklist">Mace Windu checklist</a></li><li><a href="/magneto-card-checklist">Magneto checklist</a></li><li><a href="/maleficent-lorcana-card-checklist">Maleficent — Monstrous Dragon checklist</a></li><li><a href="/maleficent-card-checklist">Maleficent checklist</a></li><li><a href="/man-thing-card-checklist">Man-Thing checklist</a></li><li><a href="/mantis-card-checklist">Mantis checklist</a></li><li><a href="/marilyn-monroe-card-checklist">Marilyn Monroe checklist</a></li><li><a href="/maz-kanata-card-checklist">Maz Kanata checklist</a></li><li><a href="/mephisto-card-checklist">Mephisto checklist</a></li><li><a href="/mickey-mouse-lorcana-card-checklist">Mickey Mouse — Brave Little Tailor checklist</a></li><li><a href="/mickey-mouse-card-checklist">Mickey Mouse checklist</a></li><li><a href="/miguel-card-checklist">Miguel checklist</a></li><li><a href="/mike-wazowski-card-checklist">Mike Wazowski checklist</a></li><li><a href="/miles-morales-card-checklist">Miles Morales checklist</a></li><li><a href="/minnie-mouse-card-checklist">Minnie Mouse checklist</a></li><li><a href="/mister-fantastic-card-checklist">Mister Fantastic checklist</a></li><li><a href="/mister-sinister-card-checklist">Mister Sinister checklist</a></li><li><a href="/moana-card-checklist">Moana checklist</a></li><li><a href="/moff-gideon-card-checklist">Moff Gideon checklist</a></li><li><a href="/mon-mothma-card-checklist">Mon Mothma checklist</a></li><li><a href="/moon-knight-card-checklist">Moon Knight checklist</a></li><li><a href="/morgan-elsbeth-card-checklist">Morgan Elsbeth checklist</a></li><li><a href="/mowgli-card-checklist">Mowgli checklist</a></li><li><a href="/ms-marvel-card-checklist">Ms. Marvel checklist</a></li><li><a href="/mufasa-card-checklist">Mufasa checklist</a></li><li><a href="/mysterio-card-checklist">Mysterio checklist</a></li><li><a href="/mystique-card-checklist">Mystique checklist</a></li><li><a href="/neel-card-checklist">Neel checklist</a></li><li><a href="/nemo-card-checklist">Nemo checklist</a></li><li><a href="/nick-fury-card-checklist">Nick Fury checklist</a></li><li><a href="/nick-wilde-card-checklist">Nick Wilde checklist</a></li><li><a href="/nightcrawler-card-checklist">Nightcrawler checklist</a></li><li><a href="/nova-card-checklist">Nova checklist</a></li><li><a href="/obi-wan-kenobi-card-checklist">Obi-Wan Kenobi checklist</a></li><li><a href="/olaf-card-checklist">Olaf checklist</a></li><li><a href="/padme-amidala-card-checklist">Padmé Amidala checklist</a></li><li><a href="/peter-pan-card-checklist">Peter Pan checklist</a></li><li><a href="/piglet-card-checklist">Piglet checklist</a></li><li><a href="/pinocchio-card-checklist">Pinocchio checklist</a></li><li><a href="/pluto-card-checklist">Pluto checklist</a></li><li><a href="/pocahontas-card-checklist">Pocahontas checklist</a></li><li><a href="/poe-dameron-card-checklist">Poe Dameron checklist</a></li><li><a href="/porg-card-checklist">Porg checklist</a></li><li><a href="/prince-charming-card-checklist">Prince Charming checklist</a></li><li><a href="/prince-phillip-card-checklist">Prince Phillip checklist</a></li><li><a href="/professor-x-card-checklist">Professor X checklist</a></li><li><a href="/psylocke-card-checklist">Psylocke checklist</a></li><li><a href="/pumbaa-card-checklist">Pumbaa checklist</a></li><li><a href="/qira-card-checklist">Qi'ra checklist</a></li><li><a href="/qui-gon-jinn-card-checklist">Qui-Gon Jinn checklist</a></li><li><a href="/r2-d2-card-checklist">R2-D2 checklist</a></li><li><a href="/rapunzel-card-checklist">Rapunzel checklist</a></li><li><a href="/raya-card-checklist">Raya checklist</a></li><li><a href="/remy-card-checklist">Remy checklist</a></li><li><a href="/rex-card-checklist">Rex checklist</a></li><li><a href="/rey-card-checklist">Rey checklist</a></li><li><a href="/rhino-card-checklist">Rhino checklist</a></li><li><a href="/rose-tico-card-checklist">Rose Tico checklist</a></li><li><a href="/russell-card-checklist">Russell checklist</a></li><li><a href="/sabine-wren-card-checklist">Sabine Wren checklist</a></li><li><a href="/sabretooth-card-checklist">Sabretooth checklist</a></li><li><a href="/sadness-card-checklist">Sadness checklist</a></li><li><a href="/savage-opress-card-checklist">Savage Opress checklist</a></li><li><a href="/saw-gerrera-card-checklist">Saw Gerrera checklist</a></li><li><a href="/scarlet-spider-card-checklist">Scarlet Spider checklist</a></li><li><a href="/scarlet-witch-card-checklist">Scarlet Witch checklist</a></li><li><a href="/scorpion-card-checklist">Scorpion checklist</a></li><li><a href="/scream-card-checklist">Scream checklist</a></li><li><a href="/sentry-card-checklist">Sentry checklist</a></li><li><a href="/shang-chi-card-checklist">Shang-Chi checklist</a></li><li><a href="/she-hulk-card-checklist">She-Hulk checklist</a></li><li><a href="/shin-hati-card-checklist">Shin Hati checklist</a></li><li><a href="/shocker-card-checklist">Shocker checklist</a></li><li><a href="/silk-card-checklist">Silk checklist</a></li><li><a href="/silver-sable-card-checklist">Silver Sable checklist</a></li><li><a href="/silver-surfer-card-checklist">Silver Surfer checklist</a></li><li><a href="/simba-card-checklist">Simba checklist</a></li><li><a href="/sisu-card-checklist">Sisu checklist</a></li><li><a href="/slinky-dog-card-checklist">Slinky Dog checklist</a></li><li><a href="/sm-33-card-checklist">SM-33 checklist</a></li><li><a href="/sp-dr-card-checklist">SP//dr checklist</a></li><li><a href="/spider-man-2099-card-checklist">Spider-Man 2099 checklist</a></li><li><a href="/spider-man-card-checklist">Spider-Man checklist</a></li><li><a href="/spider-man-noir-card-checklist">Spider-Man Noir checklist</a></li><li><a href="/spider-punk-card-checklist">Spider-Punk checklist</a></li><li><a href="/spider-woman-card-checklist">Spider-Woman checklist</a></li><li><a href="/star-lord-card-checklist">Star-Lord checklist</a></li><li><a href="/stitch-lorcana-card-checklist">Stitch — Rock Star checklist</a></li><li><a href="/stitch-card-checklist">Stitch checklist</a></li><li><a href="/supreme-leader-snoke-card-checklist">Supreme Leader Snoke checklist</a></li><li><a href="/sven-card-checklist">Sven checklist</a></li><li><a href="/taskmaster-card-checklist">Taskmaster checklist</a></li><li><a href="/thanos-card-checklist">Thanos checklist</a></li><li><a href="/the-armorer-card-checklist">The Armorer checklist</a></li><li><a href="/the-grand-inquisitor-card-checklist">The Grand Inquisitor checklist</a></li><li><a href="/the-mandalorian-card-checklist">The Mandalorian checklist</a></li><li><a href="/the-stranger-card-checklist">The Stranger checklist</a></li><li><a href="/the-thing-card-checklist">The Thing checklist</a></li><li><a href="/the-white-rabbit-card-checklist">The White Rabbit checklist</a></li><li><a href="/thor-card-checklist">Thor checklist</a></li><li><a href="/tigger-card-checklist">Tigger checklist</a></li><li><a href="/timon-card-checklist">Timon checklist</a></li><li><a href="/tinker-bell-card-checklist">Tinker Bell checklist</a></li><li><a href="/tombstone-card-checklist">Tombstone checklist</a></li><li><a href="/toxin-card-checklist">Toxin checklist</a></li><li><a href="/tramp-card-checklist">Tramp checklist</a></li><li><a href="/ultron-card-checklist">Ultron checklist</a></li><li><a href="/ursula-card-checklist">Ursula checklist</a></li><li><a href="/vel-sartha-card-checklist">Vel Sartha checklist</a></li><li><a href="/venom-card-checklist">Venom checklist</a></li><li><a href="/violet-parr-card-checklist">Violet Parr checklist</a></li><li><a href="/vision-card-checklist">Vision checklist</a></li><li><a href="/vulture-card-checklist">Vulture checklist</a></li><li><a href="/war-machine-card-checklist">War Machine checklist</a></li><li><a href="/white-tiger-card-checklist">White Tiger checklist</a></li><li><a href="/wiccan-card-checklist">Wiccan checklist</a></li><li><a href="/winnie-the-pooh-card-checklist">Winnie the Pooh checklist</a></li><li><a href="/winter-soldier-card-checklist">Winter Soldier checklist</a></li><li><a href="/wolverine-card-checklist">Wolverine checklist</a></li><li><a href="/woody-card-checklist">Woody checklist</a></li><li><a href="/wreck-it-ralph-card-checklist">Wreck-It Ralph checklist</a></li><li><a href="/x-23-card-checklist">X-23 checklist</a></li><li><a href="/yoda-card-checklist">Yoda checklist</a></li><li><a href="/zam-wesell-card-checklist">Zam Wesell checklist</a></li><li><a href="/zeb-orrelios-card-checklist">Zeb Orrelios checklist</a></li><li><a href="/zorii-bliss-card-checklist">Zorii Bliss checklist</a></li></ul></div>
+      </div><!-- links:end -->
+      <p class="fine">Pop Card Index is an independent market tracker and is not affiliated with, endorsed by, or sponsored by Disney, Lucasfilm, Marvel, Pixar, Ravensburger, Warner Bros., Topps, Fanatics, eBay, PSA, or any other referenced brand. All trademarks are the property of their respective owners. Information is provided for general and educational purposes only and is not financial or investment advice. Some outbound links are affiliate links. &copy; <span id="yr">2026</span> Pop Card Index. <a href="/newsletter">The Weekly Index</a> &middot; <a href="/privacy">Privacy</a></p>
+    </footer>
+  </div>
 </div>
 
-<script>
-(function(){
-const SLUG="domino-card-checklist", DID="domino";
-const LS='popcl:'+SLUG;
-/* theme — follows the main index's saved preference */
-function theme(k,save){
-  document.documentElement.setAttribute('data-theme',k);
-  document.querySelectorAll('.themesw button').forEach(b=>b.classList.toggle('on',b.dataset.theme===k));
-  if(save){try{localStorage.setItem('popcl:theme',k)}catch(e){}}
-}
-(function(){let t='light';
-  try{const raw=localStorage.getItem('popCardIndex:v1');
-    if(raw){const s=JSON.parse(raw); if(s&&s.theme)t=s.theme;}
-    const own=localStorage.getItem('popcl:theme'); if(own)t=own;
-  }catch(e){}
-  theme(t);})();
-document.querySelectorAll('.themesw button').forEach(b=>b.onclick=()=>theme(b.dataset.theme,true));
+<nav class="tabbar" aria-label="Sections">
+  <a data-nav="overview" href="/#overview"><svg aria-hidden="true"><use href="#i-overview"/></svg>Overview</a>
+  <a data-nav="sales" href="/#sales"><svg aria-hidden="true"><use href="#i-sales"/></svg>Sales</a>
+  <a data-nav="auctions" href="/#auctions"><svg aria-hidden="true"><use href="#i-auctions"/></svg>Auctions</a>
+  <a data-nav="ones" href="/#ones"><svg aria-hidden="true"><use href="#i-ones"/></svg>1/1s</a>
+  <a data-nav="autos" href="/#autos"><svg aria-hidden="true"><use href="#i-autos"/></svg>Autos</a>
+  <a data-nav="drivers" href="/#characters"><svg aria-hidden="true"><use href="#i-drivers"/></svg>Characters</a>
+  <a aria-current="page" data-nav="checklists" href="/#checklists"><svg aria-hidden="true"><use href="#i-checklists"/></svg>Checklists</a>
+</nav>
 
-/* collection state */
+<script src="/index-data.js" defer></script>
+<script src="/site-shell.js" defer></script>
+<script>
+/* the collection tracker: tick a variation to own it (saved on this device under popcl:<page>, keyed by
+   set|card exactly as the earlier pages were, so nobody's ticks are lost), filters, search, want list,
+   export/import. Tabs, Copy link and the photo viewer are sets/set-page.js; live photos and top values
+   are /checklist-page.js. */
+(function(){
+'use strict';
+const SLUG="domino-card-checklist", LS='popcl:'+SLUG;
+const $=s=>document.querySelector(s), $$=(s,r)=>Array.prototype.slice.call((r||document).querySelectorAll(s));
 let own={};
 try{own=JSON.parse(localStorage.getItem(LS)||'{}')||{};}catch(e){own={};}
-const save=()=>{try{localStorage.setItem(LS,JSON.stringify(own))}catch(e){}};
+const save=()=>{try{if(Object.keys(own).length)localStorage.setItem(LS,JSON.stringify(own));else localStorage.removeItem(LS);}catch(e){}};
+const secs=$$('#sets .set'), rows=$$('#sets .row'), grs=$$('#graillist .gr');
+const runOf=el=>{const t=((el.querySelector('.pr')||{}).textContent||'').trim();if(t==='1/1')return 1;const m=/^\/(\d+)$/.exec(t);return m?+m[1]:0;};
+const labelOf=el=>{const k=el.getAttribute('data-k')||'',i=k.indexOf('|');return i>-1?k.slice(i+1):k;};
+const setOf=el=>{const k=el.getAttribute('data-k')||'',i=k.indexOf('|');return i>-1?k.slice(0,i):'';};
+
+/* every row and grail card is a checkbox: click it, or Space / Enter */
+rows.concat(grs).forEach(el=>{
+  el.setAttribute('role','checkbox');el.tabIndex=0;
+  el.setAttribute('aria-label',labelOf(el)+' — '+setOf(el));
+  const t=el.querySelector('.tick');if(t)t.setAttribute('aria-hidden','true');
+});
+secs.forEach(sec=>{const h=sec.querySelector('.sethead');if(h)h.setAttribute('aria-expanded',String(sec.classList.contains('open')));});
 
 function paint(){
-  let total=0,got=0;
-  document.querySelectorAll('.set').forEach(sec=>{
-    let n=0,o=0;
-    sec.querySelectorAll('.row').forEach(r=>{
-      const on=!!own[r.dataset.k]; n++; if(on)o++;
-      r.classList.toggle('own',on);
-      r.querySelector('.tick').textContent=on?'●':'○';
-    });
-    total+=n; got+=o;
-    sec.querySelector('.cnt b').textContent=o;
-    sec.querySelector('.setbar i').style.width=(n?(o/n*100):0)+'%';
-    const bows=sec.querySelectorAll('.rainbow i'), rows=sec.querySelectorAll('.row');
-    rows.forEach((r,i)=>{if(bows[i])bows[i].classList.toggle('on',!!own[r.dataset.k]);});
-  });
-  document.getElementById('rOwn').textContent=got;
-  document.querySelectorAll('#spectrum i').forEach(i=>i.classList.toggle('on',!!own[i.dataset.k]));
-  document.querySelectorAll('.gr').forEach(g=>{
-    const on=!!own[g.dataset.k];
-    g.classList.toggle('own',on);
-    g.querySelector('.st').textContent=on?'IN COLLECTION':'MISSING';
-  });
-}
-document.querySelectorAll('.row').forEach(r=>r.onclick=()=>{
-  const k=r.dataset.k; if(own[k])delete own[k]; else own[k]=1; save(); paint();
-});
-document.querySelectorAll('.gr').forEach(g=>g.onclick=()=>{
-  const k=g.dataset.k; if(own[k])delete own[k]; else own[k]=1; save(); paint();
-});
-document.querySelectorAll('.sethead').forEach(h=>h.onclick=()=>h.closest('.set').classList.toggle('open'));
-
-/* search + chips */
-let filter='all';
-function apply(){
-  const q=(document.getElementById('q').value||'').trim().toLowerCase();
-  document.querySelectorAll('.set').forEach(sec=>{
-    let vis=0;
-    sec.querySelectorAll('.row').forEach(r=>{
+  let got=0,num=0,one=0;
+  secs.forEach(sec=>{
+    const rs=$$('.row',sec),bows=$$('.rainbow i',sec);let o=0;
+    rs.forEach((r,i)=>{
       const on=!!own[r.dataset.k];
-      let ok = filter==='all' || (filter==='owned'&&on) || (filter==='missing'&&!on) || r.dataset.kind===filter;
-      if(ok&&q) ok = r.dataset.txt.includes(q);
-      r.style.display=ok?'':'none'; if(ok)vis++;
+      if(on){o++;const run=runOf(r);if(run)num++;if(run===1)one++;}
+      r.classList.toggle('own',on);r.setAttribute('aria-checked',String(on));
+      const t=r.querySelector('.tick');if(t)t.textContent=on?'\u25cf':'\u25cb';
+      if(bows[i])bows[i].classList.toggle('on',on);
     });
-    sec.style.display=vis?'':'none';
-    if(q&&vis)sec.classList.add('open');
+    got+=o;
+    const c=sec.querySelector('.cnt b');if(c)c.textContent=o;
+    const bar=sec.querySelector('.setbar i');if(bar)bar.style.width=(rs.length?o/rs.length*100:0)+'%';
+  });
+  $('#rOwn').textContent=got;$('#rNum').textContent=num;$('#rOne').textContent=one;$('#rTot').textContent=rows.length;
+  $$('#spectrum i').forEach(i=>i.classList.toggle('on',!!own[i.dataset.k]));
+  grs.forEach(g=>{
+    const on=!!own[g.dataset.k];
+    g.classList.toggle('own',on);g.setAttribute('aria-checked',String(on));
+    const st=g.querySelector('.st');if(st)st.textContent=on?'IN COLLECTION':'MISSING';
   });
 }
-document.getElementById('q').addEventListener('input',apply);
-document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{
-  document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));
-  filter=c.dataset.f; apply();
+function toggle(el){
+  const k=el.dataset.k;if(own[k])delete own[k];else own[k]=1;
+  save();paint();if(filter==='own'||filter==='need')apply();
+}
+document.addEventListener('click',e=>{
+  if(e.target.closest('a'))return;
+  const el=e.target.closest('#sets .row,#graillist .gr');if(el)toggle(el);
+  const h=e.target.closest('#sets .sethead');
+  if(h){const sec=h.closest('.set');sec.classList.toggle('open');h.setAttribute('aria-expanded',String(sec.classList.contains('open')));}
 });
+document.addEventListener('keydown',e=>{
+  const el=e.target;if(!el.matches||!el.matches('#sets .row,#graillist .gr'))return;
+  if(e.key===' '||e.key==='Enter'){e.preventDefault();toggle(el);}
+});
+
+/* search + filters */
+const q=$('#ckQ'),count=$('#ckCount'),empty=$('#ckEmpty');
+let filter='all';
+const hit=r=>r.dataset.kind==='auto'||/\b(?:auto|autograph|relic|patch|memorabilia|swatch)/.test(r.dataset.txt||'');
+function keep(r){
+  const on=!!own[r.dataset.k],run=runOf(r);
+  switch(filter){
+    case 'num':return run>0;case '25':return run>0&&run<=25;case 'one':return run===1;
+    case 'hit':return hit(r);case 'own':return on;case 'need':return !on;default:return true;
+  }
+}
+function apply(){
+  const v=(q.value||'').trim().toLowerCase();let shown=0;
+  secs.forEach(sec=>{
+    let vis=0;
+    $$('.card',sec).forEach(card=>{
+      let cv=0;
+      $$('.row',card).forEach(r=>{const ok=keep(r)&&(!v||(r.dataset.txt||'').indexOf(v)>-1);r.classList.toggle('sp-hide',!ok);if(ok)cv++;});
+      card.classList.toggle('sp-hide',!cv);vis+=cv;
+    });
+    sec.classList.toggle('sp-hide',!vis);
+    if(vis&&(v||filter!=='all')&&!sec.classList.contains('open')){sec.classList.add('open');const h=sec.querySelector('.sethead');if(h)h.setAttribute('aria-expanded','true');}
+    shown+=vis;
+  });
+  const narrowed=!!v||filter!=='all';
+  count.textContent=narrowed?shown.toLocaleString('en-US')+' of '+rows.length.toLocaleString('en-US')+' variations':'';
+  empty.hidden=shown>0;
+  if(!shown)empty.textContent=filter==='own'&&!v?'Nothing ticked yet — tap a parallel you own to add it.':v?'No variations match “'+q.value.trim()+'”.':'No variations here.';
+}
+q.addEventListener('input',apply);
+$$('.controls .chip').forEach(c=>c.addEventListener('click',()=>{
+  filter=c.dataset.f;
+  $$('.controls .chip').forEach(x=>x.setAttribute('aria-pressed',String(x===c)));
+  apply();
+}));
 
 /* tools */
-document.getElementById('tExport').onclick=()=>{
+const toast=msg=>{let t=$('.sp-toast');if(!t){t=document.createElement('div');t.className='sp-toast';t.setAttribute('role','status');document.body.appendChild(t);}
+  t.textContent=msg;t.hidden=false;clearTimeout(t._h);t._h=setTimeout(()=>{t.hidden=true;},2400);};
+$('#tWant').addEventListener('click',async()=>{
+  const want=rows.filter(r=>!own[r.dataset.k]&&!r.classList.contains('sp-hide'));
+  if(!want.length){toast('Nothing to add — you have everything shown.');return;}
+  const by={};want.forEach(r=>{(by[setOf(r)]||(by[setOf(r)]=[])).push(labelOf(r)+(runOf(r)?' ('+(runOf(r)===1?'1/1':'/'+runOf(r))+')':''));});
+  const txt=document.title.replace(/\s*(?:Card Checklist|\|).*$/,'')+' — want list\n\n'+Object.entries(by).map(([s,l])=>s+'\n'+l.map(x=>'  '+x).join('\n')).join('\n\n');
+  try{await navigator.clipboard.writeText(txt);toast(want.length+' variations copied');}catch(e){toast('Copy failed — your browser blocked the clipboard.');}
+});
+$('#tExport').addEventListener('click',()=>{
   const blob=new Blob([JSON.stringify({slug:SLUG,owned:Object.keys(own)},null,2)],{type:'application/json'});
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=SLUG+'-collection.json';a.click();
-};
-document.getElementById('tImport').onclick=()=>{
-  const i=document.createElement('input');i.type='file';i.accept='application/json';
+});
+$('#tImport').addEventListener('click',()=>{
+  const i=document.createElement('input');i.type='file';i.accept='application/json,.json';
   i.onchange=()=>{const f=i.files[0];if(!f)return;const rd=new FileReader();
-    rd.onload=()=>{try{const j=JSON.parse(rd.result);(j.owned||[]).forEach(k=>own[k]=1);save();paint();}catch(e){}};
+    rd.onload=()=>{try{const j=JSON.parse(rd.result);const n=(j.owned||[]).length;(j.owned||[]).forEach(k=>own[k]=1);save();paint();apply();toast(n+' ticks imported');}catch(e){toast('That file isn’t a checklist export.');}};
     rd.readAsText(f);};
   i.click();
-};
-document.getElementById('tReset').onclick=()=>{ own={}; save(); paint(); };
-
-/* live top values from the shared sales table */
-(async function(){
-  const SB="https://xvpvvzvmozusfvyebvyq.supabase.co", K="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inh2cHZ2enZtb3p1c2Z2eWVidnlxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI4NDYwODgsImV4cCI6MjA5ODQyMjA4OH0.pClFgr8Mv5GegFGDEftx-03vhqJ_5AdpEnhlwbzuc7k";
-  const money=v=>'$'+Math.round(Number(v)).toLocaleString();
-  try{
-    const r=await fetch(SB+'/rest/v1/driver_top10?select=rnk,title,grade,price_usd,sale_date,source,url,image_url&driver_id=eq.'+DID+'&order=rnk',
-      {headers:{apikey:K,Authorization:'Bearer '+K}});
-    if(!r.ok)throw 0;
-    const rows=await r.json();
-    const box=document.getElementById('tvBoard'), pulse=document.getElementById('tvPulse');
-    if(!rows.length){pulse.textContent='No verified sales logged for this character yet.';return;}
-    pulse.textContent=rows.length+' verified sales on file · top '+money(rows[0].price_usd);
-    box.innerHTML=rows.map((x,i)=>{
-      const tag=x.url?'a':'div', attr=x.url?(' href="'+x.url+'" target="_blank" rel="noopener sponsored"'):'';
-      const meta=[x.grade,x.sale_date,x.source].filter(Boolean).join(' · ');
-      const img=x.image_url?'<img class="th" src="'+x.image_url+'" alt="" loading="lazy">':'<span class="th"></span>';
-      return '<'+tag+' class="tv"'+attr+'><span class="rk">'+(i+1)+'</span>'+img+
-        '<span class="t"><b>'+String(x.title||'').replace(/[<>&]/g,'')+'</b><span>'+meta+'</span></span>'+
-        '<span class="pz">'+money(x.price_usd)+'</span></'+tag+'>';
-    }).join('');
-  }catch(e){ document.getElementById('tvPulse').textContent='Live sales unavailable right now.'; }
-})();
+});
+$('#tReset').addEventListener('click',()=>{
+  const n=Object.keys(own).length;if(!n){toast('Nothing ticked yet.');return;}
+  if(!confirm('Clear all '+n+' ticks on this checklist? Export JSON first if you want a copy.'))return;
+  own={};save();paint();apply();toast('Checklist cleared');
+});
 
 paint();
 })();
 </script>
+<script src="/sets/market.js" defer></script>
+<script src="/sets/set-page.js" defer></script>
+<script src="/checklist-page.js" defer></script>
 </body>
 </html>
