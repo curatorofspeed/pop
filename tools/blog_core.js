@@ -17,6 +17,7 @@ const path = require('path');
 const N = require('../api/_issue.js');
 const S = require('../api/_site.js');
 const JL = require('../api/_just_listed.js');
+const LF = require('../api/_live_feed.js');
 const BT = require('../blog-text.js');
 const { SITE } = require('../api/_blog.js');
 
@@ -187,8 +188,59 @@ function releaseFacts(set, issue, now) {
   return { facts, cards };
 }
 
+/* a character spotlight (asked for by name: next --key character:<id>): their top sales on file, a record this
+   week, the biggest bids among their live auctions closing in the next three days, and the sets coming out
+   with them in it */
+const ET = { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York', timeZoneName: 'short' };
+async function characterFacts(d, issue, now) {
+  const sales = issue.sales.filter(s => s.d === d);                        // highest price first, as the homepage lists them
+  if (sales.length < 3) return null;
+  const rec = (issue.allRecords || []).find(r => r.s.d === d);
+  const t0 = now.getTime();
+  const feed = await LF.liveFeed().catch(() => ({ lots: [] }));
+  const live = (feed.lots || []).filter(a => a.driver_id === d.id && Date.parse(a.ends_at) > t0);
+  /* lots that will still be open when the post goes up (12 hours out at least) and close within four days */
+  const from = t0 + 12 * 36e5, to = t0 + 4 * DAY;
+  const soon = live.filter(a => { const e = Date.parse(a.ends_at); return e >= from && e <= to && +a.current_bid > 0; })
+    .sort((a, b) => b.current_bid - a.current_bid).slice(0, 6);
+  const day = ms => new Date(ms).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'America/New_York' });
+  const today = isoDay(t0);
+  const sets = loadSets().filter(set => set.release >= today && (SET_CHARS[set.slug] || []).some(x => x.id === d.id))
+    .sort((a, b) => a.release.localeCompare(b.release));
+  const named = new RegExp('\\b' + nameOf(d).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i');
+  const facts = {
+    article: 'character',
+    character: nameOf(d),
+    franchise: d.team || undefined,
+    asOf: fmtDate(today),
+    salesOnFile: sales.length,
+    totalOnFile: money(sales.reduce((a, s) => a + s.price, 0)),
+    salesThisWeek: issue.week.filter(s => s.d === d).length,
+    topSalesOnFile: sales.slice(0, 8).map(saleLine),
+    newRecordThisWeek: rec ? { card: tidyCard(rec.s.short), price: money(rec.s.price), previousBestOnFile: money(rec.prev), above: '+' + rec.pct + '%' } : 'no',
+    liveAuctionsNow: live.length,
+    endingSoon: soon.map(a => ({ card: tidyCard(S.shortCard(d, clean(a.title))), fullTitle: tidyCard(clean(a.title)), at: a.source,
+      currentBid: money(a.current_bid), bids: +a.bids || 0, ends: new Date(a.ends_at).toLocaleString('en-US', ET) })),
+    endingSoonNote: 'Live auctions, not sales: these are current bids as of ' + fmtDate(today) + ', the highest among ' + nameOf(d) + '’s lots closing from ' + day(from) + ' to ' + day(to) + '. Bids change until each lot closes.',
+    upcomingSets: sets.length ? sets.map(set => ({ set: set.name, releaseDate: fmtDate(set.release),
+      cardsOfThisCharacter: (SET_CHARS[set.slug].find(x => x.id === d.id) || {}).cards,
+      note: named.test(set.about || '') ? set.about : undefined })) : undefined,
+  };
+  const campid = (issue.D && issue.D.ebayCampid) || '5339157397';
+  const cards = [
+    ...sales.filter(s => /^https:\/\//.test(s.img || '')).slice(0, 3).map(saleCard),
+    ...soon.filter(a => /^https:\/\//.test(a.image_url || '')).slice(0, 4).map(a => {
+      const ebay = /ebay\./i.test(a.url);
+      return { title: tidyCard(S.shortCard(d, clean(a.title))), character: nameOf(d), price: money(a.current_bid),
+        note: [(+a.bids || 0) + ' bid' + (+a.bids === 1 ? '' : 's'), a.source, 'ends ' + new Date(a.ends_at).toLocaleString('en-US', ET)].join(' · '),
+        img: a.image_url, href: ebay ? epn(a.url, 'blog-cs', campid) : a.url, label: 'Current bid', ext: true, aff: ebay };
+    }),
+  ];
+  return { facts, cards };
+}
+
 // ---------- what to write about ---------------------------------------------------------
-async function candidates(now) {
+async function candidates(now, { character = null } = {}) {
   const issue = await N.buildIssue({ now, origin: SITE });
   const today = isoDay(now.getTime()), dow = now.getUTCDay();
   const list = [];
@@ -203,8 +255,12 @@ async function candidates(now) {
   const recs = (issue.allRecords || []).map(r => r.s).filter(s => s.price >= RECORD_MIN);
   const sales = [...recs, ...issue.week.filter(s => s.date >= recent && s.price >= SPOTLIGHT_MIN && !recs.includes(s))];
   sales.forEach(s => list.push({ kind: 'sale', key: 'sale:' + s.id, due: true, build: () => saleFacts(s, issue) }));
+  // a character spotlight only when one is asked for by name (one a day per character)
+  const cd = character && issue.byId[character];
+  if (cd) list.push({ kind: 'character', key: 'character:' + cd.id + ':' + today, due: false, build: () => characterFacts(cd, issue, now) });
   return list;
 }
+const characterOfKey = key => { const m = /^character:([a-z0-9-]+)/.exec(String(key || '')); return m ? m[1] : null; };
 
 // ---------- the house rules (the writer's instructions) -------------------------------------
 const SYSTEM = `You write short articles for the Pop Card Index blog (popcardindex.com), a market tracker for pop-culture trading cards: Star Wars, Marvel, Disney and Pixar, Disney Lorcana and a few film franchises and stars. Readers are collectors who know what a refractor, a /50 parallel, a PSA 10, a sketch card and a 1/1 are.
@@ -228,6 +284,7 @@ const GUIDE = {
   sale: 'This article is about one sale. Say what sold, for how much, where and when; compare it with the last copy of the same card and with the character\'s other top sales on file, using only the comparisons given; and call it a record for the character only if newRecordForCharacter says so. If priceIncludes is given, say the price includes the buyer\'s premium.',
   roundup: 'This is the weekly roundup of sales. Open with the top sale, cover the next biggest sales and the new character records given, and close with the characters who drew the most sales, if given. Name the period it covers.',
   just_listed: 'This article covers one-of-one and autograph cards newly listed on eBay. Make clear these are listings, not sales: the prices are asking prices or current bids when this was written, and a listing can sell or end at any time.',
+  character: 'This article is about one character\'s market. Open with the most interesting fact: a new record if newRecordThisWeek gives one, otherwise the top sale on file. Cover the other top sales and the totals given, then the live auctions in endingSoon: make clear they are live auctions with current bids as of the date given, that bids change until each lot closes, and when each one ends (the times are US Eastern). Do not predict where bids will end. If upcomingSets is given, close with it.',
   release: 'This article announces a new set. Say what it is, who makes it and when it is out, then how the checklist is built: the base set and its parallels, the inserts, autographs and relics, the one-of-one parallels, sketch cards if given, and which characters on the Index are in it, using only the counts and names given. You may point readers to the full checklist on the Index.',
 };
 const rulesFor = kind => SYSTEM + '\n\n' + GUIDE[kind] + '\n\nOutput: one JSON object, {"title": "…", "summary": "…", "sections": [{"heading": "…", "paragraphs": ["…"]}]}.';
@@ -279,7 +336,11 @@ async function saveRewrite(post, d, { model, facts, cards } = {}) {
 // What to write next: the first item that's due (or of the asked-for kind) and not written yet.
 async function pick({ now = new Date(), kind = null, key = null } = {}) {
   if (kind && !LABEL[kind]) throw new Error('Unknown kind ' + kind);
-  const pool = (await candidates(now)).filter(c => key ? c.key === key : kind ? c.kind === kind : c.due);
+  const ch = characterOfKey(key);
+  const all = await candidates(now, { character: ch });
+  if (ch && !all.some(c => c.kind === 'character')) return { reason: 'No character ' + ch + ' on the Index.' };
+  if (ch) key = all.find(c => c.kind === 'character').key;              // character:<id> → today's spotlight
+  const pool = all.filter(c => key ? c.key === key : kind ? c.kind === kind : c.due);
   if (key && !pool.length) return { reason: key + ' isn’t among today’s candidates (sales: a character record of ' + money(RECORD_MIN) + '+ this week, or ' + money(SPOTLIGHT_MIN) + '+ in the last three days).' };
   const taken = await existing(pool.map(c => c.key));
   for (const c of pool) {
@@ -292,7 +353,8 @@ async function pick({ now = new Date(), kind = null, key = null } = {}) {
 }
 // The fresh fact sheet for one item, whether or not a post exists for it (refreshing a draft's facts).
 async function buildKey(key, now = new Date()) {
-  const c = (await candidates(now)).find(x => x.key === key);
+  const ch = characterOfKey(key);
+  const c = (await candidates(now, { character: ch })).find(x => ch ? x.kind === 'character' : x.key === key);
   const built = c && await c.build();
   return built ? { c: { kind: c.kind, key: c.key }, built } : null;
 }
@@ -307,5 +369,5 @@ module.exports = {
   LABEL, RECORD_MIN, SPOTLIGHT_MIN, rulesFor, pick, buildKey, candidates, getPost, saveDraft, saveRewrite, pendingRequests, finishRequest,
   tidyDraft: BT.tidyDraft, numberChecks: BT.numberChecks,
   // for tests
-  saleFacts, roundupFacts, justListedFacts, releaseFacts,
+  saleFacts, roundupFacts, justListedFacts, releaseFacts, characterFacts,
 };

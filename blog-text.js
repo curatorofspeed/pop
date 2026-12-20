@@ -76,7 +76,7 @@
     return [...new Set(bad)];
   }
 
-  const LABEL = { roundup: 'Weekly roundup', sale: 'Sale spotlight', just_listed: 'Just listed', release: 'New release' };
+  const LABEL = { roundup: 'Weekly roundup', sale: 'Sale spotlight', just_listed: 'Just listed', release: 'New release', character: 'Character spotlight' };
   const B = { LABEL, slugify, bodyToText, textToBody, tidy, tidyDraft, numbersIn, factValues, numberChecks };
   if (typeof module === 'object' && module.exports) module.exports = B; else root.POPBLOG = B;
 })(typeof window !== 'undefined' ? window : this);

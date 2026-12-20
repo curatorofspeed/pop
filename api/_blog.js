@@ -108,7 +108,8 @@ function page({ title, desc, canonical, ogType = 'website', ogImage = '', head =
   return SH.HEAD.replace(/%%([A-Z]+)%%/g, (m, k) => (k in fill ? fill[k] : m)) + '\n' + main + SH.FOOT.replace('%%SCRIPTS%%', '');
 }
 const ld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>\n`;
-const linkAttrs = c => c.ext ? ' target="_blank" rel="noopener sponsored"' : '';
+/* an outside link opens a new tab; it's marked sponsored unless the card says it isn't an affiliate link (aff: false) */
+const linkAttrs = c => c.ext ? ` target="_blank" rel="noopener${c.aff === false ? '' : ' sponsored'}"` : '';
 const isoOf = p => String(p.published_at || p.updated_at || p.created_at || '').slice(0, 10);
 
 function heroHtml(c) {
@@ -155,7 +156,7 @@ function renderPost(p, { preview = false, more = [] } = {}) {
 ${(p.body || []).map(s => (s.heading ? `    <h2>${esc(s.heading)}</h2>\n` : '') + (s.paragraphs || []).map(x => `    <p>${esc(x)}</p>`).join('\n')).join('\n')}
   </div>
   ${rest.length ? `<section class="cards" aria-labelledby="bl-cards"><h2 id="bl-cards">Cards in this story</h2><div class="cgrid">${rest.map(cardHtml).join('')}</div></section>` : ''}
-  ${cards.some(c => c.ext) ? '<p class="bl-fine">Links to eBay are affiliate links: Pop Card Index may earn a commission. Listing prices are asking prices or current bids when this was written.</p>' : ''}
+  ${cards.some(c => c.ext) ? '<p class="bl-fine">' + (cards.some(c => c.ext && c.aff !== false) ? 'Links to eBay are affiliate links: Pop Card Index may earn a commission. ' : '') + 'Listing prices are asking prices or current bids when this was written.</p>' : ''}
   <div data-nl-signup></div>
   ${more.length ? `<section class="bl-more" aria-labelledby="bl-more"><h2 id="bl-more">More from the blog</h2><div class="plist">${more.map(postCard).join('')}</div></section>` : ''}
 </article>`;
