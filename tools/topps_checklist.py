@@ -106,6 +106,21 @@ SETS = {
 }
 
 CODE = re.compile(r"^(\d{1,3}|[A-Z0-9]+(?:-[A-Z0-9&'.]+)+)$")
+MONEY = re.compile(r'^\$?\s*\d[\d,]*\.\d\d$')
+
+
+def price_row(r):
+    """a line of a price table in the PDF ("0 | $ | 512.00") passes for a card row: CODE takes "0" and a
+    multi-signer autograph repeats its code, so five such lines became a five-signer card "0" in the 2026 Sapphire
+    Triple Autographs. A card's text always has a letter (a number-named card like Pixar's "22" carries no amount)."""
+    f = [x.strip() for x in r['f']]
+    return not any(re.search(r'[A-Za-z]', x) for x in f) and any(re.fullmatch(r'[$\s]+', x) or MONEY.match(x) for x in f)
+
+
+def drop_price_rows(name, rows):
+    junk = [r for r in rows if price_row(r)]
+    if junk: print('   dropped price-table rows in', name + ':', ', '.join(r['no'] + ' ' + ' '.join(r['f']) for r in junk))
+    return [r for r in rows if not price_row(r)]
 ODDS = re.compile(r'^(?:\d[\d,]*:\d[\d,]*|-)$')
 SMALL = {'of', 'and', 'the', 'to', 'on', 'from', 'a', 'in', 'vs.'}
 SPECIAL = {'SUPERFRACTOR': 'SuperFractor', 'RAYWAVE': 'RayWave', 'DR.': 'Dr.', 'S2': 'S2', 'SP': 'SP', 'SSP': 'SSP',
@@ -259,7 +274,7 @@ def main():
     used, out_sections = set(), []
     for s in sections:
         label, kind, spec = cfg['sections'][s['key']]
-        cards, i, rows = [], 0, s['rows']
+        cards, i, rows = [], 0, drop_price_rows(s['key'], s['rows'])
         while i < len(rows):
             j = i + 1
             if kind == 'auto':

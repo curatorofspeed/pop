@@ -13,7 +13,7 @@ prints them there ("TEAL REFRACTOR /299"); nothing is inferred.
 import json, os, re, sys
 from pypdf import PdfReader
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from topps_checklist import CODE, title, card_from_rows, parallel_name, ROOT  # noqa: E402
+from topps_checklist import CODE, title, card_from_rows, parallel_name, ROOT, drop_price_rows  # noqa: E402
 
 ODD = re.compile(r'^(?:\d[\d,]*:\d[\d,]*|-|n/a|N/A|\d+ PER (?:BOX|PACK|CASE)|\d[\d,]* PER CASE)$', re.I)
 GROUPS = {'BASE': 'base', 'INSERT': 'insert', 'INSERTS': 'insert', 'AUTOGRAPH': 'auto', 'AUTOGRAPHS': 'auto',
@@ -300,7 +300,7 @@ def main():
     for s in secs:
         empty = [r['no'] for r in s['rows'] if not r['f']]
         if empty: print('   dropped rows with no text in', s['name'] + ':', ', '.join(empty))
-        cards, i, rows = [], 0, [r for r in s['rows'] if r['f']]
+        cards, i, rows = [], 0, drop_price_rows(s['name'], [r for r in s['rows'] if r['f']])
         while i < len(rows):
             j = i + 1
             while j < len(rows) and rows[j]['no'] == rows[i]['no']: j += 1

@@ -5218,40 +5218,6 @@
       }
      ],
      "debut": false
-    },
-    {
-     "no": "0",
-     "name": "0 / 0 / 0 / 0 / 0",
-     "sub": "$ / $ / $ / $ / $ $ $ $ $ $",
-     "extra": "512.00",
-     "signers": [
-      {
-       "name": "0",
-       "character": "$",
-       "extra": "512.00"
-      },
-      {
-       "name": "0",
-       "character": "$",
-       "extra": "280.00"
-      },
-      {
-       "name": "0",
-       "character": "$",
-       "extra": "275.00"
-      },
-      {
-       "name": "0",
-       "character": "$",
-       "extra": "45.00"
-      },
-      {
-       "name": "0",
-       "character": "$ $ $ $ $ $",
-       "extra": "40.00 - - - - -"
-      }
-     ],
-     "debut": false
     }
    ],
    "parallels": [
