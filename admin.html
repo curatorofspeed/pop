@@ -260,13 +260,13 @@ $i('blRewrite').onclick=()=>act('Rewrite',async()=>{
 });
 $i('blClose').onclick=()=>{ if(dirty&&!confirm('Discard your unsaved edits?')) return; cur=null; dirty=false; $i('blEd').hidden=true; paint(); };
 /* one-click sign-in from F1 Card Index's admin, which keeps the passphrase on this computer: its "Pop Card Index
-   blog" button opens this page (#from-f1) and hands the passphrase over, only from f1cardindex.com */
+   blog" button opens this page (?from=f1) and hands the passphrase over, only from f1cardindex.com */
 const F1=['https://www.f1cardindex.com','https://f1cardindex.com'];
 window.addEventListener('message',e=>{
   if(!F1.includes(e.origin)||!e.data||e.data.type!=='pop-admin-secret'||typeof e.data.secret!=='string') return;
   $i('secret').value=e.data.secret; $i('passForm').requestSubmit();
 });
-if(window.opener&&location.hash==='#from-f1'){
+if(window.opener&&new URLSearchParams(location.search).get('from')==='f1'){
   F1.forEach(o=>{ try{ window.opener.postMessage({type:'pop-admin-ready'},o); }catch(_){} });
   history.replaceState(null,'',location.pathname);
 }
