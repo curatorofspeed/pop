@@ -590,6 +590,9 @@ select,.field{font:inherit;color:var(--txt);background:var(--panel);border:1px s
 .msg[data-tone="ok"]{color:var(--up)}
 .msg[data-tone="err"]{color:var(--down)}
 .partner{display:flex;flex-direction:column;gap:12px}
+.partner[hidden]{display:none}
+.cta-row.solo{grid-template-columns:minmax(0,1fr)}
+.cta-row.solo .nl-form{max-width:560px}
 .partner h2{font-size:28px}
 .partner p{margin:0;color:var(--muted)}
 .partner .btn{align-self:flex-start;margin-top:auto}
@@ -906,7 +909,9 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
           <div class="drivers" id="findDrivers"></div>
         </section>
 
-        <div class="cta-row sec">
+        <!-- the Whatnot $25 partner offer is hidden (Dec 20 2026): to bring it back, take "hidden" off the
+             section.partner below and "solo" off this row -->
+        <div class="cta-row solo sec">
           <section class="card pad" aria-labelledby="h-nl">
             <p class="eyebrow">Free · The Weekly Index · Fridays</p>
             <h2 id="h-nl">Get the pop card market in your inbox</h2>
@@ -920,7 +925,7 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
             <p class="msg" id="nlMsg" role="status" aria-live="polite"></p>
             <p class="fine" style="margin-top:8px">One email a week. Unsubscribe any time. <a href="/newsletter">Read this week&rsquo;s issue</a> &middot; <a href="/privacy">Privacy</a></p>
           </section>
-          <section class="card pad partner" aria-labelledby="h-wn">
+          <section class="card pad partner" aria-labelledby="h-wn" hidden>
             <p class="eyebrow" style="margin:0">&#9670; Partner offer</p>
             <h2 id="h-wn">New to Whatnot? Get $25 to spend on pop cards</h2>
             <p>Live card breaks and auctions — Disney, Lorcana, Star Wars, Marvel and more.</p>
