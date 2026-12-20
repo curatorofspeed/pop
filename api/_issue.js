@@ -20,6 +20,7 @@
 
 const S = require('./_site');
 const { liveFeed } = require('./_live_feed');
+const BT = require('../blog-text.js');   // the blog's labels ("Character spotlight" …), as on /blog
 
 const SITE = 'https://www.popcardindex.com';
 const DAY = 864e5;
@@ -75,6 +76,26 @@ async function dbRows(D) {
     if (rows.length < 1000) break;
   }
   return out;
+}
+
+// the blog's posts from the 7 days before an issue, newest first, read the way /blog reads them
+// (rpc pop_blog_published with the site's public key)
+async function blogPosts(D, t0) {
+  const base = String(D.supabaseUrl || '').replace(/\/+$/, '');
+  if (!base || !D.supabaseAnonKey) return [];
+  const r = await fetch(base + '/rest/v1/rpc/pop_blog_published', {
+    method: 'POST', signal: AbortSignal.timeout(12000),
+    headers: { apikey: D.supabaseAnonKey, Authorization: 'Bearer ' + D.supabaseAnonKey, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ p_limit: 12 }),
+  });
+  if (!r.ok) return [];
+  const posts = await r.json();
+  const https = u => /^https:\/\/[^\s"'<>]+$/.test(String(u || '')) ? String(u) : '';
+  return (Array.isArray(posts) ? posts : [])
+    .filter(p => { const t = Date.parse(p.published_at || ''); return t >= t0 - 7 * DAY && t <= t0; })
+    .slice(0, 3)
+    .map(p => ({ slug: p.slug, kind: p.kind, title: p.title, summary: p.summary || '', at: p.published_at,
+      img: https(((Array.isArray(p.cards) ? p.cards : []).find(c => c && https(c.img)) || {}).img) }));
 }
 
 // index.html mergeTop10 + buildSales, on copies of the boards
@@ -164,10 +185,11 @@ async function buildIssue(opts = {}) {
                  watch: (r.watch || []).map(id => byId[id]).filter(Boolean).map(nameOf).slice(0, 4) }));
 
   const news = NEWS.filter(n => { const t = dayMs(n.date); return t <= t0 && t0 - t <= 10 * DAY; });
+  const blog = await blogPosts(D, t0).catch(() => []);
 
   return {
     weekKey: weekKey(now), at: now.toISOString(), since,
-    lead, leadLast, leadRecord, records: otherRecords, topSales, ending, releases, news,
+    lead, leadLast, leadRecord, records: otherRecords, topSales, ending, releases, news, blog,
     totals: { sales: week.length, volume: week.reduce((a, s) => a + s.price, 0), live: live.length },
     hasContent: !!(lead || ending.length || releases.length),
     // for the blog's fact sheets (tools/blog_core.js): the week, every sale on file, every record, the data
@@ -304,6 +326,20 @@ function renderIssue(issue, opts = {}) {
   </td></tr>`);
   }
 
+  // from the blog: this week's posts, each linking to /blog/<slug>
+  if ((issue.blog || []).length) parts.push(section('From the blog', 'This week’s stories on the Index.',
+    issue.blog.map(p => {
+      const href = page('/blog/' + encodeURIComponent(p.slug));
+      return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid ${C.line}"><tr>
+      <td width="60" valign="top" style="padding:12px 12px 12px 0">${thumb(p.img, { color: C.gold, abbr: 'PCI', name: 'PCI' }, href, 60)}</td>
+      <td valign="top" style="padding:12px 0">
+        <div style="font:500 10px/1.3 ${F.mono};letter-spacing:.12em;text-transform:uppercase;color:${C.muted}">${esc(BT.LABEL[p.kind] || 'Blog')} &middot; ${esc(fmtDay(String(p.at || '').slice(0, 10)))}</div>
+        <a href="${esc(href)}" class="rt" style="display:block;font:600 15px/1.35 ${F.body};color:${C.txt};text-decoration:none;margin-top:5px">${esc(p.title)}</a>
+        ${p.summary ? `<div style="font:400 13px/1.5 ${F.body};color:${C.muted};margin-top:4px">${esc(p.summary)}</div>` : ''}
+      </td>
+    </tr></table>`;
+    }).join('') + more(page('/blog'), 'All posts')));
+
   if (issue.records.length) parts.push(section('New records', 'Sales that beat everything on file for that character.',
     issue.records.map(r => row({ href: site('sale/' + r.s.id), img: photo(r.s), d: r.s.d, title: r.s.short,
       meta: `${saleMeta(r.s)}<br>Previous best ${money(r.prev)} &nbsp;${pct(r.pct)}`,
@@ -388,6 +424,7 @@ function renderText(issue) {
   const L = issue.lead;
   if (L) out.push(`SALE OF THE WEEK`, `${L.d.name}: ${L.short}`, `${money(L.price)} · ${[L.grade !== 'Raw' ? L.grade : '', L.source, fmtDay(L.date)].filter(Boolean).join(' · ')}`,
     ...(issue.leadRecord ? [`A new record for ${nameOf(L.d)}: the best sale on file before this week was ${money(issue.leadRecord.prev)}.`] : []), `${SITE}/#sale/${L.id}`, '');
+  if ((issue.blog || []).length) out.push('FROM THE BLOG', ...issue.blog.map(p => `${p.title} — ${SITE}/blog/${p.slug}`), '');
   if (issue.records.length) out.push('NEW RECORDS', ...issue.records.map(r => `${r.s.d.name}: ${r.s.short} — ${money(r.s.price)} (previous best ${money(r.prev)})`), '');
   if (issue.topSales.length) out.push('TOP SALES THIS WEEK', ...issue.topSales.map(s => `${s.d.name}: ${s.short} — ${money(s.price)}`), '');
   if (issue.ending.length) out.push('ENDING THIS WEEKEND', ...issue.ending.map(a => `${a.d.name}: ${a.short} — ${money(a.bid)} on ${a.source}`), `${SITE}/#auctions`, '');
