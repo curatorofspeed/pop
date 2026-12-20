@@ -357,7 +357,9 @@ a.media:hover img{transform:scale(1.03)}
 .rel-watch .chips.rel-more{-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}
 .rel-watch .chips::-webkit-scrollbar{display:none}
 .rel-watch .chip{padding:3px 10px;font-size:12px}
-.rel-go{grid-area:go;white-space:nowrap}
+.rel-go{grid-area:go;display:flex;flex-direction:column;align-items:stretch;gap:6px}
+.rel-go .btn{justify-content:center;white-space:nowrap;padding:9px 14px}
+.rel-aff{font:600 9.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:center}
 .rel-foot{grid-column:1/-1;margin:0}
 @media (max-width:760px){
   #raceCard.rel-next{grid-template-columns:minmax(0,1fr);grid-template-areas:"main" "watch" "go";gap:10px 14px;padding:14px 16px}
@@ -365,7 +367,8 @@ a.media:hover img{transform:scale(1.03)}
   .rel-art{width:68px;height:62px;align-self:center}
   .rel-main{align-self:center}
   #raceCard.rel-next .race-name{font-size:20px}
-  .rel-go{justify-self:start}
+  .rel-go{flex-direction:row;flex-wrap:wrap;align-items:center;justify-self:stretch}
+  .rel-aff{text-align:left}
 }
 .chips{display:flex;flex-wrap:wrap;gap:6px;max-width:100%}
 .chip{display:inline-flex;align-items:center;gap:7px;font:600 12px var(--sans);padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--txt);text-decoration:none;cursor:pointer;white-space:nowrap}
@@ -1734,10 +1737,14 @@ function renderRace(){
     '<h2 class="race-name" id="h-race">'+esc(r.name)+'</h2>'+
     '<p class="race-meta">'+esc([r.maker,r.range].filter(Boolean).join(' · '))+'</p>'+
     '</div>'+watchChips(r)+
-    (r.set?'<a class="btn rel-go" href="/sets/'+esc(r.set)+'" aria-label="'+esc('Full checklist: '+r.name)+'">Full checklist &rarr;</a>':'')+
+    '<div class="rel-go">'+(r.set?'<a class="btn" href="/sets/'+esc(r.set)+'" aria-label="'+esc('Full checklist: '+r.name)+'">Full checklist &rarr;</a>':'')+
+      '<a class="btn ghost" href="'+esc(relEbay(r))+'" target="_blank" rel="noopener sponsored" aria-label="'+esc('Shop '+r.name+' on eBay (opens eBay, affiliate link)')+'">Shop on eBay &#8599;</a>'+
+      '<span class="rel-aff">Affiliate link</span></div>'+
     (next?'':'<p class="race-meta rel-foot">Nothing newer on the calendar yet &mdash; <a href="#releases">see every release window</a>.</p>');
   relFade();
 }
+/* the release on eBay: boxes, cases and singles, through the eBay Partner Network (wrapEbay adds the campaign) */
+const relEbay=r=>wrapEbay('https://www.ebay.com/sch/i.html?_nkw='+encodeURIComponent(r.name)+'&_sacat=0&customid='+encodeURIComponent('home-release-'+(r.set||'next')));
 /* the characters row scrolls sideways when it runs out of room; only then does its end fade */
 function relFade(){ const x=$('#raceCard .rel-watch .chips'); if(x) x.classList.toggle('rel-more',x.scrollWidth>x.clientWidth+1); }
 let relT=0; window.addEventListener('resize',()=>{ clearTimeout(relT); relT=setTimeout(relFade,150); });
