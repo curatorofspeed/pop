@@ -29,6 +29,11 @@
   var yr = document.getElementById('yr');
   if (yr) yr.textContent = new Date().getFullYear();
 
+  /* "New" on the Blog links while a post is fresh (/blog-new.js) */
+  var bn = document.createElement('script');
+  bn.src = '/blog-new.js'; bn.async = true;
+  document.head.appendChild(bn);
+
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
 
   /* ---- the Weekly Index signup box ----
