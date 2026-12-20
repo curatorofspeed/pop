@@ -75,7 +75,7 @@ async function saleFacts(s, issue) {
   const last = issue.lastCopy(s);
   const rec = (issue.allRecords || []).find(r => r.s === s);
   // Goldin's price is what the buyer paid: the winning bid plus the buyer's premium (pop_sales keeps both)
-  const row = s.url ? ((await sb(`pop_sales?url=eq.${encodeURIComponent(s.url)}&select=price_original,buyer_premium&limit=1`).catch(() => [])) || [])[0] : null;
+  const row = s.url ? ((await sb(`pop_sales?url=eq.${encodeURIComponent(s.url)}&select=price_original,price_usd,buyer_premium&limit=1`).catch(() => [])) || [])[0] : null;
   const bp = row && +row.buyer_premium > 0 && +row.price_original > 0 ? Math.round(+row.buyer_premium * (+row.buyer_premium < 1 ? 100 : 1)) : 0;
   // the character's top sales on file: the homepage's own list (hand-entered records merged with the database)
   const tops = issue.sales.filter(x => x.d === s.d).slice(0, 15);
@@ -83,7 +83,9 @@ async function saleFacts(s, issue) {
   const facts = {
     article: 'sale',
     sale: { ...saleLine(s), fullTitle: clean(s.card),
-      ...(bp > 0 ? { priceIncludes: `the winning bid of ${money(row.price_original)} plus ${s.source}'s ${bp}% buyer's premium` } : {}) },
+      // a bid under $86.36 on a lot ending after 2024-06-22 paid Goldin's $19 minimum premium instead of the percentage
+      ...(bp > 0 ? { priceIncludes: `the winning bid of ${money(row.price_original)} plus ${s.source}'s ${
+        +row.price_original < 86.36 && Math.round(+row.price_usd) === Math.round(+row.price_original + 19) ? '$19 minimum' : bp + '%'} buyer's premium` } : {}) },
     franchise: s.d.team || undefined,
     newRecordForCharacter: rec ? { previousBestOnFile: money(rec.prev), above: '+' + rec.pct + '%' } : 'no',
     lastCopyOfThisCard: last ? { price: money(last.price), date: fmtDate(last.date), grade: last.grade || 'Raw', change: change(s.price, last.price) } : 'none on file',

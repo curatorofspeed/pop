@@ -162,12 +162,12 @@ def existing_sales(D):
     """Every sale the Index already has: the database's rows (read with the site's public key) and the curated
     records in index-data.js. A staged lot with the same link, or the same price within two days, is skipped."""
     rows = db_rows(D, "url,price_usd,sale_date")
-    urls = {x["url"] for x in rows if x.get("url")}
+    urls = {link_key(x["url"]) for x in rows if x.get("url")}
     # sales taken off the Index on purpose (duplicates, tools/data/removed_sales.json): never staged again
     removed = os.path.join(ROOT, "tools", "data", "removed_sales.json")
     if os.path.exists(removed):
         rec = json.load(open(removed, encoding="utf-8"))
-        urls |= set(rec.get("urls") or [])
+        urls |= {link_key(u) for u in rec.get("urls") or []}
         # some rows have no link (Fanatics gives none now and then): those are known by title and price
         urls |= {f"title:{(r.get('title') or '').strip().lower()}|{round(float(r['price_usd']), 2)}" for r in rec.get("db_rows") or []}
     seen = [(round(float(x["price_usd"])), x.get("sale_date") or "") for x in rows if x.get("price_usd") is not None]
@@ -175,7 +175,7 @@ def existing_sales(D):
         for e in d.get("top10") or []:
             seen.append((round(float(e.get("price") or 0)), e.get("date") or ""))
             if e.get("url"):
-                urls.add(e["url"])
+                urls.add(link_key(e["url"]))
     for f in D.get("feed") or []:
         seen.append((round(float(f.get("price") or 0)), f.get("date") or ""))
     return urls, seen
@@ -296,14 +296,26 @@ def curl_json(args, cache, key, offline):
     return data, False
 
 
-def paid_price(bid, premium):
-    """What the buyer paid at Goldin: the winning bid plus Goldin's buyer's premium, rounded half-up to the dollar
-    (the same rule as F1's radar, paid_price in f1_radar_worker.py). None when there's no positive premium."""
+GOLDIN_MIN_BP_FROM = "2024-06-22T00:00:00"   # Goldin auction lots ending after this pay at least $19 premium
+
+
+def paid_price(bid, premium, end=None, fixed=False):
+    """What the buyer paid at Goldin, as goldin.co shows it on the lot page (its calculateBuyersPremium): the winning
+    bid plus Goldin's buyer's premium -- and on auction lots ending after 2024-06-22 the premium is at least $19: a bid
+    under $86.36 pays bid + $19 (Goldin's own cut-off, whatever the lot's rate). Fixed Price lots have no minimum.
+    Rounded half-up to the dollar (the same rule as F1's radar, paid_price in f1_radar_worker.py). None when there's
+    no positive premium."""
     try:
         bp, bid = float(premium), float(bid)
     except (TypeError, ValueError):
         return None
-    return int(math.floor(bid * (100 + bp) / 100 + 0.5)) if bp > 0 and bid > 0 else None
+    if bp <= 0 or bid <= 0:
+        return None
+    e = str(end or "").strip().replace(" ", "T")
+    after = not e or (e[:19] > GOLDIN_MIN_BP_FROM if len(e) > 10 else e >= GOLDIN_MIN_BP_FROM[:10])
+    if not fixed and bid < 86.36 and after:
+        return int(math.floor(bid + 19 + 0.5))
+    return int(math.floor(bid * (100 + bp) / 100 + 0.5))
 
 
 def goldin(query, cache, offline, max_lots=600, cards_only=True):
@@ -329,7 +341,7 @@ def goldin(query, cache, offline, max_lots=600, cards_only=True):
             lid, img = l.get("lot_id"), l.get("primary_image_name")
             # sold prices are what the buyer paid (winning bid + buyer's premium), as on F1 since Dec 18 2026
             bid = float(l["current_price"])
-            paid = paid_price(bid, l.get("buyer_premium"))
+            paid = paid_price(bid, l.get("buyer_premium"), l.get("end_timestamp"), l.get("auction_type") == "Fixed_Price")
             out.append({"source": "goldin", "key": "goldin:" + l["meta_slug"], "title": (l.get("title") or "").strip(),
                         "price": paid if paid is not None else bid, "bid": bid if paid is not None else None,
                         "premium": float(l["buyer_premium"]) if paid is not None else None,
@@ -342,6 +354,30 @@ def goldin(query, cache, offline, max_lots=600, cards_only=True):
         if not cached:
             time.sleep(0.4)
     return out
+
+
+def fanatics_url(r):
+    """A Fanatics sales-history record -> its sale page, built the way sales-history.fanaticscollect.com links its own
+    rows: www.fanaticscollect.com/buy-now/<listingUuid> for marketplace sales (marketplaceSource 'bo'), /weekly/ or
+    /premier/<listingUuid> for auctions (pages show "SOLD <date> $<price>"). sales-history.fanaticscollect.com/item/<uuid>
+    (used until Dec 2026) now 404s. Legacy PWCC-era FIXED / MONTHLY / FLASH listings have no page left: None."""
+    uid, at = r.get("listingUuid"), (r.get("auctionType") or "").upper()
+    if not uid:
+        return None
+    if (r.get("marketplaceSource") or "").lower() == "bo":
+        return f"https://www.fanaticscollect.com/buy-now/{uid}"
+    if at in ("WEEKLY", "PREMIER"):
+        return f"https://www.fanaticscollect.com/{at.lower()}/{uid}"
+    return None
+
+
+FAN_LINK = re.compile(r"fanaticscollect\.com/(?:item|weekly|premier|buy-now)/([0-9a-f-]{36})", re.I)
+
+
+def link_key(u):
+    """One key per sale link: a Fanatics sale is its listing id, whichever link form it was stored under."""
+    m = FAN_LINK.search(u or "")
+    return "fanatics:" + m.group(1).lower() if m else u
 
 
 class Fanatics:
@@ -384,7 +420,7 @@ class Fanatics:
             sd = (r.get("soldDate") or "")[:10] or None
             uid = r.get("listingUuid")
             out.append({"source": "fanatics", "key": "fanatics:" + str(r.get("id")), "title": (r.get("title") or "").strip(),
-                        "price": price, "date": sd, "url": f"https://sales-history.fanaticscollect.com/item/{uid}" if uid else None,
+                        "price": price, "date": sd, "url": fanatics_url(r), "uid": uid,
                         "img": r.get("mediumImage1") or r.get("smallImage1") or r.get("thumbnailImage1"),
                         # the title's own grade first (the API's grade field is off now and then: "RAW 8", 9.6 for a 9.5)
                         "grade": (lambda t, g: g if g != "Raw" else grade_of(t, (r.get("gradingService") or "").strip() or None, r.get("grade")))(
@@ -435,7 +471,7 @@ def main():
         p = round(lot["price"])
         # already on the Index (database or curated records): it keeps its place in the character's top 10 below,
         # so a re-run doesn't fill the board with the next sales down, but it isn't staged again
-        already = lot["url"] in have_urls or f"title:{t.strip().lower()}|{round(lot['price'], 2)}" in have_urls or any(p == hp and lot["date"] and hd and same_day(lot["date"], hd) for hp, hd in have)
+        already = link_key(lot["url"]) in have_urls or (lot.get("uid") and "fanatics:" + lot["uid"].lower() in have_urls) or f"title:{t.strip().lower()}|{round(lot['price'], 2)}" in have_urls or any(p == hp and lot["date"] and hd and same_day(lot["date"], hd) for hp, hd in have)
         if JUNK.search(t) or COMIC.search(t):
             dropped["junk"] += 1
             continue

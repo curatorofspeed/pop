@@ -1594,8 +1594,14 @@ function loadDriverSales(id){
   return DRV_LOAD[id];
 }
 const allDriverSales=d=>driverSales(d).concat(DRV_EXTRA[d.id]||[]).sort((a,b)=>b.price-a.price);
+/* Fanatics sale links moved in Dec 2026 (sales-history.fanaticscollect.com/item/<uuid> 404s; the sale's page is
+   www.fanaticscollect.com/{weekly|premier|buy-now}/<uuid>). A sale's id hashes its link, so an id shared under the
+   old link still finds the sale, and renderSaleDetail forwards it to the current id (as on F1). */
+const oldFanUrl=u=>{const m=/^https:\/\/www\.fanaticscollect\.com\/(?:weekly|premier|buy-now)\/([0-9a-f-]{36})$/i.exec(u||'');return m?'https://sales-history.fanaticscollect.com/item/'+m[1]:'';};
+const oldSaleId=s=>{const o=oldFanUrl(s.url);return o?s.d.id+'-'+hash36(o):'';};
 function findSale(id){
-  return DATA.sales.find(s=>saleId(s)===id)||Object.values(DRV_EXTRA).reduce((hit,list)=>hit||list.find(s=>saleId(s)===id),null);
+  const hit=f=>DATA.sales.find(f)||Object.values(DRV_EXTRA).reduce((h,list)=>h||list.find(f),null);
+  return hit(s=>saleId(s)===id)||hit(s=>oldSaleId(s)===id);
 }
 function renderSaleDetail(id){
   const box=$('#sdBody');
@@ -1612,6 +1618,7 @@ function renderSaleDetail(id){
     document.title=(waiting?'Loading sale':'Sale not found')+' · Pop Card Index';
     return;
   }
+  if(saleId(s)!==id){location.replace('#sale/'+saleId(s));return;}   /* an old Fanatics link's id (oldSaleId) */
   const d=s.d, c=cardSpec(s), href=s.url?wrapEbay(s.url):'';
   const cl=D.checklistPages[d.id];
   const ln=lastName(d.name);
@@ -1645,7 +1652,9 @@ function renderSaleDetail(id){
   if(SB&&s.url&&/goldin/i.test(s.source||''))sbGet('/rest/v1/pop_sales?url=eq.'+encodeURIComponent(s.url)+'&select=price_original,buyer_premium&limit=1').then(rows=>{
     const r=rows&&rows[0], el=$('#sdBp'), bp=r&&+r.buyer_premium, bid=r&&+r.price_original;
     if(!el||currentSale!==id||!bp||!bid)return;
-    el.textContent='Includes Goldin\u2019s '+bp+'% buyer\u2019s premium \u00b7 winning bid '+money(bid);el.hidden=false;
+    /* lots ending after 2024-06-22 pay at least $19 premium (Goldin's calculateBuyersPremium: bids under $86.36) */
+    const min=bid<86.36&&Math.round(s.price)===Math.round(bid+19);
+    el.textContent='Includes Goldin\u2019s '+(min?'$19 minimum':bp+'%')+' buyer\u2019s premium \u00b7 winning bid '+money(bid);el.hidden=false;
   });
   fillSaleContext(s);
   refade(box);
