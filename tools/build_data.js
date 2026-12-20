@@ -162,7 +162,7 @@ if (missing.length) console.warn('checklist pages missing on disk: ' + missing.j
 
 const li = pairs => pairs.map(([u, label]) => `<li><a href="${u}">${label.replace(/&/g, '&amp;')}</a></li>`).join('');
 const views = [['#overview', 'Market overview'], ['#sales', 'Sales archive'], ['#ones', 'One of ones'], ['#autos', 'Autographs'],
-  ['#characters', 'Characters'], ['#checklists', 'Checklists'], ['#releases', 'Release calendar']];
+  ['#characters', 'Characters'], ['#checklists', 'Checklists'], ['#releases', 'Release calendar'], ['/blog', 'Blog']];
 const setLinks = out.setPages.map(slug => {
   const f = path.join(root, 'tools', 'data', 'sets', slug + '.json');
   return ['/sets/' + slug, (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).name : slug) + ' checklist'];

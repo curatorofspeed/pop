@@ -8,12 +8,18 @@
 //      the F1 Card Index project (api/pop-daily.js) reads this and creates the issue as a Resend broadcast.
 //
 //  Built fresh from the site's own data (api/_issue.js); the edge keeps it 10 minutes.
+//
+//  The blog rides on this function too (Vercel's free plan deploys at most 12): vercel.json sends
+//  /blog, /blog/<slug>, /blog/feed.xml, /blog/sitemap.xml here with ?blog=…, and /admin's preview
+//  (POST /api/blog-preview) with ?blog=preview — see api/_blog.js.
 // =============================================================================
 
 const N = require('./_issue');
 
 module.exports = async (req, res) => {
   const q = req.query || {};
+  if (q.blog === 'preview') return require('./_blog').handlePreview(req, res);
+  if (q.blog) return require('./_blog').handlePublic(req, res);
   const host = String((req.headers && req.headers.host) || '');
   // local preview reads the local data file; links in the issue always point at the live site
   const origin = /^(localhost|127\.0\.0\.1)(:\d+)?$/.test(host) ? 'http://' + host : N.SITE;

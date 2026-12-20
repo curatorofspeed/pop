@@ -19,9 +19,17 @@ function sendFile(res, file) {
 http.createServer(async (req, res) => {
   const url = new URL(req.url, `http://localhost:${PORT}`);
   let p = decodeURIComponent(url.pathname);
-  // vercel.json rewrites with a plain source path (e.g. /newsletter -> /api/newsletter)
-  const rw = (VERCEL.rewrites || []).find(r => r.source === p);
-  if (rw) { const to = new URL(rw.destination, url); p = to.pathname; to.searchParams.forEach((v, k) => url.searchParams.set(k, v)); }
+  // vercel.json rewrites: a plain source path (/newsletter -> /api/newsletter) or one with :params
+  // (/blog/:slug -> /api/newsletter?blog=post&slug=:slug); the first that matches wins, as on Vercel
+  for (const r of VERCEL.rewrites || []) {
+    const names = [], re = new RegExp('^' + r.source.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/:([a-z]+)/gi, (m, n) => { names.push(n); return '([^/]+)'; }) + '$');
+    const m = p.match(re);
+    if (!m) continue;
+    let dest = r.destination;
+    names.forEach((n, i) => { dest = dest.split(':' + n).join(encodeURIComponent(m[i + 1])); });
+    const to = new URL(dest, url); p = to.pathname; to.searchParams.forEach((v, k) => url.searchParams.set(k, v));
+    break;
+  }
   const fn = p.match(/^\/api\/([a-z0-9-]+)$/);
   if (fn) {
     const file = path.join(ROOT, 'api', fn[1] + '.js');
@@ -33,7 +41,13 @@ http.createServer(async (req, res) => {
       send(b) { res.end(typeof b === 'string' || Buffer.isBuffer(b) ? b : JSON.stringify(b)); },
       end(b) { res.end(b); },
     };
-    try { await require(file)({ method: req.method, query: Object.fromEntries(url.searchParams), headers: req.headers }, shim); }
+    /* a JSON body arrives parsed, as on Vercel */
+    let body;
+    if (req.method === 'POST') {
+      const raw = await new Promise(ok => { let d = ''; req.on('data', c => { d += c; }); req.on('end', () => ok(d)); });
+      try { body = JSON.parse(raw); } catch (e) { body = raw; }
+    }
+    try { await require(file)({ method: req.method, query: Object.fromEntries(url.searchParams), headers: req.headers, body }, shim); }
     catch (e) { res.statusCode = 500; res.end(String(e.stack || e)); }
     return;
   }

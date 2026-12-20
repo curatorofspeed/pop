@@ -13,6 +13,26 @@
     {
       "source": "/newsletter",
       "destination": "/api/newsletter"
+    },
+    {
+      "source": "/blog",
+      "destination": "/api/newsletter?blog=index"
+    },
+    {
+      "source": "/blog/feed.xml",
+      "destination": "/api/newsletter?blog=feed"
+    },
+    {
+      "source": "/blog/sitemap.xml",
+      "destination": "/api/newsletter?blog=sitemap"
+    },
+    {
+      "source": "/blog/:slug",
+      "destination": "/api/newsletter?blog=post&slug=:slug"
+    },
+    {
+      "source": "/api/blog-preview",
+      "destination": "/api/newsletter?blog=preview"
     }
   ]
 }

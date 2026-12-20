@@ -129,12 +129,12 @@ async function buildIssue(opts = {}) {
   const lead = week[0] || null;
 
   // the last copy of the same card sold before this one
-  let leadLast = null;
-  if (lead) {
-    const key = S.compKey(lead.d, lead.card);
-    if (key) leadLast = sales.filter(s => s.d === lead.d && s !== lead && s.url !== lead.url && isDay(s.date) && s.date.slice(0, 10) < lead.date.slice(0, 10) &&
-      S.compKey(s.d, s.card) === key).sort((a, b) => b.date.localeCompare(a.date))[0] || null;
-  }
+  const lastCopy = x => {
+    const key = x && isDay(x.date) && S.compKey(x.d, x.card);
+    return key ? sales.filter(s => s.d === x.d && s !== x && s.url !== x.url && isDay(s.date) && s.date.slice(0, 10) < x.date.slice(0, 10) &&
+      S.compKey(s.d, s.card) === key).sort((a, b) => b.date.localeCompare(a.date))[0] || null : null;
+  };
+  const leadLast = lead ? lastCopy(lead) : null;
 
   // records: a character's best sale this week beating everything on file before the week
   const records = [];
@@ -170,6 +170,8 @@ async function buildIssue(opts = {}) {
     lead, leadLast, leadRecord, records: otherRecords, topSales, ending, releases, news,
     totals: { sales: week.length, volume: week.reduce((a, s) => a + s.price, 0), live: live.length },
     hasContent: !!(lead || ending.length || releases.length),
+    // for the blog's fact sheets (tools/blog_core.js): the week, every sale on file, every record, the data
+    week, sales, byId, allRecords: records, lastCopy, D,
   };
 }
 
