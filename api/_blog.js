@@ -98,6 +98,18 @@ const CSS = `
   .blog .cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (prefers-reduced-motion:reduce){.blog .cc:hover{transform:none}}
+/* "From the blog" on a post: the homepage's row (index.html .bstrip), sized for the article column */
+.bl-row{margin:34px 0 8px}
+.bstrip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;list-style:none;margin:0;padding:2px 2px 6px}
+.bstrip>li{display:flex;min-width:0;scroll-snap-align:start}
+.bstrip a{flex:1;min-width:0;display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:start;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:inherit;text-decoration:none;transition:border-color .2s ease}
+.bstrip a:hover{border-color:var(--muted)}
+.bstrip a:hover b{color:var(--gold)}
+.bstrip-im{display:grid;place-items:center;width:64px;aspect-ratio:4/5;border-radius:8px;background:var(--panel2);overflow:hidden;font:700 13px var(--mono);color:var(--muted)}
+.bstrip-im img{width:100%;height:100%;object-fit:contain;padding:3px}
+.bstrip-k{display:block;font:600 10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.bstrip b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;line-height:1.35;font-weight:600}
+.bstrip-s{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:4px;font-size:12.5px;line-height:1.45;color:var(--muted)}
 `;
 
 const crumbsHtml = list => [['The Index', '/'], ...list].map(([t, h], i, a) =>
@@ -124,6 +136,16 @@ const postCard = (p, i = 9) => {
   const img = https(((p.cards || []).find(c => https(c.img)) || {}).img);
   return `<a class="pc" href="/blog/${esc(p.slug)}"><span class="im">${img ? `<img src="${esc(img)}" alt="" loading="${i < 3 ? 'eager' : 'lazy'}" decoding="async">` : '<span>PCI</span>'}</span>
   <span><span class="k">${esc(LABEL[p.kind] || 'Blog')} · ${esc(fmtDate(isoOf(p)))}</span><b>${esc(p.title)}</b><span class="s">${esc(p.summary)}</span></span></a>`;
+};
+
+/* one post in the "From the blog" row (the homepage's row, index.html loadBlogStrip) */
+const shortDay = iso => { const t = Date.parse(String(iso || '').slice(0, 10) + 'T00:00:00Z'); if (isNaN(t)) return '';
+  const o = { month: 'short', day: 'numeric', timeZone: 'UTC' }; if (new Date(t).getUTCFullYear() !== new Date().getUTCFullYear()) o.year = 'numeric';
+  return new Date(t).toLocaleDateString('en-US', o); };
+const rowItem = q => {
+  const img = https(((q.cards || []).find(c => https(c.img)) || {}).img);
+  return `<li><a href="/blog/${esc(q.slug)}"><span class="bstrip-im">${img ? `<img src="${esc(img)}" alt="" loading="lazy" decoding="async">` : 'PCI'}</span>` +
+    `<span><span class="bstrip-k">${esc(LABEL[q.kind] || 'Blog')} · ${esc(shortDay(isoOf(q)))}</span><b>${esc(q.title)}</b><span class="bstrip-s">${esc(q.summary || '')}</span></span></a></li>`;
 };
 
 function renderPost(p, { preview = false, more = [] } = {}) {
@@ -157,8 +179,8 @@ ${(p.body || []).map(s => (s.heading ? `    <h2>${esc(s.heading)}</h2>\n` : '') 
   </div>
   ${rest.length ? `<section class="cards" aria-labelledby="bl-cards"><h2 id="bl-cards">Cards in this story</h2><div class="cgrid">${rest.map(cardHtml).join('')}</div></section>` : ''}
   ${cards.some(c => c.ext) ? '<p class="bl-fine">' + (cards.some(c => c.ext && c.aff !== false) ? 'Links to eBay are affiliate links: Pop Card Index may earn a commission. ' : '') + 'Listing prices are asking prices or current bids when this was written.</p>' : ''}
+  ${more.length ? `<section class="bl-row" aria-labelledby="bl-more"><div class="sec-h"><h2 id="bl-more">From the blog</h2><a class="more" href="/blog">All posts &rarr;</a></div><ul class="bstrip" role="list">${more.map(rowItem).join('')}</ul></section>` : ''}
   <div data-nl-signup></div>
-  ${more.length ? `<section class="bl-more" aria-labelledby="bl-more"><h2 id="bl-more">More from the blog</h2><div class="plist">${more.map(postCard).join('')}</div></section>` : ''}
 </article>`;
   return page({ title: p.title + ' | Pop Card Index', desc: p.summary, canonical: url, ogType: 'article', ogImage: hero ? https(hero.img) : '',
     head, crumbs: crumbsHtml([['Blog', '/blog'], [p.title, '']]), main });
