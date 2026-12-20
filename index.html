@@ -342,6 +342,31 @@ a.media:hover img{transform:scale(1.03)}
 .race-name{font:800 34px/.92 var(--disp);text-transform:uppercase;letter-spacing:.5px;margin:12px 0 6px;text-wrap:balance}
 .race-meta{color:var(--muted);font-size:13px;margin:0 0 14px;max-width:70ch;text-wrap:pretty}
 .count-up{font:700 13px var(--mono);color:var(--up)}
+/* the overview's next-release card: box art, the release, a row of characters to watch, the checklist */
+#raceCard.rel-next{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"main go" "watch go";align-items:center;gap:8px 22px;padding:14px 20px}
+#raceCard.rel-next.has-art{grid-template-columns:116px minmax(0,1fr) auto;grid-template-areas:"art main go" "art watch go"}
+.rel-art{grid-area:art;display:block;width:116px;height:98px}
+.rel-art img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 8px 12px rgba(0,0,0,.22))}
+.rel-main{grid-area:main;min-width:0;align-self:end}
+.rel-top{display:flex;align-items:baseline;gap:12px;margin:0}
+#raceCard.rel-next .race-name{font-size:24px;line-height:1;margin:5px 0 3px}
+#raceCard.rel-next .race-meta{margin:0}
+.rel-watch{grid-area:watch;display:flex;align-items:center;gap:10px;min-width:0;align-self:start}
+.rel-watch .label{flex:0 0 auto}
+.rel-watch .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.rel-watch .chips.rel-more{-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}
+.rel-watch .chips::-webkit-scrollbar{display:none}
+.rel-watch .chip{padding:3px 10px;font-size:12px}
+.rel-go{grid-area:go;white-space:nowrap}
+.rel-foot{grid-column:1/-1;margin:0}
+@media (max-width:760px){
+  #raceCard.rel-next{grid-template-columns:minmax(0,1fr);grid-template-areas:"main" "watch" "go";gap:10px 14px;padding:14px 16px}
+  #raceCard.rel-next.has-art{grid-template-columns:68px minmax(0,1fr);grid-template-areas:"art main" "watch watch" "go go"}
+  .rel-art{width:68px;height:62px;align-self:center}
+  .rel-main{align-self:center}
+  #raceCard.rel-next .race-name{font-size:20px}
+  .rel-go{justify-self:start}
+}
 .chips{display:flex;flex-wrap:wrap;gap:6px;max-width:100%}
 .chip{display:inline-flex;align-items:center;gap:7px;font:600 12px var(--sans);padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--txt);text-decoration:none;cursor:pointer;white-space:nowrap}
 .chip .dot{width:7px;height:7px;border-radius:50%;background:var(--tc,var(--muted))}
@@ -1694,20 +1719,28 @@ const REL=(D.releases||[]).slice().sort((a,b)=>a.date.localeCompare(b.date));
 const relNext=()=>REL.find(r=>r.date>=TODAY);
 function watchChips(r){
   const w=(r.watch||[]).map(id=>byId[id]).filter(Boolean);
-  return w.length?'<p class="label" style="margin:0 0 8px">Characters to watch</p><div class="chips">'+w.map(d=>'<a class="chip" href="'+boardHref(d.id)+'" style="--tc:'+tc(d.color)+';--tct:'+tct(d.color)+'"><span class="dot"></span>'+esc(lastName(d.name))+'</a>').join('')+'</div>':'';
+  return w.length?'<div class="rel-watch"><span class="label">Watch</span><div class="chips" role="list" aria-label="Characters to watch">'+w.map(d=>'<a class="chip" role="listitem" href="'+boardHref(d.id)+'" style="--tc:'+tc(d.color)+';--tct:'+tct(d.color)+'"><span class="dot"></span>'+esc(lastName(d.name))+'</a>').join('')+'</div></div>':'';
 }
+/* a release with a set page has box art (img/sets/<slug>.webp, tools/data/set-boxes.js) */
+const SET_SLUGS=new Set(Array.isArray(D.setPages)?D.setPages:Object.keys(D.setPages||{}));
 function renderRace(){
   const box=$('#raceCard'), next=relNext(), r=next||REL[REL.length-1];
   $('#raceShop').hidden=!r;
   if(!r)return;
-  const n=daysTo(r.date);
-  box.innerHTML='<div class="sec-h" style="margin:0"><span class="label">'+(next?'Next release':'Latest release')+'</span><span class="count-up">'+(next?(n<=0?'Out today':'In '+n+' day'+(n===1?'':'s')):n>-60?'Out now':'Released')+'</span></div>'+
+  const n=daysTo(r.date), art=!!(r.set&&SET_SLUGS.has(r.set));
+  box.className='card rel-next'+(art?' has-art':'');
+  box.innerHTML=(art?'<a class="rel-art" href="/sets/'+esc(r.set)+'" tabindex="-1" aria-hidden="true"><img src="/img/sets/'+esc(r.set)+'.webp" alt="" decoding="async" onerror="var c=this.closest(\'.rel-next\');if(c)c.classList.remove(\'has-art\');this.parentNode.remove()"></a>':'')+
+    '<div class="rel-main"><p class="rel-top"><span class="label">'+(next?'Next release':'Latest release')+'</span><span class="count-up">'+(next?(n<=0?'Out today':'In '+n+' day'+(n===1?'':'s')):n>-60?'Out now':'Released')+'</span></p>'+
     '<h2 class="race-name" id="h-race">'+esc(r.name)+'</h2>'+
     '<p class="race-meta">'+esc([r.maker,r.range].filter(Boolean).join(' · '))+'</p>'+
-    watchChips(r)+
-    (r.set?'<div class="btn-row" style="margin-top:14px"><a class="btn" href="/sets/'+esc(r.set)+'">'+esc(r.short||r.name)+' checklist &rarr;</a></div>':'')+
-    (next?'':'<p class="race-meta" style="margin:12px 0 0">Nothing newer on the calendar yet &mdash; <a href="#releases">see every release window</a>.</p>');
+    '</div>'+watchChips(r)+
+    (r.set?'<a class="btn rel-go" href="/sets/'+esc(r.set)+'" aria-label="'+esc('Full checklist: '+r.name)+'">Full checklist &rarr;</a>':'')+
+    (next?'':'<p class="race-meta rel-foot">Nothing newer on the calendar yet &mdash; <a href="#releases">see every release window</a>.</p>');
+  relFade();
 }
+/* the characters row scrolls sideways when it runs out of room; only then does its end fade */
+function relFade(){ const x=$('#raceCard .rel-watch .chips'); if(x) x.classList.toggle('rel-more',x.scrollWidth>x.clientWidth+1); }
+let relT=0; window.addEventListener('resize',()=>{ clearTimeout(relT); relT=setTimeout(relFade,150); });
 /* ---------- franchises: combined value of each franchise's sales on file ---------- */
 function renderFranchises(){
   const by={};
