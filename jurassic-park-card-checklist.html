@@ -386,11 +386,19 @@ html[data-theme="tron"] .ck-app{--teal-tx:#5c9a5f}
 .rows{padding:0 10px 10px}
 .row{display:flex;align-items:center;gap:10px;padding:8px 6px;border-radius:8px;cursor:pointer}
 .row:hover{background:var(--panel2)}
-.row:focus-visible,.gr:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.row:has(.tick:focus-visible),.gr:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.row .tick:focus-visible{outline:none}
+@supports not selector(:has(*)){.row .tick:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:50%}}
 .row .sw{flex:0 0 auto;width:17px;height:17px;border-radius:5px;border:1px solid var(--line)}
 .row .nm{flex:1;min-width:0;font-size:13.5px;font-weight:500;color:var(--muted)}
 .row .ex{margin-left:6px;font:600 9px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .row .pr{min-width:44px;font:600 12px var(--mono);color:var(--muted);text-align:right;white-space:nowrap}
+/* the variation's eBay search (that exact card) */
+.row .go{flex:0 0 auto;display:inline-flex;align-items:center;min-height:28px;margin:-4px -2px -4px 0;padding:0 8px;border-radius:6px;font:600 11px var(--mono);letter-spacing:.02em;color:var(--muted);text-decoration:none;white-space:nowrap}
+.row .go:hover{color:var(--gold);background:color-mix(in srgb,var(--gold) 10%,transparent)}
+.row .go:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.ck-ebay{margin:0 0 10px;font-size:12px;color:var(--muted)}
+.ck-ebay b{font:600 11px var(--mono);color:var(--txt)}
 .row.own{background:color-mix(in srgb,var(--teal) 10%,transparent)}
 .row.own .nm{color:var(--txt);font-weight:700}
 .row.own .tick{color:var(--teal-tx)}
@@ -552,7 +560,8 @@ a.tv:hover{border-color:var(--gold)}
   </div>
   <p class="ck-count" id="ckCount" aria-live="polite"></p>
 </div>
-<div id="sets" data-tab="list"><section class="set open" data-set="Jurassic Park"><button class="sethead" type="button"><span class="caret">▶</span><span class="t"><span class="name">Jurassic Park</span><span class="meta">2023 · 3 variations</span></span><span class="cnt"><b>0</b>/3</span></button><div class="setbar"><i></i></div><div class="setbody"><div class="card"><div class="rainbow"><i style="background:linear-gradient(135deg,#1f2937,#6b7280)"></i><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i></div><div class="rows"><div class="row" data-k="Jurassic Park|Cast Autograph" data-kind="auto" data-txt="cast autograph jurassic park"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#1f2937,#6b7280)"></i><span class="nm">Cast Autograph<span class="ex">auto</span></span><span class="pr">—</span></div><div class="row" data-k="Jurassic Park|Film Cell Relic" data-kind="insert" data-txt="film cell relic jurassic park"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">Film Cell Relic<span class="ex">insert</span></span><span class="pr">/25</span></div><div class="row" data-k="Jurassic Park|Foil parallel" data-kind="parallel" data-txt="foil parallel jurassic park"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">Foil parallel</span><span class="pr">/50</span></div></div></div></div></section></div><!--/sets-->
+<p class="ck-ebay" data-tab="list"><b>eBay ↗</b> on a row searches eBay for that exact card. Affiliate links: we may earn a commission.</p>
+<div id="sets" data-tab="list"><section class="set open" data-set="Jurassic Park"><button class="sethead" type="button"><span class="caret">▶</span><span class="t"><span class="name">Jurassic Park</span><span class="meta">2023 · 3 variations</span></span><span class="cnt"><b>0</b>/3</span></button><div class="setbar"><i></i></div><div class="setbody"><div class="card"><div class="rainbow"><i style="background:linear-gradient(135deg,#1f2937,#6b7280)"></i><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><i style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i></div><div class="rows"><div class="row" data-k="Jurassic Park|Cast Autograph" data-kind="auto" data-txt="cast autograph jurassic park"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#1f2937,#6b7280)"></i><span class="nm">Cast Autograph<span class="ex">auto</span></span><span class="pr">—</span><a class="go" href="https://www.ebay.com/sch/i.html?_nkw=Jurassic%20Park%20Cast%20Autograph&amp;customid=cl-var&amp;mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339157397&amp;toolid=10001" target="_blank" rel="noopener sponsored" aria-label="Search eBay for Jurassic Park Cast Autograph">eBay<span aria-hidden="true"> ↗</span></a></div><div class="row" data-k="Jurassic Park|Film Cell Relic" data-kind="insert" data-txt="film cell relic jurassic park"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">Film Cell Relic<span class="ex">insert</span></span><span class="pr">/25</span><a class="go" href="https://www.ebay.com/sch/i.html?_nkw=Jurassic%20Park%20Film%20Cell%20Relic%20%2F25&amp;customid=cl-var&amp;mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339157397&amp;toolid=10001" target="_blank" rel="noopener sponsored" aria-label="Search eBay for Jurassic Park Film Cell Relic /25">eBay<span aria-hidden="true"> ↗</span></a></div><div class="row" data-k="Jurassic Park|Foil parallel" data-kind="parallel" data-txt="foil parallel jurassic park"><span class="tick">○</span><i class="sw" style="background:linear-gradient(135deg,#2a2e33,#4a5258)"></i><span class="nm">Foil parallel</span><span class="pr">/50</span><a class="go" href="https://www.ebay.com/sch/i.html?_nkw=Jurassic%20Park%20Foil%20%2F50&amp;customid=cl-var&amp;mkevt=1&amp;mkcid=1&amp;mkrid=711-53200-19255-0&amp;campid=5339157397&amp;toolid=10001" target="_blank" rel="noopener sponsored" aria-label="Search eBay for Jurassic Park Foil /50">eBay<span aria-hidden="true"> ↗</span></a></div></div></div></div></section></div><!--/sets-->
 <p class="empty" id="ckEmpty" data-tab="list" hidden></p>
 <div class="tools" data-tab="list">
   <button type="button" class="tb prime" id="tWant">Copy want list</button>
@@ -626,11 +635,17 @@ const runOf=el=>{const t=((el.querySelector('.pr')||{}).textContent||'').trim();
 const labelOf=el=>{const k=el.getAttribute('data-k')||'',i=k.indexOf('|');return i>-1?k.slice(i+1):k;};
 const setOf=el=>{const k=el.getAttribute('data-k')||'',i=k.indexOf('|');return i>-1?k.slice(0,i):'';};
 
-/* every row and grail card is a checkbox: click it, or Space / Enter */
-rows.concat(grs).forEach(el=>{
+/* a variation's tick is its checkbox (click anywhere on the row, or Space / Enter on the tick) — the row
+   also holds its eBay link, which can't sit inside a checkbox; a grail card is a checkbox as a whole */
+const box=el=>el.classList.contains('row')?el.querySelector('.tick'):el;
+rows.forEach(r=>{
+  const t=box(r);
+  t.setAttribute('role','checkbox');t.tabIndex=0;
+  t.setAttribute('aria-label',labelOf(r)+(runOf(r)?' '+(runOf(r)===1?'1/1':'/'+runOf(r)):'')+' — '+setOf(r));
+});
+grs.forEach(el=>{
   el.setAttribute('role','checkbox');el.tabIndex=0;
   el.setAttribute('aria-label',labelOf(el)+' — '+setOf(el));
-  const t=el.querySelector('.tick');if(t)t.setAttribute('aria-hidden','true');
 });
 secs.forEach(sec=>{const h=sec.querySelector('.sethead');if(h)h.setAttribute('aria-expanded',String(sec.classList.contains('open')));});
 
@@ -641,8 +656,8 @@ function paint(){
     rs.forEach((r,i)=>{
       const on=!!own[r.dataset.k];
       if(on){o++;const run=runOf(r);if(run)num++;if(run===1)one++;}
-      r.classList.toggle('own',on);r.setAttribute('aria-checked',String(on));
-      const t=r.querySelector('.tick');if(t)t.textContent=on?'\u25cf':'\u25cb';
+      r.classList.toggle('own',on);
+      const t=r.querySelector('.tick');if(t){t.setAttribute('aria-checked',String(on));t.textContent=on?'\u25cf':'\u25cb';}
       if(bows[i])bows[i].classList.toggle('on',on);
     });
     got+=o;
@@ -668,8 +683,8 @@ document.addEventListener('click',e=>{
   if(h){const sec=h.closest('.set');sec.classList.toggle('open');h.setAttribute('aria-expanded',String(sec.classList.contains('open')));}
 });
 document.addEventListener('keydown',e=>{
-  const el=e.target;if(!el.matches||!el.matches('#sets .row,#graillist .gr'))return;
-  if(e.key===' '||e.key==='Enter'){e.preventDefault();toggle(el);}
+  const el=e.target;if(!el.matches||!el.matches('#sets .row .tick,#graillist .gr'))return;
+  if(e.key===' '||e.key==='Enter'){e.preventDefault();toggle(el.closest('.row')||el);}
 });
 
 /* search + filters */

@@ -76,6 +76,56 @@ function eshop(d, campid) {
     tiles.map(([t, sub, u]) => `<a class="eshop-t" href="${h(u)}" target="_blank" rel="noopener sponsored"><b>${h(t)}</b><span>${h(sub)}</span><i aria-hidden="true">↗</i></a>`).join('') + `</div></div>`;
 }
 
+/* ---------- a variation's eBay search: that exact card ----------
+   Every checklist row ends in "eBay ↗": a search for its own card (set, character, card number, parallel,
+   print run), through the eBay Partner Network like every eBay link on the site. tools/build_sets.js builds
+   the query from the set data (rowQuery); the original pages' own rows get one from their label here
+   (handQuery). eBay reads ( ) , " * and a leading - as search operators, so a query keeps words, numbers,
+   / and & only — and an either-word group like (auto,autograph) the query asks for — a word already in it
+   isn't repeated (eBay matches words in any order) and "the", "and", "&", "of", "a" go (titles drop them).
+   No card numbers: many titles leave them out. */
+const FILLER_Q = new Set(['the', 'and', '&', 'of', 'a', 'an']);
+const ROW_TAG = 'cl-var';
+const decode = s => String(s == null ? '' : s).replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+function cleanQ(q) {
+  const seen = new Set(), out = [];
+  for (const w of decode(q).replace(/[\u2014\u2013]/g, ' ').split(/\s+/)) {
+    const t = /^\([a-z0-9]+(?:,[a-z0-9]+)+\)$/i.test(w) ? w : w.replace(/[()"*,#:]/g, '').replace(/^-+/, '');
+    if (!t || seen.has(t.toLowerCase()) || FILLER_Q.has(t.toLowerCase())) continue;
+    seen.add(t.toLowerCase()); out.push(t);
+  }
+  return out.join(' ');
+}
+/* the print run a search adds: "/50"; "1/1" unless the parallel's name already means one-of-one */
+const runQ = (name, oneOfOne, run) => oneOfOne ? (/superfractor|printing plate|padparadscha|\b1\/1\b/i.test(name) ? '' : '1/1') : run > 1 ? '/' + run : '';
+function goLink(query, campid) {
+  const q = cleanQ(query);
+  const url = 'https://www.ebay.com/sch/i.html?_nkw=' + encodeURIComponent(q) + '&customid=' + ROW_TAG +
+    (campid ? '&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=' + encodeURIComponent(campid) + '&toolid=10001' : '');
+  const said = q.replace(/\(([a-z0-9]+),[^)]*\)/gi, '$1');   /* "(auto,autograph)" is read as "auto" */
+  return `<a class="go" href="${h(url)}" target="_blank" rel="noopener sponsored" aria-label="${h('Search eBay for ' + said)}">eBay<span aria-hidden="true"> ↗</span></a>`;
+}
+/* an original page's row: its set (unless it's a placeholder like "Entertainment"), the character's name
+   when neither the set nor the label says it, the label without its card number and notes (a PSA population,
+   RC, a bare "Base", "parallel", "— Rookie"), and the print run unless the label has it */
+const VAGUE_SET = /^entertainment$/i;
+function handQuery(d, set, label, pr) {
+  const name = baseName(d.name), s = VAGUE_SET.test(decode(set)) ? '' : decode(set);
+  const lab = decode(label).replace(/(^|\s)#[\w-]+/g, '$1').replace(/\s*\((?:Pop \d+|RC)\)/gi, '').replace(/\s+[\u2014\u2013]\s+Rookie$/i, '').replace(/\s+Base$/i, '').replace(/\s+parallel\b/i, '');
+  const words = name.toLowerCase().split(/\s+/).filter(w => w.length > 2 && w !== 'the');
+  const named = words.some(w => (s + ' ' + lab).toLowerCase().indexOf(w) > -1);
+  const run = /(?:^|\s)\d*\/\w/.test(lab) ? '' : pr === '1/1' ? runQ(lab, true, 1) : /^\/(\d+)$/.test(pr) ? '/' + RegExp.$1 : '';
+  return [s, named ? '' : name, lab, run].join(' ');
+}
+/* rows without a search (the original pages' own rows) get one from their label */
+function addRowLinks(setsHtml, d, campid) {
+  return setsHtml.replace(/<div class="row" data-k="([^"]*)"([^>]*)>([\s\S]*?)<\/div>/g, (m, k, rest, inner) => {
+    if (inner.indexOf('class="go"') > -1) return m;
+    const i = k.indexOf('|'), pr = ((/<span class="pr">([^<]*)<\/span>/.exec(inner) || [])[1] || '').trim();
+    return '<div class="row" data-k="' + k + '"' + rest + '>' + inner + goLink(handQuery(d, i > -1 ? k.slice(0, i) : '', i > -1 ? k.slice(i + 1) : k, pr), campid) + '</div>';
+  });
+}
+
 /* ---------- the parts that come from the checklist itself ---------- */
 const between = (s, open, close) => { const a = s.indexOf(open), b = s.indexOf(close, a); if (a < 0 || b < 0) throw new Error('page part missing: ' + open); return [a + open.length, b]; };
 const replaceBetween = (s, open, close, html) => { const [a, b] = between(s, open, close); return s.slice(0, a) + html + s.slice(b); };
@@ -134,7 +184,7 @@ function render(d, slug, { sets = '', top = [], count = 0, campid = '' } = {}) {
     '{{NAME}}': full, '{{ID}}': h(d.id), '{{SLUG}}': h(slug),
     '{{GALLERY}}': T.charGallery(pics, who),
     '{{ESHOP}}': eshop(d, campid),
-    '{{SETS}}': sets,
+    '{{SETS}}': addRowLinks(sets, d, campid),
     '{{PULSE}}': h(pulse),
     '{{TOPVALUES}}': T.topValues(top, who) || '<p class="empty">Sales will show here once they’re logged.</p>'
   };
@@ -154,4 +204,4 @@ function render(d, slug, { sets = '', top = [], count = 0, campid = '' } = {}) {
   return finish(page);
 }
 
-module.exports = { render, finish, markedSets, HAND, SETS_OPEN, SETS_CLOSE, baseName, txLight, txDark };
+module.exports = { render, finish, markedSets, HAND, SETS_OPEN, SETS_CLOSE, baseName, txLight, txDark, goLink, runQ, cleanQ, handQuery };

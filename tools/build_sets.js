@@ -137,7 +137,44 @@ function cardHead(set, sec, c) {
     (c.debut ? '<span class="cardtag rc">Debut</span>' : '') + '<span class="cardtag">' + KIND_TAG[sec.kind] + '</span>' +
     '<a class="ebc" href="' + esc(ebayUrl(q, cat, 'cl-card')) + '" target="_blank" rel="noopener sponsored" aria-label="' + esc('Search eBay for ' + set.name + ' ' + name + ' ' + no) + '">\u2197</a></div>';
 }
-function checklistSection(set, cards) {
+/* a variation's eBay search (the row's "eBay ↗", tools/character-page.js goLink), in the words sellers put in
+   a title: the set's search name, the card, the parallel (Lorcana sellers write "Foil" for Cold Foil) and the
+   print run. The card: an autograph's signer ("auto" or "autograph"; two to four signers by surname, a book
+   card of five or more by its name); a base card's name (a Lorcana Enchanted, Epic or Iconic says so); an
+   insert's name without checklist filler ("Characters I", "Short Print", "Variations", "SP", "(Hobby Exclusive)")
+   and the character — the page's character's own name when the card's title is a description ("Darth Vader
+   Force Chokes Orson Krennic" is searched as Darth Vader).
+   No card number: 44% of the live eBay titles for these sets leave it out (Dec 2026), and set + card +
+   parallel + run already narrows a search to the card. eBay matches every word, so each is one sellers use. */
+const RARITY_Q = /^(?:enchanted|epics?|iconics?)$/i;
+const INSERT_FILLER = /\b(?:characters|short print|variations?|i{1,3}|s?sp)\b|\([^)]*exclusive\)/gi;
+/* a set's name as sellers title it, where it differs from the checklist's (checked against live eBay titles) */
+const SELLER_NAME = {
+  '2026-topps-chrome-marvel-comics': '2026 Topps Chrome Marvel',
+  '2022-marvel-metal-universe-spider-man': 'Marvel Metal Universe',   /* titled "2021 SkyBox" and "2022 Upper Deck" */
+  '2023-kakawow-phantom-disney-100': '2023 Kakawow Phantom Disney 100',
+  '2026-topps-chrome-star-wars-sapphire': '2026 Topps Chrome Star Wars Sapphire'
+};
+/* words as sellers write them: the checklist's "Galactic Grafitti" is "Galactic Graffiti", "Precious Metal Gems"
+   is PMG, a facsimile "Autographs" insert is an auto, and Disney's nine-word Toy Story 3 lava parallel is "Lava" */
+const SELLER_WORDS = [[/\bGrafitti\b/g, 'Graffiti'], [/\bPrecious Metal Gems\b/g, '(pmg,precious)'], [/\bAutographs\b/g, '(auto,autograph,autographs)'],
+  [/\bToy Story 3 15th Anniversary Red and Orange Incinerator Lava\b/g, 'Lava']];
+const surname = n => { const w = String(n).trim().split(/\s+/).filter(x => !/^(?:jr|sr|ii|iii|iv)\.?$/i.test(x)); return w[w.length - 1] || ''; };
+function rowQuery(set, sec, c, p, d) {
+  const setQ = SELLER_NAME[set.slug] || ebayQ(set);
+  const par = p.name === 'Base' ? '' : set.franchise === 'lorcana' ? p.name.replace(/^Cold Foil$/i, 'Foil') : p.name;
+  let card;
+  if (sec.kind === 'auto') {
+    const who = c.signers && c.signers.length ? c.signers.map(s => s.name) : String(c.name).split(/\s+\/\s+/);
+    card = who.length === 1 ? [who[0], '(auto,autograph)'] : who.length <= 4 ? who.map(surname).concat('(auto,autograph)') : [sec.name];
+  } else {
+    let name = c.name;
+    if (d && String(name).split(/\s+/).length > 4) { const re = matcher(d), m = re instanceof RegExp ? re.exec(name) : null; name = m ? m[0] : CP.baseName(d.name); }
+    card = sec.kind === 'base' ? [name, RARITY_Q.test(sec.name) ? sec.name.replace(/s$/i, '') : ''] : [sec.name.replace(INSERT_FILLER, ' '), name];
+  }
+  return SELLER_WORDS.reduce((q, [re, w]) => q.replace(re, w), [setQ].concat(card, [par, CP.runQ(p.name, p.oneOfOne, p.run)]).join(' '));
+}
+function checklistSection(set, cards, d) {
   const blocks = [];
   let n = 0;
   for (const { sec, c } of cards) {
@@ -149,7 +186,7 @@ function checklistSection(set, cards) {
       const txt = [label, sec.name, set.name, c.sub, c.extra].filter(Boolean).join(' ').toLowerCase();
       bows.push('<i style="background:' + sw + '"></i>');
       rows.push('<div class="row" data-k="' + esc(k) + '" data-kind="' + kind + '" data-txt="' + esc(txt) + '"><span class="tick">\u25cb</span><i class="sw" style="background:' + sw + '"></i>' +
-        '<span class="nm">' + esc(verLabel(p)) + '</span><span class="pr">' + pr + '</span></div>');
+        '<span class="nm">' + esc(verLabel(p)) + '</span><span class="pr">' + pr + '</span>' + CP.goLink(rowQuery(set, sec, c, p, d), EBAY_CAMPID) + '</div>');
       n++;
     }
     blocks.push('<div class="card">' + cardHead(set, sec, c) + '<div class="rainbow">' + bows.join('') + '</div><div class="rows">' + rows.join('') + '</div></div>');
@@ -164,7 +201,7 @@ function updateChecklist(file, sets) {
   let s = fs.readFileSync(file, 'utf8');
   if (s.indexOf(CP.SETS_OPEN) < 0) throw new Error(file + ': not in the checklist layout yet: run tools/build_character_pages.js first');
   s = s.replace(/<!--set:([a-z0-9-]+)-->[\s\S]*?<!--\/set:\1-->/g, '');
-  for (const { set, cards } of sets) s = s.replace(CP.SETS_OPEN, CP.SETS_OPEN + wrapMark(set.slug, checklistSection(set, cards)));
+  for (const { set, cards, d } of sets) s = s.replace(CP.SETS_OPEN, CP.SETS_OPEN + wrapMark(set.slug, checklistSection(set, cards, d)));
   const r = CP.finish(s);
   fs.writeFileSync(file, r.html);
   return r;
@@ -785,7 +822,7 @@ const perPage = {};
 for (const set of sets) for (const x of charactersIn(set)) {
   const cl = D.checklistPages[x.d.id];
   if (!cl) { console.warn('no checklist page for ' + x.d.id); continue; }
-  (perPage[cl] || (perPage[cl] = [])).push({ set, cards: x.cards });
+  (perPage[cl] || (perPage[cl] = [])).push({ set, cards: x.cards, d: x.d });
 }
 /* pages that once had a set section but no longer match still get cleaned */
 for (const cl of Object.values(D.checklistPages)) {
