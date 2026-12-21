@@ -561,6 +561,180 @@
    "cards": 1
   }
  ],
+ "1993-skybox-marvel-universe": [
+  {
+   "id": "spiderman",
+   "cards": 9
+  },
+  {
+   "id": "wolverine",
+   "cards": 6
+  },
+  {
+   "id": "venom",
+   "cards": 5
+  },
+  {
+   "id": "hulk",
+   "cards": 4
+  },
+  {
+   "id": "thor",
+   "cards": 3
+  },
+  {
+   "id": "deadpool",
+   "cards": 2
+  },
+  {
+   "id": "beast-marvel",
+   "cards": 2
+  },
+  {
+   "id": "captain-america",
+   "cards": 2
+  },
+  {
+   "id": "carnage",
+   "cards": 2
+  },
+  {
+   "id": "daredevil",
+   "cards": 2
+  },
+  {
+   "id": "doctor-doom",
+   "cards": 2
+  },
+  {
+   "id": "doctor-strange",
+   "cards": 2
+  },
+  {
+   "id": "loki",
+   "cards": 2
+  },
+  {
+   "id": "nightcrawler",
+   "cards": 2
+  },
+  {
+   "id": "sabretooth",
+   "cards": 2
+  },
+  {
+   "id": "silver-surfer",
+   "cards": 2
+  },
+  {
+   "id": "war-machine",
+   "cards": 2
+  },
+  {
+   "id": "cyclops",
+   "cards": 1
+  },
+  {
+   "id": "falcon",
+   "cards": 1
+  },
+  {
+   "id": "galactus",
+   "cards": 1
+  },
+  {
+   "id": "gambit",
+   "cards": 1
+  },
+  {
+   "id": "hobgoblin",
+   "cards": 1
+  },
+  {
+   "id": "human-torch",
+   "cards": 1
+  },
+  {
+   "id": "invisible-woman",
+   "cards": 1
+  },
+  {
+   "id": "iron-fist",
+   "cards": 1
+  },
+  {
+   "id": "iron-man",
+   "cards": 1
+  },
+  {
+   "id": "juggernaut",
+   "cards": 1
+  },
+  {
+   "id": "kingpin",
+   "cards": 1
+  },
+  {
+   "id": "luke-cage",
+   "cards": 1
+  },
+  {
+   "id": "magneto",
+   "cards": 1
+  },
+  {
+   "id": "mister-fantastic",
+   "cards": 1
+  },
+  {
+   "id": "mister-sinister",
+   "cards": 1
+  },
+  {
+   "id": "moon-knight",
+   "cards": 1
+  },
+  {
+   "id": "nova",
+   "cards": 1
+  },
+  {
+   "id": "psylocke",
+   "cards": 1
+  },
+  {
+   "id": "rhino",
+   "cards": 1
+  },
+  {
+   "id": "scarlet-witch",
+   "cards": 1
+  },
+  {
+   "id": "she-hulk",
+   "cards": 1
+  },
+  {
+   "id": "silver-sable",
+   "cards": 1
+  },
+  {
+   "id": "spider-man-2099",
+   "cards": 1
+  },
+  {
+   "id": "spider-woman",
+   "cards": 1
+  },
+  {
+   "id": "thanos",
+   "cards": 1
+  },
+  {
+   "id": "the-thing",
+   "cards": 1
+  }
+ ],
  "2022-marvel-metal-universe-spider-man": [
   {
    "id": "spiderman",

@@ -14,5 +14,6 @@
  "disney-lorcana-whispers-in-the-well": { "all": ["lorcana", "whispers in the well"], "none": [] },
  "1990-impel-marvel-universe": { "year": "1990", "all": ["marvel universe"], "none": ["preview", "promo"] },
  "1991-impel-marvel-universe": { "year": "1991", "all": ["marvel universe"], "none": ["preview", "promo", "toy biz"] },
- "1992-impel-marvel-universe": { "year": "1992", "all": ["marvel universe"], "none": ["preview", "promo", "masterpieces"] }
+ "1992-impel-marvel-universe": { "year": "1992", "all": ["marvel universe"], "none": ["preview", "promo", "masterpieces"] },
+ "1993-skybox-marvel-universe": { "year": "1993", "all": ["marvel universe"], "none": ["preview", "promo", "masterpieces"] }
 }

@@ -39,7 +39,7 @@ const ALIASES = { spiderman: ['Peter Parker'], wolverine: ['Logan'], 'darth-maul
   'mister-fantastic': ['Mr. Fantastic'], 'mister-sinister': ['Mr. Sinister'], 'doctor-doom': ['Dr. Doom'] };   /* 1992 Impel #33, #135, #78 */
 /* a different person under the character's name: not their card */
 const EXCLUDE = { spiderman: /Spider-Man 2099/i, venom: /Anti-Venom|She-Venom|Kid Venom|Agent Venom/i, wolverine: /Laura Kinney|X-23/i,
-  deadpool: /Lady Deadpool|Deadpool 2099/i, 'the-thing': /Man-Thing|Wild Thing/i };
+  deadpool: /Lady Deadpool|Deadpool 2099/i, 'the-thing': /Man-Thing|Wild Thing/i, vulture: /Vulture 2099/i };
 const rx = w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 function matcher(d) {
   const words = [baseName(d.name)].concat(ALIASES[d.id] || []);
@@ -83,7 +83,8 @@ const oddsN = p => {
    implied plain version when the odds sheet only lists its parallels */
 function versions(sec) {
   const ps = sec.parallels.slice().sort((a, b) => oddsN(a) - oddsN(b));
-  if (sec.kind !== 'auto' && !ps.some(p => p.name === 'Base')) ps.unshift({ name: 'Base', odds: {}, only: '', oneOfOne: false, implied: true });
+  /* noBase: every copy is one of the listed versions (1993 SkyBox's hologram comes only in a red, green or blue tint) */
+  if (sec.kind !== 'auto' && !sec.noBase && !ps.some(p => p.name === 'Base')) ps.unshift({ name: 'Base', odds: {}, only: '', oneOfOne: false, implied: true });
   const b = ps.findIndex(p => p.name === 'Base');
   if (b > 0) ps.unshift(ps.splice(b, 1)[0]);
   return ps;
@@ -161,12 +162,14 @@ const SELLER_NAME = {
   '2026-topps-chrome-star-wars-sapphire': '2026 Topps Chrome Star Wars Sapphire',
   '1990-impel-marvel-universe': '1990 Marvel Universe',   /* "1990 MARVEL UNIVERSE #2 SPIDER-MAN": not every title says Impel */
   '1991-impel-marvel-universe': '1991 Marvel Universe',   /* 6 of 8 live 1991 titles leave out Impel */
-  '1992-impel-marvel-universe': '1992 Marvel Universe'
+  '1992-impel-marvel-universe': '1992 Marvel Universe',
+  '1993-skybox-marvel-universe': '1993 Marvel Universe'   /* "1993 MARVEL UNIVERSE 3-D HOLOGRAMS #H-IV": half the titles leave out SkyBox */
 };
 /* words as sellers write them: the checklist's "Galactic Grafitti" is "Galactic Graffiti", "Precious Metal Gems"
    is PMG, a facsimile "Autographs" insert is an auto, and Disney's nine-word Toy Story 3 lava parallel is "Lava" */
 const SELLER_WORDS = [[/\bGrafitti\b/g, 'Graffiti'], [/\bPrecious Metal Gems\b/g, '(pmg,precious)'], [/\bAutographs\b/g, '(auto,autograph,autographs)'],
-  [/\bHolograms\b/g, '(hologram,holograms,holo)'],
+  /* holograms are titled "Hologram", "Holograms" or "Holo", and 1993's as "3-D" or "3D"; a tint as its colour; "Red Foil" singular */
+  [/(?:\b3-D )?\bHolograms?\b/g, '(hologram,holograms,holo)'], [/\b(Red|Green|Blue) Tint\b/g, '$1'], [/\bFoils\b/g, 'foil'],
   [/\bToy Story 3 15th Anniversary Red and Orange Incinerator Lava\b/g, 'Lava']];
 const surname = n => { const w = String(n).trim().split(/\s+/).filter(x => !/^(?:jr|sr|ii|iii|iv)\.?$/i.test(x)); return w[w.length - 1] || ''; };
 function rowQuery(set, sec, c, p, d) {

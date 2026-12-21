@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Impel's Marvel Universe sets -> tools/data/sets/<slug>.json, from PriceCharting.
+"""Impel's (and, from 1993, SkyBox's) Marvel Universe sets -> tools/data/sets/<slug>.json, from PriceCharting.
 
     python3 -I tools/impel_marvel_universe.py            (every set below)
     python3 -I tools/impel_marvel_universe.py <slug>     (one)
@@ -25,6 +25,12 @@ lists for each series:
                     boundary: Super Heroes 1-70, Team-Ups 71-100, Super-Villains 101-140, Rookies 141-149, Cosmic
                     Beings 150-160, Origins 161-170, Teams 171-183, Wars 184-191, Milestones 192-199, Checklist 200;
                     holograms H-1 to H-5 (on PriceCharting, Wikipedia and Marvel Database alike).
+  1993 (Series IV, SkyBox, 180 cards; PriceCharting's names agree with Marvel Database's numbered gallery on
+                    every card but its typo "Nighthawk" for #27 Darkhawk): Super Heroes & Super-Villains 1-117
+                    (PriceCharting marks each card one or the other, mixed through the nine-card pictures), Alien
+                    Races 118-126, Rookies 127-135, Unsolved Mysteries 136-144, Famous Battles 145-179, Checklist
+                    180. Inserts: nine red-foil Marvel 2099 cards (numbered 1-9 like the base set's first nine) and
+                    the H-IV Spider-Man vs. Venom 3-D hologram, which comes in a red, green or blue tint (Wikipedia).
 """
 import html, json, os, re, subprocess, sys
 
@@ -75,6 +81,29 @@ SETS = {
                       'checked against Wikipedia, Marvel Database and the Index\u2019s sales of its numbered cards. Impel published no '
                       'checklist that survives online, and no pack odds.',
     },
+    '1993-skybox-marvel-universe': {
+        'console': 'marvel-1993-universe', 'name': '1993 SkyBox Marvel Universe', 'short': 'Marvel Universe 1993', 'year': '1993',
+        'maker': 'SkyBox', 'count': 180,
+        'sections': [('Super Heroes & Super-Villains', 1, 117), ('Alien Races', 118, 126), ('Rookies', 127, 135),
+                     ('Unsolved Mysteries', 136, 144), ('Famous Battles', 145, 179), ('Checklist', 180, 180)],
+        'sub': {},
+        'holograms': None,
+        # PriceCharting rows of the inserts: "Doom 2099 #1" ... "Tiger Wylde 2099 #9", "Spider-Man vs. Venom #H-IV"
+        'side': r'2099\s*#|#\s*H-[IVX]+$',
+        'inserts': [
+            {'name': 'Marvel 2099 Red Foils', 'cards': [('1', 'Doom 2099'), ('2', 'Vulture 2099'), ('3', 'Ravage 2099'), ('4', 'Fearmaster'),
+                                                        ('5', 'Spider-Man 2099'), ('6', 'Punisher 2099'), ('7', 'Specialist'), ('8', 'Dethstryk'),
+                                                        ('9', 'Tiger Wylde')]},
+            {'name': '3-D Hologram', 'cards': [('H-IV', 'Spider-Man vs. Venom')], 'parallels': ['Red Tint', 'Green Tint', 'Blue Tint'], 'noBase': True},
+        ],
+        'about': 'The fourth Marvel Universe series, by SkyBox: 180 cards whose first 135 join up into nine-card pictures \u2014 heroes and '
+                 'villains, nine alien races and nine rookies \u2014 then nine Unsolved Mysteries (Wolverine\u2019s origin, the face of Doctor '
+                 'Doom), 35 Famous Battles and the checklist. The chase: nine red-foil Marvel 2099 cards and a 3-D Spider-Man vs. Venom '
+                 'hologram in a red, green or the scarce blue tint, about one in 180 packs.',
+        'sourceNote': 'Card list and subsets from PriceCharting\u2019s price guide for the set (its notes name each card\u2019s subset), checked '
+                      'against Marvel Database\u2019s numbered card gallery; the 2099 foils and the hologram\u2019s tints and odds from Wikipedia. '
+                      'SkyBox\u2019s own checklist doesn\u2019t survive online.',
+    },
 }
 
 
@@ -93,22 +122,30 @@ def fetch(url):
 
 
 def build(slug, cfg):
-    cards = {}
+    cards, side = {}, {}
     for page in fetch(PC + cfg['console']):
         for m in re.finditer(r'<td class="title"[^>]*>\s*<a href="[^"]*">([^<]*)</a>', page):
             t = html.unescape(m.group(1)).strip()
             if re.search(SKIP, t): continue
-            mm = re.fullmatch(r'(.*?)\s*#\s*(MH\d|H-\d|\d{1,3})', t)
+            mm = re.fullmatch(r'(.*?)\s*#\s*(MH\d|H-\d|H-[IVX]+|\d{1,3})', t)
             if not mm: sys.exit(f'{slug}: unparsed row: {t}')
             name, no = mm.group(1).replace('[Hologram]', '').strip(), mm.group(2)
+            if cfg.get('side') and re.search(cfg['side'], t):   # an insert card: checked against cfg['inserts'] below
+                side[no] = name
+                continue
             if no in cards and cards[no] != FIX.get(name, name): sys.exit(f'{slug}: two names for #{no}: {cards[no]} / {name}')
             cards[no] = FIX.get(name, name)
     holos = cfg['hologramNos'] if cfg['holograms'] == 'pricecharting' else []
+    key = lambda x: re.sub(r'[^a-z]', '', x.lower().replace('2099', '').replace('tyger', 'tiger'))
+    for ins in cfg.get('inserts', []):   # every insert card PriceCharting lists, under the name the sources agree on
+        for no, name in ins['cards']:
+            if no not in side or key(side.pop(no)) != key(name): sys.exit(f'{slug}: {ins["name"]} #{no} {name}: not on PriceCharting as that')
+    if side: sys.exit(f'{slug}: PriceCharting insert rows not in the config: {side}')
     n = cfg.get('count', 162)
     want = [str(i) for i in range(1, n + 1)] + holos
     missing, extra = [n for n in want if n not in cards], [n for n in cards if n not in want]
     if missing or extra: sys.exit(f'{slug}: card list incomplete: missing {missing}, unexpected {extra}')
-    if cfg['holograms'] != 'pricecharting':
+    if cfg['holograms'] and cfg['holograms'] != 'pricecharting':
         for no, name in cfg['holograms']: cards[no] = name
 
     def card(no):
@@ -119,10 +156,17 @@ def build(slug, cfg):
         return {'no': no, 'name': name, 'sub': sub, 'extra': '', 'debut': False}
     sections = [{'key': n, 'name': n, 'kind': 'base', 'cards': [card(str(i)) for i in range(a, b + 1)], 'parallels': []} for n, a, b in cfg['sections']]
     assert sum(len(s['cards']) for s in sections) == n, f'{slug}: sections must cover 1-{n}'
-    hnos = holos or [no for no, _ in cfg['holograms']]
-    sections.append({'key': 'Holograms', 'name': 'Holograms', 'kind': 'insert', 'cards': [card(n) for n in hnos], 'parallels': []})
+    if cfg['holograms']:
+        hnos = holos or [no for no, _ in cfg['holograms']]
+        sections.append({'key': 'Holograms', 'name': 'Holograms', 'kind': 'insert', 'cards': [card(n) for n in hnos], 'parallels': []})
+    for ins in cfg.get('inserts', []):
+        sec = {'key': ins['name'], 'name': ins['name'], 'kind': 'insert',
+               'cards': [{'no': no, 'name': name, 'sub': '', 'extra': '', 'debut': False} for no, name in ins['cards']],
+               'parallels': [{'name': p, 'odds': {}, 'only': '', 'oneOfOne': False} for p in ins.get('parallels', [])]}
+        if ins.get('noBase'): sec['noBase'] = True   # every copy is one of the tints: no plain version
+        sections.append(sec)
     data = {
-        'slug': slug, 'name': cfg['name'], 'short': cfg['short'], 'maker': 'Impel',
+        'slug': slug, 'name': cfg['name'], 'short': cfg['short'], 'maker': cfg.get('maker', 'Impel'),
         'franchise': 'marvel', 'franchises': ['marvel'],
         'release': cfg['year'] + '-01-01', 'releaseText': cfg['year'],   # the year is certain, the month isn't: pages show the year
         'page': PC + cfg['console'], 'pageLabel': 'PriceCharting card list', 'checklist': '', 'odds': '', 'channels': ['Packs'],
