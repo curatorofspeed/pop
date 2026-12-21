@@ -1,306 +1,1218 @@
 {
- "22-card-checklist.html": {},
- "adam-warlock-card-checklist.html": {},
- "admiral-ackbar-card-checklist.html": {},
- "agatha-harkness-card-checklist.html": {},
- "ahsoka-tano-card-checklist.html": {},
- "aladdin-card-checklist.html": {},
- "alberto-scorfano-card-checklist.html": {},
- "alice-card-checklist.html": {},
- "america-chavez-card-checklist.html": {},
- "anakin-skywalker-card-checklist.html": {},
- "ant-man-card-checklist.html": {},
- "ariel-card-checklist.html": {},
- "asajj-ventress-card-checklist.html": {},
- "bail-organa-card-checklist.html": {},
- "baloo-card-checklist.html": {},
- "bambi-card-checklist.html": {},
- "baron-zemo-card-checklist.html": {},
- "baylan-skoll-card-checklist.html": {},
- "baymax-card-checklist.html": {},
- "bb-8-card-checklist.html": {},
- "beast-disney-card-checklist.html": {},
- "beast-marvel-card-checklist.html": {},
- "belle-card-checklist.html": {},
- "benjamin-clawhauser-card-checklist.html": {},
- "bix-caleen-card-checklist.html": {},
- "black-bolt-card-checklist.html": {},
- "black-cat-card-checklist.html": {},
- "black-panther-card-checklist.html": {},
- "black-widow-card-checklist.html": {},
- "blade-card-checklist.html": {},
- "bo-katan-kryze-card-checklist.html": {},
- "boba-fett-card-checklist.html": {},
- "bossk-card-checklist.html": {},
- "bruce-lee-card-checklist.html": {},
- "bullseye-card-checklist.html": {},
- "buzz-lightyear-card-checklist.html": {},
- "buzz-lightyear-lorcana-card-checklist.html": {},
- "c-3po-card-checklist.html": {},
- "cad-bane-card-checklist.html": {},
- "captain-america-card-checklist.html": {},
- "captain-hook-card-checklist.html": {},
- "captain-marvel-card-checklist.html": {},
- "captain-phasma-card-checklist.html": {},
- "captain-silvo-card-checklist.html": {},
- "captain-typho-card-checklist.html": {},
- "carl-fredricksen-card-checklist.html": {},
- "carnage-card-checklist.html": {},
- "cassian-andor-card-checklist.html": {},
- "chameleon-card-checklist.html": {},
- "cheshire-cat-card-checklist.html": {},
- "chewbacca-card-checklist.html": {},
- "chirrut-imwe-card-checklist.html": {},
- "chopper-card-checklist.html": {},
- "cinderella-card-checklist.html": {},
- "cinta-kaz-card-checklist.html": {},
- "clea-card-checklist.html": {},
- "clone-captain-rex-card-checklist.html": {},
- "cobb-vanth-card-checklist.html": {},
- "colonel-ward-card-checklist.html": {},
- "colossus-card-checklist.html": {},
- "count-dooku-card-checklist.html": {},
- "cyclops-card-checklist.html": {},
- "d-o-card-checklist.html": {},
- "daisy-duck-card-checklist.html": {},
- "daredevil-card-checklist.html": {},
- "darth-maul-card-checklist.html": {},
- "darth-vader-card-checklist.html": {},
- "deadpool-card-checklist.html": {},
- "dedra-meero-card-checklist.html": {},
- "doctor-doom-card-checklist.html": {},
- "doctor-octopus-card-checklist.html": {},
- "doctor-strange-card-checklist.html": {},
- "domino-card-checklist.html": {},
- "donald-duck-card-checklist.html": {},
- "drash-card-checklist.html": {},
- "dryden-vos-card-checklist.html": {},
- "dumbo-card-checklist.html": {},
- "eedy-karn-card-checklist.html": {},
- "eeyore-card-checklist.html": {},
- "electro-card-checklist.html": {},
- "elektra-card-checklist.html": {},
- "elsa-card-checklist.html": {},
- "elsa-lorcana-card-checklist.html": {},
- "embo-card-checklist.html": {},
- "emperor-palpatine-card-checklist.html": {},
- "eve-card-checklist.html": {},
- "ezra-bridger-card-checklist.html": {},
- "falcon-card-checklist.html": {},
- "fennec-shand-card-checklist.html": {},
- "finn-card-checklist.html": {},
- "flash-card-checklist.html": {},
- "galactus-card-checklist.html": {},
- "gambit-card-checklist.html": {},
- "gamora-card-checklist.html": {},
- "general-grievous-card-checklist.html": {},
- "general-hux-card-checklist.html": {},
- "general-pryde-card-checklist.html": {},
- "ghost-spider-card-checklist.html": {},
- "goofy-card-checklist.html": {},
- "grand-admiral-thrawn-card-checklist.html": {},
- "grandmaster-card-checklist.html": {},
- "greef-karga-card-checklist.html": {},
- "green-goblin-card-checklist.html": {},
- "grogu-card-checklist.html": {},
- "groot-card-checklist.html": {},
- "hamm-card-checklist.html": {},
- "han-solo-card-checklist.html": {},
- "happy-hogan-card-checklist.html": {},
- "harry-potter-card-checklist.html": {},
- "hawkeye-card-checklist.html": {},
- "hera-syndulla-card-checklist.html": {},
- "hiro-hamada-card-checklist.html": {},
- "hobgoblin-card-checklist.html": {},
- "hulk-card-checklist.html": {},
- "human-torch-card-checklist.html": {},
- "ig-88-card-checklist.html": {},
- "ikaris-card-checklist.html": {},
- "index.html": {},
- "invisible-woman-card-checklist.html": {},
- "iron-fist-card-checklist.html": {},
- "iron-man-card-checklist.html": {},
- "ironheart-card-checklist.html": {},
- "jabba-the-hutt-card-checklist.html": {},
- "jack-jack-parr-card-checklist.html": {},
- "jar-jar-binks-card-checklist.html": {},
- "jawa-card-checklist.html": {},
- "jessica-jones-card-checklist.html": {},
- "jessie-card-checklist.html": {},
- "jiminy-cricket-card-checklist.html": {},
- "jod-na-nawood-card-checklist.html": {},
- "joe-gardner-card-checklist.html": {},
- "joy-card-checklist.html": {},
- "judy-hopps-card-checklist.html": {},
- "juggernaut-card-checklist.html": {},
- "jurassic-park-card-checklist.html": {},
- "jyn-erso-card-checklist.html": {},
- "k-2so-card-checklist.html": {},
- "kanan-jarrus-card-checklist.html": {},
- "kate-bishop-card-checklist.html": {},
- "kaydel-connix-card-checklist.html": {},
- "kingpin-card-checklist.html": {},
- "kleya-marki-card-checklist.html": {},
- "knull-card-checklist.html": {},
- "koska-reeves-card-checklist.html": {},
- "kylo-ren-card-checklist.html": {},
- "l3-37-card-checklist.html": {},
- "lady-card-checklist.html": {},
- "lady-tremaine-card-checklist.html": {},
- "lando-calrissian-card-checklist.html": {},
- "leia-organa-card-checklist.html": {},
- "li-shang-card-checklist.html": {},
- "lightning-mcqueen-card-checklist.html": {},
- "lizard-card-checklist.html": {},
- "loki-card-checklist.html": {},
- "lord-of-the-rings-card-checklist.html": {},
- "luca-paguro-card-checklist.html": {},
- "luke-cage-card-checklist.html": {},
- "luke-skywalker-card-checklist.html": {},
- "luthen-rael-card-checklist.html": {},
- "mace-windu-card-checklist.html": {},
- "magneto-card-checklist.html": {},
- "maleficent-card-checklist.html": {},
- "maleficent-lorcana-card-checklist.html": {},
- "man-thing-card-checklist.html": {},
- "mantis-card-checklist.html": {},
- "marilyn-monroe-card-checklist.html": {},
- "maz-kanata-card-checklist.html": {},
- "mephisto-card-checklist.html": {},
- "mickey-mouse-card-checklist.html": {},
- "mickey-mouse-lorcana-card-checklist.html": {},
- "miguel-card-checklist.html": {},
- "mike-wazowski-card-checklist.html": {},
- "miles-morales-card-checklist.html": {},
- "minnie-mouse-card-checklist.html": {},
- "mister-fantastic-card-checklist.html": {},
- "mister-sinister-card-checklist.html": {},
- "moana-card-checklist.html": {},
- "modok-card-checklist.html": {},
- "moff-gideon-card-checklist.html": {},
- "mon-mothma-card-checklist.html": {},
- "moon-knight-card-checklist.html": {},
- "morgan-elsbeth-card-checklist.html": {},
- "mowgli-card-checklist.html": {},
- "ms-marvel-card-checklist.html": {},
- "mufasa-card-checklist.html": {},
- "mysterio-card-checklist.html": {},
- "mystique-card-checklist.html": {},
- "neel-card-checklist.html": {},
- "nemo-card-checklist.html": {},
- "nick-fury-card-checklist.html": {},
- "nick-wilde-card-checklist.html": {},
- "nightcrawler-card-checklist.html": {},
- "nova-card-checklist.html": {},
- "obi-wan-kenobi-card-checklist.html": {},
- "olaf-card-checklist.html": {},
- "padme-amidala-card-checklist.html": {},
- "peter-pan-card-checklist.html": {},
- "piglet-card-checklist.html": {},
- "pinocchio-card-checklist.html": {},
- "pluto-card-checklist.html": {},
- "pocahontas-card-checklist.html": {},
- "poe-dameron-card-checklist.html": {},
- "porg-card-checklist.html": {},
- "prince-charming-card-checklist.html": {},
- "prince-phillip-card-checklist.html": {},
- "privacy.html": {},
- "professor-x-card-checklist.html": {},
- "psylocke-card-checklist.html": {},
- "pumbaa-card-checklist.html": {},
- "qira-card-checklist.html": {},
- "qui-gon-jinn-card-checklist.html": {},
- "r2-d2-card-checklist.html": {},
- "rapunzel-card-checklist.html": {},
- "raya-card-checklist.html": {},
- "remy-card-checklist.html": {},
- "rex-card-checklist.html": {},
- "rey-card-checklist.html": {},
- "rhino-card-checklist.html": {},
- "rose-tico-card-checklist.html": {},
- "russell-card-checklist.html": {},
- "sabine-wren-card-checklist.html": {},
- "sabretooth-card-checklist.html": {},
- "sadness-card-checklist.html": {},
- "savage-opress-card-checklist.html": {},
- "saw-gerrera-card-checklist.html": {},
- "scarlet-spider-card-checklist.html": {},
- "scarlet-witch-card-checklist.html": {},
- "scorpion-card-checklist.html": {},
- "scream-card-checklist.html": {},
- "sentry-card-checklist.html": {},
- "sets/1990-impel-marvel-universe.html": {},
- "sets/1991-impel-marvel-universe.html": {},
- "sets/1992-impel-marvel-universe.html": {},
- "sets/1993-skybox-marvel-universe.html": {},
- "sets/2022-marvel-metal-universe-spider-man.html": {},
- "sets/2023-kakawow-phantom-disney-100.html": {},
- "sets/2025-topps-chrome-deadpool.html": {},
- "sets/2025-topps-chrome-disney.html": {},
- "sets/2025-topps-chrome-star-wars.html": {},
- "sets/2026-topps-chrome-marvel-comics.html": {},
- "sets/2026-topps-chrome-marvel-studios.html": {},
- "sets/2026-topps-chrome-star-wars-sapphire.html": {},
- "sets/2026-topps-star-wars-masterwork.html": {},
- "sets/disney-lorcana-fabled.html": {},
- "sets/disney-lorcana-reign-of-jafar.html": {},
- "sets/disney-lorcana-whispers-in-the-well.html": {},
- "sets/index.html": {},
- "shang-chi-card-checklist.html": {},
- "she-hulk-card-checklist.html": {},
- "shin-hati-card-checklist.html": {},
- "shocker-card-checklist.html": {},
- "silk-card-checklist.html": {},
- "silver-sable-card-checklist.html": {},
- "silver-surfer-card-checklist.html": {},
- "simba-card-checklist.html": {},
- "sisu-card-checklist.html": {},
- "slinky-dog-card-checklist.html": {},
- "sm-33-card-checklist.html": {},
- "sp-dr-card-checklist.html": {},
- "spider-man-2099-card-checklist.html": {},
- "spider-man-card-checklist.html": {},
- "spider-man-noir-card-checklist.html": {},
- "spider-punk-card-checklist.html": {},
- "spider-woman-card-checklist.html": {},
- "star-lord-card-checklist.html": {},
- "stitch-card-checklist.html": {},
- "stitch-lorcana-card-checklist.html": {},
- "supreme-leader-snoke-card-checklist.html": {},
- "sven-card-checklist.html": {},
- "taskmaster-card-checklist.html": {},
- "thanos-card-checklist.html": {},
- "the-armorer-card-checklist.html": {},
- "the-grand-inquisitor-card-checklist.html": {},
- "the-mandalorian-card-checklist.html": {},
- "the-stranger-card-checklist.html": {},
- "the-thing-card-checklist.html": {},
- "the-white-rabbit-card-checklist.html": {},
- "thor-card-checklist.html": {},
- "tigger-card-checklist.html": {},
- "timon-card-checklist.html": {},
- "tinker-bell-card-checklist.html": {},
- "tombstone-card-checklist.html": {},
- "toxin-card-checklist.html": {},
- "tramp-card-checklist.html": {},
- "ultron-card-checklist.html": {},
- "ursula-card-checklist.html": {},
- "vel-sartha-card-checklist.html": {},
- "venom-card-checklist.html": {},
- "violet-parr-card-checklist.html": {},
- "vision-card-checklist.html": {},
- "vulture-card-checklist.html": {},
- "war-machine-card-checklist.html": {},
- "white-tiger-card-checklist.html": {},
- "wiccan-card-checklist.html": {},
- "winnie-the-pooh-card-checklist.html": {},
- "winter-soldier-card-checklist.html": {},
- "wolverine-card-checklist.html": {},
- "woody-card-checklist.html": {},
- "wreck-it-ralph-card-checklist.html": {},
- "x-23-card-checklist.html": {},
- "yoda-card-checklist.html": {},
- "zam-wesell-card-checklist.html": {},
- "zeb-orrelios-card-checklist.html": {},
- "zorii-bliss-card-checklist.html": {}
+ "22-card-checklist.html": {
+  "h": "377cf0223db098c9",
+  "d": "2026-12-20"
+ },
+ "adam-warlock-card-checklist.html": {
+  "h": "26b9c0d219b8a2eb",
+  "d": "2026-12-20"
+ },
+ "admiral-ackbar-card-checklist.html": {
+  "h": "d4742bc117dadb9b",
+  "d": "2026-12-20"
+ },
+ "agatha-harkness-card-checklist.html": {
+  "h": "f084197c62158731",
+  "d": "2026-12-20"
+ },
+ "ahsoka-tano-card-checklist.html": {
+  "h": "d4501647a60e8f2b",
+  "d": "2026-12-20"
+ },
+ "aladdin-card-checklist.html": {
+  "h": "c2bfdc947ab0c650",
+  "d": "2026-12-20"
+ },
+ "alberto-scorfano-card-checklist.html": {
+  "h": "ff52ba554d74c8c6",
+  "d": "2026-12-20"
+ },
+ "alice-card-checklist.html": {
+  "h": "08af18a346194f50",
+  "d": "2026-12-20"
+ },
+ "america-chavez-card-checklist.html": {
+  "h": "b01893b7c03b4946",
+  "d": "2026-12-20"
+ },
+ "anakin-skywalker-card-checklist.html": {
+  "h": "6d3c0bba59c6d1e8",
+  "d": "2026-12-20"
+ },
+ "ant-man-card-checklist.html": {
+  "h": "1ef71d83c9375ec9",
+  "d": "2026-12-20"
+ },
+ "ariel-card-checklist.html": {
+  "h": "2726de09486c6e90",
+  "d": "2026-12-20"
+ },
+ "asajj-ventress-card-checklist.html": {
+  "h": "7619644945338128",
+  "d": "2026-12-20"
+ },
+ "bail-organa-card-checklist.html": {
+  "h": "978ace54afd80146",
+  "d": "2026-12-20"
+ },
+ "baloo-card-checklist.html": {
+  "h": "70313e0edbd52944",
+  "d": "2026-12-20"
+ },
+ "bambi-card-checklist.html": {
+  "h": "1009bea6d4f09b1a",
+  "d": "2026-12-20"
+ },
+ "baron-zemo-card-checklist.html": {
+  "h": "0684e677100aa5a6",
+  "d": "2026-12-20"
+ },
+ "baylan-skoll-card-checklist.html": {
+  "h": "7917ac8f4764a464",
+  "d": "2026-12-20"
+ },
+ "baymax-card-checklist.html": {
+  "h": "9f9ba0e1fb40435c",
+  "d": "2026-12-20"
+ },
+ "bb-8-card-checklist.html": {
+  "h": "9faa9976ced4396e",
+  "d": "2026-12-20"
+ },
+ "beast-disney-card-checklist.html": {
+  "h": "a45d2cc1a3f8403a",
+  "d": "2026-12-20"
+ },
+ "beast-marvel-card-checklist.html": {
+  "h": "3237e30b5139c801",
+  "d": "2026-12-20"
+ },
+ "belle-card-checklist.html": {
+  "h": "6db9ef4f788f6ad4",
+  "d": "2026-12-20"
+ },
+ "benjamin-clawhauser-card-checklist.html": {
+  "h": "eb267771c60b7ad6",
+  "d": "2026-12-20"
+ },
+ "bix-caleen-card-checklist.html": {
+  "h": "7b242eb123b399e5",
+  "d": "2026-12-20"
+ },
+ "black-bolt-card-checklist.html": {
+  "h": "f91ba1ce1073e7e2",
+  "d": "2026-12-20"
+ },
+ "black-cat-card-checklist.html": {
+  "h": "65d5bbac50274d8b",
+  "d": "2026-12-20"
+ },
+ "black-panther-card-checklist.html": {
+  "h": "dada78bd9ac7cf10",
+  "d": "2026-12-20"
+ },
+ "black-widow-card-checklist.html": {
+  "h": "4c0854d31d0f20c4",
+  "d": "2026-12-20"
+ },
+ "blade-card-checklist.html": {
+  "h": "1b2a000b531b2621",
+  "d": "2026-12-20"
+ },
+ "bo-katan-kryze-card-checklist.html": {
+  "h": "a9b6243e7bde260c",
+  "d": "2026-12-20"
+ },
+ "boba-fett-card-checklist.html": {
+  "h": "9e70d47d25875fe7",
+  "d": "2026-12-20"
+ },
+ "bossk-card-checklist.html": {
+  "h": "004a5bed7be9d6c6",
+  "d": "2026-12-20"
+ },
+ "bruce-lee-card-checklist.html": {
+  "h": "56d06630364f0d2d",
+  "d": "2026-12-20"
+ },
+ "bullseye-card-checklist.html": {
+  "h": "2fcdf5efa4ca80e4",
+  "d": "2026-12-20"
+ },
+ "buzz-lightyear-card-checklist.html": {
+  "h": "89e1bc38e8dac3f4",
+  "d": "2026-12-20"
+ },
+ "buzz-lightyear-lorcana-card-checklist.html": {
+  "h": "0f8ad6a3b4dc206b",
+  "d": "2026-12-20"
+ },
+ "c-3po-card-checklist.html": {
+  "h": "cd039b47c9426871",
+  "d": "2026-12-20"
+ },
+ "cad-bane-card-checklist.html": {
+  "h": "bb80fd4b6464ba53",
+  "d": "2026-12-20"
+ },
+ "captain-america-card-checklist.html": {
+  "h": "29afdb9716a53453",
+  "d": "2026-12-20"
+ },
+ "captain-hook-card-checklist.html": {
+  "h": "1657b142e266ad75",
+  "d": "2026-12-20"
+ },
+ "captain-marvel-card-checklist.html": {
+  "h": "65f99430173a9411",
+  "d": "2026-12-20"
+ },
+ "captain-phasma-card-checklist.html": {
+  "h": "63672db1c58beaa0",
+  "d": "2026-12-20"
+ },
+ "captain-silvo-card-checklist.html": {
+  "h": "80f1c7ad3a83a55d",
+  "d": "2026-12-20"
+ },
+ "captain-typho-card-checklist.html": {
+  "h": "fddec684c323ba23",
+  "d": "2026-12-20"
+ },
+ "carl-fredricksen-card-checklist.html": {
+  "h": "19fd7d32eb4f8d6c",
+  "d": "2026-12-20"
+ },
+ "carnage-card-checklist.html": {
+  "h": "e0ee344e0f246037",
+  "d": "2026-12-20"
+ },
+ "cassian-andor-card-checklist.html": {
+  "h": "e999a02b9075a655",
+  "d": "2026-12-20"
+ },
+ "chameleon-card-checklist.html": {
+  "h": "96f21032931dd82f",
+  "d": "2026-12-20"
+ },
+ "cheshire-cat-card-checklist.html": {
+  "h": "559b9c25882ad20d",
+  "d": "2026-12-20"
+ },
+ "chewbacca-card-checklist.html": {
+  "h": "48c075ca12c94edb",
+  "d": "2026-12-20"
+ },
+ "chirrut-imwe-card-checklist.html": {
+  "h": "c648e8c9bcfa66ea",
+  "d": "2026-12-20"
+ },
+ "chopper-card-checklist.html": {
+  "h": "9eb6890ac89cc805",
+  "d": "2026-12-20"
+ },
+ "cinderella-card-checklist.html": {
+  "h": "10a8d8cc666ae8cf",
+  "d": "2026-12-20"
+ },
+ "cinta-kaz-card-checklist.html": {
+  "h": "6add0d6271b19afb",
+  "d": "2026-12-20"
+ },
+ "clea-card-checklist.html": {
+  "h": "653266689caf0238",
+  "d": "2026-12-20"
+ },
+ "clone-captain-rex-card-checklist.html": {
+  "h": "5ee70fd746b83834",
+  "d": "2026-12-20"
+ },
+ "cobb-vanth-card-checklist.html": {
+  "h": "17b71daa06b1e2f7",
+  "d": "2026-12-20"
+ },
+ "colonel-ward-card-checklist.html": {
+  "h": "f517333bae81d831",
+  "d": "2026-12-20"
+ },
+ "colossus-card-checklist.html": {
+  "h": "0ff7c59727169cf0",
+  "d": "2026-12-20"
+ },
+ "count-dooku-card-checklist.html": {
+  "h": "961bb87b03937899",
+  "d": "2026-12-20"
+ },
+ "cyclops-card-checklist.html": {
+  "h": "c1d2125946c63cad",
+  "d": "2026-12-20"
+ },
+ "d-o-card-checklist.html": {
+  "h": "099cce587e12eebc",
+  "d": "2026-12-20"
+ },
+ "daisy-duck-card-checklist.html": {
+  "h": "2d5523a33d5edadb",
+  "d": "2026-12-20"
+ },
+ "daredevil-card-checklist.html": {
+  "h": "305ab163fe63740a",
+  "d": "2026-12-20"
+ },
+ "darth-maul-card-checklist.html": {
+  "h": "0dc2905d6700f253",
+  "d": "2026-12-20"
+ },
+ "darth-vader-card-checklist.html": {
+  "h": "a44dbc360ec282cf",
+  "d": "2026-12-20"
+ },
+ "deadpool-card-checklist.html": {
+  "h": "f8ec26de5b105921",
+  "d": "2026-12-20"
+ },
+ "dedra-meero-card-checklist.html": {
+  "h": "3548f1e32e1a18fd",
+  "d": "2026-12-20"
+ },
+ "doctor-doom-card-checklist.html": {
+  "h": "2294b544a06859d6",
+  "d": "2026-12-20"
+ },
+ "doctor-octopus-card-checklist.html": {
+  "h": "5ae0ab06db67b915",
+  "d": "2026-12-20"
+ },
+ "doctor-strange-card-checklist.html": {
+  "h": "c43cd35829eb8774",
+  "d": "2026-12-20"
+ },
+ "domino-card-checklist.html": {
+  "h": "4288738094c50dde",
+  "d": "2026-12-20"
+ },
+ "donald-duck-card-checklist.html": {
+  "h": "ff3cc4f125667fc7",
+  "d": "2026-12-20"
+ },
+ "drash-card-checklist.html": {
+  "h": "7e8c10225df63bc6",
+  "d": "2026-12-20"
+ },
+ "dryden-vos-card-checklist.html": {
+  "h": "91013dd6f45bd444",
+  "d": "2026-12-20"
+ },
+ "dumbo-card-checklist.html": {
+  "h": "f7954aa8c1efe2f4",
+  "d": "2026-12-20"
+ },
+ "eedy-karn-card-checklist.html": {
+  "h": "f0817e0c723e74f5",
+  "d": "2026-12-20"
+ },
+ "eeyore-card-checklist.html": {
+  "h": "f1c297a69297114d",
+  "d": "2026-12-20"
+ },
+ "electro-card-checklist.html": {
+  "h": "3a4e348c5cd1adb6",
+  "d": "2026-12-20"
+ },
+ "elektra-card-checklist.html": {
+  "h": "b7ddf80b4358344c",
+  "d": "2026-12-20"
+ },
+ "elsa-card-checklist.html": {
+  "h": "9688e46e4f4de175",
+  "d": "2026-12-20"
+ },
+ "elsa-lorcana-card-checklist.html": {
+  "h": "ea6bca70a5b272a2",
+  "d": "2026-12-20"
+ },
+ "embo-card-checklist.html": {
+  "h": "e996af3b3babf80a",
+  "d": "2026-12-20"
+ },
+ "emperor-palpatine-card-checklist.html": {
+  "h": "93d9a3a4e0368793",
+  "d": "2026-12-20"
+ },
+ "eve-card-checklist.html": {
+  "h": "e98896ae9864d092",
+  "d": "2026-12-20"
+ },
+ "ezra-bridger-card-checklist.html": {
+  "h": "2c7cf1a431008f16",
+  "d": "2026-12-20"
+ },
+ "falcon-card-checklist.html": {
+  "h": "13a8a9d9592fc4cf",
+  "d": "2026-12-20"
+ },
+ "fennec-shand-card-checklist.html": {
+  "h": "3ffc56c3903426cc",
+  "d": "2026-12-20"
+ },
+ "finn-card-checklist.html": {
+  "h": "3c24979473a49fd5",
+  "d": "2026-12-20"
+ },
+ "flash-card-checklist.html": {
+  "h": "7dd249ff30855110",
+  "d": "2026-12-20"
+ },
+ "galactus-card-checklist.html": {
+  "h": "fc1b8404e0349307",
+  "d": "2026-12-20"
+ },
+ "gambit-card-checklist.html": {
+  "h": "bc8f5d5de6119bd6",
+  "d": "2026-12-20"
+ },
+ "gamora-card-checklist.html": {
+  "h": "205da7feb6427b63",
+  "d": "2026-12-20"
+ },
+ "general-grievous-card-checklist.html": {
+  "h": "9a007afd907aff8c",
+  "d": "2026-12-20"
+ },
+ "general-hux-card-checklist.html": {
+  "h": "771b8a1956c19db0",
+  "d": "2026-12-20"
+ },
+ "general-pryde-card-checklist.html": {
+  "h": "a2446c1ff9a4cb5e",
+  "d": "2026-12-20"
+ },
+ "ghost-spider-card-checklist.html": {
+  "h": "ea06eccdb4c2cd4e",
+  "d": "2026-12-20"
+ },
+ "goofy-card-checklist.html": {
+  "h": "93556ee959a1d3ee",
+  "d": "2026-12-20"
+ },
+ "grand-admiral-thrawn-card-checklist.html": {
+  "h": "856e14c9036e859d",
+  "d": "2026-12-20"
+ },
+ "grandmaster-card-checklist.html": {
+  "h": "506e4ac8acd5b0e2",
+  "d": "2026-12-20"
+ },
+ "greef-karga-card-checklist.html": {
+  "h": "db4543bc320629e3",
+  "d": "2026-12-20"
+ },
+ "green-goblin-card-checklist.html": {
+  "h": "92de8a780026de64",
+  "d": "2026-12-20"
+ },
+ "grogu-card-checklist.html": {
+  "h": "8b8df2c8ec3f54ab",
+  "d": "2026-12-20"
+ },
+ "groot-card-checklist.html": {
+  "h": "993db98f9e224ed4",
+  "d": "2026-12-20"
+ },
+ "hamm-card-checklist.html": {
+  "h": "0aecbfd46878b0d4",
+  "d": "2026-12-20"
+ },
+ "han-solo-card-checklist.html": {
+  "h": "ff2710eb74ba0bb5",
+  "d": "2026-12-20"
+ },
+ "happy-hogan-card-checklist.html": {
+  "h": "81eff73acb8a7b6c",
+  "d": "2026-12-20"
+ },
+ "harry-potter-card-checklist.html": {
+  "h": "53f345479caf394f",
+  "d": "2026-12-20"
+ },
+ "hawkeye-card-checklist.html": {
+  "h": "040013655c4963bb",
+  "d": "2026-12-20"
+ },
+ "hera-syndulla-card-checklist.html": {
+  "h": "9817a67e53e92f2f",
+  "d": "2026-12-20"
+ },
+ "hiro-hamada-card-checklist.html": {
+  "h": "f10b05e8a127de87",
+  "d": "2026-12-20"
+ },
+ "hobgoblin-card-checklist.html": {
+  "h": "a6e05a2ae0e05fcc",
+  "d": "2026-12-20"
+ },
+ "hulk-card-checklist.html": {
+  "h": "986218867d880880",
+  "d": "2026-12-20"
+ },
+ "human-torch-card-checklist.html": {
+  "h": "f7e2fb9dea286781",
+  "d": "2026-12-20"
+ },
+ "ig-88-card-checklist.html": {
+  "h": "1c9de3eb60659a19",
+  "d": "2026-12-20"
+ },
+ "ikaris-card-checklist.html": {
+  "h": "9957b0c53fd3a82b",
+  "d": "2026-12-20"
+ },
+ "index.html": {
+  "h": "8653f59d37b0fdea",
+  "d": "2026-12-20"
+ },
+ "invisible-woman-card-checklist.html": {
+  "h": "0b7ab50d2e5a923d",
+  "d": "2026-12-20"
+ },
+ "iron-fist-card-checklist.html": {
+  "h": "801ce2ab6c987279",
+  "d": "2026-12-20"
+ },
+ "iron-man-card-checklist.html": {
+  "h": "d47707babc985be9",
+  "d": "2026-12-20"
+ },
+ "ironheart-card-checklist.html": {
+  "h": "51680c17bceecfed",
+  "d": "2026-12-20"
+ },
+ "jabba-the-hutt-card-checklist.html": {
+  "h": "23110849410eda64",
+  "d": "2026-12-20"
+ },
+ "jack-jack-parr-card-checklist.html": {
+  "h": "1823ee0b26e19ef8",
+  "d": "2026-12-20"
+ },
+ "jar-jar-binks-card-checklist.html": {
+  "h": "9dd8cb3c4d0f9f73",
+  "d": "2026-12-20"
+ },
+ "jawa-card-checklist.html": {
+  "h": "d1376f169779d41b",
+  "d": "2026-12-20"
+ },
+ "jessica-jones-card-checklist.html": {
+  "h": "e75aeba1cd1f6e0d",
+  "d": "2026-12-20"
+ },
+ "jessie-card-checklist.html": {
+  "h": "51de3abcb4f54576",
+  "d": "2026-12-20"
+ },
+ "jiminy-cricket-card-checklist.html": {
+  "h": "3d49f97e90e17271",
+  "d": "2026-12-20"
+ },
+ "jod-na-nawood-card-checklist.html": {
+  "h": "5fdaf013c24cfff8",
+  "d": "2026-12-20"
+ },
+ "joe-gardner-card-checklist.html": {
+  "h": "32497a884468c45f",
+  "d": "2026-12-20"
+ },
+ "joy-card-checklist.html": {
+  "h": "e9b0f9811cafa876",
+  "d": "2026-12-20"
+ },
+ "judy-hopps-card-checklist.html": {
+  "h": "920117737a3147e7",
+  "d": "2026-12-20"
+ },
+ "juggernaut-card-checklist.html": {
+  "h": "5c9de76e92712d7f",
+  "d": "2026-12-20"
+ },
+ "jurassic-park-card-checklist.html": {
+  "h": "4ba0e0f311e0eaf8",
+  "d": "2026-12-20"
+ },
+ "jyn-erso-card-checklist.html": {
+  "h": "da71c484892551a5",
+  "d": "2026-12-20"
+ },
+ "k-2so-card-checklist.html": {
+  "h": "b9920ec0592b5564",
+  "d": "2026-12-20"
+ },
+ "kanan-jarrus-card-checklist.html": {
+  "h": "20b7b7484adae2c9",
+  "d": "2026-12-20"
+ },
+ "kate-bishop-card-checklist.html": {
+  "h": "50bd3f960138379b",
+  "d": "2026-12-20"
+ },
+ "kaydel-connix-card-checklist.html": {
+  "h": "ea7b8c0207ae5688",
+  "d": "2026-12-20"
+ },
+ "kingpin-card-checklist.html": {
+  "h": "122c8f218db81a71",
+  "d": "2026-12-20"
+ },
+ "kleya-marki-card-checklist.html": {
+  "h": "e45327bb2059adcb",
+  "d": "2026-12-20"
+ },
+ "knull-card-checklist.html": {
+  "h": "0cf58761fe80b3d1",
+  "d": "2026-12-20"
+ },
+ "koska-reeves-card-checklist.html": {
+  "h": "aa51af0b8a64f951",
+  "d": "2026-12-20"
+ },
+ "kylo-ren-card-checklist.html": {
+  "h": "01e31ba5c2a2cfcf",
+  "d": "2026-12-20"
+ },
+ "l3-37-card-checklist.html": {
+  "h": "50f58559cfdf83e7",
+  "d": "2026-12-20"
+ },
+ "lady-card-checklist.html": {
+  "h": "d96fabebb0c9edfb",
+  "d": "2026-12-20"
+ },
+ "lady-tremaine-card-checklist.html": {
+  "h": "d08d61e2fb0d2603",
+  "d": "2026-12-20"
+ },
+ "lando-calrissian-card-checklist.html": {
+  "h": "e8f6b3d3f4449cb9",
+  "d": "2026-12-20"
+ },
+ "leia-organa-card-checklist.html": {
+  "h": "28d40e794eef19cd",
+  "d": "2026-12-20"
+ },
+ "li-shang-card-checklist.html": {
+  "h": "78d0821f9c9ec9db",
+  "d": "2026-12-20"
+ },
+ "lightning-mcqueen-card-checklist.html": {
+  "h": "ebe0d4a5b4218bce",
+  "d": "2026-12-20"
+ },
+ "lizard-card-checklist.html": {
+  "h": "541ac34a09dd59ce",
+  "d": "2026-12-20"
+ },
+ "loki-card-checklist.html": {
+  "h": "0097a36e7e8b390a",
+  "d": "2026-12-20"
+ },
+ "lord-of-the-rings-card-checklist.html": {
+  "h": "9adad3ddcd57e805",
+  "d": "2026-12-20"
+ },
+ "luca-paguro-card-checklist.html": {
+  "h": "66d121496ca67186",
+  "d": "2026-12-20"
+ },
+ "luke-cage-card-checklist.html": {
+  "h": "60a1409a64a21607",
+  "d": "2026-12-20"
+ },
+ "luke-skywalker-card-checklist.html": {
+  "h": "60e8e2a8a19a6b65",
+  "d": "2026-12-20"
+ },
+ "luthen-rael-card-checklist.html": {
+  "h": "cc038b8ea308f592",
+  "d": "2026-12-20"
+ },
+ "mace-windu-card-checklist.html": {
+  "h": "cfed5f996b9b305e",
+  "d": "2026-12-20"
+ },
+ "magneto-card-checklist.html": {
+  "h": "447b294530f3be98",
+  "d": "2026-12-20"
+ },
+ "maleficent-card-checklist.html": {
+  "h": "c93fd72c1901ced1",
+  "d": "2026-12-20"
+ },
+ "maleficent-lorcana-card-checklist.html": {
+  "h": "d69b724f552a9436",
+  "d": "2026-12-20"
+ },
+ "man-thing-card-checklist.html": {
+  "h": "61daef47adc54571",
+  "d": "2026-12-20"
+ },
+ "mantis-card-checklist.html": {
+  "h": "f0ce2c24186ec4c0",
+  "d": "2026-12-20"
+ },
+ "marilyn-monroe-card-checklist.html": {
+  "h": "584b6b3c2510caa3",
+  "d": "2026-12-20"
+ },
+ "maz-kanata-card-checklist.html": {
+  "h": "43ad9ab1f1668fc7",
+  "d": "2026-12-20"
+ },
+ "mephisto-card-checklist.html": {
+  "h": "1d5b4b0b3180e148",
+  "d": "2026-12-20"
+ },
+ "mickey-mouse-card-checklist.html": {
+  "h": "5ac6ffaeca6be4be",
+  "d": "2026-12-20"
+ },
+ "mickey-mouse-lorcana-card-checklist.html": {
+  "h": "0f81acd0404731e4",
+  "d": "2026-12-20"
+ },
+ "miguel-card-checklist.html": {
+  "h": "d30465f64376543a",
+  "d": "2026-12-20"
+ },
+ "mike-wazowski-card-checklist.html": {
+  "h": "d383d345e12457ad",
+  "d": "2026-12-20"
+ },
+ "miles-morales-card-checklist.html": {
+  "h": "3f2ce61aeedfd0bf",
+  "d": "2026-12-20"
+ },
+ "minnie-mouse-card-checklist.html": {
+  "h": "609489e77d58fcb1",
+  "d": "2026-12-20"
+ },
+ "mister-fantastic-card-checklist.html": {
+  "h": "e95143b53049c36f",
+  "d": "2026-12-20"
+ },
+ "mister-sinister-card-checklist.html": {
+  "h": "9c761a3a4d6bd1bb",
+  "d": "2026-12-20"
+ },
+ "moana-card-checklist.html": {
+  "h": "cb3a96da2461e057",
+  "d": "2026-12-20"
+ },
+ "modok-card-checklist.html": {
+  "h": "7665723fb6d9ca2a",
+  "d": "2026-12-20"
+ },
+ "moff-gideon-card-checklist.html": {
+  "h": "81b2c8b50cd79045",
+  "d": "2026-12-20"
+ },
+ "mon-mothma-card-checklist.html": {
+  "h": "e248b88499f3bb37",
+  "d": "2026-12-20"
+ },
+ "moon-knight-card-checklist.html": {
+  "h": "7b430e5c2fdb193a",
+  "d": "2026-12-20"
+ },
+ "morgan-elsbeth-card-checklist.html": {
+  "h": "125306dffba340a6",
+  "d": "2026-12-20"
+ },
+ "mowgli-card-checklist.html": {
+  "h": "2d2e6f8eaf772388",
+  "d": "2026-12-20"
+ },
+ "ms-marvel-card-checklist.html": {
+  "h": "0b1e399ce6f652e3",
+  "d": "2026-12-20"
+ },
+ "mufasa-card-checklist.html": {
+  "h": "a58619f23d2f73e6",
+  "d": "2026-12-20"
+ },
+ "mysterio-card-checklist.html": {
+  "h": "d01492f888a2f022",
+  "d": "2026-12-20"
+ },
+ "mystique-card-checklist.html": {
+  "h": "fb08618f63decf46",
+  "d": "2026-12-20"
+ },
+ "neel-card-checklist.html": {
+  "h": "610623e0c2d1fc12",
+  "d": "2026-12-20"
+ },
+ "nemo-card-checklist.html": {
+  "h": "4e1c1cce26c0594e",
+  "d": "2026-12-20"
+ },
+ "nick-fury-card-checklist.html": {
+  "h": "8a27f8bd21bc9798",
+  "d": "2026-12-20"
+ },
+ "nick-wilde-card-checklist.html": {
+  "h": "830a2b36069721c5",
+  "d": "2026-12-20"
+ },
+ "nightcrawler-card-checklist.html": {
+  "h": "46b766bbbe029911",
+  "d": "2026-12-20"
+ },
+ "nova-card-checklist.html": {
+  "h": "1166b3c70f06ee96",
+  "d": "2026-12-20"
+ },
+ "obi-wan-kenobi-card-checklist.html": {
+  "h": "0af29e5d9342758a",
+  "d": "2026-12-20"
+ },
+ "olaf-card-checklist.html": {
+  "h": "04e87534e7fc9c67",
+  "d": "2026-12-20"
+ },
+ "padme-amidala-card-checklist.html": {
+  "h": "4185c0afc4b81cf7",
+  "d": "2026-12-20"
+ },
+ "peter-pan-card-checklist.html": {
+  "h": "a155dc4d142aba53",
+  "d": "2026-12-20"
+ },
+ "piglet-card-checklist.html": {
+  "h": "a7c0aa55e606779b",
+  "d": "2026-12-20"
+ },
+ "pinocchio-card-checklist.html": {
+  "h": "1445b7c837906bb5",
+  "d": "2026-12-20"
+ },
+ "pluto-card-checklist.html": {
+  "h": "8fd8e084e9a24af0",
+  "d": "2026-12-20"
+ },
+ "pocahontas-card-checklist.html": {
+  "h": "4f66a3d4713f6114",
+  "d": "2026-12-20"
+ },
+ "poe-dameron-card-checklist.html": {
+  "h": "ce1ed08dec65c808",
+  "d": "2026-12-20"
+ },
+ "porg-card-checklist.html": {
+  "h": "8b7f417cb3d3c5c3",
+  "d": "2026-12-20"
+ },
+ "prince-charming-card-checklist.html": {
+  "h": "f5451167541f0b22",
+  "d": "2026-12-20"
+ },
+ "prince-phillip-card-checklist.html": {
+  "h": "6e1ff3edf2028b3e",
+  "d": "2026-12-20"
+ },
+ "privacy.html": {
+  "h": "a06c73899a88c63e",
+  "d": "2026-12-20"
+ },
+ "professor-x-card-checklist.html": {
+  "h": "58932cbbcb4e5512",
+  "d": "2026-12-20"
+ },
+ "psylocke-card-checklist.html": {
+  "h": "ee40237eb33894a5",
+  "d": "2026-12-20"
+ },
+ "pumbaa-card-checklist.html": {
+  "h": "f85965ae8a7670be",
+  "d": "2026-12-20"
+ },
+ "qira-card-checklist.html": {
+  "h": "a9df295865018bdb",
+  "d": "2026-12-20"
+ },
+ "qui-gon-jinn-card-checklist.html": {
+  "h": "6f82e7faa640ccba",
+  "d": "2026-12-20"
+ },
+ "r2-d2-card-checklist.html": {
+  "h": "a0788a2fada4ac9b",
+  "d": "2026-12-20"
+ },
+ "rapunzel-card-checklist.html": {
+  "h": "c56cf168b4cdb2d8",
+  "d": "2026-12-20"
+ },
+ "raya-card-checklist.html": {
+  "h": "a0cb6baaaee3057d",
+  "d": "2026-12-20"
+ },
+ "remy-card-checklist.html": {
+  "h": "09c14fd3ab02703d",
+  "d": "2026-12-20"
+ },
+ "rex-card-checklist.html": {
+  "h": "f984ce102cf5b64b",
+  "d": "2026-12-20"
+ },
+ "rey-card-checklist.html": {
+  "h": "4b18a5639167c3e9",
+  "d": "2026-12-20"
+ },
+ "rhino-card-checklist.html": {
+  "h": "0e9b3151f0a0f221",
+  "d": "2026-12-20"
+ },
+ "rose-tico-card-checklist.html": {
+  "h": "c74e8519c049b8f5",
+  "d": "2026-12-20"
+ },
+ "russell-card-checklist.html": {
+  "h": "7f11a94b341f0022",
+  "d": "2026-12-20"
+ },
+ "sabine-wren-card-checklist.html": {
+  "h": "3a39360fbe744798",
+  "d": "2026-12-20"
+ },
+ "sabretooth-card-checklist.html": {
+  "h": "2d9c4cdce5c361f4",
+  "d": "2026-12-20"
+ },
+ "sadness-card-checklist.html": {
+  "h": "05383f362cd1971a",
+  "d": "2026-12-20"
+ },
+ "savage-opress-card-checklist.html": {
+  "h": "29a0fd3396444773",
+  "d": "2026-12-20"
+ },
+ "saw-gerrera-card-checklist.html": {
+  "h": "2353957a8f55010c",
+  "d": "2026-12-20"
+ },
+ "scarlet-spider-card-checklist.html": {
+  "h": "6ba8cdb383f22276",
+  "d": "2026-12-20"
+ },
+ "scarlet-witch-card-checklist.html": {
+  "h": "e733d910a81f1c9b",
+  "d": "2026-12-20"
+ },
+ "scorpion-card-checklist.html": {
+  "h": "2a1c4a8f7c6374fb",
+  "d": "2026-12-20"
+ },
+ "scream-card-checklist.html": {
+  "h": "b454cfe7c59cbea6",
+  "d": "2026-12-20"
+ },
+ "sentry-card-checklist.html": {
+  "h": "4179efa3f18de6ac",
+  "d": "2026-12-20"
+ },
+ "sets/1990-impel-marvel-universe.html": {
+  "h": "2579581660fd95a5",
+  "d": "2026-12-20"
+ },
+ "sets/1991-impel-marvel-universe.html": {
+  "h": "da9df457098a3086",
+  "d": "2026-12-20"
+ },
+ "sets/1992-impel-marvel-universe.html": {
+  "h": "12a0380e7c7d13a5",
+  "d": "2026-12-20"
+ },
+ "sets/1993-skybox-marvel-universe.html": {
+  "h": "24e02347bd77d99a",
+  "d": "2026-12-20"
+ },
+ "sets/2022-marvel-metal-universe-spider-man.html": {
+  "h": "9145f208cece19b3",
+  "d": "2026-12-20"
+ },
+ "sets/2023-kakawow-phantom-disney-100.html": {
+  "h": "8373b8341ddbc272",
+  "d": "2026-12-20"
+ },
+ "sets/2025-topps-chrome-deadpool.html": {
+  "h": "6f8f0815840b89a4",
+  "d": "2026-12-20"
+ },
+ "sets/2025-topps-chrome-disney.html": {
+  "h": "554e01df62eb0cc9",
+  "d": "2026-12-20"
+ },
+ "sets/2025-topps-chrome-star-wars.html": {
+  "h": "4cc3afa8602bacc2",
+  "d": "2026-12-20"
+ },
+ "sets/2026-topps-chrome-marvel-comics.html": {
+  "h": "9e774eee13d559f8",
+  "d": "2026-12-20"
+ },
+ "sets/2026-topps-chrome-marvel-studios.html": {
+  "h": "4e60ce79bff55989",
+  "d": "2026-12-20"
+ },
+ "sets/2026-topps-chrome-star-wars-sapphire.html": {
+  "h": "54d48a10cb869f8b",
+  "d": "2026-12-20"
+ },
+ "sets/2026-topps-star-wars-masterwork.html": {
+  "h": "b72f042f6b409932",
+  "d": "2026-12-20"
+ },
+ "sets/disney-lorcana-fabled.html": {
+  "h": "70e2b3b13121888d",
+  "d": "2026-12-20"
+ },
+ "sets/disney-lorcana-reign-of-jafar.html": {
+  "h": "0ceec52c7ff9e0d9",
+  "d": "2026-12-20"
+ },
+ "sets/disney-lorcana-whispers-in-the-well.html": {
+  "h": "f96e7184f3714f87",
+  "d": "2026-12-20"
+ },
+ "sets/index.html": {
+  "h": "3a2e1a9585bb2a96",
+  "d": "2026-12-20"
+ },
+ "shang-chi-card-checklist.html": {
+  "h": "6d5615cd40b74559",
+  "d": "2026-12-20"
+ },
+ "she-hulk-card-checklist.html": {
+  "h": "e835d0ee22666d8b",
+  "d": "2026-12-20"
+ },
+ "shin-hati-card-checklist.html": {
+  "h": "aa952085207afc38",
+  "d": "2026-12-20"
+ },
+ "shocker-card-checklist.html": {
+  "h": "a3293b3701cd99a5",
+  "d": "2026-12-20"
+ },
+ "silk-card-checklist.html": {
+  "h": "845665c95ce4b741",
+  "d": "2026-12-20"
+ },
+ "silver-sable-card-checklist.html": {
+  "h": "b4ae87994b645aa2",
+  "d": "2026-12-20"
+ },
+ "silver-surfer-card-checklist.html": {
+  "h": "0d71f71e4867c48a",
+  "d": "2026-12-20"
+ },
+ "simba-card-checklist.html": {
+  "h": "4fb6dba0be7974d9",
+  "d": "2026-12-20"
+ },
+ "sisu-card-checklist.html": {
+  "h": "1068c1f33a66117e",
+  "d": "2026-12-20"
+ },
+ "slinky-dog-card-checklist.html": {
+  "h": "facffa7fc96b0bdb",
+  "d": "2026-12-20"
+ },
+ "sm-33-card-checklist.html": {
+  "h": "a7ac15529da1c732",
+  "d": "2026-12-20"
+ },
+ "sp-dr-card-checklist.html": {
+  "h": "18e0c55f327fd3e2",
+  "d": "2026-12-20"
+ },
+ "spider-man-2099-card-checklist.html": {
+  "h": "ce0c6902c93c6962",
+  "d": "2026-12-20"
+ },
+ "spider-man-card-checklist.html": {
+  "h": "3e2e59d3376b264e",
+  "d": "2026-12-20"
+ },
+ "spider-man-noir-card-checklist.html": {
+  "h": "23f74a6bb1ec8cc1",
+  "d": "2026-12-20"
+ },
+ "spider-punk-card-checklist.html": {
+  "h": "4aaf203514ba22eb",
+  "d": "2026-12-20"
+ },
+ "spider-woman-card-checklist.html": {
+  "h": "2421c6c7ff0095cd",
+  "d": "2026-12-20"
+ },
+ "star-lord-card-checklist.html": {
+  "h": "67b54caf05570e00",
+  "d": "2026-12-20"
+ },
+ "stitch-card-checklist.html": {
+  "h": "22c79172ec93ff6b",
+  "d": "2026-12-20"
+ },
+ "stitch-lorcana-card-checklist.html": {
+  "h": "55187ba29a75259f",
+  "d": "2026-12-20"
+ },
+ "supreme-leader-snoke-card-checklist.html": {
+  "h": "2734a84dfbad7fed",
+  "d": "2026-12-20"
+ },
+ "sven-card-checklist.html": {
+  "h": "c9f086103d627065",
+  "d": "2026-12-20"
+ },
+ "taskmaster-card-checklist.html": {
+  "h": "8913e67b63de9b87",
+  "d": "2026-12-20"
+ },
+ "thanos-card-checklist.html": {
+  "h": "5f1da3f8a8781848",
+  "d": "2026-12-20"
+ },
+ "the-armorer-card-checklist.html": {
+  "h": "17ea849bfae0e7f7",
+  "d": "2026-12-20"
+ },
+ "the-grand-inquisitor-card-checklist.html": {
+  "h": "878e1b54cc659b97",
+  "d": "2026-12-20"
+ },
+ "the-mandalorian-card-checklist.html": {
+  "h": "b32245ee43fe96c4",
+  "d": "2026-12-20"
+ },
+ "the-stranger-card-checklist.html": {
+  "h": "458ba78d104855d8",
+  "d": "2026-12-20"
+ },
+ "the-thing-card-checklist.html": {
+  "h": "ef0d87ebd1613d56",
+  "d": "2026-12-20"
+ },
+ "the-white-rabbit-card-checklist.html": {
+  "h": "30b0b4d15d2dab9f",
+  "d": "2026-12-20"
+ },
+ "thor-card-checklist.html": {
+  "h": "7b001330564c7dc5",
+  "d": "2026-12-20"
+ },
+ "tigger-card-checklist.html": {
+  "h": "a957651d1276a234",
+  "d": "2026-12-20"
+ },
+ "timon-card-checklist.html": {
+  "h": "d7b01c281a69b49e",
+  "d": "2026-12-20"
+ },
+ "tinker-bell-card-checklist.html": {
+  "h": "1b156cbdcb007eb8",
+  "d": "2026-12-20"
+ },
+ "tombstone-card-checklist.html": {
+  "h": "f9bd1d51fc2021ab",
+  "d": "2026-12-20"
+ },
+ "toxin-card-checklist.html": {
+  "h": "f060635029680e7e",
+  "d": "2026-12-20"
+ },
+ "tramp-card-checklist.html": {
+  "h": "b92b1fbfa923e4da",
+  "d": "2026-12-20"
+ },
+ "ultron-card-checklist.html": {
+  "h": "3e452b18c0398791",
+  "d": "2026-12-20"
+ },
+ "ursula-card-checklist.html": {
+  "h": "1b3b4c49647191d3",
+  "d": "2026-12-20"
+ },
+ "vel-sartha-card-checklist.html": {
+  "h": "1a14a7da54df8c2d",
+  "d": "2026-12-20"
+ },
+ "venom-card-checklist.html": {
+  "h": "25dbd8036e6e8c07",
+  "d": "2026-12-20"
+ },
+ "violet-parr-card-checklist.html": {
+  "h": "a937f7c3ca540dfc",
+  "d": "2026-12-20"
+ },
+ "vision-card-checklist.html": {
+  "h": "79319f3db02c405d",
+  "d": "2026-12-20"
+ },
+ "vulture-card-checklist.html": {
+  "h": "7a200a983cf9d0b7",
+  "d": "2026-12-20"
+ },
+ "war-machine-card-checklist.html": {
+  "h": "c5dd3141f6aeaac5",
+  "d": "2026-12-20"
+ },
+ "white-tiger-card-checklist.html": {
+  "h": "60083b58e1416c8e",
+  "d": "2026-12-20"
+ },
+ "wiccan-card-checklist.html": {
+  "h": "0d70a64117d1e7ce",
+  "d": "2026-12-20"
+ },
+ "winnie-the-pooh-card-checklist.html": {
+  "h": "3cb4fc4b31f9a114",
+  "d": "2026-12-20"
+ },
+ "winter-soldier-card-checklist.html": {
+  "h": "9ed05dcceb527929",
+  "d": "2026-12-20"
+ },
+ "wolverine-card-checklist.html": {
+  "h": "4117e64801281028",
+  "d": "2026-12-20"
+ },
+ "woody-card-checklist.html": {
+  "h": "25996b98f7942c13",
+  "d": "2026-12-20"
+ },
+ "wreck-it-ralph-card-checklist.html": {
+  "h": "dadcb0e07f0bb586",
+  "d": "2026-12-20"
+ },
+ "x-23-card-checklist.html": {
+  "h": "260be418cc0b6660",
+  "d": "2026-12-20"
+ },
+ "yoda-card-checklist.html": {
+  "h": "d27677eb363d6b2c",
+  "d": "2026-12-20"
+ },
+ "zam-wesell-card-checklist.html": {
+  "h": "669036dbf8521e09",
+  "d": "2026-12-20"
+ },
+ "zeb-orrelios-card-checklist.html": {
+  "h": "2bb796233932e4c3",
+  "d": "2026-12-20"
+ },
+ "zorii-bliss-card-checklist.html": {
+  "h": "787131ca674ac76f",
+  "d": "2026-12-20"
+ }
 }

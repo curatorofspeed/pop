@@ -55,7 +55,8 @@ const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.s
   pages.map(p => '<url><loc>' + esc(SITE + (p.loc === '/' ? '/' : p.loc)) + '</loc>' + (p.lastmod ? '<lastmod>' + p.lastmod + '</lastmod>' : '') + '</url>').join('\n') +
   '\n</urlset>\n';
 fs.writeFileSync(path.join(root, 'sitemap.xml'), xml);
-const out = JSON.stringify(state, Object.keys(state).sort(), 1) + '\n';
+/* keys in order (an array replacer would also drop each entry's h and d) */
+const out = JSON.stringify(Object.fromEntries(Object.keys(state).sort().map(k => [k, state[k]])), null, 1) + '\n';
 if (!fs.existsSync(STATE) || fs.readFileSync(STATE, 'utf8') !== out) fs.writeFileSync(STATE, out);
 const changed = pages.filter(p => p.file && (!prev[p.file] || prev[p.file].h !== state[p.file].h)).length;
 console.log(`sitemap.xml: ${pages.length} pages (${setSlugs.length} sets, ${checklists.length} checklists), ${changed} new or changed since the last build`);
