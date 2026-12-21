@@ -371,6 +371,196 @@
    "cards": 1
   }
  ],
+ "1992-impel-marvel-universe": [
+  {
+   "id": "spiderman",
+   "cards": 10
+  },
+  {
+   "id": "wolverine",
+   "cards": 10
+  },
+  {
+   "id": "daredevil",
+   "cards": 7
+  },
+  {
+   "id": "captain-america",
+   "cards": 6
+  },
+  {
+   "id": "hulk",
+   "cards": 5
+  },
+  {
+   "id": "human-torch",
+   "cards": 3
+  },
+  {
+   "id": "the-thing",
+   "cards": 3
+  },
+  {
+   "id": "thor",
+   "cards": 3
+  },
+  {
+   "id": "venom",
+   "cards": 2
+  },
+  {
+   "id": "beast-marvel",
+   "cards": 2
+  },
+  {
+   "id": "black-widow",
+   "cards": 2
+  },
+  {
+   "id": "doctor-doom",
+   "cards": 2
+  },
+  {
+   "id": "galactus",
+   "cards": 2
+  },
+  {
+   "id": "iron-man",
+   "cards": 2
+  },
+  {
+   "id": "kingpin",
+   "cards": 2
+  },
+  {
+   "id": "luke-cage",
+   "cards": 2
+  },
+  {
+   "id": "magneto",
+   "cards": 2
+  },
+  {
+   "id": "silver-surfer",
+   "cards": 2
+  },
+  {
+   "id": "ant-man",
+   "cards": 1
+  },
+  {
+   "id": "baron-zemo",
+   "cards": 1
+  },
+  {
+   "id": "black-panther",
+   "cards": 1
+  },
+  {
+   "id": "carnage",
+   "cards": 1
+  },
+  {
+   "id": "colossus",
+   "cards": 1
+  },
+  {
+   "id": "cyclops",
+   "cards": 1
+  },
+  {
+   "id": "doctor-strange",
+   "cards": 1
+  },
+  {
+   "id": "domino",
+   "cards": 1
+  },
+  {
+   "id": "gambit",
+   "cards": 1
+  },
+  {
+   "id": "green-goblin",
+   "cards": 1
+  },
+  {
+   "id": "hobgoblin",
+   "cards": 1
+  },
+  {
+   "id": "invisible-woman",
+   "cards": 1
+  },
+  {
+   "id": "iron-fist",
+   "cards": 1
+  },
+  {
+   "id": "juggernaut",
+   "cards": 1
+  },
+  {
+   "id": "mephisto",
+   "cards": 1
+  },
+  {
+   "id": "mister-fantastic",
+   "cards": 1
+  },
+  {
+   "id": "mister-sinister",
+   "cards": 1
+  },
+  {
+   "id": "moon-knight",
+   "cards": 1
+  },
+  {
+   "id": "nick-fury",
+   "cards": 1
+  },
+  {
+   "id": "nightcrawler",
+   "cards": 1
+  },
+  {
+   "id": "nova",
+   "cards": 1
+  },
+  {
+   "id": "professor-x",
+   "cards": 1
+  },
+  {
+   "id": "psylocke",
+   "cards": 1
+  },
+  {
+   "id": "sabretooth",
+   "cards": 1
+  },
+  {
+   "id": "scarlet-witch",
+   "cards": 1
+  },
+  {
+   "id": "she-hulk",
+   "cards": 1
+  },
+  {
+   "id": "silver-sable",
+   "cards": 1
+  },
+  {
+   "id": "thanos",
+   "cards": 1
+  },
+  {
+   "id": "vision",
+   "cards": 1
+  }
+ ],
  "2022-marvel-metal-universe-spider-man": [
   {
    "id": "spiderman",
@@ -2081,6 +2271,10 @@
    "cards": 12
   },
   {
+   "id": "mister-fantastic",
+   "cards": 12
+  },
+  {
    "id": "professor-x",
    "cards": 12
   },
@@ -2102,10 +2296,6 @@
   },
   {
    "id": "deadpool",
-   "cards": 10
-  },
-  {
-   "id": "mister-fantastic",
    "cards": 10
   },
   {

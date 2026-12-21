@@ -21,6 +21,10 @@ lists for each series:
                     who had died: Bucky, Kraven...), Rookies 145-149, Teams 150-158, the three Power Ratings cards
                     and the checklist 159-162; holograms H-1 to H-5 (PriceCharting has none: from Wikipedia, in
                     Marvel Database's gallery too).
+  1992 (Series III, 200 cards): the subset PriceCharting notes on each card page ("Notes: Rookies"), read at every
+                    boundary: Super Heroes 1-70, Team-Ups 71-100, Super-Villains 101-140, Rookies 141-149, Cosmic
+                    Beings 150-160, Origins 161-170, Teams 171-183, Wars 184-191, Milestones 192-199, Checklist 200;
+                    holograms H-1 to H-5 (on PriceCharting, Wikipedia and Marvel Database alike).
 """
 import html, json, os, re, subprocess, sys
 
@@ -29,6 +33,7 @@ PC = 'https://www.pricecharting.com/console/'
 # PriceCharting's spellings that differ from the cards
 FIX = {'ArmorWars I': 'Armor Wars I', 'IronMan': 'Iron Man', 'The Hulk': 'Hulk',
        'IronMan vs. Mandarin': 'Iron Man vs. Mandarin', 'Captain America vs. RedSkull': 'Captain America vs. Red Skull'}
+SKIP = r"\[(?:Diamond Preview|Promo|Toy Biz[^\]]*)\]|^(?:Factory )?Sealed|^Collector's Tin"
 SETS = {
     '1990-impel-marvel-universe': {
         'console': 'marvel-1990-universe', 'name': '1990 Impel Marvel Universe', 'short': 'Marvel Universe 1990', 'year': '1990',
@@ -55,6 +60,21 @@ SETS = {
                       'Universe Cards article; checked against the Index\u2019s sales of its numbered cards. Impel published no '
                       'checklist that survives online, and no pack odds.',
     },
+    '1992-impel-marvel-universe': {
+        'console': 'marvel-1992-universe', 'name': '1992 Impel Marvel Universe', 'short': 'Marvel Universe 1992', 'year': '1992', 'count': 200,
+        'sections': [('Super Heroes', 1, 70), ('Team-Ups', 71, 100), ('Super-Villains', 101, 140), ('Rookies', 141, 149),
+                     ('Cosmic Beings', 150, 160), ('Origins', 161, 170), ('Teams', 171, 183), ('Wars', 184, 191),
+                     ('Milestones', 192, 199), ('Checklist', 200, 200)],
+        'sub': {},
+        'holograms': 'pricecharting', 'hologramNos': ['H-%d' % i for i in range(1, 6)],
+        'about': 'Impel\u2019s third Marvel Universe series, its biggest: 200 cards with a quote from each character on the back and '
+                 'space scenes that join up across the fronts \u2014 Super Heroes, Team-Ups, Super-Villains, Rookies, Cosmic Beings, '
+                 'Origins, Teams, Wars and Milestones. Five tinted hologram cards, H-1 to H-5, were the chase; the checklist also '
+                 'came in a variant with a white border on the back.',
+        'sourceNote': 'Card list and subsets from PriceCharting\u2019s price guide for the set (its notes name each card\u2019s subset), '
+                      'checked against Wikipedia, Marvel Database and the Index\u2019s sales of its numbered cards. Impel published no '
+                      'checklist that survives online, and no pack odds.',
+    },
 }
 
 
@@ -77,14 +97,15 @@ def build(slug, cfg):
     for page in fetch(PC + cfg['console']):
         for m in re.finditer(r'<td class="title"[^>]*>\s*<a href="[^"]*">([^<]*)</a>', page):
             t = html.unescape(m.group(1)).strip()
-            if re.search(r'\[(?:Diamond Preview|Promo|Toy Biz[^\]]*)\]', t) or re.match(r'(?:Factory )?Sealed', t): continue
-            mm = re.fullmatch(r'(.*?)\s*#\s*(MH\d|\d{1,3})', t)
+            if re.search(SKIP, t): continue
+            mm = re.fullmatch(r'(.*?)\s*#\s*(MH\d|H-\d|\d{1,3})', t)
             if not mm: sys.exit(f'{slug}: unparsed row: {t}')
             name, no = mm.group(1).replace('[Hologram]', '').strip(), mm.group(2)
             if no in cards and cards[no] != FIX.get(name, name): sys.exit(f'{slug}: two names for #{no}: {cards[no]} / {name}')
             cards[no] = FIX.get(name, name)
     holos = cfg['hologramNos'] if cfg['holograms'] == 'pricecharting' else []
-    want = [str(i) for i in range(1, 163)] + holos
+    n = cfg.get('count', 162)
+    want = [str(i) for i in range(1, n + 1)] + holos
     missing, extra = [n for n in want if n not in cards], [n for n in cards if n not in want]
     if missing or extra: sys.exit(f'{slug}: card list incomplete: missing {missing}, unexpected {extra}')
     if cfg['holograms'] != 'pricecharting':
@@ -97,7 +118,7 @@ def build(slug, cfg):
             if no.isdigit() and a <= int(no) <= b: sub = s
         return {'no': no, 'name': name, 'sub': sub, 'extra': '', 'debut': False}
     sections = [{'key': n, 'name': n, 'kind': 'base', 'cards': [card(str(i)) for i in range(a, b + 1)], 'parallels': []} for n, a, b in cfg['sections']]
-    assert sum(len(s['cards']) for s in sections) == 162, slug + ': sections must cover 1-162'
+    assert sum(len(s['cards']) for s in sections) == n, f'{slug}: sections must cover 1-{n}'
     hnos = holos or [no for no, _ in cfg['holograms']]
     sections.append({'key': 'Holograms', 'name': 'Holograms', 'kind': 'insert', 'cards': [card(n) for n in hnos], 'parallels': []})
     data = {

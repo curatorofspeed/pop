@@ -1,0 +1,1552 @@
+{
+ "slug": "1992-impel-marvel-universe",
+ "name": "1992 Impel Marvel Universe",
+ "short": "Marvel Universe 1992",
+ "maker": "Impel",
+ "franchise": "marvel",
+ "franchises": [
+  "marvel"
+ ],
+ "release": "1992-01-01",
+ "releaseText": "1992",
+ "page": "https://www.pricecharting.com/console/marvel-1992-universe",
+ "pageLabel": "PriceCharting card list",
+ "checklist": "",
+ "odds": "",
+ "channels": [
+  "Packs"
+ ],
+ "about": "Impel’s third Marvel Universe series, its biggest: 200 cards with a quote from each character on the back and space scenes that join up across the fronts — Super Heroes, Team-Ups, Super-Villains, Rookies, Cosmic Beings, Origins, Teams, Wars and Milestones. Five tinted hologram cards, H-1 to H-5, were the chase; the checklist also came in a variant with a white border on the back.",
+ "sourceNote": "Card list and subsets from PriceCharting’s price guide for the set (its notes name each card’s subset), checked against Wikipedia, Marvel Database and the Index’s sales of its numbered cards. Impel published no checklist that survives online, and no pack odds.",
+ "searchWithNumber": true,
+ "sketch": {
+  "artists": 0,
+  "odds": []
+ },
+ "oddsTable": [],
+ "sections": [
+  {
+   "key": "Super Heroes",
+   "name": "Super Heroes",
+   "kind": "base",
+   "cards": [
+    {
+     "no": "1",
+     "name": "Spider-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "2",
+     "name": "Quasar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "3",
+     "name": "Sleepwalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "4",
+     "name": "Gambit",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "5",
+     "name": "Cannonball",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "6",
+     "name": "Beast",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "7",
+     "name": "Quicksilver",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "8",
+     "name": "Weapon Omega",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "9",
+     "name": "Doctor Strange",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "10",
+     "name": "Major Victory",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "11",
+     "name": "Phoenix",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "12",
+     "name": "Black Widow",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "13",
+     "name": "Hulk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "14",
+     "name": "Sunfire",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "15",
+     "name": "Silver Surfer",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "16",
+     "name": "She-Hulk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "17",
+     "name": "Captain Britain",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "18",
+     "name": "Cage",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "19",
+     "name": "Domino",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "20",
+     "name": "Daredevil",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "21",
+     "name": "Morbius",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "22",
+     "name": "Nightcrawler",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "23",
+     "name": "Black Panther",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "24",
+     "name": "Ant-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "25",
+     "name": "Ghost Rider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "26",
+     "name": "Darkhawk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "27",
+     "name": "Iceman",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "28",
+     "name": "Punisher",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "29",
+     "name": "Wolfsbane",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "30",
+     "name": "Storm",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "31",
+     "name": "Wonder Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "32",
+     "name": "Moon Knight",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "33",
+     "name": "Mr. Fantastic",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "34",
+     "name": "Invisible Woman",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "35",
+     "name": "Shadowcat",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "36",
+     "name": "Warlock",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "37",
+     "name": "Captain America",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "38",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "39",
+     "name": "Namor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "40",
+     "name": "Nick Fury",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "41",
+     "name": "Professor X",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "42",
+     "name": "Shatterstar",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "43",
+     "name": "Multiple Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "44",
+     "name": "Blaze",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "45",
+     "name": "Deathlok",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "46",
+     "name": "Colossus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "47",
+     "name": "Meggan",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "48",
+     "name": "Thor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "49",
+     "name": "Namorita",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "50",
+     "name": "Cable",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "51",
+     "name": "Psylocke",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "52",
+     "name": "Warpath",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "53",
+     "name": "Nomad",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "54",
+     "name": "Polaris",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "55",
+     "name": "Charlie-27",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "56",
+     "name": "Thing",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "57",
+     "name": "Longshot",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "58",
+     "name": "Human Torch",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "59",
+     "name": "Night Thrasher",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "60",
+     "name": "Siryn",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "61",
+     "name": "Nova",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "62",
+     "name": "Iron Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "63",
+     "name": "Archangel",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "64",
+     "name": "Rogue",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "65",
+     "name": "Silver Sable",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "66",
+     "name": "Jean Grey",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "67",
+     "name": "Feral",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "68",
+     "name": "Cyclops",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "69",
+     "name": "Starhawk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "70",
+     "name": "Havok",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "Team-Ups",
+   "name": "Team-Ups",
+   "kind": "base",
+   "cards": [
+    {
+     "no": "71",
+     "name": "Spider-Man and Human Torch",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "72",
+     "name": "Spider-Man and Ghost Rider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "73",
+     "name": "Spider-Man and Punisher",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "74",
+     "name": "Spider-Man and Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "75",
+     "name": "Wolverine and Captain America",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "76",
+     "name": "Wolverine and Hulk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "77",
+     "name": "Wolverine and Cable",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "78",
+     "name": "Magneto and Dr. Doom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "79",
+     "name": "Ghost Rider and Blaze",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "80",
+     "name": "Captain America and Nomad",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "81",
+     "name": "Spider-Man and Darkhawk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "82",
+     "name": "Iceman and Human Torch",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "83",
+     "name": "Captain America and U.S. Agent",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "84",
+     "name": "Wolverine and Daredevil",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "85",
+     "name": "Vision and Scarlet Witch",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "86",
+     "name": "Punisher and Deathlok",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "87",
+     "name": "Thor Corps",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "88",
+     "name": "Wolverine, Ghost Rider and Punisher",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "89",
+     "name": "Wonder Man and Beast",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "90",
+     "name": "Ghost Rider and Daredevil",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "91",
+     "name": "Wolverine and Havok",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "92",
+     "name": "Punisher and Daredevil",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "93",
+     "name": "Daredevil and Black Widow",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "94",
+     "name": "Punisher and Captain America",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "95",
+     "name": "Spider-Man and Sleepwalker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "96",
+     "name": "Power Man and Iron Fist",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "97",
+     "name": "Spider-Man and Daredevil",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "98",
+     "name": "Hulk and Thing",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "99",
+     "name": "Red Skull and Baron Zemo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "100",
+     "name": "Juggernaut and Black Tom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "Super-Villains",
+   "name": "Super-Villains",
+   "kind": "base",
+   "cards": [
+    {
+     "no": "101",
+     "name": "Abomination",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "102",
+     "name": "Zodiak",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "103",
+     "name": "Apocalypse",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "104",
+     "name": "Sphinx",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "105",
+     "name": "Destroyer",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "106",
+     "name": "Red Skull",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "107",
+     "name": "Puppet Master",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "108",
+     "name": "Venom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "109",
+     "name": "Diablo",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "110",
+     "name": "The Rose",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "111",
+     "name": "Doctor Doom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "112",
+     "name": "Magneto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "113",
+     "name": "Necrom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "114",
+     "name": "Green Goblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "115",
+     "name": "Dracula",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "116",
+     "name": "Sauron",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "117",
+     "name": "Cyber",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "118",
+     "name": "Mephisto",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "119",
+     "name": "Mad Thinker",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "120",
+     "name": "Carnage",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "121",
+     "name": "Hobgoblin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "122",
+     "name": "Gideon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "123",
+     "name": "White Queen",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "124",
+     "name": "Omega Red",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "125",
+     "name": "Maelstrom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "126",
+     "name": "Thanos",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "127",
+     "name": "Zarrko",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "128",
+     "name": "Magus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "129",
+     "name": "Sabretooth",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "130",
+     "name": "Kingpin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "131",
+     "name": "Silvermane",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "132",
+     "name": "Cardiac",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "133",
+     "name": "Blackheart",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "134",
+     "name": "Terrax",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "135",
+     "name": "Mr. Sinister",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "136",
+     "name": "Slug",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "137",
+     "name": "Hate-Monger",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "138",
+     "name": "Crossbones",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "139",
+     "name": "Shiva",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "140",
+     "name": "Blackout",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "Rookies",
+   "name": "Rookies",
+   "kind": "base",
+   "cards": [
+    {
+     "no": "141",
+     "name": "Pantheon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "142",
+     "name": "Slapstick",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "143",
+     "name": "Cerise",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "144",
+     "name": "Darkhold Redeemers",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "145",
+     "name": "Strong Guy",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "146",
+     "name": "Bishop",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "147",
+     "name": "Silhouette",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "148",
+     "name": "Kylun",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "149",
+     "name": "Talon",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "Cosmic Beings",
+   "name": "Cosmic Beings",
+   "kind": "base",
+   "cards": [
+    {
+     "no": "150",
+     "name": "Collector",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "151",
+     "name": "Galactus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "152",
+     "name": "Watcher",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "153",
+     "name": "Living Tribunal",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "154",
+     "name": "Ego",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "155",
+     "name": "Eternity",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "156",
+     "name": "Celestials",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "157",
+     "name": "Death",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "158",
+     "name": "Stranger",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "159",
+     "name": "In-Betweener",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "160",
+     "name": "Epoch",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "Origins",
+   "name": "Origins",
+   "kind": "base",
+   "cards": [
+    {
+     "no": "161",
+     "name": "Hulk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "162",
+     "name": "Spider-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "163",
+     "name": "Silver Surfer",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "164",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "165",
+     "name": "Iron Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "166",
+     "name": "Captain America",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "167",
+     "name": "Ghost Rider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "168",
+     "name": "Daredevil",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "169",
+     "name": "Fantastic Four",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "170",
+     "name": "Thor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "Teams",
+   "name": "Teams",
+   "kind": "base",
+   "cards": [
+    {
+     "no": "171",
+     "name": "Avengers",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "172",
+     "name": "X-Force",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "173",
+     "name": "X-Factor",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "174",
+     "name": "New Warriors",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "175",
+     "name": "Alpha Flight",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "176",
+     "name": "Avengers West Coast",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "177",
+     "name": "Nightstalkers",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "178",
+     "name": "Guardians of the Galaxy",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "179",
+     "name": "X-Men Gold",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "180",
+     "name": "Excalibur",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "181",
+     "name": "Fantastic Four",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "182",
+     "name": "X-Men Blue",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "183",
+     "name": "Serpent Society",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "Wars",
+   "name": "Wars",
+   "kind": "base",
+   "cards": [
+    {
+     "no": "184",
+     "name": "X-tinction Agenda",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "185",
+     "name": "Evolutionary War",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "186",
+     "name": "Operation Galactic Storm",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "187",
+     "name": "Secret Wars",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "188",
+     "name": "Inferno",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "189",
+     "name": "Infinity Gauntlet",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "190",
+     "name": "Kree vs. Skrull War",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "191",
+     "name": "Atlantis Attacks",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "Milestones",
+   "name": "Milestones",
+   "kind": "base",
+   "cards": [
+    {
+     "no": "192",
+     "name": "I Married a Skrull",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "193",
+     "name": "Days of Future Past",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "194",
+     "name": "All Hulks Unite",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "195",
+     "name": "Dark Phoenix Saga",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "196",
+     "name": "The Coming of Galactus",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "197",
+     "name": "Death of Gwen Stacy",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "198",
+     "name": "Fall of the Kingpin",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "199",
+     "name": "Wedding of Spider-Man",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "Checklist",
+   "name": "Checklist",
+   "kind": "base",
+   "cards": [
+    {
+     "no": "200",
+     "name": "Checklist",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  },
+  {
+   "key": "Holograms",
+   "name": "Holograms",
+   "kind": "insert",
+   "cards": [
+    {
+     "no": "H-1",
+     "name": "Hulk",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "H-2",
+     "name": "Thing",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "H-3",
+     "name": "Wolverine",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "H-4",
+     "name": "Venom",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    },
+    {
+     "no": "H-5",
+     "name": "Ghost Rider",
+     "sub": "",
+     "extra": "",
+     "debut": false
+    }
+   ],
+   "parallels": []
+  }
+ ]
+}
