@@ -60,8 +60,11 @@ button{font:inherit}
 .app{display:grid;grid-template-columns:var(--side-w) minmax(0,1fr);min-height:100vh}
 .side{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--panel);border-right:1px solid var(--line);padding:24px 14px 18px;display:flex;flex-direction:column;gap:22px}
 .brand{text-decoration:none;display:block;padding:0 8px}
-.pop-logo{display:block;width:100%;max-width:216px;height:auto;aspect-ratio:523/96;color:var(--txt);margin:6px 0 14px}
-.m-logo{display:block;height:24px;width:131px;color:var(--txt)}
+.pop-logo{display:block;width:100%;max-width:196px;height:auto;margin:0 0 10px}
+.m-logo{display:block;height:40px;width:auto}
+.pl-dark{display:none}
+[data-theme="tron"] .pl-light{display:none}
+[data-theme="tron"] .pl-dark{display:block}
 .tag{display:block;font:600 10px/1.2 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 .side-h{font:600 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:0 10px 6px;margin:0}
 .side-nav{display:grid;gap:2px}
@@ -210,7 +213,7 @@ main:focus,main:focus-visible{outline:none}
 @media (forced-colors:active){a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,.stretch:focus-visible::after{outline-color:CanvasText}}
 `;
 
-const ICONS = '<link rel="icon" href="/favicon.ico?v=star1" sizes="48x48">\n<link rel="icon" href="/icon.svg?v=star1" type="image/svg+xml">\n<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=star1">\n<link rel="manifest" href="/site.webmanifest?v=star1">';
+const ICONS = '<link rel="icon" href="/favicon.ico?v=p2b1" sizes="48x48">\n<link rel="icon" href="/icon.svg?v=p2b1" type="image/svg+xml">\n<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=p2b1">\n<link rel="manifest" href="/site.webmanifest?v=p2b1">';
 
 /* <head> … </head> plus the opening of the shell, up to and including <main> */
 function open({ title, desc, canonical, css = '', jsonld = null, head = '', crumbs = [], current = '/sets', bodyAttrs = '' }) {
@@ -232,9 +235,9 @@ function open({ title, desc, canonical, css = '', jsonld = null, head = '', crum
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${esc(canonical)}">
-<meta property="og:image" content="${SITE}/og-image.png">
+<meta property="og:image" content="${SITE}/og-image.png?v=p2b1">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="${SITE}/og-image.png">
+<meta name="twitter:image" content="${SITE}/og-image.png?v=p2b1">
 ${THEME_BOOT}
 ${ICONS}
 ${FONTS}

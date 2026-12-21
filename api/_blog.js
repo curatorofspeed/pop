@@ -115,7 +115,7 @@ const CSS = `
 const crumbsHtml = list => [['The Index', '/'], ...list].map(([t, h], i, a) =>
   i === a.length - 1 ? `<b>${esc(t)}</b>` : `<a href="${esc(h)}">${esc(t)}</a>`).join(' &nbsp;/&nbsp; ');
 function page({ title, desc, canonical, ogType = 'website', ogImage = '', head = '', crumbs, main }) {
-  const fill = { TITLE: esc(title), DESC: esc(desc), CANON: esc(canonical), OGTYPE: ogType, OGIMAGE: esc(ogImage || SITE + '/og-image.png'),
+  const fill = { TITLE: esc(title), DESC: esc(desc), CANON: esc(canonical), OGTYPE: ogType, OGIMAGE: esc(ogImage || SITE + '/og-image.png?v=p2b1'),
     HEAD: head, CSS, BODY: '', CRUMBS: crumbs };
   return SH.HEAD.replace(/%%([A-Z]+)%%/g, (m, k) => (k in fill ? fill[k] : m)) + '\n' + main + SH.FOOT.replace('%%SCRIPTS%%', '');
 }
@@ -160,7 +160,7 @@ function renderPost(p, { preview = false, more = [] } = {}) {
       { '@type': 'BlogPosting', headline: p.title, description: p.summary, url, mainEntityOfPage: url,
         datePublished: p.published_at || undefined, dateModified: p.updated_at || undefined, image: hero ? [hero.img] : undefined,
         author: { '@type': 'Organization', name: 'Pop Card Index', url: SITE + '/' },
-        publisher: { '@type': 'Organization', name: 'Pop Card Index', logo: { '@type': 'ImageObject', url: SITE + '/img/logo.svg' } } },
+        publisher: { '@type': 'Organization', name: 'Pop Card Index', logo: { '@type': 'ImageObject', url: SITE + '/icon-512.png', width: 512, height: 512 } } },
       { '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Pop Card Index', item: SITE + '/' },
         { '@type': 'ListItem', position: 2, name: 'Blog', item: SITE + '/blog' },

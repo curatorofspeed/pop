@@ -22,8 +22,8 @@ let head = SHELL.open({
 });
 const swap = (a, b) => { if (head.split(a).length !== 2) throw new Error('shell changed: expected one ' + a); head = head.replace(a, b); };
 swap('<meta property="og:type" content="website">', '<meta property="og:type" content="%%OGTYPE%%">');
-swap(`<meta property="og:image" content="${SHELL.SITE}/og-image.png">`, '<meta property="og:image" content="%%OGIMAGE%%">');
-swap(`<meta name="twitter:image" content="${SHELL.SITE}/og-image.png">`, '<meta name="twitter:image" content="%%OGIMAGE%%">');
+swap(`<meta property="og:image" content="${SHELL.SITE}/og-image.png?v=p2b1">`, '<meta property="og:image" content="%%OGIMAGE%%">');
+swap(`<meta name="twitter:image" content="${SHELL.SITE}/og-image.png?v=p2b1">`, '<meta name="twitter:image" content="%%OGIMAGE%%">');
 head = head.replace(/<div class="crumb">[\s\S]*?<\/div>/, '<div class="crumb">%%CRUMBS%%</div>');
 if (!head.includes('%%CRUMBS%%') || !head.includes('<a href="/blog" aria-current="page">')) throw new Error('shell changed: crumb or Blog link not found');
 const foot = SHELL.close({ tab: 'none', scripts: ['%%SCRIPTS%%'] });

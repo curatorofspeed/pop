@@ -11,14 +11,14 @@
 <meta property="og:title" content="Scorpion Card Checklist &amp; Collection Tracker — Every Parallel | Pop Card Index">
 <meta property="og:description" content="Every Scorpion card in one checklist: all parallels, inserts, autographs and 1/1s — with a collection tracker and verified record sales.">
 <meta property="og:url" content="https://www.popcardindex.com/scorpion-card-checklist">
-<meta property="og:image" content="https://www.popcardindex.com/og-image.png">
+<meta property="og:image" content="https://www.popcardindex.com/og-image.png?v=p2b1">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.popcardindex.com/og-image.png">
+<meta name="twitter:image" content="https://www.popcardindex.com/og-image.png?v=p2b1">
 <script>(function(){var t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'tron':'light';try{var s=JSON.parse(localStorage.getItem('popCardIndex:v1')||'{}');if(s.theme==='tron'||s.theme==='light')t=s.theme;}catch(e){}document.documentElement.setAttribute('data-theme',t);})();</script>
-<link rel="icon" href="/favicon.ico?v=star1" sizes="48x48">
-<link rel="icon" href="/icon.svg?v=star1" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=star1">
-<link rel="manifest" href="/site.webmanifest?v=star1">
+<link rel="icon" href="/favicon.ico?v=p2b1" sizes="48x48">
+<link rel="icon" href="/icon.svg?v=p2b1" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=p2b1">
+<link rel="manifest" href="/site.webmanifest?v=p2b1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
@@ -55,8 +55,11 @@ button{font:inherit}
 .app{display:grid;grid-template-columns:var(--side-w) minmax(0,1fr);min-height:100vh}
 .side{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--panel);border-right:1px solid var(--line);padding:24px 14px 18px;display:flex;flex-direction:column;gap:22px}
 .brand{text-decoration:none;display:block;padding:0 8px}
-.pop-logo{display:block;width:100%;max-width:216px;height:auto;aspect-ratio:523/96;color:var(--txt);margin:6px 0 14px}
-.m-logo{display:block;height:24px;width:131px;color:var(--txt)}
+.pop-logo{display:block;width:100%;max-width:196px;height:auto;margin:0 0 10px}
+.m-logo{display:block;height:40px;width:auto}
+.pl-dark{display:none}
+[data-theme="tron"] .pl-light{display:none}
+[data-theme="tron"] .pl-dark{display:block}
 .tag{display:block;font:600 10px/1.2 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 .side-h{font:600 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:0 10px 6px;margin:0}
 .side-nav{display:grid;gap:2px}
@@ -450,7 +453,6 @@ a.tv:hover{border-color:var(--gold)}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-overview" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
   <symbol id="i-sales" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></symbol>
-  <symbol id="pci-logo" viewBox="44 28 523 96"><polygon fill="currentColor" points="124.0000,79.0000 94.6185,85.6185 88.0000,115.0000 81.3815,85.6185 52.0000,79.0000 81.3815,72.3815 88.0000,43.0000 94.6185,72.3815"/><polygon fill="#ff414c" points="136.0000,52.0000 122.9416,54.9416 120.0000,68.0000 117.0584,54.9416 104.0000,52.0000 117.0584,49.0584 120.0000,36.0000 122.9416,49.0584"/><path fill="currentColor" transform="translate(151.0 103) scale(0.07 -0.07)" d="M445 488Q445 395 395.0 339.0Q345 283 264 283H189Q184 283 184 278V12Q184 7 180.5 3.5Q177 0 172 0H55Q50 0 46.5 3.5Q43 7 43 12V689Q43 694 46.5 697.5Q50 701 55 701H257Q312 701 355.0 674.0Q398 647 421.5 598.5Q445 550 445 488ZM304 485Q304 529 284.5 554.0Q265 579 233 579H189Q184 579 184 574V398Q184 393 189 393H233Q265 393 284.5 417.5Q304 442 304 485Z"/><path fill="currentColor" transform="translate(183.55 103) scale(0.07 -0.07)" d="M34 190V510Q34 600 89.0 654.0Q144 708 236 708Q328 708 383.5 654.0Q439 600 439 510V190Q439 100 383.5 46.0Q328 -8 236 -8Q144 -8 89.0 46.0Q34 100 34 190ZM298 184V516Q298 548 281.0 567.5Q264 587 236 587Q208 587 191.5 567.5Q175 548 175 516V184Q175 152 191.5 132.5Q208 113 236 113Q264 113 281.0 132.5Q298 152 298 184Z"/><path fill="currentColor" transform="translate(216.659375 103) scale(0.07 -0.07)" d="M445 488Q445 395 395.0 339.0Q345 283 264 283H189Q184 283 184 278V12Q184 7 180.5 3.5Q177 0 172 0H55Q50 0 46.5 3.5Q43 7 43 12V689Q43 694 46.5 697.5Q50 701 55 701H257Q312 701 355.0 674.0Q398 647 421.5 598.5Q445 550 445 488ZM304 485Q304 529 284.5 554.0Q265 579 233 579H189Q184 579 184 574V398Q184 393 189 393H233Q265 393 284.5 417.5Q304 442 304 485Z"/><path fill="#ff414c" transform="translate(264.0 103) scale(0.07 -0.07)" d="M34 189V513Q34 602 88.5 655.0Q143 708 233 708Q324 708 378.5 655.0Q433 602 433 513V502Q433 497 429.5 493.5Q426 490 421 490L304 485Q292 485 292 496V522Q292 551 276.0 569.0Q260 587 233 587Q207 587 191.0 569.0Q175 551 175 522V177Q175 148 191.0 130.5Q207 113 233 113Q260 113 276.0 130.5Q292 148 292 177V204Q292 209 295.5 212.5Q299 216 304 216L421 211Q426 211 429.5 207.5Q433 204 433 199V189Q433 99 378.0 45.5Q323 -8 233 -8Q143 -8 88.5 45.5Q34 99 34 189Z"/><path fill="#ff414c" transform="translate(295.7796875 103) scale(0.07 -0.07)" d="M325 11 309 107Q309 112 303 112H176Q170 112 170 107L154 11Q153 0 141 0H24Q11 0 14 13L161 689Q163 700 174 700H309Q320 700 322 689L468 13L469 9Q469 0 458 0H338Q326 0 325 11ZM194 221H284Q289 221 288 226L241 499Q240 502 238.0 502.0Q236 502 235 499L190 226Q190 221 194 221Z"/><path fill="#ff414c" transform="translate(329.5203125 103) scale(0.07 -0.07)" d="M306 10 229 286Q227 290 224 290H190Q185 290 185 285V12Q185 7 181.5 3.5Q178 0 173 0H56Q51 0 47.5 3.5Q44 7 44 12V688Q44 693 47.5 696.5Q51 700 56 700H258Q313 700 356.0 673.5Q399 647 422.5 599.0Q446 551 446 489Q446 430 423.5 385.0Q401 340 361 315Q359 314 358.0 312.5Q357 311 358 309L450 14L451 10Q451 0 440 0H320Q309 0 306 10ZM185 574V403Q185 398 190 398H235Q266 398 285.5 422.5Q305 447 305 488Q305 530 285.5 554.5Q266 579 235 579H190Q185 579 185 574Z"/><path fill="#ff414c" transform="translate(362.490625 103) scale(0.07 -0.07)" d="M44 12V688Q44 693 47.5 696.5Q51 700 56 700H237Q328 700 383.0 647.0Q438 594 438 506V194Q438 106 383.0 53.0Q328 0 237 0H56Q51 0 47.5 3.5Q44 7 44 12ZM190 121 235 122Q262 123 279.0 145.0Q296 167 297 203V497Q297 535 280.0 557.0Q263 579 234 579H190Q185 579 185 574V126Q185 121 190 121Z"/><path fill="#ff414c" transform="translate(409.8109375 103) scale(0.07 -0.07)" d="M44 12V688Q44 693 47.5 696.5Q51 700 56 700H173Q178 700 181.5 696.5Q185 693 185 688V12Q185 7 181.5 3.5Q178 0 173 0H56Q51 0 47.5 3.5Q44 7 44 12Z"/><path fill="#ff414c" transform="translate(425.9109375 103) scale(0.07 -0.07)" d="M342 700H458Q463 700 466.5 696.5Q470 693 470 688V12Q470 7 466.5 3.5Q463 0 458 0H326Q316 0 313 10L189 397Q188 400 185.5 399.5Q183 399 183 396L184 12Q184 7 180.5 3.5Q177 0 172 0H56Q51 0 47.5 3.5Q44 7 44 12V688Q44 693 47.5 696.5Q51 700 56 700H187Q197 700 200 690L325 303Q326 300 328.5 300.5Q331 301 331 304L330 688Q330 693 333.5 696.5Q337 700 342 700Z"/><path fill="#ff414c" transform="translate(461.890625 103) scale(0.07 -0.07)" d="M44 12V688Q44 693 47.5 696.5Q51 700 56 700H237Q328 700 383.0 647.0Q438 594 438 506V194Q438 106 383.0 53.0Q328 0 237 0H56Q51 0 47.5 3.5Q44 7 44 12ZM190 121 235 122Q262 123 279.0 145.0Q296 167 297 203V497Q297 535 280.0 557.0Q263 579 234 579H190Q185 579 185 574V126Q185 121 190 121Z"/><path fill="#ff414c" transform="translate(495.0015625 103) scale(0.07 -0.07)" d="M399 579H190Q185 579 185 574V416Q185 411 190 411H310Q315 411 318.5 407.5Q322 404 322 399V302Q322 297 318.5 293.5Q315 290 310 290H190Q185 290 185 285V126Q185 121 190 121H399Q404 121 407.5 117.5Q411 114 411 109V12Q411 7 407.5 3.5Q404 0 399 0H56Q51 0 47.5 3.5Q44 7 44 12V688Q44 693 47.5 696.5Q51 700 56 700H399Q404 700 407.5 696.5Q411 693 411 688V591Q411 586 407.5 582.5Q404 579 399 579Z"/><path fill="#ff414c" transform="translate(525.6609375 103) scale(0.07 -0.07)" d="M26 14 162 347Q163 350 162 353L26 686Q25 688 25 692Q25 700 35 700H155Q165 700 168 690L235 498Q236 495 238.0 495.0Q240 495 241 498L308 690Q311 700 321 700H440Q447 700 449.0 696.0Q451 692 449 686L313 353Q312 350 313 347L449 14Q450 12 450 8Q450 0 440 0H321Q311 0 308 10L241 201Q240 204 238.0 204.0Q236 204 235 201L167 10Q164 0 154 0H35Q28 0 26.0 4.0Q24 8 26 14Z"/></symbol>
   <symbol id="i-auctions" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2"/><path d="M9 2h6"/></symbol>
   <symbol id="i-drivers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></symbol>
   <symbol id="i-checklists" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6h11M10 12h11M10 18h11"/><path d="M3 6l1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17"/></symbol>
@@ -464,7 +466,7 @@ a.tv:hover{border-color:var(--gold)}
 <div class="app">
   <aside class="side">
     <a class="brand" href="/">
-      <svg class="pop-logo" viewBox="0 0 523 96" role="img" aria-label="Pop Card Index"><use href="#pci-logo"/></svg>
+      <img class="pop-logo pl-light" src="/img/logo.svg?v=p2b1" width="702" height="528" alt="Pop Card Index"><img class="pop-logo pl-dark" src="/img/logo-on-dark.svg?v=p2b1" width="702" height="528" alt="Pop Card Index">
       <span class="tag">Pop-culture card market</span>
     </a>
     <nav aria-label="The Index">
@@ -496,7 +498,7 @@ a.tv:hover{border-color:var(--gold)}
   </aside>
   <div class="col">
     <header class="top"><div class="top-in">
-      <a class="m-brand" href="/" aria-label="Pop Card Index"><svg class="m-logo" viewBox="0 0 523 96" aria-hidden="true"><use href="#pci-logo"/></svg></a>
+      <a class="m-brand" href="/" aria-label="Pop Card Index"><img class="m-logo pl-light" src="/img/logo-mark.svg?v=p2b1" width="679" height="446" alt=""><img class="m-logo pl-dark" src="/img/logo-mark-on-dark.svg?v=p2b1" width="679" height="446" alt=""></a>
       <div class="crumb"><a href="/">The Index</a> &nbsp;/&nbsp; <a href="/#checklists">Checklists</a> &nbsp;/&nbsp; <b>Scorpion</b></div>
       <div class="search" role="search">
         <svg class="mag" aria-hidden="true"><use href="#i-search"/></svg>
