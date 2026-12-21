@@ -11,5 +11,6 @@
  "2026-topps-star-wars-masterwork": { "year": "2026", "all": ["star wars", "masterwork"], "none": [] },
  "disney-lorcana-fabled": { "all": ["lorcana", "fabled"], "none": [] },
  "disney-lorcana-reign-of-jafar": { "all": ["lorcana", "reign of jafar"], "none": [] },
- "disney-lorcana-whispers-in-the-well": { "all": ["lorcana", "whispers in the well"], "none": [] }
+ "disney-lorcana-whispers-in-the-well": { "all": ["lorcana", "whispers in the well"], "none": [] },
+ "1990-impel-marvel-universe": { "year": "1990", "all": ["marvel universe"], "none": ["preview", "promo"] }
 }

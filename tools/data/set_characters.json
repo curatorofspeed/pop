@@ -1,4 +1,182 @@
 {
+ "1990-impel-marvel-universe": [
+  {
+   "id": "spiderman",
+   "cards": 25
+  },
+  {
+   "id": "wolverine",
+   "cards": 10
+  },
+  {
+   "id": "hulk",
+   "cards": 7
+  },
+  {
+   "id": "captain-america",
+   "cards": 5
+  },
+  {
+   "id": "daredevil",
+   "cards": 5
+  },
+  {
+   "id": "silver-surfer",
+   "cards": 5
+  },
+  {
+   "id": "magneto",
+   "cards": 4
+  },
+  {
+   "id": "thor",
+   "cards": 4
+  },
+  {
+   "id": "doctor-doom",
+   "cards": 3
+  },
+  {
+   "id": "green-goblin",
+   "cards": 3
+  },
+  {
+   "id": "iron-man",
+   "cards": 3
+  },
+  {
+   "id": "venom",
+   "cards": 2
+  },
+  {
+   "id": "bullseye",
+   "cards": 2
+  },
+  {
+   "id": "doctor-octopus",
+   "cards": 2
+  },
+  {
+   "id": "doctor-strange",
+   "cards": 2
+  },
+  {
+   "id": "galactus",
+   "cards": 2
+  },
+  {
+   "id": "kingpin",
+   "cards": 2
+  },
+  {
+   "id": "loki",
+   "cards": 2
+  },
+  {
+   "id": "mephisto",
+   "cards": 2
+  },
+  {
+   "id": "nick-fury",
+   "cards": 2
+  },
+  {
+   "id": "sabretooth",
+   "cards": 2
+  },
+  {
+   "id": "thanos",
+   "cards": 2
+  },
+  {
+   "id": "the-thing",
+   "cards": 2
+  },
+  {
+   "id": "baron-zemo",
+   "cards": 1
+  },
+  {
+   "id": "beast-marvel",
+   "cards": 1
+  },
+  {
+   "id": "black-cat",
+   "cards": 1
+  },
+  {
+   "id": "black-panther",
+   "cards": 1
+  },
+  {
+   "id": "colossus",
+   "cards": 1
+  },
+  {
+   "id": "cyclops",
+   "cards": 1
+  },
+  {
+   "id": "electro",
+   "cards": 1
+  },
+  {
+   "id": "elektra",
+   "cards": 1
+  },
+  {
+   "id": "hobgoblin",
+   "cards": 1
+  },
+  {
+   "id": "human-torch",
+   "cards": 1
+  },
+  {
+   "id": "invisible-woman",
+   "cards": 1
+  },
+  {
+   "id": "juggernaut",
+   "cards": 1
+  },
+  {
+   "id": "lizard",
+   "cards": 1
+  },
+  {
+   "id": "luke-cage",
+   "cards": 1
+  },
+  {
+   "id": "mister-fantastic",
+   "cards": 1
+  },
+  {
+   "id": "mister-sinister",
+   "cards": 1
+  },
+  {
+   "id": "moon-knight",
+   "cards": 1
+  },
+  {
+   "id": "nightcrawler",
+   "cards": 1
+  },
+  {
+   "id": "professor-x",
+   "cards": 1
+  },
+  {
+   "id": "she-hulk",
+   "cards": 1
+  },
+  {
+   "id": "ultron",
+   "cards": 1
+  }
+ ],
  "2022-marvel-metal-universe-spider-man": [
   {
    "id": "spiderman",

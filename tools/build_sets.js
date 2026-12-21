@@ -26,15 +26,18 @@ const byId = Object.fromEntries(D.drivers.map(d => [d.id, d]));
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
 const baseName = n => String(n || '').split(/\s+[\u2014\u2013]\s+/)[0].trim();
 const fmtDate = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+/* a set's release as the pages print it: its releaseText when only the year is known (1990 Impel: "1990") */
+const relLong = set => set.releaseText || fmtDate(set.release);
 const TODAY = new Date().toISOString().slice(0, 10);
 
 /* which Pop characters a card shows: its subject (and alias) on base/insert/relic cards, the
    characters signed for on autographs — never the film title, or every "Deadpool & Wolverine"
    cast autograph would land on both boards */
-const ALIASES = { spiderman: ['Peter Parker'], wolverine: ['Logan'], 'darth-maul': ['Maul'] };
+const ALIASES = { spiderman: ['Peter Parker'], wolverine: ['Logan'], 'darth-maul': ['Maul'],
+  'the-thing': ['Thing'], 'luke-cage': ['Power Man'] };   /* 1990 Impel: "Thing" #6, "Thing vs. Hulk" #88, "Power Man" #12 */
 /* a different person under the character's name: not their card */
 const EXCLUDE = { spiderman: /Spider-Man 2099/i, venom: /Anti-Venom|She-Venom|Kid Venom|Agent Venom/i, wolverine: /Laura Kinney|X-23/i,
-  deadpool: /Lady Deadpool|Deadpool 2099/i };
+  deadpool: /Lady Deadpool|Deadpool 2099/i, 'the-thing': /Man-Thing|Wild Thing/i };
 const rx = w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 function matcher(d) {
   const words = [baseName(d.name)].concat(ALIASES[d.id] || []);
@@ -130,7 +133,7 @@ function cardHead(set, sec, c) {
   const no = /^\d+$/.test(String(c.no)) ? '#' + c.no : c.no;
   const name = sec.kind === 'base' ? c.name : sec.name;
   const sub = sec.kind === 'base' ? (c.sub || c.extra || '') : sec.kind === 'auto' ? c.name + (c.sub ? ' as ' + c.sub : '') : c.name;
-  const q = set.name + ' ' + c.name + (sec.kind === 'auto' ? ' auto' : '') + ' ' + c.no;
+  const q = (SELLER_NAME[set.slug] || ebayQ(set)) + ' ' + c.name + (sec.kind === 'auto' ? ' auto' : '') + ' ' + c.no;   /* the set as sellers title it */
   const cat = set.matchExact ? '&_sacat=183454' : '&_sacat=183050';
   return '<div class="cardhead"><span class="cardno">' + esc(no) + '</span><span class="cardname">' + esc(name) +
     (sub && sub !== name ? '<span class="cardsub">' + esc(sub) + '</span>' : '') + '</span>' +
@@ -153,11 +156,13 @@ const SELLER_NAME = {
   '2026-topps-chrome-marvel-comics': '2026 Topps Chrome Marvel',
   '2022-marvel-metal-universe-spider-man': 'Marvel Metal Universe',   /* titled "2021 SkyBox" and "2022 Upper Deck" */
   '2023-kakawow-phantom-disney-100': '2023 Kakawow Phantom Disney 100',
-  '2026-topps-chrome-star-wars-sapphire': '2026 Topps Chrome Star Wars Sapphire'
+  '2026-topps-chrome-star-wars-sapphire': '2026 Topps Chrome Star Wars Sapphire',
+  '1990-impel-marvel-universe': '1990 Marvel Universe'   /* "1990 MARVEL UNIVERSE #2 SPIDER-MAN": not every title says Impel */
 };
 /* words as sellers write them: the checklist's "Galactic Grafitti" is "Galactic Graffiti", "Precious Metal Gems"
    is PMG, a facsimile "Autographs" insert is an auto, and Disney's nine-word Toy Story 3 lava parallel is "Lava" */
 const SELLER_WORDS = [[/\bGrafitti\b/g, 'Graffiti'], [/\bPrecious Metal Gems\b/g, '(pmg,precious)'], [/\bAutographs\b/g, '(auto,autograph,autographs)'],
+  [/\bHolograms\b/g, '(hologram,holograms,holo)'],
   [/\bToy Story 3 15th Anniversary Red and Orange Incinerator Lava\b/g, 'Lava']];
 const surname = n => { const w = String(n).trim().split(/\s+/).filter(x => !/^(?:jr|sr|ii|iii|iv)\.?$/i.test(x)); return w[w.length - 1] || ''; };
 function rowQuery(set, sec, c, p, d) {
@@ -172,7 +177,9 @@ function rowQuery(set, sec, c, p, d) {
     if (d && String(name).split(/\s+/).length > 4) { const re = matcher(d), m = re instanceof RegExp ? re.exec(name) : null; name = m ? m[0] : CP.baseName(d.name); }
     card = sec.kind === 'base' ? [name, RARITY_Q.test(sec.name) ? sec.name.replace(/s$/i, '') : ''] : [sec.name.replace(INSERT_FILLER, ' '), name];
   }
-  return SELLER_WORDS.reduce((q, [re, w]) => q.replace(re, w), [setQ].concat(card, [par, CP.runQ(p.name, p.oneOfOne, p.run)]).join(' '));
+  /* a set whose sellers put the card number in the title (searchWithNumber: vintage) gets it; holograms "MH1" don't need it */
+  const no = set.searchWithNumber && /^\d+$/.test(String(c.no)) ? '#' + c.no : '';
+  return SELLER_WORDS.reduce((q, [re, w]) => q.replace(re, w), [setQ].concat(card, [no, par, CP.runQ(p.name, p.oneOfOne, p.run)]).join(' '));
 }
 function checklistSection(set, cards, d) {
   const blocks = [];
@@ -191,7 +198,7 @@ function checklistSection(set, cards, d) {
     }
     blocks.push('<div class="card">' + cardHead(set, sec, c) + '<div class="rainbow">' + bows.join('') + '</div><div class="rows">' + rows.join('') + '</div></div>');
   }
-  const when = new Date(set.release + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+  const when = set.releaseText || new Date(set.release + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
   return '<section class="set open" data-set="' + esc(set.name) + '"><button class="sethead" type="button"><span class="caret" aria-hidden="true">\u25b6</span><span class="t"><span class="name">' + esc(set.name) + '</span>' +
     '<span class="meta">' + (set.release > TODAY ? 'Out ' : '') + when + ' \u00b7 ' + n + ' variation' + (n === 1 ? '' : 's') + '</span></span><span class="cnt"><b>0</b>/' + n + '</span></button>' +
     '<div class="setbar"><i></i></div><div class="setbody"><p class="full"><a href="/sets/' + set.slug + '">Full ' + esc(set.name) + ' checklist &rarr;</a></p>' + blocks.join('') + '</div></section>';
@@ -228,6 +235,7 @@ const ebayUrl = (q, params, tag) => 'https://www.ebay.com/sch/i.html?_nkw=' + en
   (EBAY_CAMPID ? '&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=' + encodeURIComponent(EBAY_CAMPID) + '&toolid=10001' : '');
 const slugify = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const shortDate = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const relShort = set => set.releaseText || shortDate(set.release);
 const jsonScript = (id, o) => `<script type="application/json" id="${id}">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
 const NOW = Date.now();
 /* franchise = the set's "line": its colour runs through the page (eyebrow bar, photo panel, /sets card) */
@@ -245,7 +253,7 @@ const isNew = set => !isUpcoming(set) && NOW - Date.parse(set.release + 'T12:00:
 const cardsOf = (set, kind) => set.sections.filter(s => s.kind === kind).reduce((a, s) => a + s.cards.length, 0);
 const nPars = set => set.matchExact ? 0 : set.sections.reduce((a, s) => a + s.parallels.length, 0);   /* Lorcana: every card has a Cold Foil, not a ladder */
 const allBase = set => set.sections.every(s => s.kind === 'base');     /* Lorcana: every rarity is a "base" section */
-const setMeta = set => ({ short: set.short, name: set.name, upcoming: isUpcoming(set), released: fmtDate(set.release), year: yearOf(set),
+const setMeta = set => ({ short: set.short, name: set.name, upcoming: isUpcoming(set), released: relLong(set), year: yearOf(set),
   line: frOf(set).name, maker: set.maker, box: boxOf(set), match: set.match });
 const ebayQ = set => set.franchise === 'lorcana' ? set.name.replace(/\s+[\u2014\u2013]\s+/, ' ') : set.name;
 const ebayCat = set => set.franchise === 'lorcana' ? '&_sacat=183454' : '&_sacat=183050';
@@ -413,7 +421,7 @@ function spHead(set, m) {
     nIns ? ['i-layers', `<b>${num(nIns)}</b> insert cards`] : null,
     nAuto ? ['i-pen', `<b>${num(nAuto)}</b> autographs`] : null,
     np ? ['i-layers', `<b>${num(np)}</b> parallels`] : null,
-    ['i-cal', (isUpcoming(set) ? 'Out ' : 'Released ') + esc(shortDate(set.release))]
+    ['i-cal', (isUpcoming(set) ? 'Out ' : 'Released ') + esc(relShort(set))]
   ].filter(Boolean);
   const src = set.checklist ? [set.checklist, set.checklistLabel || poss(set.maker) + ' checklist'] : set.page ? [set.page, set.pageLabel || poss(set.maker) + ' release page'] : null;
   const strip = T.headStrip(m);
@@ -527,7 +535,7 @@ function spBody(set, m, chars) {
   const links = [set.checklist ? [set.checklist, set.checklistLabel || set.maker + ' checklist (PDF)'] : null, set.odds ? [set.odds, 'Odds (PDF)'] : null,
     set.page ? [set.page, set.pageLabel || set.maker + ' release page'] : null].filter(Boolean);
   nodes.push(`<h2 data-tab="info">About this release</h2>`);
-  nodes.push(`<div class="card" data-tab="info"><dl class="info-dl"><div><dt>Maker</dt><dd>${esc(set.maker)}</dd></div><div><dt>${isUpcoming(set) ? 'Out' : 'Released'}</dt><dd>${esc(fmtDate(set.release))}</dd></div>` +
+  nodes.push(`<div class="card" data-tab="info"><dl class="info-dl"><div><dt>Maker</dt><dd>${esc(set.maker)}</dd></div><div><dt>${isUpcoming(set) ? 'Out' : 'Released'}</dt><dd>${esc(relLong(set))}</dd></div>` +
     `<div><dt>${set.channels.length > 1 ? 'Box types' : 'Format'}</dt><dd>${esc(set.channels.join(', '))}</dd></div><div><dt>Cards</dt><dd>${num(total)} in ${set.sections.length} set${set.sections.length === 1 ? '' : 's'}</dd></div>` +
     (set.sketch.artists ? `<div><dt>Sketch cards</dt><dd>${set.sketch.artists} artists</dd></div>` : '') + `</dl>` +
     (links.length ? `<div class="info-links">${links.map(([u, l]) => `<a class="btn ghost" href="${esc(u)}" target="_blank" rel="noopener">${esc(l)} &#8599;</a>`).join('')}</div>` : '') + `</div>`);
@@ -735,7 +743,7 @@ function indexPage(sets, mk) {
     const m = mOf(s), fr = frOf(s);
     const tag = isUpcoming(s) ? `<span class="sx-tag up">Out ${esc(shortDate(s.release).replace(/,? \d{4}$/, ''))}</span>` : isNew(s) ? '<span class="sx-tag">New</span>' : '';
     const total = s.sections.reduce((a, x) => a + x.cards.length, 0);
-    const spec = [allBase(s) ? num(total) + ' cards' : num(cardsOf(s, 'base')) + '-card base', nPars(s) ? num(nPars(s)) + ' parallels' : '', (isUpcoming(s) ? 'out ' : 'released ') + shortDate(s.release)].filter(Boolean).join(' &middot; ');
+    const spec = [allBase(s) ? num(total) + ' cards' : num(cardsOf(s, 'base')) + '-card base', nPars(s) ? num(nPars(s)) + ' parallels' : '', (isUpcoming(s) ? 'out ' : 'released ') + relShort(s)].filter(Boolean).join(' &middot; ');
     return `<article class="sx card" data-set="${s.slug}" data-year="${yearOf(s)}" data-line="${s.franchise}" data-order="${i}" data-vol="${Math.round(m.volume)}" data-top="${m.top[0] ? Math.round(m.top[0].p) : 0}" data-n90="${m.sales_90d}" style="--lc:${fr.color}">
   <div class="sx-art" data-art><span class="sx-yr" aria-hidden="true">${yearOf(s)}</span><span class="sx-ln">${esc(fr.name)}</span>${boxOf(s) ? T.boxArt(boxOf(s), '') : T.cardArt(m)}</div>
   <div class="sx-b">
