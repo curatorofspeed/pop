@@ -1,4 +1,5 @@
 User-agent: *
 Disallow: /admin
 
+Sitemap: https://www.popcardindex.com/sitemap.xml
 Sitemap: https://www.popcardindex.com/blog/sitemap.xml

@@ -6,6 +6,7 @@
 #   4. index-data.js again (the calendar's characters to watch come from step 3) + homepage footer links
 #   5. api/_rules.json, the live-auction feed's matcher rules and character list (api/live.js)
 #   6. api/_shell.js, the blog's page frame (the same shell, for the pages api/_blog.js renders)
+#   7. sitemap.xml, every public page for search engines (the blog's own is /blog/sitemap.xml)
 set -e
 cd "$(dirname "$0")/.."
 node tools/build_data.js > /dev/null 2>&1
@@ -14,3 +15,4 @@ node tools/build_sets.js | tail -1
 node tools/build_data.js
 python3 -I tools/export_live_rules.py
 node tools/build_blog_shell.js
+node tools/build_sitemap.js
