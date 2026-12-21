@@ -34,7 +34,8 @@ const TODAY = new Date().toISOString().slice(0, 10);
    characters signed for on autographs — never the film title, or every "Deadpool & Wolverine"
    cast autograph would land on both boards */
 const ALIASES = { spiderman: ['Peter Parker'], wolverine: ['Logan'], 'darth-maul': ['Maul'],
-  'the-thing': ['Thing'], 'luke-cage': ['Power Man'] };   /* 1990 Impel: "Thing" #6, "Thing vs. Hulk" #88, "Power Man" #12 */
+  'the-thing': ['Thing'], 'luke-cage': ['Power Man'],   /* 1990 Impel: "Thing" #6, "Thing vs. Hulk" #88, "Power Man" #12 */
+  'doctor-strange': ['Dr. Strange'], 'doctor-octopus': ['Dr. Octopus'] };   /* Impel: "Dr. Strange" #44, "Dr. Octopus's Arms" #136 (1991) */
 /* a different person under the character's name: not their card */
 const EXCLUDE = { spiderman: /Spider-Man 2099/i, venom: /Anti-Venom|She-Venom|Kid Venom|Agent Venom/i, wolverine: /Laura Kinney|X-23/i,
   deadpool: /Lady Deadpool|Deadpool 2099/i, 'the-thing': /Man-Thing|Wild Thing/i };
@@ -157,7 +158,8 @@ const SELLER_NAME = {
   '2022-marvel-metal-universe-spider-man': 'Marvel Metal Universe',   /* titled "2021 SkyBox" and "2022 Upper Deck" */
   '2023-kakawow-phantom-disney-100': '2023 Kakawow Phantom Disney 100',
   '2026-topps-chrome-star-wars-sapphire': '2026 Topps Chrome Star Wars Sapphire',
-  '1990-impel-marvel-universe': '1990 Marvel Universe'   /* "1990 MARVEL UNIVERSE #2 SPIDER-MAN": not every title says Impel */
+  '1990-impel-marvel-universe': '1990 Marvel Universe',   /* "1990 MARVEL UNIVERSE #2 SPIDER-MAN": not every title says Impel */
+  '1991-impel-marvel-universe': '1991 Marvel Universe'    /* 6 of 8 live 1991 titles leave out Impel */
 };
 /* words as sellers write them: the checklist's "Galactic Grafitti" is "Galactic Graffiti", "Precious Metal Gems"
    is PMG, a facsimile "Autographs" insert is an auto, and Disney's nine-word Toy Story 3 lava parallel is "Lava" */
