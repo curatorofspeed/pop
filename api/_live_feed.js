@@ -18,6 +18,9 @@ const { classify } = require('./_match');
 
 const GOLDIN_API = 'https://d1wu47wucybvr3.cloudfront.net/api/lots_v2';
 const GOLDIN_IMG = 'https://d2tt46f3mh26nl.cloudfront.net/public/Lots';
+/* a lot's photo: <lot path>/<image name>@1x, or the image name itself when it is already a full address (PSA hosts
+   some Goldin photos: "https://d1htnxwo4o0jhw.cloudfront.net/cert/.../small/x.jpg") */
+const goldinImg = (lot, name) => !name ? null : /^https?:\/\//.test(name) ? String(name).replace(/@1x$/, '') : lot ? `${GOLDIN_IMG}/${lot}/${name}@1x` : null;
 const GOLDIN_KEYWORDS = ['Disney', 'Topps Chrome Disney', 'Pixar', 'Kakawow', 'Mickey', 'Lorcana',
   'Marvel', 'Spider-Man', 'X-Men', 'Avengers', 'Fantastic Four', 'Deadpool', 'Wolverine', 'Skybox',
   'Star Wars', 'Mandalorian', 'Vader', 'Skywalker', 'Grogu',
@@ -56,7 +59,7 @@ async function goldinLots() {
       seen.set(l.meta_slug, {
         title: String(l.title).trim(), current_bid: Number(l.current_price) || 0, bids: Number(l.number_of_bids) || 0,
         ends_at: l.end_timestamp || null, url: 'https://goldin.co/item/' + l.meta_slug,
-        image_url: l.lot_id && l.primary_image_name ? `${GOLDIN_IMG}/${l.lot_id}/${l.primary_image_name}@1x` : null,
+        image_url: goldinImg(l.lot_id, l.primary_image_name),
         source: 'Goldin',
       });
     }

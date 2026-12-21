@@ -22,6 +22,17 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 GOLDIN_API = "https://d1wu47wucybvr3.cloudfront.net/api/lots_v2"
 GOLDIN_IMG = "https://d2tt46f3mh26nl.cloudfront.net/public/Lots"
+
+
+def goldin_img(lot_id, name):
+    """a Goldin lot's photo: <lot path>/<image name>@1x -- or, when the photo is hosted by PSA, the image name is
+    already its full address ("https://d1htnxwo4o0jhw.cloudfront.net/cert/.../small/x.jpg") and is the photo as it is
+    (gluing the lot path on made 28 broken photos; mended by tools/fix_goldin_images.py, Dec 2026)"""
+    if not name:
+        return None
+    if re.match(r"https?://", name):
+        return re.sub(r"@1x$", "", name)
+    return f"{GOLDIN_IMG}/{lot_id}/{name}@1x" if lot_id else None
 FAN_API = "https://sales-history-api.services.fanaticscollect.com/api/v1/pub/sales"
 MIN_PRICE = 25
 KEEP = 10
@@ -347,7 +358,7 @@ def goldin(query, cache, offline, max_lots=600, cards_only=True):
                         "premium": float(l["buyer_premium"]) if paid is not None else None,
                         "date": (l.get("end_timestamp") or "")[:10] or None,
                         "url": "https://goldin.co/item/" + l["meta_slug"],
-                        "img": f"{GOLDIN_IMG}/{lid}/{img}@1x" if lid and img else None, "grade": None})
+                        "img": goldin_img(lid, img), "grade": None})
         frm += 100
         if len(lots) < 100 or frm >= (sa.get("total") or 0):
             break

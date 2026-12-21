@@ -1,0 +1,168 @@
+{
+ "fixed": [
+  {
+   "id": 472,
+   "driver_id": "black-bolt",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202301-1716-4715-cfdf3fce-8b58-4361-96a8-5e33ae7242aa/https://d1htnxwo4o0jhw.cloudfront.net/cert/133126860/small/eIZCCNQpVUSOIJWJxRW_4A.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/133126860/small/eIZCCNQpVUSOIJWJxRW_4A.jpg"
+  },
+  {
+   "id": 482,
+   "driver_id": "black-cat",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202311-0803-2142-806d8533-782d-4c12-9e4d-00f9cc3918d3/https://d1htnxwo4o0jhw.cloudfront.net/cert/146989166/small/MkZmlNgts0mcNZKu2N_akw.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/146989166/small/MkZmlNgts0mcNZKu2N_akw.jpg"
+  },
+  {
+   "id": 532,
+   "driver_id": "bossk",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202404-0212-4035-8f44348b-888e-4651-9871-715479d7d2f7/https://d1htnxwo4o0jhw.cloudfront.net/cert/152959489/small/o86m-c1DSkO0yRum-2cZYQ_f0d36.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/152959489/small/o86m-c1DSkO0yRum-2cZYQ_f0d36.jpg"
+  },
+  {
+   "id": 588,
+   "driver_id": "captain-marvel",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202311-1519-5939-33cfb4d3-d46f-4734-8657-481f8f134371/https://d1htnxwo4o0jhw.cloudfront.net/cert/147363893/small/_cnZND02dUWRm5XnShMuBQ.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/147363893/small/_cnZND02dUWRm5XnShMuBQ.jpg"
+  },
+  {
+   "id": 589,
+   "driver_id": "captain-marvel",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202311-1519-5940-71693ee8-934d-455e-a40c-dacf7bc4f114/https://d1htnxwo4o0jhw.cloudfront.net/cert/147363897/small/C0a3EyNSPUSU89b8qBuNVQ.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/147363897/small/C0a3EyNSPUSU89b8qBuNVQ.jpg"
+  },
+  {
+   "id": 590,
+   "driver_id": "captain-marvel",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202303-3007-3122-6b1fc629-4892-49b3-964c-988f9b92fea1/https://d1htnxwo4o0jhw.cloudfront.net/vault/010168297635/small/gRDL9DdD3kWN-C0SPBPx3Q.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/vault/010168297635/small/gRDL9DdD3kWN-C0SPBPx3Q.jpg"
+  },
+  {
+   "id": 604,
+   "driver_id": "carl-fredricksen",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202307-0817-2611-0c066c3b-e460-4f31-95f4-e56eb10d6de2/https://d1htnxwo4o0jhw.cloudfront.net/cert/141942833/small/nJCKsUJG_E6-kuYv3ItQNQ.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/141942833/small/nJCKsUJG_E6-kuYv3ItQNQ.jpg"
+  },
+  {
+   "id": 648,
+   "driver_id": "chirrut-imwe",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202401-1104-5240-b7447a40-364e-4d94-9658-4087cc62d514/https://d1htnxwo4o0jhw.cloudfront.net/cert/142872406/small/7keZJf_0VESiap0td-y72w.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/142872406/small/7keZJf_0VESiap0td-y72w.jpg"
+  },
+  {
+   "id": 707,
+   "driver_id": "daredevil",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202306-2700-1202-b20d194f-3815-4c5e-a348-f9d3b57ef0b6/https://d1htnxwo4o0jhw.cloudfront.net/vault/01030014281365/small/3b7H8jiTNk-Q-cetabkJYw.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/vault/01030014281365/small/3b7H8jiTNk-Q-cetabkJYw.jpg"
+  },
+  {
+   "id": 753,
+   "driver_id": "doctor-strange",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202306-2700-5304-bbf53250-2815-4325-8ae6-75cb746c36f4/https://d1htnxwo4o0jhw.cloudfront.net/vault/01030014281469/small/StVqclCqhke5p3I01nzoDg.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/vault/01030014281469/small/StVqclCqhke5p3I01nzoDg.jpg"
+  },
+  {
+   "id": 755,
+   "driver_id": "doctor-strange",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202301-2821-2809-f404de07-0596-4b8c-b522-beaebe337382/https://d1htnxwo4o0jhw.cloudfront.net/vault/01030014004238/small/6dzBv_XVFU6gdyioPfa7kw.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/vault/01030014004238/small/6dzBv_XVFU6gdyioPfa7kw.jpg"
+  },
+  {
+   "id": 1071,
+   "driver_id": "iron-man",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202306-2700-5356-e87a8c66-f9ae-4bac-9e7f-9ce273d89fcf/https://d1htnxwo4o0jhw.cloudfront.net/vault/01030014017196/small/tKhdHmuM5UGQ2rQjP68Z2g.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/vault/01030014017196/small/tKhdHmuM5UGQ2rQjP68Z2g.jpg"
+  },
+  {
+   "id": 1192,
+   "driver_id": "koska-reeves",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202401-1803-2448-6e009194-4997-416a-b505-bdf945e9c612/https://d1htnxwo4o0jhw.cloudfront.net/cert/149825937/small/FMvRj3UbjUyr26fahSmlqQ.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/149825937/small/FMvRj3UbjUyr26fahSmlqQ.jpg"
+  },
+  {
+   "id": 1289,
+   "driver_id": "mantis",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202308-0501-2058-b7dfedca-3646-4571-9b79-58e36f7fc93b/https://d1htnxwo4o0jhw.cloudfront.net/cert/139754044/small/2sy2KR_UbEqFxNrzpmh78g.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/139754044/small/2sy2KR_UbEqFxNrzpmh78g.jpg"
+  },
+  {
+   "id": 1392,
+   "driver_id": "mon-mothma",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202401-2304-5715-0d1ced54-1091-4e35-a3b2-7725a2463e1c/https://d1htnxwo4o0jhw.cloudfront.net/cert/149914989/small/NCqh2N70KE26YZVJ7NZbxw.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/149914989/small/NCqh2N70KE26YZVJ7NZbxw.jpg"
+  },
+  {
+   "id": 1503,
+   "driver_id": "obi-wan-kenobi",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202306-2700-5830-209ab47a-169f-430d-bb06-9b0671bd1c24/https://d1htnxwo4o0jhw.cloudfront.net/cert/142689437/small/9WF0dwIxZkisO8yDuD5mSA_f5f42.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/142689437/small/9WF0dwIxZkisO8yDuD5mSA_f5f42.jpg"
+  },
+  {
+   "id": 1526,
+   "driver_id": "padme-amidala",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202306-2522-4941-2f4b75dd-2ae4-4ea5-8e35-6030ebaf6cd8/https://d1htnxwo4o0jhw.cloudfront.net/cert/127783867/small/bKTsJ_TA5UeYFWMU_hEUsg.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/127783867/small/bKTsJ_TA5UeYFWMU_hEUsg.jpg"
+  },
+  {
+   "id": 1527,
+   "driver_id": "padme-amidala",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202401-3102-0703-a525a3f1-913a-481b-af0a-c572842e3c39/https://d1htnxwo4o0jhw.cloudfront.net/cert/149139952/small/agatXLECcki1xAr8L8LC7g.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/149139952/small/agatXLECcki1xAr8L8LC7g.jpg"
+  },
+  {
+   "id": 1529,
+   "driver_id": "padme-amidala",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202308-1002-1439-f0acf91c-908d-4775-afab-e97f8f6a4896/https://d1htnxwo4o0jhw.cloudfront.net/vault/010171165168/small/cXYSkMKRYUOIuc3FXhNi-w.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/vault/010171165168/small/cXYSkMKRYUOIuc3FXhNi-w.jpg"
+  },
+  {
+   "id": 1530,
+   "driver_id": "padme-amidala",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202404-0211-4738-9f9455f8-02e8-4c6e-b76c-09464d9165dd/https://d1htnxwo4o0jhw.cloudfront.net/cert/152959491/small/9RZ9U5JCGkqtb1pvSAtTdg.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/152959491/small/9RZ9U5JCGkqtb1pvSAtTdg.jpg"
+  },
+  {
+   "id": 1531,
+   "driver_id": "padme-amidala",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202306-0217-3218-3c1a243e-2298-4a5a-bb50-1da9661e8a70/https://d1htnxwo4o0jhw.cloudfront.net/cert/140035156/small/s-K6GISEJ0yRwZuvpom0AQ.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/140035156/small/s-K6GISEJ0yRwZuvpom0AQ.jpg"
+  },
+  {
+   "id": 1532,
+   "driver_id": "padme-amidala",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202307-2105-3324-72ab548a-86b3-4b07-a4fc-361b1c003a8c/https://d1htnxwo4o0jhw.cloudfront.net/cert/140035155/small/uEEGofr07k6njNvlxqI6rw.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/140035155/small/uEEGofr07k6njNvlxqI6rw.jpg"
+  },
+  {
+   "id": 1561,
+   "driver_id": "pinocchio",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202306-0821-0112-cd81a59e-8a9c-4412-9d3a-3cb2cbcc7bb3/https://d1htnxwo4o0jhw.cloudfront.net/cert/142010021/small/tF8OQh0sFEeK-r3MsEYIiw.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/142010021/small/tF8OQh0sFEeK-r3MsEYIiw.jpg"
+  },
+  {
+   "id": 1815,
+   "driver_id": "simba",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202308-2114-5710-f3fe6d21-b7ac-4c42-9fbb-969fa26cc9ee/https://d1htnxwo4o0jhw.cloudfront.net/vault/010174190480/small/8GgYdM_pwEe2bSvu8QJvFQ.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/vault/010174190480/small/8GgYdM_pwEe2bSvu8QJvFQ.jpg"
+  },
+  {
+   "id": 1833,
+   "driver_id": "spider-man-noir",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202310-3115-5851-528789ea-0069-4e91-b64b-b5c504495e95/https://d1htnxwo4o0jhw.cloudfront.net/vault/010170005825/small/tF9nBe_3YUqHfT9oQnAjmA.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/vault/010170005825/small/tF9nBe_3YUqHfT9oQnAjmA.jpg"
+  },
+  {
+   "id": 1862,
+   "driver_id": "star-lord",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202312-0102-1955-35fe32d3-d0c3-4271-9b68-033e29103e49/https://d1htnxwo4o0jhw.cloudfront.net/cert/149996245/small/DkLafjdNLEG35AbiQ_pnuw.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/149996245/small/DkLafjdNLEG35AbiQ_pnuw.jpg"
+  },
+  {
+   "id": 1984,
+   "driver_id": "ursula",
+   "old": "https://d2tt46f3mh26nl.cloudfront.net/public/Lots/202306-0721-2537-6eee80bc-6e13-47da-881d-ad7acf1525e4/https://d1htnxwo4o0jhw.cloudfront.net/cert/139829210/small/Pi7ggV7QW0ihj57qAztqBg.jpg@1x",
+   "new": "https://d1htnxwo4o0jhw.cloudfront.net/cert/139829210/small/Pi7ggV7QW0ihj57qAztqBg.jpg"
+  }
+ ],
+ "skipped": [],
+ "_about": "pop_sales photos mended by tools/fix_goldin_images.py: a Goldin lot path glued in front of the photo's own address. Undo a row: set image_url back to its \"old\"."
+}
