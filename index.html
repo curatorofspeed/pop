@@ -142,7 +142,7 @@ h2{font:700 22px/1.05 var(--disp);text-transform:uppercase;letter-spacing:.5px;m
 .kpi-s{font-size:12px;color:var(--muted)}
 .kpi-s b{color:var(--gold);font-weight:600}
 
-.hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:12px;margin-top:12px}
+.hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:12px;margin-top:36px}
 .spot{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:20px;padding:26px;border-left:4px solid var(--tc,var(--teal))}
 .spot::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,color-mix(in srgb,var(--tc,var(--teal)) 13%,transparent),transparent 58%);pointer-events:none}
 .spot>*{position:relative}
@@ -479,6 +479,10 @@ time.tick.urgent{color:var(--down)}
 .blk-rb .today{color:var(--down)}
 @media (max-width:1120px){.blk{grid-template-columns:minmax(190px,.8fr) minmax(0,1.3fr)}.blk-rail{grid-column:1/-1;border-left:0;border-top:1px solid var(--line);padding:14px 0 0}.blk-rail ol{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}.blk-rail li:nth-child(2) .blk-row{border-top:0}}
 @media (max-width:700px){#ovaSub{display:none}.blk{grid-template-columns:minmax(0,1fr);gap:14px;padding:14px}.blk-art{aspect-ratio:auto;height:clamp(190px,30vh,260px)}.blk-name{font-size:24px}.blk-rail ol{grid-template-columns:minmax(0,1fr)}.blk-rail li:nth-child(2) .blk-row{border-top:1px solid var(--line)}.blk-p{font-size:34px}}
+/* while the live feed loads, the card holds its usual height so the page below it doesn't jump */
+.blk>.blk-sk{grid-column:1/-1;min-height:376px}
+@media (max-width:1120px){.blk>.blk-sk{min-height:618px}}
+@media (max-width:700px){.blk>.blk-sk{min-height:930px}}
 
 /* ---------- sale detail ---------- */
 .sd{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:start}
@@ -880,17 +884,10 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
           <div class="card kpi"><div class="label">Highest recorded sale</div><div class="kpi-v"><span class="sk">$000,000</span></div><div class="kpi-s"><span class="sk">character · date</span></div></div>
         </div>
 
-        <div class="hero">
-          <article class="card spot" id="spot" aria-labelledby="h-spot"><span class="sk sk-block" style="grid-column:1/-1"></span></article>
-          <section class="card holders" aria-labelledby="h-holders">
-            <div class="sec-h"><h2 id="h-holders">Record holders</h2><span class="label">Top sale</span></div>
-            <ol id="holders"></ol>
-          </section>
-        </div>
-
-        <section class="sec" id="ovAuctionsSec" aria-labelledby="h-ova" hidden>
-          <div class="sec-h"><h2 id="h-ova">On the block</h2><span class="label" id="ovaSub"></span><a class="more" href="#auctions">All live auctions &rarr;</a></div>
-          <div class="card blk" id="ovAuctions"></div>
+        <!-- ===== ON THE BLOCK: the lot closing soonest, the next five, and what this card last sold for ===== -->
+        <section class="sec" id="ovAuctionsSec" aria-labelledby="h-ova">
+          <div class="sec-h"><h2 id="h-ova">On the block</h2><span class="label" id="ovaSub">Loading live lots&hellip;</span><a class="more" href="#auctions">All live auctions &rarr;</a></div>
+          <div class="card blk" id="ovAuctions" aria-busy="true"><span class="sk sk-block blk-sk"></span></div>
         </section>
 
         <section class="sec jl" id="ovJustSec" hidden aria-labelledby="h-ovjust">
@@ -903,6 +900,14 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
           <div class="sec-h"><h2 id="h-ovblog">From the blog</h2><a class="more" href="/blog">All posts &rarr;</a></div>
           <ul class="bstrip" id="ovBlog" role="list"></ul>
         </section>
+
+        <div class="hero">
+          <article class="card spot" id="spot" aria-labelledby="h-spot"><span class="sk sk-block" style="grid-column:1/-1"></span></article>
+          <section class="card holders" aria-labelledby="h-holders">
+            <div class="sec-h"><h2 id="h-holders">Record holders</h2><span class="label">Top sale</span></div>
+            <ol id="holders"></ol>
+          </section>
+        </div>
 
         <section class="sec" aria-labelledby="h-land">
           <div class="sec-h"><h2 id="h-land">Landmark sales</h2><a class="more" href="#sales">Sales archive &rarr;</a></div>
@@ -2470,7 +2475,9 @@ function lotLastSale(a){
 }
 /* On the block: feature the biggest bid among the lots closing soonest, then the next five */
 function renderOvAuctions(){
+  if(DATA.auctLoad==='loading')return;   /* the placeholder holds the spot until the feed answers */
   const all=DATA.auctions.slice().sort(byEnd);
+  $('#ovAuctions').removeAttribute('aria-busy');
   $('#ovAuctionsSec').hidden=!all.length;
   if(!all.length)return;
   /* the feature: the biggest bid among lots closing within a day of the first one */
