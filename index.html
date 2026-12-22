@@ -200,14 +200,15 @@ html[data-theme="tron"]{--mk-marvel:#e03a34;--mk-disney:#18a0d2;--mk-starwars:#c
 .mk-cap .m{font-size:11px;color:var(--muted);line-height:1.4}
 .mk-art:hover .n{color:var(--gold)}
 /* the four stories */
-.mk-tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);border-top:1px solid var(--line)}
+/* four equal tabs, except that a long name ("Luke Skywalker" on a phone) takes the width it needs from its neighbours */
+.mk-tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(min-content,1fr);border-top:1px solid var(--line)}
 .mk-tab{position:relative;display:block;text-align:left;font:inherit;background:transparent;border:0;border-left:1px solid var(--line);color:var(--txt);padding:10px 20px 11px;min-width:0;transition:background var(--dur-2)}
 button.mk-tab{cursor:pointer}
 .mk-tab:first-child{border-left:0}
 button.mk-tab:hover,.mk-tab[aria-pressed="true"]{background:var(--panel2)}
 .mk-tab .label,.mk-tab .v,.mk-tab .s{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mk-tab .v{font:800 26px/1.05 var(--disp);text-transform:uppercase;letter-spacing:.3px;margin:5px 0 3px}
-.mk-tab .s{font-size:12px;line-height:1.35;color:var(--muted)}
+.mk-tab .s{font-size:12px;line-height:1.35;color:var(--muted);width:0;min-width:100%}   /* the small print never asks for width */
 .mk-tab .sk{vertical-align:top}
 .mk-tab::before{content:"";position:absolute;left:-1px;right:0;top:-1px;height:3px;background:var(--red);transform:scaleX(0);transform-origin:0 50%}
 .mk-tab[aria-pressed="true"]::before{transform:none}
@@ -253,8 +254,9 @@ button.mk-tab:hover,.mk-tab[aria-pressed="true"]{background:var(--panel2)}
   .mk-tab .s{display:none}
 }
 @media (max-width:400px){.mk-say{min-height:250px}}
-@media (max-width:370px){.mk-say{min-height:264px}}
-@media (max-width:350px){.mk-say{min-height:290px}.mk-note{min-height:4.2em}.mk-tab{padding-left:7px}.mk-tab .v{font-size:14px}}
+/* the four franchise buttons fit their row down to 320px, rather than running off its edge */
+@media (max-width:370px){.mk-say{min-height:264px}#mkKey{gap:4px}#mkKey .chip{padding-inline:8px}}
+@media (max-width:350px){.mk-say{min-height:290px}.mk-note{min-height:4.2em}.mk-tab{padding-left:7px}.mk-tab .v{font-size:14px}#mkKey .chip{padding-inline:6px;gap:4px}}
 
 /* ---------- overview ---------- */
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
