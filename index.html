@@ -3315,7 +3315,10 @@ function resolveRoute(){
   if(h.startsWith('sale/')&&h.length>5)return {v:'sale',drv:null,sid:h.slice(5)};
   if(h.startsWith('lot/')&&h.length>4)return {v:'lot',drv:null,sid:h.slice(4)};
   const drv=byId[h]?h:null, hv=VIEW_ALIAS[h]||h;
-  return {drv,sid:null,v:drv?'driver':(VIEWS[hv]?hv:(current||'overview'))};
+  if(drv||VIEWS[hv])return {drv,sid:null,v:drv?'driver':hv};
+  /* no hash is the homepage itself, so Back from the first card opened there leaves the card; any other unknown
+     hash (#main, the skip link) stays on the very same page */
+  return h&&current?{v:current,drv:currentDriver,sid:currentSale}:{v:'overview',drv:null,sid:null};
 }
 function route(){
   const {v,drv,sid}=resolveRoute();
