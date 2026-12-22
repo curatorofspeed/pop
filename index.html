@@ -1935,7 +1935,7 @@ function initMarket(){
   plot.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')hover(near(e));else if(e.buttons){const p=near(e);if(p)mkPick(p);}});
   plot.addEventListener('pointerdown',e=>{how=e.pointerType||'mouse';if(how==='mouse')return;mkPlay(false);const p=near(e);if(p)mkPick(p);});
   plot.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')hover(null);});
-  plot.addEventListener('click',e=>{if((e.pointerType||how)!=='mouse')return;const p=near(e);if(p){pendingArt=$('#mkArt:not(.load) img');location.hash=(p.live?lotHref(p.ref):saleHref(p.ref)).slice(1);}});
+  plot.addEventListener('click',e=>{if((e.pointerType||how)!=='mouse')return;const p=MK.hold.has('dot')&&MK.pt||near(e);if(p){pendingArt=$('#mkArt:not(.load) img');location.hash=(p.live?lotHref(p.ref):saleHref(p.ref)).slice(1);}});
   plot.addEventListener('keydown',e=>{
     const worth=p=>p.live?mkBid(p.ref):p.ref.price,hot=mkAll().filter(p=>p.hot).sort((a,b)=>worth(b)-worth(a)),cur=hot.indexOf(MK.pt);let i=null;
     if(!hot.length)return;
