@@ -135,6 +135,127 @@ h2{font:700 22px/1.05 var(--disp);text-transform:uppercase;letter-spacing:.5px;m
 .status[data-state="live"] i{background:var(--up);box-shadow:0 0 0 3px color-mix(in srgb,var(--up) 22%,transparent)}
 .status[data-state="curated"] i{background:var(--gold)}
 
+/* ---------- the market map: the overview's header ----------
+   dot colours are the logo's red, blue and gold, stepped until all three stay apart for colour-blind readers
+   and clear 3:1 on the panel in each theme; every other franchise is grey */
+:root{--mk-marvel:#d4201a;--mk-disney:#007fbf;--mk-starwars:#bb8c00;--mk-other:#7f8a84}
+html[data-theme="tron"]{--mk-marvel:#e03a34;--mk-disney:#18a0d2;--mk-starwars:#c09800;--mk-other:#6f8a93}
+.mk{position:relative;overflow:hidden}
+.mk-main{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr) 168px;gap:0 28px;padding:18px 24px 14px}
+.mk-say{display:flex;flex-direction:column;min-width:0}
+.mk-say .eyebrow{margin:0;min-height:28px;display:flex;align-items:center;line-height:1.3}
+.mk-h{font:800 52px/.92 var(--disp);letter-spacing:.2px;margin:8px 0 0}
+.mk-p{color:var(--muted);margin:12px 0 0;text-wrap:pretty}
+.mk-p b{color:var(--txt);font-weight:600}
+.mk-p a{color:var(--txt);font-weight:600;text-decoration-color:var(--line);text-underline-offset:3px}
+.mk-p a:hover{text-decoration-color:currentColor}
+.mk-go{margin:auto 0 0;padding-top:6px;min-height:30px}
+.mk-map{min-width:0}
+.mk-key{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;margin-bottom:8px;min-height:28px}
+.mk-key .chip .dot{width:9px;height:9px}
+.mk-k{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:var(--muted);white-space:nowrap}
+.mk-k i{width:9px;height:9px;border-radius:50%;background:var(--mk-other)}
+.mk-k i.ring{background:none;border:1.5px solid var(--muted)}
+.mk-plot{position:relative;height:200px;border-radius:8px;touch-action:pan-y;cursor:crosshair;-webkit-user-select:none;user-select:none}
+.mk-plot:focus-visible{outline-offset:4px}
+.mk-plot canvas,.mk-plot svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.mk-plot #mkTags{pointer-events:none}
+.mk-plot .gl{stroke:var(--line);stroke-width:1;shape-rendering:crispEdges}
+.mk-plot .ax{fill:var(--muted);font:500 11px var(--mono)}
+.mk-plot #mkTags .ax,.mk-plot .nm{paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round}
+.mk-plot .lane{fill:var(--panel2)}
+.mk-plot .ref{stroke:var(--muted);stroke-width:1.5;stroke-dasharray:6 4}
+.mk-plot .nm{fill:var(--txt);font:600 11px var(--mono)}
+.mk-plot .lead{stroke:var(--muted);stroke-width:1;fill:none}
+/* the picked dot: a ring around it and its date on the axis */
+.mk-pin,.mk-dt{position:absolute;left:0;top:0;pointer-events:none;transition:transform 180ms var(--ease),opacity 180ms var(--ease)}
+.mk-pin{width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;border:2px solid var(--txt);box-shadow:0 0 0 2px var(--panel)}
+.mk-dt{bottom:0;top:auto;font:600 11px/1 var(--mono);background:var(--txt);color:var(--bg);border-radius:4px;padding:4px 6px;white-space:nowrap;box-shadow:0 0 0 4px var(--panel)}
+.mk-plot.none .mk-pin,.mk-plot.none .mk-dt{opacity:0}
+.mk-note{font-size:11.5px;line-height:1.4;color:var(--muted);margin:8px 0 0;text-wrap:pretty;min-height:2.8em}
+/* the card on stage, over the logo's comic dots in its franchise's colour */
+.mk-side{min-width:0}
+.mk-ctl{display:flex;align-items:center;justify-content:flex-end;gap:10px;min-height:28px;margin-bottom:8px}
+.mk-ctl .status{border:0;padding:0;background:none;white-space:nowrap}
+.mk-play{display:inline-grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--muted);cursor:pointer;padding:0}
+.mk-play[hidden]{display:none}
+.mk-play:hover{color:var(--txt);border-color:var(--muted)}
+.mk-play svg{width:12px;height:12px;fill:currentColor}
+.mk-art{position:relative;display:block;text-decoration:none;min-width:0;--fc:var(--mk-other)}
+.mk-art::before{content:"";position:absolute;left:50%;top:100px;width:260px;height:260px;margin:-130px 0 0 -130px;pointer-events:none;
+  background:radial-gradient(circle,var(--fc) 2.1px,transparent 2.5px) 0 0/9px 9px;opacity:.5;
+  -webkit-mask:radial-gradient(circle closest-side,#000 20%,transparent 100%);mask:radial-gradient(circle closest-side,#000 20%,transparent 100%)}
+.mk-pic{position:relative;display:block;height:200px}
+.mk-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 14px 18px rgba(0,0,0,.3));transform:rotate(2.5deg);transition:transform var(--dur-2) var(--ease),opacity .15s}
+.mk-art.load .mk-pic>*{opacity:.18}
+.mk-pic .tile{position:absolute;inset:18% 12%;width:auto;height:auto;border-radius:12px}
+.mk-pic .repnote{left:50%;right:auto;top:auto;bottom:6px;transform:translateX(-50%);white-space:nowrap}
+.mk-art:hover .mk-pic img{transform:rotate(0) scale(1.03)}
+.mk-art.pop .mk-pic img{animation:mkPop 380ms var(--ease) both}
+@keyframes mkPop{from{opacity:0;transform:rotate(9deg) scale(.9) translateY(8px)}}
+.mk-cap{position:relative;display:block;text-align:center;margin-top:8px;min-height:55px}
+.mk-cap b{display:block;font:700 18px/1.1 var(--mono);font-variant-numeric:tabular-nums}
+.mk-cap .n,.mk-cap .m{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mk-cap .n{font-weight:600;font-size:12.5px;line-height:1.3;margin-top:3px}
+.mk-cap .m{font-size:11px;color:var(--muted);line-height:1.4}
+.mk-art:hover .n{color:var(--gold)}
+/* the four stories */
+.mk-tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);border-top:1px solid var(--line)}
+.mk-tab{position:relative;display:block;text-align:left;font:inherit;background:transparent;border:0;border-left:1px solid var(--line);color:var(--txt);padding:10px 20px 11px;min-width:0;transition:background var(--dur-2)}
+button.mk-tab{cursor:pointer}
+.mk-tab:first-child{border-left:0}
+button.mk-tab:hover,.mk-tab[aria-pressed="true"]{background:var(--panel2)}
+.mk-tab .label,.mk-tab .v,.mk-tab .s{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mk-tab .v{font:800 26px/1.05 var(--disp);text-transform:uppercase;letter-spacing:.3px;margin:5px 0 3px}
+.mk-tab .s{font-size:12px;line-height:1.35;color:var(--muted)}
+.mk-tab .sk{vertical-align:top}
+.mk-tab::before{content:"";position:absolute;left:-1px;right:0;top:-1px;height:3px;background:var(--red);transform:scaleX(0);transform-origin:0 50%}
+.mk-tab[aria-pressed="true"]::before{transform:none}
+.mk-tabs.playing .mk-tab[aria-pressed="true"]::before{animation:mkBar var(--mk-dur,7s) linear both}
+.mk-tabs.playing.held .mk-tab::before{animation-play-state:paused!important}
+@keyframes mkBar{from{transform:scaleX(0)}}
+.mk-tab:focus-visible{outline-offset:-3px}
+@media (max-width:1300px){
+  .mk-main{grid-template-columns:minmax(0,240px) minmax(0,1fr) 140px;gap:0 22px;padding:18px 20px 14px}
+  .mk-h{font-size:42px}
+  .mk-tab{padding:10px 14px 11px}
+  .mk-tab .v{font-size:23px}
+}
+@media (min-width:1121px) and (max-width:1200px){.mk-tot{display:none}}
+@media (max-width:1120px){
+  .mk-main{grid-template-columns:minmax(0,1fr) 140px;gap:14px 24px}
+  .mk-map{grid-column:1/-1;grid-row:2}
+  .mk-h{font-size:clamp(36px,5vw,46px)}
+  .mk-tab .v{font-size:21px}
+  .mk-plot{height:180px}
+  .mk-pic{height:130px}.mk-art::before{top:65px;width:200px;height:200px;margin:-100px 0 0 -100px}
+}
+@media (max-width:760px){
+  .mk-main{grid-template-columns:minmax(0,1fr) 104px;gap:8px 14px;padding:8px 16px}
+  .mk-say{min-height:222px}
+  .mk-say .eyebrow{font-size:10px;letter-spacing:.04em}
+  .mk-h{font-size:clamp(28px,8.5vw,36px);margin-top:4px}
+  .mk-p{font-size:13px;line-height:1.4;margin-top:8px}
+  .mk-go{padding-top:4px}
+  .mk-ctl{margin-bottom:4px}
+  .mk-ctl .status[data-state="live"] span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .mk-pic{height:128px}.mk-art::before{top:64px;width:180px;height:180px;margin:-90px 0 0 -90px}
+  .mk-cap b{font-size:15px}
+  .mk-k,.mk-tot{display:none}
+  .mk-plot{height:134px}
+  .mk-note{margin-top:6px;min-height:2.8em}
+  /* the four stories in one row: a short tag and the headline figure, wrapping rather than cut */
+  .mk-tab{padding:9px 4px 9px 9px}
+  .mk-tab .label{letter-spacing:.06em}
+  .mk-tab .label span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .mk-tab .label::before{content:attr(data-s);content:attr(data-s) / ""}
+  .mk-tab .v{font-size:16px;line-height:1.02;letter-spacing:0;white-space:normal;min-height:2.04em;margin:4px 0 0}
+  .mk-tab .s{display:none}
+}
+@media (max-width:400px){.mk-say{min-height:250px}}
+@media (max-width:370px){.mk-say{min-height:264px}}
+@media (max-width:350px){.mk-say{min-height:290px}.mk-note{min-height:4.2em}.mk-tab{padding-left:7px}.mk-tab .v{font-size:14px}}
+
 /* ---------- overview ---------- */
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .kpi{padding:16px 18px}
@@ -774,7 +895,7 @@ select,.field{font:inherit;color:var(--txt);background:var(--panel);border:1px s
 /* print: the current view on white, without app chrome, with chart tables expanded */
 @media print{
   :root,html[data-theme="tron"]{--bg:#fff;--panel:#fff;--panel2:#fff;--line:#c9d1cd;--field-line:#7f8a84;--txt:#000;--muted:#3d4843;--gold:#6e4d12;--up:#0b5e2a;--down:#a31b1b;--shadow:none}
-  .side,.top,.tabbar,.skip,.status,.cta-row,.foot-more,.btn-row,.more,.back,.tip,.chart-table summary,.toolbar,#salesMore,#dShopSec{display:none!important}
+  .side,.top,.tabbar,.skip,.status,.cta-row,.foot-more,.btn-row,.more,.back,.tip,.mk-play,.chart-table summary,.toolbar,#salesMore,#dShopSec{display:none!important}
   .app{display:block}
   main,.foot{padding:0;max-width:none}
   .card{box-shadow:none;break-inside:avoid}
@@ -890,20 +1011,38 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
 
       <!-- ===== OVERVIEW ===== -->
       <section data-view="overview" aria-labelledby="h-overview">
-        <div class="view-head">
-          <div>
-            <p class="eyebrow">The pop-culture card market</p>
-            <h1 id="h-overview" tabindex="-1">Market overview</h1>
-            <p class="lede">Verified sales and record prices for Disney, Lorcana, Star Wars, Marvel and more — tracked across Goldin, eBay, Fanatics and Heritage.</p>
+        <!-- ===== THE MARKET: four stories the data writes itself, over a map of the last 12 months of sales ===== -->
+        <div class="card mk" id="mk">
+          <div class="mk-main">
+            <div class="mk-say">
+              <h1 class="eyebrow" id="h-overview" tabindex="-1">The pop-culture card market</h1>
+              <h2 class="mk-h" id="mkHead"><span class="sk">Reading the market</span></h2>
+              <p class="mk-p" id="mkText"><span class="sk">Verified sales, record prices and live auctions for Disney, Lorcana, Star Wars, Marvel and more.</span></p>
+              <p class="mk-go" id="mkGo"></p>
+            </div>
+            <div class="mk-map">
+              <div class="mk-key">
+                <span class="chips sm" id="mkKey" role="group" aria-label="Show one franchise"></span>
+                <span class="mk-k"><i></i>Other</span><span class="mk-k" id="mkRingKey" hidden><i class="ring"></i>Live bid</span>
+              </div>
+              <div class="mk-plot none" id="mkPlot" tabindex="0" role="group" aria-roledescription="chart" aria-label="Sales map" aria-describedby="mkNote">
+                <svg id="mkGrid" aria-hidden="true" focusable="false"></svg><canvas id="mkDots" aria-hidden="true"></canvas><svg id="mkTags" aria-hidden="true" focusable="false"></svg>
+                <span class="mk-dt" id="mkDt" aria-hidden="true"></span><span class="mk-pin" id="mkPin" aria-hidden="true"></span>
+              </div>
+              <p class="mk-note" id="mkNote">Verified sales from Goldin, eBay, Fanatics and Heritage.</p>
+              <p class="vh" id="mkLive" aria-live="polite"></p>
+            </div>
+            <div class="mk-side">
+              <div class="mk-ctl"><span class="status" id="liveStatus" role="status"><i></i><span>Loading</span></span><button type="button" class="mk-play" id="mkPlay" hidden></button></div>
+              <a class="mk-art" id="mkArt" href="#sales" aria-label="Browse verified sales"><span class="mk-pic"><span class="sk sk-block"></span></span><span class="mk-cap"></span></a>
+            </div>
           </div>
-          <span class="status" id="liveStatus" role="status"><i></i><span>Loading market data</span></span>
-        </div>
-
-        <div class="kpis" id="kpis">
-          <div class="card kpi"><div class="label">Market volume tracked</div><div class="kpi-v"><span class="sk">$0.0M</span></div><div class="kpi-s"><span class="sk">across verified sales</span></div></div>
-          <div class="card kpi"><div class="label">Verified sales on file</div><div class="kpi-v"><span class="sk">000</span></div><div class="kpi-s"><span class="sk">Goldin, eBay &amp; more</span></div></div>
-          <div class="card kpi"><div class="label">Characters tracked</div><div class="kpi-v"><span class="sk">00</span></div><div class="kpi-s"><span class="sk">across franchises</span></div></div>
-          <div class="card kpi"><div class="label">Highest recorded sale</div><div class="kpi-v"><span class="sk">$000,000</span></div><div class="kpi-s"><span class="sk">character · date</span></div></div>
+          <div class="mk-tabs" id="mkTabs" role="group" aria-label="Market stories">
+            <span class="mk-tab"><span class="label" data-s="30 days"><span>Last 30 days</span></span><span class="v"><span class="sk">00 new highs</span></span><span class="s"><span class="sk">00 of them in one night</span></span></span>
+            <span class="mk-tab"><span class="label" data-s="Now"><span>Right now</span></span><span class="v"><span class="sk">Character</span></span><span class="s"><span class="sk">000 bids on 00 live lots</span></span></span>
+            <span class="mk-tab"><span class="label" data-s="Next"><span>Coming up</span></span><span class="v"><span class="sk">Jan 00</span></span><span class="s"><span class="sk">000 lots close that night</span></span></span>
+            <span class="mk-tab"><span class="label" data-s="All time"><span>All time</span></span><span class="v"><span class="sk">$000,000</span></span><span class="s"><span class="sk">Character · date</span></span></span>
+          </div>
         </div>
 
         <!-- ===== ON THE BLOCK: the lot closing soonest, the next five, and what this card last sold for ===== -->
@@ -1484,40 +1623,338 @@ const sbRpc=(n,b)=>timeout(fetch(SB+'/rest/v1/rpc/'+n,{method:'POST',headers:Obj
 function renderStatus(){
   const el=$('#liveStatus');
   el.dataset.state=DATA.live;
-  el.lastChild.textContent=DATA.live==='live'?'Live data':'Curated data · live feed unavailable';
+  el.lastChild.textContent=DATA.live==='live'?'Live data':'Curated data';
 }
-function countUp(el,to,fmt){
-  const land=()=>{el.textContent=fmt(to);};
-  if(!(to>0)||document.visibilityState!=='visible'||matchMedia('(prefers-reduced-motion: reduce)').matches){land();return;}
-  const t0=performance.now(),dur=700;
-  let done=false;
+/* ---------- the market map (the overview's header) ----------
+   Four stories the data writes itself -- the last 30 days, right now, coming up, all time -- over a map of the
+   last 12 months: each dot a verified sale, each ring in the right-hand lane a live bid, on one log price scale.
+   For most characters the database keeps the ten biggest sales, not every sale, so nothing here says the market is
+   up or down: it sticks to records, live bidding and closing dates, which that data does support. */
+const MK={fr:'all',i:0,S:[],pts:[],rings:[],ref:null,pt:null,key:'',geo:null,col:{},enter:1,play:null,hold:new Set(),seen:false,tabs:'',pre:new Set()};
+const MK_FR=[['all','All'],['marvel','Marvel'],['disney','Disney'],['starwars','Star Wars']];
+const MK_TIER={marvel:'marvel',starwars:'starwars',disney:'disney',pixar:'disney',lorcana:'disney'};
+const MK_MS=7000, MK_FLOOR=25;
+const mkFr=d=>MK_TIER[d.tier]||'other';
+const mkIso=s=>/^\d{4}-\d{2}-\d{2}/.test(s.date)?s.date.slice(0,10):'';
+const mkAgo=n=>new Date(Date.now()-n*864e5).toISOString().slice(0,10);
+const mkDay=iso=>fmtDate(iso).replace(/,\s*\d{4}$/,'');
+/* "Dec 17" this year, "May 2022" before it */
+const mkWhen=s=>{const i=mkIso(s);return i?(i.slice(0,4)===TODAY.slice(0,4)?mkDay(i):fmtDate(i).replace(/ \d+,/,'')):String(s.date||'');};
+const mkN=n=>n.toLocaleString('en-US');
+const mkCount=(n,one)=>mkN(n)+' '+one+(n===1?'':'s');
+const mkOwn=n=>n+(/s$/i.test(n)?'\u2019':'\u2019s');
+const mkLink=d=>'<a href="'+boardHref(d.id)+'">'+esc(lastName(d.name))+'</a>';
+const mkBid=a=>Number(a.current_bid)||0;
+const mkCalm=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+const mkAll=()=>MK.pts.concat(MK.rings);
+
+/* who set a new top price on file, led by the newest night on which five or more did (sales come biggest first) */
+function mkHighs(sales,fl){
+  const by=new Map();
+  sales.forEach(s=>{const a=by.get(s.d);if(a)a.push(s);else by.set(s.d,[s]);});
+  for(const [days,tag,sm] of [[30,'Last 30 days','30 days'],[90,'Last 90 days','90 days'],[365,'Last 12 months','12 months']]){
+    const cut=mkAgo(days),highs=[];
+    by.forEach(a=>{
+      const iso=mkIso(a[0]);if(!iso||iso<cut)return;
+      const old=a.find(s=>dateKey(s.date)<iso);          /* its best sale from any earlier day */
+      if(old)highs.push({s:a[0],old,iso});
+    });
+    if(!highs.length)continue;
+    const nights={};highs.forEach(h=>{(nights[h.iso]=nights[h.iso]||[]).push(h);});
+    const big=Object.values(nights).filter(a=>a.length>=5).sort((a,b)=>a[0].iso<b[0].iso?1:-1)[0],night=big||highs;
+    const h=night[0],n=highs.length,m=night.length,on=mkDay(h.iso),nm=lastName(h.s.d.name),who=fl?fl+' ':'';
+    const at=night.every(x=>x.s.source===h.s.source)?' at '+esc(h.s.source):'';
+    return {tag,sm,v:mkCount(n,'new high'),s:big?(m===n?'all':mkN(m)+' of them')+' on '+on:'led by '+nm+', '+money(h.s.price),
+      head:big?mkN(m)+' '+who+'records fell in one night.':n>1?mkN(n)+' '+who+'characters hit new highs.':nm+(days===30?' just hit ':' hit ')+money(h.s.price)+'.',
+      text:big?'<b>'+mkN(m)+' characters</b> hit their highest price on file'+at+' on '+on+'. '+mkLink(h.s.d)+' led at <b>'+money(h.s.price)+'</b>; the old high was '+money(h.old.price)+'.'
+        :mkLink(h.s.d)+(n>1?' leads them: <b>':' sold for <b>')+money(h.s.price)+'</b> on '+on+'. The old high on file was '+money(h.old.price)+'.',
+      go:{href:saleHref(h.s),t:'See the sale'},hot:highs.map(x=>x.s),lead:h.s,names:3};
+  }
+  return null;
+}
+/* whose live lots are drawing the most bids */
+function mkWanted(lots,sales){
+  const by={};
+  lots.forEach(a=>{const o=by[a.driver_id]||(by[a.driver_id]={d:byId[a.driver_id],bids:0,lots:[]});o.bids+=Number(a.bids)||0;o.lots.push(a);});
+  const [a,b]=Object.values(by).sort((x,y)=>y.bids-x.bids);
+  if(!a||a.bids<10)return null;
+  const nm=lastName(a.d.name),x=b&&b.bids?a.bids/b.bids:0,top=a.lots.slice().sort((p,q)=>mkBid(q)-mkBid(p));
+  const vs=!x?'':x>=2.6?', about '+Math.round(x)+' times as many as '+mkLink(b.d):x>=2.05?', more than double '+mkLink(b.d)+'\u2019s '+mkN(b.bids)
+    :x>=1.97?', double '+mkLink(b.d)+'\u2019s '+mkN(b.bids):x>=1.7?', nearly double '+mkLink(b.d)+'\u2019s '+mkN(b.bids)
+    :x>=1.15?', ahead of '+mkLink(b.d)+' on '+mkN(b.bids):', just ahead of '+mkLink(b.d)+' on '+mkN(b.bids);
+  return {tag:'Right now',sm:'Now',v:nm,s:mkCount(a.bids,'bid')+' on '+mkCount(a.lots.length,'lot'),
+    head:'Everyone wants '+nm+'.',
+    text:'<b>'+mkCount(a.bids,'bid')+'</b> on <b>'+mkCount(a.lots.length,'live lot')+'</b>'+vs+'. The top bid is <b>'+money(mkBid(top[0]))+'</b>.',
+    go:{href:'#auctions',auct:a.d.id,t:a.lots.length>1?'See all '+mkN(a.lots.length)+' lots':'See the lot'},hot:a.lots.concat(sales.filter(s=>s.d===a.d)),lead:top.find(l=>l.image_url)||top[0]};
+}
+/* the night the most Goldin lots close; else what closes within a day */
+function mkNext(lots,fl){
+  const nights={},total=a=>a.reduce((t,x)=>t+mkBid(x),0),day=t=>new Date(t).toDateString();
+  lots.forEach(a=>{const t=endMs(a);if(t===null||normSource(a.source)!=='Goldin')return;(nights[day(t)]=nights[day(t)]||[]).push(a);});
+  const n=(Object.values(nights).sort((a,b)=>b.length-a.length)[0]||[]).sort((p,q)=>mkBid(q)-mkBid(p));
+  if(n.length>=5){
+    const t=endMs(n[0]),tonight=day(t)===day(Date.now()),tom=day(t)===day(Date.now()+864e5);
+    const on=new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric'}),when=tonight?'Tonight':tom?'Tomorrow':on,who=new Set(n.map(a=>a.driver_id)).size;
+    return {tag:'Coming up',sm:'Next',v:when,s:mkN(n.length)+' Goldin lots close',
+      head:tonight?mkN(n.length)+(fl?' '+fl:'')+' lots close tonight.':fl?mkOwn(fl)+' next big night: '+(tom?'tomorrow':on)+'.':'The next big night is '+(tom?'tomorrow':on)+'.',
+      text:'<b>'+mkN(n.length)+' Goldin lots</b> close '+(tonight?'tonight':'that night')+', from '+mkCount(who,'character')+'. '+
+        (mkBid(n[0])?'Bids total <b>'+money(total(n))+'</b> so far; the top one is <b>'+money(mkBid(n[0]))+'</b>, on '+mkLink(byId[n[0].driver_id])+'.':'Bidding is open, with no bids yet.'),
+      go:{href:'#auctions',src:'Goldin',t:'See Goldin lots'},hot:n,lead:n.find(l=>l.image_url)||n[0]};
+  }
+  const soon=lots.filter(a=>endMs(a)!==null&&endMs(a)-Date.now()<864e5).sort((p,q)=>mkBid(q)-mkBid(p));
+  if(soon.length<5)return null;
+  return {tag:'Next 24 hours',sm:'24 hours',v:mkN(soon.length)+' lots close',s:money(total(soon))+' in bids so far',
+    head:mkN(soon.length)+(fl?' '+fl:'')+' lots close within a day.',
+    text:'<b>'+money(total(soon))+'</b> in bids so far. The top one is <b>'+money(mkBid(soon[0]))+'</b>, on '+mkLink(byId[soon[0].driver_id])+'.',
+    go:{href:'#auctions',t:'See live lots'},hot:soon,lead:soon.find(l=>l.image_url)||soon[0]};
+}
+function mkTop(sales,fl){
+  const s=sales[0];if(!s)return null;
+  const next=sales.find(x=>x.d!==s.d),on=mkIso(s)?fmtDate(s.date):String(s.date||'');
+  return {tag:'All time',sm:'All time',v:money(s.price),s:[lastName(s.d.name),mkWhen(s)].filter(Boolean).join(' \u00b7 '),
+    head:fl?'The '+fl+' mark is '+money(s.price)+'.':money(s.price)+' is the number to beat.',
+    text:mkLink(s.d)+' holds the highest price on file, sold '+(on?'<b>'+esc(on)+'</b> ':'')+'at '+esc(s.source)+'.'+(next?' Next is '+mkLink(next.d)+' at <b>'+money(next.price)+'</b>.':''),
+    go:{href:saleHref(s),t:'See the sale'},hot:sales.slice(0,10),lead:s,line:s.price,names:3};
+}
+function mkStories(){
+  const all=MK.fr==='all',fl=all?'':MK_FR.find(f=>f[0]===MK.fr)[1],mine=d=>d&&(all||mkFr(d)===MK.fr),wait=DATA.auctLoad==='loading';
+  const sales=DATA.sales.filter(s=>mine(s.d)),lots=DATA.auctions.filter(a=>mine(byId[a.driver_id])&&isRunning(a));
+  return [mkHighs(sales,fl),mkWanted(lots,sales)||(wait?{tag:'Right now',sm:'Now',wait:1}:null),mkNext(lots,fl)||(wait?{tag:'Coming up',sm:'Next',wait:1}:null),mkTop(sales,fl)].filter(Boolean);
+}
+
+/* where every dot goes: time across, price up (log), the live lane at the right edge */
+function mkLayout(){
+  const el=$('#mkPlot'),W=Math.round(el.clientWidth),H=Math.round(el.clientHeight);
+  if(W<160||!DATA.sales.length)return false;
+  const now=Date.now(),t0=now-365*864e5,lots=DATA.auctions.filter(a=>mkBid(a)>=MK_FLOOR&&isRunning(a));
+  const lane=lots.length?Math.round(Math.max(48,Math.min(84,W*.14))):0,small=W<420?.84:1;
+  const l=4,r=W-(lane?lane+12:8),top=10,bot=H-22,lo=Math.log10(20),hi=Math.max(5,Math.ceil(Math.log10(DATA.sales[0].price)));
+  const X=t=>l+(t-t0)/(now-t0)*(r-l),Y=v=>top+(hi-Math.log10(Math.max(v,MK_FLOOR)))/(hi-lo)*(bot-top);
+  const size=v=>(1.9+Math.max(0,Math.log10(v)-1.4)*1.5)*small;
+  const old=new Map(mkAll().map(p=>[p.id,p])),same=MK.geo&&MK.geo.W===W&&MK.geo.H===H;
+  const keep=p=>{const o=old.get(p.id);p.a=o?o.a:0;if(o&&same)p.y0=o.y;return p;};
+  MK.geo={W,H,l,r,top,bot,lane,t0,now,X,Y,hi};
+  /* a night's sales share one date: step them sideways, biggest in the middle, so each one shows */
+  const days={};
+  MK.pts=DATA.sales.filter(s=>{const i=mkIso(s);return i&&s.price>=MK_FLOOR&&Date.parse(i)>=t0;}).map(s=>{
+    const iso=mkIso(s),rad=size(s.price),y=Y(s.price),x0=Math.min(r-rad,X(Math.min(now,Date.parse(iso+'T12:00:00Z')))),row=days[iso]||(days[iso]=[]);
+    let x=x0,best=1e9;
+    for(const k of [0,-1,1,-2,2,-3,3,-4]){
+      const tx=Math.max(rad,Math.min(r-rad,x0+k*4.4*small)),hit=row.reduce((m,o)=>Math.max(m,(o.r+rad)*.86-Math.hypot(o.x-tx,o.y-y)),0);
+      if(hit<best){best=hit;x=tx;if(!hit)break;}
+    }
+    const p=keep({id:'s:'+saleId(s),ref:s,x,y,r:rad,f:mkFr(s.d)});row.push(p);return p;
+  });
+  MK.rings=lots.map(a=>{
+    const id=lotId(a);let h=0;for(const c of id)h=(h*31+c.charCodeAt(0))>>>0;
+    return keep({id:'l:'+id,ref:a,live:1,x:W-lane+8+(h%997)/997*(lane-16),y:Y(mkBid(a)),r:size(mkBid(a))*.8+.4,f:mkFr(byId[a.driver_id])});
+  });
+  return true;
+}
+function mkGrid(st){
+  const g=MK.geo,MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],end=g.lane?g.r+6:g.W;
+  let h=g.lane?'<rect class="lane" x="'+(g.W-g.lane)+'" y="0" width="'+g.lane+'" height="'+(g.bot+4)+'" rx="7"/><text class="ax" x="'+(g.W-g.lane/2)+'" y="'+(g.H-5)+'" text-anchor="middle">Live</text>':'';
+  for(let e=2;e<g.hi;e++){const y=Math.round(g.Y(Math.pow(10,e)))+.5;
+    h+='<line class="gl" x1="0" x2="'+end+'" y1="'+y+'" y2="'+y+'"/>';}
+  const step=[1,2,3,4,6].find(k=>12/k<=(g.r-g.l)/54)||6,d=new Date(g.t0);let y=d.getUTCFullYear(),m=d.getUTCMonth()+1,first=true;
+  for(;;m++){if(m>11){m=0;y++;}const t=Date.UTC(y,m,1);if(t>g.now)break;const x=g.X(t);if(m%step||x<(first?26:12)||x>g.r-14)continue;
+    h+='<text class="ax" x="'+x.toFixed(1)+'" y="'+(g.H-5)+'" text-anchor="middle">'+MON[m]+(m===0||first?' \u2019'+String(y).slice(2):'')+'</text>';first=false;}
+  if(st.line){const y=Math.round(g.Y(st.line))+.5;h+='<line class="ref" x1="0" x2="'+end+'" y1="'+y+'" y2="'+y+'"/>';}
+  ['#mkGrid','#mkTags'].forEach(s=>$(s).setAttribute('viewBox','0 0 '+g.W+' '+g.H));
+  $('#mkGrid').innerHTML=h;
+}
+/* over the dots: the price axis, and the names of the story's three biggest sales. Names that would collide stack
+   downwards in price order, each on a hairline back to its dot */
+function mkNames(st){
+  const g=MK.geo,used=[];let h='';
+  for(let e=2;e<g.hi;e++)h+='<text class="ax" x="0" y="'+(Math.round(g.Y(Math.pow(10,e)))-3.5)+'">$'+(e<3?100:mkN(Math.pow(10,e-3))+'K')+'</text>';
+  if(st.names)MK.pts.filter(p=>p.hot).sort((a,b)=>b.ref.price-a.ref.price).slice(0,st.names).forEach(p=>{
+    const t=lastName(p.ref.d.name)+' '+(g.W<360?moneyShort:money)(p.ref.price),w=t.length*6.7,left=p.x-p.r-16-w>34,x=left?p.x-p.r-16:p.x+p.r+16,x0=left?x-w:x,on=st.line===p.ref.price;let y=p.y+(on?13:0);   /* under the record line, not across it */
+    used.forEach(u=>{if(x0<u.x1&&u.x0<x0+w&&y<u.y+14)y=u.y+14;});
+    if(x0+w>(g.lane?g.r+6:g.W))return;       /* no room on either side: the ring and the card still say it */
+    used.push({x0,x1:x0+w,y});
+    if(!on&&Math.abs(y-p.y)>3)h+='<path class="lead" d="M'+(left?x+3:x-3).toFixed(1)+' '+y.toFixed(1)+'L'+(left?p.x-p.r:p.x+p.r).toFixed(1)+' '+p.y.toFixed(1)+'"/>';
+    h+='<text class="nm" x="'+x.toFixed(1)+'" y="'+(y+4).toFixed(1)+'" text-anchor="'+(left?'end':'start')+'">'+esc(t)+'</text>';
+  });
+  $('#mkTags').innerHTML=h;
+}
+function mkPaint(){
+  const g=MK.geo,c=$('#mkDots');if(!g)return;
+  const dpr=Math.min(2,window.devicePixelRatio||1),x=c.getContext('2d');
+  if(c.width!==Math.round(g.W*dpr)||c.height!==Math.round(g.H*dpr)){c.width=Math.round(g.W*dpr);c.height=Math.round(g.H*dpr);}
+  x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,g.W,g.H);
+  mkAll().sort((a,b)=>(a.hot?1:0)-(b.hot?1:0)||b.r-a.r).forEach(p=>{
+    if(p.a<.01)return;
+    let k=1;if(MK.enter<1){k=Math.max(0,Math.min(1,(MK.enter*1.35-p.x/g.W)*4.5));k=1-Math.pow(1-k,3);if(!k)return;}
+    x.globalAlpha=p.a;x.beginPath();x.arc(p.x,p.y,p.r*k,0,6.2832);
+    if(p.live){x.strokeStyle=MK.col[p.f];x.lineWidth=p.hot?1.7:1.2;x.stroke();}
+    else{x.fillStyle=MK.col[p.f];x.fill();if(p.hot){x.strokeStyle=MK.col.panel;x.lineWidth=1.2;x.stroke();}}
+  });
+  x.globalAlpha=1;
+}
+function mkColors(){
+  const s=getComputedStyle(document.documentElement);
+  ['marvel','disney','starwars','other'].forEach(k=>{MK.col[k]=s.getPropertyValue('--mk-'+k).trim();});MK.col.panel=s.getPropertyValue('--panel').trim();
+}
+/* fade the dots to where the story wants them (and slide a ring whose bid moved) */
+function mkTween(ms,enter){
+  const all=mkAll(),from=all.map(p=>[enter?p.ta:p.a,p.y0===undefined?p.y:p.y0,p.y]);
+  all.forEach(p=>{delete p.y0;});
+  cancelAnimationFrame(MK.raf);clearTimeout(MK.end);
+  const done=()=>{cancelAnimationFrame(MK.raf);clearTimeout(MK.end);MK.enter=1;all.forEach((p,i)=>{p.a=p.ta;p.y=from[i][2];});mkPaint();};
+  if(!ms||mkCalm()||document.hidden){done();return;}
+  const t0=performance.now();
   const step=now=>{
-    if(done)return;
-    /* a rAF timestamp can predate t0 by a frame; unclamped, that painted -44 and $-1.1M */
-    const p=Math.max(0,Math.min(1,(now-t0)/dur));
-    el.textContent=fmt(p<1?to*(1-Math.pow(1-p,3)):to);
-    if(p<1)requestAnimationFrame(step);else done=true;
+    const k=Math.max(0,Math.min(1,(now-t0)/ms)),e=1-Math.pow(1-k,3);
+    all.forEach((p,i)=>{p.a=from[i][0]+(p.ta-from[i][0])*e;p.y=from[i][1]+(from[i][2]-from[i][1])*e;});
+    MK.enter=enter?k:1;mkPaint();
+    if(k<1)MK.raf=requestAnimationFrame(step);else done();
   };
-  el.textContent=fmt(0);
-  requestAnimationFrame(step);
-  /* rAF stalls in background tabs and some headless renderers — never leave a $0 on screen */
-  setTimeout(()=>{if(!done){done=true;land();}},dur+250);
+  MK.raf=requestAnimationFrame(step);
+  MK.end=setTimeout(done,ms+300);   /* frames stall in background tabs: never leave the map half drawn */
 }
-function renderKPIs(){
-  const vol=DATA.sales.reduce((a,s)=>a+s.price,0);
-  const top=DATA.sales[0];
-  /* count in the final unit so the figure never jumps format mid-roll ($0.0M -> $7.6M) */
-  const volFmt=vol>=1e6?x=>'$'+(x/1e6).toFixed(1)+'M':x=>moneyShort(x);
-  const intFmt=x=>Math.round(x).toLocaleString('en-US');
-  const tiles=[
-    ['Market volume tracked',vol,volFmt,'across every verified sale'],
-    ['Verified sales on file',DATA.sales.length,intFmt,'Goldin, eBay, Fanatics &amp; Heritage'],
-    ['Characters tracked',drivers.length,intFmt,'Star Wars, Marvel, Disney &amp; more'],
-    ['Highest recorded sale',top?top.price:0,x=>top?money(Math.round(x)):'—',top?'<b>'+esc(top.d.name)+'</b> · '+esc(fmtDate(top.date)):'']
-  ];
-  $('#kpis').innerHTML=tiles.map(x=>'<div class="card kpi"><div class="label">'+x[0]+'</div><div class="kpi-v">'+x[2](x[1])+'</div><div class="kpi-s">'+x[3]+'</div></div>').join('');
-  refade($('#kpis'));
-  $$('#kpis .kpi-v').forEach((el,i)=>countUp(el,tiles[i][1],tiles[i][2]));
+/* the card on stage, the ring on its dot and its date on the axis; no dot goes back to the story's own card */
+function mkPick(p,say){
+  const st=MK.S[MK.i];if(!st||st.wait)return;
+  const ref=p?p.ref:st.lead,lot=!ref.d,d=lot?byId[ref.driver_id]:ref.d,key=lot?'l:'+lotId(ref):'s:'+saleId(ref);
+  const pt=p||mkAll().find(q=>q.id===key)||null;
+  if(MK.ref===ref&&MK.pt===pt&&!say)return;
+  const swap=MK.key!==key;MK.ref=ref;MK.pt=pt;
+  $('#mkPlot').classList.toggle('none',!pt);
+  if(pt){
+    const dt=$('#mkDt'),t=lot?endMs(ref):null;
+    dt.textContent=lot?(t?'Closes '+new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric'}):'Live'):mkDay(ref.date);
+    dt.style.transform='translateX('+Math.max(0,Math.min(MK.geo.W-dt.offsetWidth,pt.x-dt.offsetWidth/2)).toFixed(1)+'px)';
+    $('#mkPin').style.transform='translate('+pt.x.toFixed(1)+'px,'+pt.y.toFixed(1)+'px)';
+  }
+  const a=$('#mkArt'),img=lot?ref.image_url:ref.img,alt=!lot&&img&&ref.imgNote,price=lot?bidMoney(ref):money(ref.price),nm=lastName(d.name),when=lot?'':mkWhen(ref),card=String(lot?ref.title:ref.card).trim();
+  a.href=lot?lotHref(ref):saleHref(ref);a.style.setProperty('--fc','var(--mk-'+mkFr(d)+')');
+  a.setAttribute('aria-label',nm+', '+(lot?(mkBid(ref)?'live at '+price:'live')+', '+bidsText(ref):'sold for '+price+(when?' on '+when:''))+': '+card+(alt?' (photo shows another copy)':''));
+  a.querySelector('.mk-cap').innerHTML='<b>'+price+'</b><span class="n">'+esc(nm)+'</span><span class="m">'+
+    (lot?bidsText(ref)+(endMs(ref)?' \u00b7 '+clockHtml(ref,true):''):esc([ref.grade&&ref.grade!=='Raw'?ref.grade:'',when].filter(Boolean).join(' \u00b7 ')))+'</span>';
+  if(say)$('#mkLive').textContent=(lot?'Live: ':'')+price+', '+nm+', '+card+(when?', '+when:'');
+  if(!swap||!MK.geo)return;
+  MK.key=key;a.classList.add('load');
+  const put=()=>{if(MK.key!==key)return;a.querySelector('.mk-pic').innerHTML=tileHtml(d,!!img)+imgHtml(img).replace('loading="lazy" ','')+(alt?'<span class="repnote" title="'+esc(ref.imgNote)+'">Another copy</span>':'');a.classList.remove('load','pop');void a.offsetWidth;a.classList.add('pop');};
+  clearTimeout(MK.img);
+  if(!img)put();
+  else MK.img=setTimeout(()=>{const im=new Image();im.onload=im.onerror=put;im.src=img;},p?70:0);   /* a pointer passing over a hundred dots loads only the one it stops on */
+}
+function mkShow(say,enter){
+  const st=MK.S[MK.i];if(!st||st.wait)return;
+  const h=$('#mkHead'),t=$('#mkText'),go=st.go;
+  if(h.textContent!==st.head){h.textContent=st.head;refade(h);refade(t);}
+  t.innerHTML=st.text;
+  $('#mkGo').innerHTML='<a class="more" href="'+esc(go.href)+'"'+(go.auct?' data-auct-go="'+esc(go.auct)+'"':'')+(go.src?' data-auct-src="'+esc(go.src)+'"':'')+'>'+esc(go.t)+' &rarr;</a>';
+  $$('#mkTabs button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.i===MK.i)));
+  if(say)$('#mkLive').textContent=st.head+' '+t.textContent;
+  if(MK.geo){
+    const hot=new Set(st.hot),dark=document.documentElement.getAttribute('data-theme')==='tron';
+    mkAll().forEach(p=>{
+      const off=MK.fr!=='all'&&p.f!==MK.fr;p.off=off;p.hot=!off&&hot.has(p.ref);
+      p.ta=off?.05:p.hot?(p.live?1:.95):p.live?(dark?.34:.3):(dark?.3:.24);
+    });
+    mkGrid(st);mkNames(st);
+  }
+  mkPick(null);
+  if(MK.geo)mkTween(enter?1100:320,enter);
+}
+/* the tallest story sets the height, so nothing below moves as they change */
+function mkFit(){
+  const say=$('#mk .mk-say'),h=$('#mkHead'),t=$('#mkText'),was=[h.textContent,t.innerHTML];let max=0;
+  say.style.minHeight='';const floor=parseFloat(getComputedStyle(say).minHeight)||0;
+  say.style.minHeight='0';say.style.alignSelf='start';
+  MK.S.forEach(s=>{if(s.wait)return;h.textContent=s.head;t.innerHTML=s.text;max=Math.max(max,say.offsetHeight);});
+  h.textContent=was[0];t.innerHTML=was[1];
+  say.style.alignSelf='';say.style.minHeight=max>floor?max+'px':'';
+}
+function mkTabs(){
+  const box=$('#mkTabs'),html=MK.S.map((s,i)=>s.wait
+    ?'<span class="mk-tab"><span class="label" data-s="'+s.sm+'"><span>'+s.tag+'</span></span><span class="v"><span class="sk">Loading</span></span><span class="s"><span class="sk">000 bids on 00 lots</span></span></span>'
+    :'<button type="button" class="mk-tab" data-i="'+i+'" aria-pressed="false"><span class="label" data-s="'+s.sm+'"><span>'+s.tag+'</span></span><span class="v">'+esc(s.v)+'</span><span class="s">'+esc(s.s)+'</span></button>').join('');
+  if(MK.tabs===html)return;
+  const f=box.contains(document.activeElement)?document.activeElement.dataset.i:null;
+  box.innerHTML=MK.tabs=html;
+  if(f!==null){const b=box.querySelector('[data-i="'+f+'"]');if(b)b.focus();}
+}
+function renderMarket(){
+  if(!DATA.sales.length)return;            /* the skeleton stays until the sales land */
+  const first=!MK.S.length,vol=DATA.sales.reduce((a,s)=>a+s.price,0),live=DATA.auctions.length>0;
+  MK.S=mkStories();
+  if(MK.i>=MK.S.length||MK.S[MK.i].wait)MK.i=0;
+  $('#mkRingKey').hidden=!live;
+  $('#mkNote').innerHTML='Each dot is a top sale from the last 12 months'+(live?', each ring a live bid':'')+'. '+(matchMedia('(hover:hover) and (pointer:fine)').matches?'Point at':'Tap')+' one to see its card.<span class="mk-tot"> On file: '+
+    mkN(DATA.sales.length)+' verified sales worth '+moneyShort(vol)+' across '+mkN(drivers.length)+' characters, from Goldin, eBay, Fanatics and Heritage.</span>';
+  $('#mkPlot').setAttribute('aria-label','Sales map by date and price. Arrow keys step through the cards in this story, Enter opens one.');
+  mkColors();mkTabs();if(!first)mkFit();
+  mkLayout();mkShow(false,first&&!!MK.geo);if(first)mkFit();
+  if(first)$('#mkPlay').hidden=mkCalm();
+  if(!MK.seen&&DATA.auctLoad!=='loading'){MK.seen=true;mkPlay(!mkCalm());}
+  if(MK.geo&&MK.play)MK.S.forEach(s=>{const u=s.lead&&(s.lead.d?s.lead.img:s.lead.image_url);if(u&&!MK.pre.has(u)){MK.pre.add(u);new Image().src=u;}});
+}
+/* the stories play through once and come to rest on the first; pointing at them, focus or a hidden tab holds them */
+function mkPlay(on){
+  const box=$('#mkTabs'),b=$('#mkPlay');clearTimeout(MK.play&&MK.play.t);
+  MK.play=on?{left:MK_MS}:null;
+  box.classList.toggle('playing',on);box.style.setProperty('--mk-dur',MK_MS+'ms');
+  b.innerHTML='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="'+(on?'M2 1h3v10H2zM7 1h3v10H7z':'M2.5 1 11 6l-8.5 5z')+'"/></svg>';
+  b.setAttribute('aria-label',on?'Pause the stories':'Play the stories');
+  if(on)mkBeat();
+}
+function mkBeat(){
+  const p=MK.play;if(!p)return;
+  clearTimeout(p.t);const held=MK.hold.size>0;$('#mkTabs').classList.toggle('held',held);
+  if(held)return;
+  p.at=Date.now();
+  p.t=setTimeout(()=>{
+    const n=MK.i+1,end=n>=MK.S.length||MK.S[n].wait;
+    MK.i=end?0:n;p.left=MK_MS;if(end)mkPlay(false);
+    mkShow(false);if(!end)mkBeat();
+  },p.left);
+}
+function mkHold(why,on){
+  if(on===MK.hold.has(why))return;
+  const was=MK.hold.size>0;MK.hold[on?'add':'delete'](why);const is=MK.hold.size>0,p=MK.play;
+  if(p&&was!==is){if(is&&p.at)p.left=Math.max(600,p.left-(Date.now()-p.at));mkBeat();}
+}
+function initMarket(){
+  const box=$('#mk'),plot=$('#mkPlot'),key=$('#mkKey');
+  key.innerHTML=MK_FR.map(([v,l])=>'<button type="button" class="chip" data-v="'+v+'" aria-pressed="'+(MK.fr===v)+'"'+(v==='all'?'':' style="--tc:var(--mk-'+v+')"')+(v==='disney'?' title="Disney, Pixar and Lorcana"':'')+'>'+(v==='all'?'':'<span class="dot"></span>')+l+'</button>').join('');
+  onChip(key,v=>{mkPlay(false);MK.fr=v;$$('#mkKey .chip').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===v)));renderMarket();$('#mkLive').textContent=$('#mkHead').textContent+' '+$('#mkText').textContent;});
+  $('#mkTabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mkPlay(false);MK.i=+b.dataset.i;mkShow(true);});
+  $('#mkPlay').addEventListener('click',()=>{const on=!MK.play;if(on)['mouse','focus','dot'].forEach(k=>MK.hold.delete(k));mkPlay(on);});
+  let how='mouse';                          /* Safari's click events don't say what made them, so the press before it does */
+  const near=e=>{
+    const r=plot.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top,touch=(e.pointerType||how)!=='mouse';let best=null,bd=touch?46:18;
+    mkAll().forEach(p=>{if(p.off)return;const d=Math.hypot(p.x-px,(p.y-py)*(touch?.6:1))-(p.hot?4:0);if(d<bd){bd=d;best=p;}});
+    return best;
+  };
+  const hover=p=>{plot.style.cursor=p?'pointer':'';mkHold('dot',!!p);mkPick(p);};
+  plot.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')hover(near(e));else if(e.buttons){const p=near(e);if(p)mkPick(p);}});
+  plot.addEventListener('pointerdown',e=>{how=e.pointerType||'mouse';if(how==='mouse')return;mkPlay(false);const p=near(e);if(p)mkPick(p);});
+  plot.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')hover(null);});
+  plot.addEventListener('click',e=>{if((e.pointerType||how)!=='mouse')return;const p=near(e);if(p){pendingArt=$('#mkArt:not(.load) img');location.hash=(p.live?lotHref(p.ref):saleHref(p.ref)).slice(1);}});
+  plot.addEventListener('keydown',e=>{
+    const worth=p=>p.live?mkBid(p.ref):p.ref.price,hot=mkAll().filter(p=>p.hot).sort((a,b)=>worth(b)-worth(a)),cur=hot.indexOf(MK.pt);let i=null;
+    if(!hot.length)return;
+    if(e.key==='ArrowRight'||e.key==='ArrowDown')i=Math.min(hot.length-1,cur+1);
+    else if(e.key==='ArrowLeft'||e.key==='ArrowUp')i=Math.max(0,cur-1);
+    else if(e.key==='Home')i=0;else if(e.key==='End')i=hot.length-1;
+    else if(e.key==='Enter'){location.hash=$('#mkArt').getAttribute('href').slice(1);return;}
+    else if(e.key==='Escape'){mkPick(null);return;}
+    if(i===null)return;
+    e.preventDefault();mkPlay(false);mkPick(hot[i],true);
+  });
+  box.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')mkHold('mouse',true);});
+  box.addEventListener('pointerleave',()=>mkHold('mouse',false));
+  box.addEventListener('focusin',()=>mkHold('focus',true));
+  box.addEventListener('focusout',e=>{if(!box.contains(e.relatedTarget))mkHold('focus',false);});
+  if(document.hidden)MK.hold.add('hidden');
+  document.addEventListener('visibilitychange',()=>mkHold('hidden',document.hidden));
+  if('IntersectionObserver' in window)new IntersectionObserver(es=>mkHold('away',!es[es.length-1].isIntersecting),{threshold:.35}).observe(box);
+  if('ResizeObserver' in window)new ResizeObserver(()=>{const g=MK.geo;if(MK.S.length&&(!g||g.W!==Math.round(plot.clientWidth)||g.H!==Math.round(plot.clientHeight))&&mkLayout()){mkFit();mkShow(false);mkTween(0);}}).observe(plot);
+  if(document.fonts)document.fonts.ready.then(()=>{if(MK.S.length)mkFit();});
+  new MutationObserver(()=>{mkColors();if(MK.S.length&&MK.geo)mkShow(false);}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 }
 /* the spotlight: the Index's biggest sale, or, if that one has no photo, the biggest photographed card --
    headlined as its franchise's top card only when it really is */
@@ -2334,7 +2771,7 @@ function refreshLive(before){
       const pl=$('#ldPoll');if(pl)pl.hidden=!inPollWindow(a);
     }
   }
-  renderOvAuctions();
+  renderMarket();renderOvAuctions();
   if(current==='auctions')renderAuctions();
   if(current==='driver'&&currentDriver)renderDriverBoard(byId[currentDriver]);
 }
@@ -2778,6 +3215,8 @@ function wireControls(){
   document.addEventListener('click',e=>{
     const ag=e.target.closest('[data-auct-go]');
     if(ag&&byId[ag.dataset.auctGo]){AV.driver=ag.dataset.auctGo;AV.source='all';AV.limit=48;renderAuctions();return;}
+    const as=e.target.closest('[data-auct-src]');
+    if(as){AV.driver='all';AV.source=as.dataset.auctSrc;AV.limit=48;renderAuctions();return;}
     const g=e.target.closest('[data-sales-go]');
     if(g&&byId[g.dataset.salesGo]){SV.driver=g.dataset.salesGo;SV.sort='date-desc';SV.limit=24;$('#salesSort').value='date-desc';renderSales();return;}
     if(e.target.closest('[data-clear-drv]')){SV.driver='all';renderSales();return;}
@@ -2976,7 +3415,7 @@ function initMorph(){
   document.addEventListener('click',e=>{
     const a=e.target.closest?e.target.closest('a[href^="#"]'):null;
     if(!a)return;
-    if(a.matches('a.media[href^="#sale/"],a.media[href^="#lot/"]')){pendingArt=a.querySelector('img');return;}
+    if(a.matches('a.media[href^="#sale/"],a.media[href^="#lot/"],a.mk-art')){pendingArt=a.querySelector('img');return;}
     const id=decodeURIComponent(a.getAttribute('href').slice(1)).toLowerCase();
     if(!byId[id])return;
     pendingMorph=a.matches('.sale-d')?a:a.querySelector('b');
@@ -2985,7 +3424,7 @@ function initMorph(){
 
 /* ---------- boot ---------- */
 function renderAll(){
-  renderStatus();renderKPIs();renderSpot();renderHolders();renderLandmarks();renderFranchises();
+  renderStatus();renderMarket();renderSpot();renderHolders();renderLandmarks();renderFranchises();
   renderRace();renderFind();renderCalendar();renderReleases();renderSales();renderDrivers();renderChecklists();renderOnesView();renderAutosView();
   renderOvAuctions();renderAuctions();
 }
@@ -3009,7 +3448,7 @@ async function loadBlogStrip(){
   }).join('');
   sec.hidden=false;
 }
-initSearch();initTheme();initSignup();wireControls();initFoil();initMorph();initBlk();initSalesChart();initPrint();loadJust(true);loadBlogStrip();
+initSearch();initTheme();initSignup();initMarket();wireControls();initFoil();initMorph();initBlk();initSalesChart();initPrint();loadJust(true);loadBlogStrip();
 renderRace();renderCalendar();renderReleases();renderDrivers();renderChecklists();renderOnesView();renderAutosView();
 
 (async()=>{
@@ -3037,7 +3476,7 @@ renderRace();renderCalendar();renderReleases();renderDrivers();renderChecklists(
   const j=await loadLive();
   DATA.auctions=j?keepLive(j.lots):[];
   DATA.auctLoad=j?'ok':'failed';
-  renderOvAuctions();renderAuctions();
+  renderMarket();renderOvAuctions();renderAuctions();
   if(currentDriver)renderDriverBoard(byId[currentDriver]);
   if(current==='lot')renderLotDetail(currentSale);
   if(current==='sale')renderSaleDetail(currentSale);
