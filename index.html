@@ -124,6 +124,7 @@ h1:focus{outline:none}
 h2{font:700 22px/1.05 var(--disp);text-transform:uppercase;letter-spacing:.5px;margin:0;text-wrap:balance}
 .label{font:600 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .sec{margin-top:36px}
+.sec,.toolbar{scroll-margin-top:86px}   /* a jump stops below the sticky top bar */
 .sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
 .more{display:inline-flex;align-items:center;min-height:24px;font:600 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);text-decoration:none;white-space:nowrap}
 .more:hover{text-decoration:underline}
@@ -717,6 +718,15 @@ select,.field{font:inherit;color:var(--txt);background:var(--panel);border:1px s
 .field{min-width:220px}
 .count{font:600 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:4px 0 14px}
 .more-btn{margin:20px auto 0}
+/* a house whose lots all close later than the first cards (Goldin), above the lots ending soonest: always one row of cards */
+.ah{container:ah/inline-size;margin:24px 0 32px}
+.ah .sec-h{align-items:flex-end}
+.ah .label{margin:7px 0 0;line-height:1.5}
+.ah-next{margin-bottom:14px}
+button.more{background:none;border:0;padding:0;cursor:pointer}
+@container ah (max-width:1117.98px){.ah .grid-cards>:nth-child(n+5){display:none}}
+@container ah (max-width:891.98px){.ah .grid-cards>:nth-child(n+4){display:none}}
+@container ah (max-width:665.98px){.ah .grid-cards>:nth-child(n+3){display:none}}
 .center{display:flex;justify-content:center}
 .empty{padding:40px 20px;text-align:center;color:var(--muted)}
 .sets-cta{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px;border-left:4px solid var(--gold)}
@@ -786,6 +796,7 @@ select,.field{font:inherit;color:var(--txt);background:var(--panel);border:1px s
   .side{display:none}
   .top{padding:10px 16px;padding-top:calc(10px + env(safe-area-inset-top))}
   .top-in{flex-wrap:wrap;gap:10px}
+  .sec,.toolbar{scroll-margin-top:126px}
   .m-brand{display:block}
   .crumb{display:none}
   .pill{margin-left:auto}
@@ -865,6 +876,7 @@ select,.field{font:inherit;color:var(--txt);background:var(--panel);border:1px s
 /* landscape phones: the header scrolls away and the tab bar goes single-row, so content isn't 43% chrome */
 @media (max-width:900px) and (max-height:500px) and (orientation:landscape){
   .top{position:static}
+  .sec,.toolbar{scroll-margin-top:12px}
   .tabbar{padding-top:3px}
   .tabbar a{grid-auto-flow:column;align-items:center;justify-content:center;gap:6px;padding:5px 2px;font-size:11px}
   .tabbar svg{width:17px;height:17px}
@@ -1190,6 +1202,11 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
           </select>
         </div>
         <p class="count" id="auctCount" aria-live="polite">Loading auctions&hellip;</p>
+        <section class="ah" id="auctHouse" aria-labelledby="h-ah" hidden>
+          <div class="sec-h"><div><h2 id="h-ah"></h2><p class="label" id="ahSub"></p></div><button type="button" class="more" id="ahAll"></button></div>
+          <div class="grid-cards" id="ahGrid"></div>
+        </section>
+        <h2 class="ah-next" id="ahNext" hidden>Ending soonest</h2>
         <div class="grid-cards" id="auctGrid"></div>
         <div class="center"><button type="button" class="btn ghost more-btn" id="auctMore" hidden>Show more</button></div>
       </section>
@@ -2175,7 +2192,7 @@ function fillSaleContext(s){
     (comps.length?'<section class="sec" aria-labelledby="h-sdcomp"><div class="sec-h"><h2 id="h-sdcomp">Same card, other copies</h2><span class="label">'+comps.length+' on file</span></div>'+
       '<div class="grid-cards">'+comps.slice(0,8).map(saleCard).join('')+'</div></section>':'')+
     (liveSame.length||liveDrv.length?'<section class="sec" aria-labelledby="h-sdlive"><div class="sec-h"><h2 id="h-sdlive">'+(liveSame.length?'This card is live now':'Live '+esc(ln)+' auctions')+'</h2><a class="more" href="#auctions" data-auct-go="'+esc(d.id)+'">All live '+esc(ln)+' lots &rarr;</a></div>'+
-      '<div class="grid-cards">'+liveSame.concat(liveDrv).slice(0,4).map(x=>auctionCard(x)).join('')+'</div></section>':'')+
+      '<div class="grid-cards">'+(liveSame.length?liveSame.concat(liveDrv).slice(0,4):liveMix(liveDrv,4,1)).map(x=>auctionCard(x)).join('')+'</div></section>':'')+
     (more.length?'<section class="sec" aria-labelledby="h-sdmore"><div class="sec-h"><h2 id="h-sdmore">More '+esc(ln)+' cards</h2><a class="more" href="'+boardHref(d.id)+'">Full '+esc(ln)+' board &rarr;</a></div>'+
       '<div class="grid-cards">'+more.map(saleCard).join('')+'</div></section>':'');
 }
@@ -2656,7 +2673,7 @@ function renderDriverBoard(d){
 
   renderSalesChart(d);
   $('#dAuctSec').hidden=!auctions.length;
-  $('#dAuctions').innerHTML=auctions.slice(0,8).map(a=>auctionCard(a,{board:1})).join('');
+  $('#dAuctions').innerHTML=liveMix(auctions,8,2).map(a=>auctionCard(a,{board:1})).join('');
   const aa=$('#dAuctAll');aa.dataset.auctGo=d.id;aa.innerHTML=(auctions.length>8?'All '+auctions.length+' '+esc(nm)+' lots':'All live lots')+' &rarr;';
   renderOnes(d);
   renderAutos(d);
@@ -2679,6 +2696,15 @@ function renderDriverBoard(d){
 const endMs=a=>{const t=a&&a.ends_at?Date.parse(a.ends_at):NaN;return isNaN(t)?null:t;};
 const endKey=a=>{const t=endMs(a);return t!==null?t:Date.parse(String(a&&a.ends_on||'9999-12-31').slice(0,10)+'T23:59:59Z');};
 const byEnd=(a,b)=>endKey(a)-endKey(b)||(Number(b.current_bid)||0)-(Number(a.current_bid)||0);
+const byBid=(a,b)=>(Number(b.current_bid)||0)-(Number(a.current_bid)||0);
+/* The next n lots to close, from a list in closing order. Goldin's lots close together on a few nights, days after most of
+   eBay's, so by time alone none of them would make a short list: a house left out gets the last places for its biggest bids. */
+function liveMix(list,n,keep){
+  const out=list.slice(0,n), house=a=>normSource(a.source);
+  const late=[...new Set(list.map(house))].filter(h=>!out.some(a=>house(a)===h))
+    .flatMap(h=>list.filter(a=>house(a)===h).sort(byBid).slice(0,keep));
+  return late.length?out.slice(0,Math.max(0,n-late.length)).concat(late).sort(byEnd):out;
+}
 function leftText(ms,short){
   if(ms<=0)return 'Closing now';
   const t=Math.floor(ms/1000),d=Math.floor(t/86400),h=Math.floor(t%86400/3600),m=Math.floor(t%3600/60),sec=t%60,p=n=>String(n).padStart(2,'0');
@@ -2916,7 +2942,7 @@ function fillLotContext(a,s){
     (comps.length?'<section class="sec" aria-labelledby="h-ldcomp"><div class="sec-h"><h2 id="h-ldcomp">This card has sold for</h2><span class="label">'+comps.length+' on file</span></div>'+
       '<div class="grid-cards">'+comps.slice(0,8).map(saleCard).join('')+'</div></section>':'')+
     (others.length?'<section class="sec" aria-labelledby="h-ldmore"><div class="sec-h"><h2 id="h-ldmore">More live '+esc(ln)+' lots</h2><a class="more" href="#auctions" data-auct-go="'+esc(d.id)+'">All live '+esc(ln)+' lots &rarr;</a></div>'+
-      '<div class="grid-cards">'+others.slice(0,4).map(x=>auctionCard(x)).join('')+'</div></section>':'')+
+      '<div class="grid-cards">'+liveMix(others,4,1).map(x=>auctionCard(x)).join('')+'</div></section>':'')+
     (recent.length?'<section class="sec" aria-labelledby="h-ldrec"><div class="sec-h"><h2 id="h-ldrec">Recent '+esc(ln)+' sales</h2><a class="more" href="'+boardHref(d.id)+'">Full '+esc(ln)+' board &rarr;</a></div>'+
       '<div class="grid-cards">'+recent.map(saleCard).join('')+'</div></section>':'');
 }
@@ -2952,7 +2978,7 @@ const BLK_MAX=6,BLK_WINDOW=3*864e5,BLK_PER_DRIVER=2;
 let blkAt=null,blkSig='',blkOrder=[],blkDue=0,blkTarget=null,blkIdle=0,blkRaf=0;   /* blkAt: the lot on show · blkDue: when the next lot shown here closes */
 const blkSlides=()=>$$('#blkMain .blk-slide');
 function blkPick(all){
-  const t0=endKey(all[0]), byBid=(a,b)=>(Number(b.current_bid)||0)-(Number(a.current_bid)||0);
+  const t0=endKey(all[0]);
   const first=all.filter(a=>endKey(a)<=t0+864e5).sort(byBid)[0], out=[first], n={[first.driver_id]:1};
   all.filter(a=>a!==first&&a.image_url&&endKey(a)<=Date.now()+BLK_WINDOW).sort(byBid).forEach(a=>{
     if(out.length>=BLK_MAX||(n[a.driver_id]||0)>=BLK_PER_DRIVER)return;
@@ -3095,6 +3121,20 @@ function initBlk(){
 }
 
 const AV={driver:'all',sort:'ending',source:'all',limit:48};
+/* In closing order Goldin's lots sit behind every eBay lot. A house with none among the first cards gets a row of its own on
+   top: when its lots close, its biggest bids, and all of them one click away. */
+function renderHouse(list,srcs){
+  const h=AV.source==='all'&&AV.sort==='ending'?srcs.find(k=>list.findIndex(a=>normSource(a.source)===k)>=8):null;
+  $('#auctHouse').hidden=$('#ahNext').hidden=!h;
+  if(!h){$('#ahGrid').innerHTML='';return;}
+  const lots=list.filter(a=>normSource(a.source)===h), n=lots.length, nights=new Set(lots.map(a=>new Date(endKey(a)).toDateString())).size;
+  $('#h-ah').textContent='Live at '+h;
+  $('#ahSub').textContent=(n===1?'1 lot closes ':n.toLocaleString('en-US')+' lots'+(nights===1?' close ':' over '+nights+' nights, the first '))+(closeTime(lots[0])||fmtDate(lots[0].ends_on)).replace(/ (?=[AP]M$)/,'\u00a0')+(n>1?' \u00b7 biggest bids':'');
+  const all=$('#ahAll');all.dataset.v=h;
+  all.innerHTML=n>1?'See all '+n.toLocaleString('en-US')+' &rarr;':'See it &rarr;';
+  all.setAttribute('aria-label',n>1?'See all '+n.toLocaleString('en-US')+' '+h+' lots':'See the '+h+' lot');
+  $('#ahGrid').innerHTML=lots.slice().sort(byBid).slice(0,5).map(x=>auctionCard(x)).join('');
+}
 function renderAuctions(append){
   /* sources first (Goldin / eBay), then a character drop-down listing who has lots under that source */
   const srcN={};DATA.auctions.forEach(a=>{const k=normSource(a.source)||'Other';srcN[k]=(srcN[k]||0)+1;});
@@ -3113,6 +3153,7 @@ function renderAuctions(append){
   const d=byId[AV.driver];
   $('#auctEbay').href=ebaySearch(d?d.name.split(/\s+[\u2014\u2013]\s+/)[0]:'');
   if(DATA.auctLoad==='loading'){$('#auctCount').textContent='Loading auctions\u2026';return;}
+  renderHouse(list,srcs);
   if(!DATA.auctions.length){
     $('#auctCount').textContent='Live auction feed unavailable';
     $('#auctGrid').innerHTML='<div class="card empty" style="grid-column:1/-1">The auction feed didn\'t load. Browse <a href="'+esc(ebaySearch(''))+'" target="_blank" rel="noopener sponsored">non-sport card auctions ending soon on eBay &nearr;</a></div>';
@@ -3128,7 +3169,9 @@ function renderAuctions(append){
 
 /* ---------- filterable views ---------- */
 function chips(el,opts,cur){
+  const on=el.contains(document.activeElement)?document.activeElement.dataset.v:null;   /* a redraw keeps keyboard focus on the same chip */
   el.innerHTML=opts.map(o=>'<button type="button" class="chip" data-v="'+esc(o[0])+'" aria-pressed="'+(o[0]===cur)+'"'+(o[2]?' style="--tc:'+tc(o[2])+'"':'')+'>'+(o[2]?'<span class="dot"></span>':'')+esc(o[1])+'</button>').join('');
+  if(on!=null){const b=[...el.children].find(x=>x.dataset.v===on);if(b)b.focus({preventScroll:true});}
 }
 function onChip(el,fn){el.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)fn(b.dataset.v);});}
 
@@ -3193,6 +3236,13 @@ function wireControls(){
   $('#auctDriver').addEventListener('change',e=>{AV.driver=e.target.value;AV.limit=48;renderAuctions();});
   $('#auctSort').addEventListener('change',e=>{AV.sort=e.target.value;AV.limit=48;renderAuctions();});
   $('#auctMore').addEventListener('click',()=>{AV.limit+=48;renderAuctions(true);});
+  /* the row goes once its house is picked: focus moves to that filter, and the list starts in view */
+  $('#ahAll').addEventListener('click',e=>{
+    AV.source=e.currentTarget.dataset.v;AV.limit=48;renderAuctions();
+    const c=$('#auctSources .chip[aria-pressed="true"]'), bar=$('[data-view="auctions"] .toolbar');
+    if(bar.getBoundingClientRect().top<Math.max(0,$('.top').getBoundingClientRect().bottom))bar.scrollIntoView({block:'start'});
+    if(c)c.focus({preventScroll:true});
+  });
   document.addEventListener('click',e=>{
     const k=e.target.closest('#dOnesKinds .chip');
     if(k){ONES.kind=k.dataset.v;ONES.all=false;renderOnes(byId[ONES.driver]);return;}
