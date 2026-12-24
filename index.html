@@ -2292,7 +2292,7 @@ function driverCard(d,mode){
   }else if(mode!=='compact'){
     if(cl)links.push('<a href="/'+esc(cl)+'">Checklist</a>');
     if(guide)links.push('<a href="/drivers/'+esc(d.id)+'">Price guide</a>');
-    links.push('<a href="'+esc(ebayShortcuts(d,{tag:'grid'})[0][2])+'" target="_blank" rel="noopener sponsored">eBay &nearr;</a>');   /* "Ending soon", same wording as the board panel */
+    links.push('<a href="'+esc(ebayShortcuts(d,{tag:'grid'})[0][2])+'" target="_blank" rel="noopener sponsored" aria-label="'+esc('Ending soon: '+d.name+' auctions on eBay (opens eBay)')+'">Ending soon &nearr;</a>');   /* eBay auctions, closing first; same wording as the board panel */
   }
   /* the driver's most valuable card with a photo; initials if there's none (or it fails to load) */
   const pic=(DATA.topImgByDriver||{})[d.id];
