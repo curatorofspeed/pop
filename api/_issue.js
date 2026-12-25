@@ -98,43 +98,14 @@ async function blogPosts(D, t0) {
       img: https(((Array.isArray(p.cards) ? p.cards : []).find(c => c && https(c.img)) || {}).img) }));
 }
 
-// index.html mergeTop10 + buildSales, on copies of the boards
+// the homepage's sale list, by the homepage's own functions (index.html savedFrom + mergeSales), so an issue counts a sale
+// exactly as the site does
 function siteSales(D, rows) {
-  const drivers = (D.drivers || []).map(d => ({ ...d, top10: (d.top10 || []).map(e => ({ ...e })) }));
-  const byId = Object.fromEntries(drivers.map(d => [d.id, d]));
-  rows.forEach(r => { if (r) r.image_url = S.okImg(r.image_url); });
-  rows.forEach(r => {
-    const d = r && byId[r.driver_id];
-    if (!d) return;
-    const price = Math.round(Number(r.price_usd) || 0);
-    if (!price) return;
-    const name = S.cleanTitle(r);
-    const dup = d.top10.find(e => (r.url && e.url === r.url) || (e.price === price && (String(e.card).toLowerCase() === name.toLowerCase() || (r.sale_date && e.date && S.sameSaleDay(e.date, r.sale_date)))));
-    if (dup) {
-      if (price > dup.price) { dup.price = price; if (r.sale_date) dup.date = r.sale_date; if (r.url) dup.url = r.url; if (r.image_url) dup.img = r.image_url; }
-      if (!dup.img && r.image_url) dup.img = r.image_url;
-      if (!dup.url && r.url) dup.url = r.url;
-      if (r.sale_date && dup.date !== r.sale_date && S.sameSaleDay(dup.date, r.sale_date)) dup.date = r.sale_date;
-    } else {
-      d.top10.push({ card: name, grade: r.grade || 'Raw', price, date: r.sale_date || '', source: S.normSource(r.source), url: r.url || '', img: r.image_url || '' });
-    }
-  });
-  const seen = new Set(), out = [], days = {};
-  const add = (d, e) => {
-    if (!d || !(e.price > 0)) return;
-    const k = d.id + '|' + (e.card || '') + '|' + e.price;
-    if (seen.has(k)) return;
-    const pk = d.id + '|' + e.price;
-    if (e.date && (days[pk] || []).some(x => S.sameSaleDay(x, e.date))) return;
-    seen.add(k); (days[pk] || (days[pk] = [])).push(e.date || '');
-    out.push({ d, card: e.card || '', grade: S.gradeOf(e.card, e.grade), price: e.price, date: e.date || '', source: S.normSource(e.source),
-               url: e.url || '', img: e.img || '', imgNote: e.imgNote || '' });
-  };
-  drivers.forEach(d => (d.top10 || []).forEach(e => add(d, e)));
-  (D.feed || []).forEach(f => add(byId[f.driver], f));
-  out.sort((a, b) => b.price - a.price);
-  out.forEach(s => { s.id = S.saleId(s); s.short = S.shortCard(s.d, s.card); });
-  return { sales: out, byId };
+  const drivers = D.drivers || [], byId = Object.fromEntries(drivers.map(d => [d.id, d]));
+  const saved = S.savedFrom(drivers.flatMap(d => (d.top10 || []).map(e => [d, e])).concat((D.feed || []).map(f => [byId[f.driver], f])));
+  const sales = S.mergeSales(saved, (rows || []).filter(r => r && byId[r.driver_id]).map(r => S.rowSale(byId[r.driver_id], r)).filter(s => s.price > 0));
+  sales.forEach(s => { s.id = S.saleId(s); s.short = S.shortCard(s.d, s.card); });
+  return { sales, byId };
 }
 
 async function buildIssue(opts = {}) {
@@ -151,9 +122,9 @@ async function buildIssue(opts = {}) {
 
   // the last copy of the same card sold before this one
   const lastCopy = x => {
-    const key = x && isDay(x.date) && S.compKey(x.d, x.card);
+    const key = x && isDay(x.date) && S.ckOf(x);
     return key ? sales.filter(s => s.d === x.d && s !== x && s.url !== x.url && isDay(s.date) && s.date.slice(0, 10) < x.date.slice(0, 10) &&
-      S.compKey(s.d, s.card) === key).sort((a, b) => b.date.localeCompare(a.date))[0] || null : null;
+      S.ckOf(s) === key).sort((a, b) => b.date.localeCompare(a.date))[0] || null : null;
   };
   const leadLast = lead ? lastCopy(lead) : null;
 
@@ -200,7 +171,7 @@ async function buildIssue(opts = {}) {
 // ---------- subject + preview line ---------------------------------------------------
 function kindOf(s) {
   const set = (s.card.match(/\b(Chrome Sapphire|Sapphire|Masterwork|Chrome|Finest|Kakawow|Lorcana|Metal Universe|Masterpieces|Precious Metal Gems|Vault|Galaxy)\b/i) || [''])[0];
-  const what = S.isOne(s.card) ? '1/1' : S.isAuto(s.card) ? 'auto' : /PSA 10/i.test(s.grade) ? 'PSA 10' : 'card';
+  const what = S.saleOne(s) ? '1/1' : S.saleAuto(s) ? 'auto' : /PSA 10/i.test(s.grade) ? 'PSA 10' : 'card';
   return (set ? set.replace(/\b\w/g, c => c.toUpperCase()) + ' ' : '') + what;
 }
 function headlineFor(issue) {
@@ -306,7 +277,7 @@ function renderIssue(issue, opts = {}) {
   const L = issue.lead;
   if (L) {
     const LL = issue.leadLast;
-    const lastLine = LL ? `<div style="font:400 13px/1.5 ${F.body};color:${C.muted};margin-top:8px">The last copy sold for <b style="color:${C.txt}">${money(LL.price)}</b>${LL.grade && LL.grade !== 'Raw' ? ' (' + esc(LL.grade) + ')' : ''} in ${esc(fmtMonth(LL.date))} &nbsp;${pct(Math.round((L.price - LL.price) / LL.price * 100))}</div>` : '';
+    const lastLine = LL ? `<div style="font:400 13px/1.5 ${F.body};color:${C.muted};margin-top:8px">${S.saleOne(issue.lead) ? 'It last sold' : 'The last copy sold'} for <b style="color:${C.txt}">${money(LL.price)}</b>${LL.grade && LL.grade !== 'Raw' ? ' (' + esc(LL.grade) + ')' : ''} in ${esc(fmtMonth(LL.date))} &nbsp;${pct(Math.round((L.price - LL.price) / LL.price * 100))}</div>` : '';
     const href = site('sale/' + L.id), img = photo(L);
     parts.push(`
   <tr><td class="px" style="padding:22px 28px 0">
@@ -347,7 +318,7 @@ function renderIssue(issue, opts = {}) {
 
   if (issue.topSales.length) parts.push(section('Top sales this week', '',
     issue.topSales.map(s => row({ href: site('sale/' + s.id), img: photo(s), d: s.d, title: s.short, meta: saleMeta(s),
-      label: 'Sold', price: money(s.price), badge: S.isOne(s.card) ? badgeHtml('1/1', C.gold) : S.isAuto(s.card) ? badgeHtml('AUTO', C.ink) : '' })).join('') +
+      label: 'Sold', price: money(s.price), badge: S.saleOne(s) ? badgeHtml('1/1', C.gold) : S.saleAuto(s) ? badgeHtml('AUTO', C.ink) : '' })).join('') +
     more(site('sales'), 'The sales archive')));
 
   if (issue.ending.length) parts.push(section('Ending this weekend', 'The biggest live lots closing in the next few days.',

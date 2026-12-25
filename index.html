@@ -354,6 +354,175 @@ button.mk-tab:hover,.mk-tab[aria-pressed="true"]{background:var(--panel2)}
 .sd-p.bump{animation:bidBump 1.6s ease-out}
 @keyframes bidBump{0%{color:var(--gold);text-shadow:0 0 18px color-mix(in srgb,var(--gold) 60%,transparent)}100%{color:inherit;text-shadow:none}}
 @media (prefers-reduced-motion:reduce){.ld-poll .dot,.sd-p.bump{animation:none}}
+/* ---------- the vault: the 1/1 registry's header ----------
+   One dark room in both themes: slab photos stand out on it, and the card on show is lit in its character's colour. It
+   restates the theme's own tokens, so labels, links and placeholders inside follow along. The two pages measure their own
+   width, which the sidebar makes narrower than the window. */
+section[data-view="ones"],section[data-view="autos"]{container:reg/inline-size}
+@property --vt-c{syntax:'<color>';inherits:true;initial-value:#8a968f}
+.vault{--bg:#08090c;--panel:#12141a;--panel2:#1b1e26;--line:#2d313c;--txt:#faf2e1;--muted:#b0ada4;--gold:#f0c75f;--red:#f4484f;--up:#4fd58d;--down:#ff7a74;--btn-ink:#14110a;--field-line:#626774;
+  --s:320px;--say:360px;--vt-c:var(--tcd,#8a968f);position:relative;isolation:isolate;overflow:hidden;overflow:clip;color:var(--txt);border-radius:var(--r);
+  background:radial-gradient(60% 80% at 66% -8%,#303542,transparent 72%),linear-gradient(180deg,#15171e,#08090c 76%);
+  box-shadow:0 1px 2px rgba(0,0,0,.25),0 34px 60px -38px rgba(8,9,12,.8);transition:--vt-c .7s var(--ease)}
+html[data-theme="tron"] .vault{box-shadow:0 0 0 1px #1d2a31}
+.vt-main{display:grid;grid-template-columns:var(--say) minmax(0,1fr)}
+.vt-say{display:flex;flex-direction:column;justify-content:center;padding:28px 0 28px 32px;position:relative;z-index:2}
+.vt-say .eyebrow{color:var(--gold);margin:0 0 14px}
+.vt-say h1{font-size:67px;line-height:.86;letter-spacing:0;text-wrap:nowrap}
+.vt-foil{background:linear-gradient(100deg,#c08f35,#fbeab6 28%,#dfb355 50%,#fff5d3 68%,#b98527) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:vtFoil 1.6s var(--ease) both}
+@keyframes vtFoil{from{background-position:100% 0}}
+/* the four stories share one cell, so the tallest sets the height and nothing moves as they change */
+.vt-ps{display:grid;margin-top:20px;max-width:300px;min-height:123px}
+.vt-p{grid-area:1/1;visibility:hidden;opacity:0;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.vt-p.on{visibility:visible;opacity:1;transition:opacity var(--dur-2) var(--ease)}
+.vt-p p{margin:0;color:var(--muted);line-height:1.55;text-wrap:pretty}
+.vt-p b{color:var(--txt);font-weight:600}
+.vt-p .more{background:none;border:0;padding:0;cursor:pointer}
+/* the stage */
+.vt-stage{position:relative;height:calc(var(--s) + 202px);min-width:0;touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}
+.vt-stage.drag{cursor:grabbing}
+.vt-stage::before{content:"";position:absolute;z-index:-1;left:50%;top:calc(28px + var(--s)/2);width:calc(var(--s)*2.3);aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none;
+  background:radial-gradient(circle closest-side,var(--vt-c),color-mix(in srgb,var(--vt-c) 38%,transparent) 46%,transparent);opacity:.5}
+.vt-stage::after{content:"";position:absolute;z-index:-1;left:50%;top:calc(24px + var(--s));width:calc(var(--s)*1.9);height:34px;transform:translateX(-50%);pointer-events:none;
+  background:radial-gradient(closest-side,color-mix(in srgb,var(--vt-c) 60%,#fff),transparent);opacity:.2}
+/* cards dim away towards the words on one side and the edge on the other */
+.vt-rail{--edge:13%;position:absolute;inset:0 0 auto;height:calc(var(--s) + 92px);perspective:1150px;perspective-origin:50% calc(28px + var(--s)*.46);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--edge),#000 calc(100% - var(--edge)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--edge),#000 calc(100% - var(--edge)),transparent)}
+.vt-card{position:absolute;left:50%;top:calc(28px + var(--s)/2);display:block;border-radius:8px;text-decoration:none;will-change:transform;-webkit-user-drag:none}
+.vt-card.on{cursor:pointer}
+.vt-slab{position:absolute;inset:0;display:block;border-radius:8px;overflow:hidden;background:#14161c;box-shadow:0 30px 44px -20px #000,0 0 0 1px rgba(255,255,255,.09)}
+.vt-slab img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:fade var(--dur-2) var(--ease) both;-webkit-user-drag:none}
+.vt-slab .tile{color:var(--tcd,var(--muted));font-size:40px}
+.vt-slab::after{content:"";position:absolute;inset:0;background:#08090c;opacity:var(--dim,0)}
+/* a card arriving at the front catches the light once */
+.vt-slab::before{content:"";position:absolute;z-index:1;inset:-40%;pointer-events:none;opacity:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.5) 47%,rgba(150,226,255,.28) 50%,rgba(255,170,226,.24) 53%,transparent 60%)}
+.vt-card.on .vt-slab::before{animation:vtSheen .95s .12s var(--ease) both}
+@keyframes vtSheen{from{opacity:1;transform:translateX(-62%)}to{opacity:.0;transform:translateX(62%)}}
+.vt-cap{position:absolute;left:64px;right:64px;top:calc(46px + var(--s));height:144px;text-align:center}
+.vt-cap p{margin:0}
+.vt-top{font:600 10.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.vt-top b{color:var(--gold);font-weight:600}
+.vt-price{display:flex;align-items:baseline;justify-content:center;gap:12px;font:700 32px/1 var(--mono);letter-spacing:-.8px;margin:9px 0 8px!important;white-space:nowrap}
+.vt-price .was{font-size:21px;color:var(--muted);letter-spacing:-.4px}
+.vt-price .ar{font-size:18px;color:var(--muted)}
+.vt-price .ch{font-size:13px;letter-spacing:0;align-self:center}
+.vt-price .ch.up{color:var(--up)}.vt-price .ch.dn{color:var(--down)}
+.vt-who{font-weight:600;font-size:15px;line-height:1.3}
+.vt-who a{text-decoration:none}.vt-who a:hover{text-decoration:underline;text-underline-offset:3px}
+.vt-card-l{font-size:12.5px;line-height:1.4;color:var(--muted);margin:2px auto 0!important;max-width:440px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;text-wrap:balance}
+.vt-meta{margin-top:7px!important;font:500 11px/1.4 var(--mono);color:var(--muted)}
+.vt-ar{position:absolute;top:calc(50px + var(--s));display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:50%;background:color-mix(in srgb,var(--panel) 82%,transparent);color:var(--txt);cursor:pointer;transition:border-color var(--dur-1) var(--ease),background-color var(--dur-1) var(--ease),transform var(--dur-1) var(--ease)}
+.vt-ar[data-vt="-1"]{left:max(12px,calc(50% - 290px))}
+.vt-ar[data-vt="1"]{right:max(12px,calc(50% - 290px))}
+.vt-ar:hover{border-color:var(--gold);background:var(--panel2)}
+.vt-ar:active{transform:scale(.94)}
+.vt-stage.solo .vt-ar{visibility:hidden}
+.vt-ar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.vt-tabs[hidden]{display:none}
+.vt-tabs{position:relative;background:rgba(8,9,12,.5)}
+.vt-tabs .mk-tab{display:flex;flex-direction:column;padding:14px 24px 15px}
+.vt-tabs span.mk-tab .v{width:0;min-width:100%}   /* the placeholders ask for no width of their own */
+.vt-tabs .mk-tab .v{font-size:30px}
+.vault>.vh{top:0;margin:0}
+.vault .sk{background:#262a34}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .vt-card.on{perspective:800px}
+  .vt-card.on .vt-slab{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform var(--dur-1) var(--ease)}
+}
+@container reg (max-width:1088px){.vault{--say:300px;--s:300px}.vt-say{padding-left:26px}.vt-say h1{font-size:56px}.vt-ps{max-width:262px}.vt-tabs .mk-tab{padding:12px 18px 13px}.vt-tabs .mk-tab .v{font-size:26px}}
+@container reg (max-width:896px){.vault{--say:264px;--s:280px}.vt-say{padding-left:22px}.vt-say h1{font-size:48px}.vt-ps{max-width:236px}}
+@container reg (max-width:756px){
+  .vt-main{grid-template-columns:minmax(0,1fr)}
+  .vt-say{padding:24px 20px 0}.vt-say h1{font-size:clamp(46px,14.6cqw,72px)}.vt-ps{max-width:none;margin-top:14px}
+}
+@container reg (max-width:448px){
+  .vault{--s:250px}.vt-stage{height:calc(var(--s) + 200px)}.vt-rail{--edge:5%}
+  .vt-cap{left:14px;right:14px}.vt-price{font-size:28px}
+  .vt-ar{top:calc(28px + var(--s)/2 - 22px)}.vt-ar[data-vt="-1"]{left:8px}.vt-ar[data-vt="1"]{right:8px}
+  .vt-tabs .mk-tab{padding:10px 4px 10px 10px}.vt-tabs .mk-tab .v{font-size:17px}
+}
+@media (forced-colors:active){.vt-foil{background:none;color:CanvasText}.vt-slab{border:1px solid CanvasText}}
+
+/* ---------- what a 1/1 sells for, and whose they are ---------- */
+.op-sec{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:12px;align-items:stretch}
+.op-sec>.card{padding:20px 22px;min-width:0}
+.op-sec .sec-h{align-items:center;flex-wrap:wrap;row-gap:8px;min-height:28px;margin-bottom:6px}
+.op-note{margin:0 0 14px;font-size:12.5px;line-height:1.5;color:var(--muted);text-wrap:pretty}
+.op-sec{--op-dot:#a8720a}
+html[data-theme="tron"] .op-sec{--op-dot:#ffd23f}
+/* fewer types, taller rows: the plot is about as tall as the ranking beside it */
+.op-plot{--n:9;--rh:clamp(30px,560px/var(--n),80px);--l:150px;--m:74px;position:relative}
+.op-plot canvas{position:absolute;left:var(--l);top:0;width:calc(100% - var(--l) - var(--m));height:calc(var(--n)*var(--rh));cursor:pointer;touch-action:pan-y}
+.op-rows{list-style:none;margin:0;padding:0;height:calc(var(--n)*var(--rh))}
+.op-rows li{display:flex;align-items:center;justify-content:space-between;height:var(--rh);border-radius:7px}
+.op-rows li.hot,.op-rows li:has([aria-pressed="true"]){background:var(--panel2)}
+.op-rows button{display:flex;align-items:baseline;gap:7px;width:calc(var(--l) - 8px);height:100%;padding:0 0 0 8px;border:0;border-radius:7px;background:none;color:var(--txt);font:inherit;text-align:left;cursor:pointer;align-items:center}
+.op-rows button b{font-weight:600;font-size:12.5px;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.op-rows button span{flex:none;font:500 10.5px var(--mono);color:var(--muted)}
+.op-rows button:hover b,.op-rows button[aria-pressed="true"] b{color:var(--gold)}
+.op-rows .mid{width:var(--m);padding-right:8px;text-align:right;font:600 12px var(--mono);font-variant-numeric:tabular-nums}
+.op-ax{position:relative;height:22px;margin:4px var(--m) 0 var(--l);font:500 10.5px/22px var(--mono);color:var(--muted)}
+.op-ax span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.op-key{display:flex;justify-content:space-between;gap:12px;font:600 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:0 8px 6px}
+.op-tip{position:absolute;z-index:5;display:grid;grid-template-columns:58px minmax(0,1fr);gap:12px;align-items:center;width:262px;padding:10px;border-radius:12px;background:var(--panel);border:1px solid var(--line);box-shadow:0 18px 40px -16px rgba(8,9,12,.5);color:var(--txt);text-decoration:none;pointer-events:none}
+.op-tip.touch{pointer-events:auto;padding-right:30px}
+.op-tip.touch::after{content:"";position:absolute;right:14px;top:50%;width:7px;height:7px;margin-top:-4px;border:solid var(--gold);border-width:2px 2px 0 0;transform:rotate(45deg)}   /* a tap opens the sale */
+.op-tip[hidden]{display:none}
+.op-ph,.ob-ph{position:relative;display:block;overflow:hidden;border-radius:6px;background:var(--panel2)}
+.op-ph{height:78px}
+.op-ph img,.ob-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.op-ph .tile{font-size:18px}
+.op-tip b{display:block;font:700 16px var(--mono)}
+.op-tip .n{display:block;font-weight:600;font-size:12.5px}
+.op-tip .m{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:11px;line-height:1.35;color:var(--muted)}
+.op-plot.wait .op-rows li{gap:12px}
+/* the list's filters: search, type and order in one row, the groups under them */
+.toolbar.ot{display:grid;grid-template-columns:minmax(0,1fr) auto auto}
+.ot .field{min-width:0;width:100%}
+.ot-chips .chip{flex:none}
+@container reg (max-width:728px){
+  .toolbar.ot{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ot .field{grid-column:1/-1}
+  .toolbar.ot-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}
+  .ot-chips::-webkit-scrollbar{display:none}
+  .ot-chips .chips{flex:none;max-width:none;overflow:visible;padding-bottom:0}
+  #onesLiveSec .sec-h,#onesJustSec .sec-h,#onesAll .sec-h,#autosLiveSec .sec-h,#autosJustSec .sec-h,#autosAll .sec-h{flex-wrap:wrap}
+}
+/* the autographs: the same room and charts in ink, their headline signed off with a stroke of the pen */
+.vault.ink{--gold:#a9c0ff}
+.ink .vt-foil{background-image:linear-gradient(100deg,#5b80ee,#d3dfff 28%,#7f9fff 50%,#eef3ff 68%,#5277e6)}
+.vt-pen{position:relative;display:inline-block}
+.vt-pen svg{position:absolute;left:-1%;top:calc(100% - .1em);width:103%;height:.3em;overflow:visible;fill:none;stroke:#8aa8ff;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
+.vt-pen path{vector-effect:non-scaling-stroke;stroke-dasharray:1.4;animation:vtPen 1.1s .35s var(--ease) both}
+@keyframes vtPen{from{stroke-dashoffset:1.4}to{stroke-dashoffset:0}}
+.ink .vt-ps{margin-top:30px}
+.op-sec.ink{--op-dot:#2f4fb8;--gold:var(--ink)}
+html[data-theme="tron"] .op-sec.ink{--op-dot:#8ea9ff}
+#apPlot{--n:7;--l:160px}
+.op-tip:not([href]) .m{opacity:.85}
+.card.sale.au .sale-x b{color:var(--ink)}
+/* five controls: the search has a row of its own until they all fit beside it */
+.toolbar.ot.five{grid-template-columns:repeat(4,minmax(0,1fr))}
+.five .field{grid-column:1/-1}
+@container reg (min-width:1016px){.toolbar.ot.five{grid-template-columns:minmax(0,1fr) repeat(4,minmax(0,auto))}.five .field{grid-column:auto}.five select{max-width:178px}}
+@container reg (max-width:728px){.toolbar.ot.five{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+/* the ranking: a character's best card, a bar to the leader's */
+.op-sec>.card:last-child{display:flex;flex-direction:column}
+.ob-list{list-style:none;margin:8px 0 0;padding:0;flex:1;display:grid;grid-auto-rows:1fr}
+.ob-list li+li{border-top:1px solid var(--line)}
+.ob-list a,.ob-w{height:100%;display:grid;grid-template-columns:22px 40px minmax(0,1fr) auto;gap:12px;align-items:center;padding:7px 6px;text-decoration:none;border-radius:8px}
+.ob-list a:hover{background:var(--panel2)}
+.ob-list a:hover .who b{color:var(--gold)}
+.ob-ph{height:44px}
+.ob-w .sk{height:1em;line-height:1;vertical-align:-.12em}
+.ob-list .ob-w .who i{background:var(--panel2)}
+.op-rows .sk{height:1em;line-height:1;margin-left:8px}.op-rows .sk::after,.ob-w .sk::after{display:none}.op-rows .mid .sk{margin:0}
+.ob-ph .tile{font-size:12px}
+.ob-list .who i{display:block;height:4px;margin-top:5px;border-radius:0 2px 2px 0;background:var(--op-dot)}
+.ob-list .price{font-size:15px}
+.ob-list em{font-style:normal}
+@container reg (max-width:1088px){.op-sec{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}.op-sec>.card{padding:18px}.op-plot{--l:142px;--m:66px}#apPlot{--l:148px}}
+@container reg (max-width:836px){.op-sec{grid-template-columns:minmax(0,1fr)}.op-plot{--rh:34px}}
+@container reg (max-width:448px){.ob-list em{display:none}.ob-list a,.ob-w{gap:8px;padding-inline:2px}.ob-list .price{font-size:14px}.op-sec>.card{padding:16px 14px}.op-plot{--l:132px;--m:62px;--rh:32px}#apPlot{--l:132px}.op-rows button{padding-left:4px;gap:5px}.op-rows button b{font-size:12px}.op-rows .mid{padding-right:2px;font-size:11.5px}.op-key{padding-inline:4px 2px}.op-tip{width:236px}}
 /* just listed on eBay: a live rail of new arrivals (as on F1 Card Index); the rail's padding leaves room
    for a lifted card's focus ring, the negative margin keeps the cards where they'd otherwise sit */
 .jl-rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(172px,204px);gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scroll-padding-inline:6px;list-style:none;margin:-6px -6px 0;padding:10px 6px 14px;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}
@@ -375,6 +544,10 @@ button.mk-tab:hover,.mk-tab[aria-pressed="true"]{background:var(--panel2)}
 .jl-live{display:inline-block;width:9px;height:9px;margin-right:10px;vertical-align:middle;border-radius:50%;background:var(--down);animation:jlPulse 1.8s ease-out infinite}
 .jl-pill{font:700 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:var(--gold);color:var(--btn-ink);animation:jlIn .5s var(--ease) both}
 .jl-note{margin:6px 0 0;font-size:12px;color:var(--muted)}
+/* the lots on the block, all of them at once */
+.jl-rail.all{grid-auto-flow:row;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));overflow:visible;-webkit-mask-image:none;mask-image:none}
+.sk-card{pointer-events:none}
+.sk-card .sale-b{display:grid;gap:8px;justify-items:start}
 .jl-rail>li.enter{animation:jlIn .55s var(--ease) both;animation-delay:calc(var(--i,0) * 45ms)}
 .jl-rail>li.fresh{animation:jlIn .7s var(--ease) both}
 .jl-rail>li.fresh .jl-card::after{content:"";position:absolute;inset:0;border-radius:14px;pointer-events:none;box-shadow:inset 0 0 0 2px var(--gold),0 0 22px color-mix(in srgb,var(--gold) 45%,transparent);animation:jlGlow 3s ease-out forwards}
@@ -1294,73 +1467,135 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
 
       <!-- ===== ONE OF ONES (#ones) ===== -->
       <section data-view="ones" aria-labelledby="h-ones" hidden>
-        <div class="view-head">
-          <div>
-            <p class="eyebrow">The rarest cards on the Index</p>
-            <h1 id="h-ones" tabindex="-1">One of ones</h1>
-            <p class="lede">Every 1/1 sold on the Index &mdash; SuperFractors, Padparadschas, printing plates and more &mdash; across every character and franchise.</p>
+        <div class="vault" id="vault">
+          <div class="vt-main">
+            <div class="vt-say">
+              <p class="eyebrow">The 1/1 registry</p>
+              <h1 id="h-ones" tabindex="-1"><span class="vh" id="vtPre">The 1/1 registry: </span><span id="vtN"><span class="sk">000</span> cards.</span><br><span id="vtN2">One of each.</span></h1>
+              <div class="vt-ps" id="vtText"><div class="vt-p on"><p><span class="sk">Every one-of-one sold on the Index, each counted once at its best price.</span></p></div></div>
+            </div>
+            <div class="vt-stage" id="vtStage" role="group" aria-roledescription="carousel" aria-label="One-of-ones">
+              <div class="vt-rail" id="vtRail"></div>
+              <button type="button" class="vt-ar" data-vt="-1" aria-label="Previous card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+              <div class="vt-cap" id="vtCap"><p class="vt-top"><span class="sk">SuperFractor 1 / 12</span></p><p class="vt-price"><span class="sk">$000,000</span></p><p class="vt-who"><span class="sk">Character</span></p><p class="vt-card-l"><span class="sk">Year, set and parallel of the card</span></p></div>
+              <button type="button" class="vt-ar" data-vt="1" aria-label="Next card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            </div>
           </div>
+          <div class="mk-tabs vt-tabs" id="vtTabs" role="group" aria-label="Which cards to show"></div>
+          <p class="vh" id="vtLive" aria-live="polite"></p>
         </div>
-        <div class="kpis" id="onesTiles"></div>
+        <section class="sec" id="onesLiveSec" hidden aria-labelledby="h-oneslive">
+          <div class="sec-h"><h2 id="h-oneslive">On the block now</h2><span class="sec-h-r"><span class="label" id="onesLiveSub"></span><button type="button" class="more lv-all" id="onesLiveAll" aria-expanded="false" aria-controls="onesLive" hidden>Show all</button></span></div>
+          <ul class="jl-rail" id="onesLive" role="list"></ul>
+        </section>
         <section class="sec jl" id="onesJustSec" hidden aria-labelledby="h-onesjust">
           <div class="sec-h"><h2 id="h-onesjust"><span class="jl-live" aria-hidden="true"></span>1/1s just listed</h2><span class="sec-h-r"><span class="jl-pill" id="onesJustNew" hidden></span><span class="label" id="onesJustSub"></span></span></div>
           <ul class="jl-rail" id="onesJust" role="list"></ul>
           <p class="jl-note">One-of-ones newly listed on eBay at $100 or more, newest first. Affiliate links &middot; we may earn a commission.</p>
         </section>
-        <section class="sec" aria-labelledby="h-onesall">
+        <section class="sec op-sec" id="opSec" aria-label="Prices and characters">
+          <div class="card">
+            <div class="sec-h"><h2 id="h-op">What a 1/1 sells for</h2></div>
+            <p class="op-note">Each dot is one card at its best price, and the line marks the middle one. For most characters the Index keeps only the ten biggest sales, so these run high. Choose a dot to see the card, or a type to list its cards below.</p>
+            <div class="op-key" aria-hidden="true"><span>Type</span><span>Middle price</span></div>
+            <div class="op-plot wait" id="opPlot">
+              <ul class="op-rows" id="opRows"></ul>
+              <canvas id="opCv" aria-hidden="true"></canvas>
+              <div class="op-ax" id="opAx" aria-hidden="true"></div>
+              <a class="op-tip" id="opTip" tabindex="-1" aria-hidden="true" hidden></a>
+            </div>
+          </div>
+          <div class="card">
+            <div class="sec-h"><h2 id="h-onesby">Whose 1/1s</h2><div class="chips sm" role="group" aria-label="Rank the characters by" id="obBy"></div></div>
+            <ol class="ob-list" id="onesBoard"></ol>
+          </div>
+        </section>
+        <section class="sec" id="onesAll" aria-labelledby="h-onesall">
           <div class="sec-h"><h2 id="h-onesall">Every 1/1 sold</h2><span class="label">Each card counted once</span></div>
-          <div class="toolbar"><div class="chips" role="group" aria-label="Filter by type" id="onesKinds"></div></div>
-          <div class="toolbar">
-            <div class="chips" role="group" aria-label="Filter by franchise" id="onesTier"></div>
+          <div class="toolbar ot">
             <label class="vh" for="onesQ">Filter one-of-ones</label>
-            <input class="field grow" id="onesQ" type="search" placeholder="Filter by character, set or parallel…" autocomplete="off">
+            <input class="field" id="onesQ" type="search" placeholder="Filter by character, set or parallel…" autocomplete="off">
+            <label class="vh" for="onesKind">Type of one-of-one</label>
+            <select id="onesKind"><option value="all">All types</option></select>
             <label class="vh" for="onesSort">Sort one-of-ones</label>
             <select id="onesSort"><option value="price-desc">Highest price</option><option value="date-desc">Most recent</option></select>
+          </div>
+          <div class="toolbar ot-chips">
+            <div class="chips" role="group" aria-label="Filter by franchise" id="onesTier"></div>
+            <button type="button" class="chip" id="onesAgain" aria-pressed="false" hidden>Sold more than once</button>
           </div>
           <p class="count" id="onesCount" aria-live="polite">Loading one-of-ones…</p>
           <div class="grid-cards" id="onesGrid"></div>
           <div class="center"><button type="button" class="btn ghost more-btn" id="onesMore" hidden>Show more</button></div>
         </section>
-        <section class="sec" aria-labelledby="h-onesby">
-          <div class="sec-h"><h2 id="h-onesby">Most 1/1s by character</h2><span class="label">Combined value</span></div>
-          <div class="card pad"><div class="holders"><ol id="onesBoard"></ol></div></div>
-        </section>
       </section>
 
       <!-- ===== AUTOGRAPHS (#autos) ===== -->
       <section data-view="autos" aria-labelledby="h-autos" hidden>
-        <div class="view-head">
-          <div>
-            <p class="eyebrow">Signed cards on the Index</p>
-            <h1 id="h-autos" tabindex="-1">Autographs</h1>
-            <p class="lede">Every on-card and sticker autograph sold on the Index &mdash; actor and voice-actor autos, dual autos and cut signatures. Facsimile (printed) signatures aren&rsquo;t counted.</p>
+        <div class="vault ink" id="auVault">
+          <div class="vt-main">
+            <div class="vt-say">
+              <p class="eyebrow">Signed cards on the Index</p>
+              <h1 id="h-autos" tabindex="-1"><span class="vh" id="auPre">Autographs: </span><span id="auN"><span class="sk">0,000</span> sold.</span><br><span class="vt-pen"><span id="auN2">All signed.</span><svg viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 19C38 9 88 6 121 11c17 3 17 11 4 12-14 1-13-11 6-14 41-6 96-5 166 1"/></svg></span></h1>
+              <div class="vt-ps" id="auText"><div class="vt-p on"><p><span class="sk">Every autograph sold on the Index, from film stars to sketch artists; printed signatures aren’t counted.</span></p></div></div>
+            </div>
+            <div class="vt-stage" id="auStage" role="group" aria-roledescription="carousel" aria-label="Autographs">
+              <div class="vt-rail" id="auRail"></div>
+              <button type="button" class="vt-ar" data-vt="-1" aria-label="Previous card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+              <div class="vt-cap" id="auCap"><p class="vt-top"><span class="sk">Dual auto 1 / 12</span></p><p class="vt-price"><span class="sk">$000,000</span></p><p class="vt-who"><span class="sk">Character</span></p><p class="vt-card-l"><span class="sk">Year, set and parallel of the card</span></p></div>
+              <button type="button" class="vt-ar" data-vt="1" aria-label="Next card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            </div>
           </div>
+          <div class="mk-tabs vt-tabs" id="auTabs" role="group" aria-label="Which cards to show"></div>
+          <p class="vh" id="auLive" aria-live="polite"></p>
         </div>
-        <div class="kpis" id="autosTiles"></div>
+        <section class="sec" id="autosLiveSec" hidden aria-labelledby="h-autoslive">
+          <div class="sec-h"><h2 id="h-autoslive">On the block now</h2><span class="sec-h-r"><span class="label" id="autosLiveSub"></span><button type="button" class="more lv-all" id="autosLiveAll" aria-expanded="false" aria-controls="autosLive" hidden>Show all</button></span></div>
+          <ul class="jl-rail" id="autosLive" role="list"></ul>
+        </section>
         <section class="sec jl" id="autosJustSec" hidden aria-labelledby="h-autosjust">
           <div class="sec-h"><h2 id="h-autosjust"><span class="jl-live" aria-hidden="true"></span>Autos just listed</h2><span class="sec-h-r"><span class="jl-pill" id="autosJustNew" hidden></span><span class="label" id="autosJustSub"></span></span></div>
           <ul class="jl-rail" id="autosJust" role="list"></ul>
           <p class="jl-note">Autographs newly listed on eBay at $100 or more, newest first. Affiliate links &middot; we may earn a commission.</p>
         </section>
-        <section class="sec" aria-labelledby="h-autosall">
-          <div class="sec-h"><h2 id="h-autosall">Every autograph sold</h2><span class="label">Duplicate reports merged</span></div>
-          <div class="toolbar"><div class="chips" role="group" aria-label="Filter by set" id="autosKinds"></div></div>
-          <div class="toolbar">
-            <div class="chips" role="group" aria-label="Filter by franchise" id="autosTier"></div>
+        <section class="sec op-sec ink" id="apSec" aria-label="Prices and characters">
+          <div class="card">
+            <div class="sec-h"><h2 id="h-ap">What an autograph sells for</h2><div class="chips sm" role="group" aria-label="Sort the prices by" id="apBy"></div></div>
+            <p class="op-note" id="apNote">Each dot is one sale, and the line marks the middle one. For most characters the Index keeps only the ten biggest sales, so these run high. Choose a dot to see the card, or a type to list its cards below.</p>
+            <div class="op-key" id="apKey" aria-hidden="true"><span>Type</span><span>Middle price</span></div>
+            <div class="op-plot wait" id="apPlot">
+              <ul class="op-rows" id="apRows"></ul>
+              <canvas id="apCv" aria-hidden="true"></canvas>
+              <div class="op-ax" id="apAx" aria-hidden="true"></div>
+              <a class="op-tip" id="apTip" tabindex="-1" aria-hidden="true" hidden></a>
+            </div>
+          </div>
+          <div class="card">
+            <div class="sec-h"><h2 id="h-autosby">Whose autographs</h2><div class="chips sm" role="group" aria-label="Rank the characters by" id="abBy"></div></div>
+            <ol class="ob-list" id="autosBoard"></ol>
+          </div>
+        </section>
+        <section class="sec" id="autosAll" aria-labelledby="h-autosall">
+          <div class="sec-h"><h2 id="h-autosall">Every autograph sold</h2><span class="label">Each sale counted once</span></div>
+          <div class="toolbar ot five">
             <label class="vh" for="autosQ">Filter autographs</label>
-            <input class="field grow" id="autosQ" type="search" placeholder="Filter by character, set or signer…" autocomplete="off">
-            <label class="vh" for="autosShow">Which autographs</label>
-            <select id="autosShow"><option value="all">Every autograph</option><option value="one">1/1 autos</option><option value="10">/10 or rarer</option><option value="25">/25 or rarer</option><option value="99">/99 or rarer</option></select>
+            <input class="field" id="autosQ" type="search" placeholder="Filter by character, set or signer…" autocomplete="off">
+            <label class="vh" for="autosKind">Type of autograph</label>
+            <select id="autosKind"><option value="all">All types</option></select>
+            <label class="vh" for="autosSet">Set</label>
+            <select id="autosSet"><option value="all">All sets</option></select>
+            <label class="vh" for="autosRun">Print run</label>
+            <select id="autosRun"><option value="all">Any print run</option></select>
             <label class="vh" for="autosSort">Sort autographs</label>
             <select id="autosSort"><option value="price-desc">Highest price</option><option value="date-desc">Most recent</option></select>
+          </div>
+          <div class="toolbar ot-chips">
+            <div class="chips" role="group" aria-label="Filter by franchise" id="autosTier"></div>
+            <button type="button" class="chip" id="autosAgain" aria-pressed="false" hidden>Sold more than once</button>
           </div>
           <p class="count" id="autosCount" aria-live="polite">Loading autographs…</p>
           <div class="grid-cards" id="autosGrid"></div>
           <div class="center"><button type="button" class="btn ghost more-btn" id="autosMore" hidden>Show more</button></div>
-        </section>
-        <section class="sec" aria-labelledby="h-autosby">
-          <div class="sec-h"><h2 id="h-autosby">Most autographs by character</h2><span class="label">Combined value</span></div>
-          <div class="card pad"><div class="holders"><ol id="autosBoard"></ol></div></div>
         </section>
       </section>
 
@@ -1442,32 +1677,36 @@ const tc=c=>/^#[0-9a-f]{3,8}$/i.test(c||'')?c:'#8a968f';
    to clear 3.1:1 on --bg and --panel2; colours that already pass are left untouched. */
 /* the light theme's declared values, read from the :root rule so they track the tokens
    even while tron is active (tron overrides the computed values, not the rule) */
-const LIGHT_TOKENS=(()=>{
-  const t={bg:'#eef1f0',panel2:'#f4f7f6',txt:'#17201e'};
+const tokens=(sel,t)=>{
   for(const s of document.styleSheets){
     let rules;try{rules=s.cssRules;}catch(e){continue;}
     for(const r of rules){
-      if(r.selectorText!==':root')continue;
+      if(r.selectorText!==sel)continue;
       for(const k in t){const v=r.style.getPropertyValue('--'+k).trim();if(/^#[0-9a-f]{6}$/i.test(v))t[k]=v;}
       return t;
     }
   }
   return t;
-})();
-const TCT={};
-function tct(c){
+};
+const LIGHT_TOKENS=tokens(':root',{bg:'#eef1f0',panel2:'#f4f7f6',txt:'#17201e'});
+/* on the dark theme it is the navies and blacks that vanish, so those are mixed toward its text colour instead */
+const DARK_TOKENS=tokens('html[data-theme="tron"]',{bg:'#02060b',panel2:'#0a161c',txt:'#dff8ff'});
+const TCT={},TCD={};
+const tct=c=>readable(c,LIGHT_TOKENS,TCT), tcd=c=>readable(c,DARK_TOKENS,TCD);
+const tcv=c=>'--tc:'+tc(c)+';--tct:'+tct(c)+';--tcd:'+tcd(c);   /* the colour itself, its light-theme and its dark-theme text shade */
+function readable(c,T,memo){
   c=tc(c);
-  if(TCT[c])return TCT[c];
-  if(!/^#[0-9a-f]{6}$/i.test(c))return TCT[c]=c;
+  if(memo[c])return memo[c];
+  if(!/^#[0-9a-f]{6}$/i.test(c))return memo[c]=c;
   const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
   const lum=a=>a.map(v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)}).reduce((s,v,i)=>s+v*[.2126,.7152,.0722][i],0);
   const ratio=(a,b)=>{const x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
-  const base=rgb(c),ink=rgb(LIGHT_TOKENS.txt),surfaces=[rgb(LIGHT_TOKENS.bg),rgb(LIGHT_TOKENS.panel2)];
+  const base=rgb(c),ink=rgb(T.txt),surfaces=[rgb(T.bg),rgb(T.panel2)];
   for(let p=0;p<=80;p++){
     const m=base.map((v,i)=>Math.round(v*(1-p/100)+ink[i]*p/100));
-    if(surfaces.every(s=>ratio(m,s)>=3.1))return TCT[c]='#'+m.map(v=>v.toString(16).padStart(2,'0')).join('');
+    if(surfaces.every(s=>ratio(m,s)>=3.1))return memo[c]='#'+m.map(v=>v.toString(16).padStart(2,'0')).join('');
   }
-  return TCT[c]='#17201e';
+  return memo[c]=T.txt;
 }
 /* a character's display name without the card subtitle ("Elsa — Ice Maker" -> "Elsa") */
 const lastName=n=>String(n||'').split(/\s+[\u2014\u2013]\s+/)[0].trim();
@@ -1566,55 +1805,70 @@ function rawTitle(r){
   return fixNames(String(r.title||[r.year,r.set_name,r.parallel,r.serial].filter(Boolean).join(' ')||'Sale')).replace(/\s+/g,' ').trim();
 }
 const cleanTitle=r=>rawTitle(r);
-/* The curated seed (hub.html) and the database hold many of the same sales, but the seed's dates usually sit a
-   day earlier (a time-zone shift when the seed was written) and a few carry only a year. Same character + same
-   price within two days (or in the same year, for a year-only date) is one sale. */
-function sameSaleDay(a,b){
-  a=String(a||'');b=String(b||'');
-  if(/^\d{4}$/.test(a)||/^\d{4}$/.test(b))return a.slice(0,4)===b.slice(0,4);
-  const x=Date.parse(a.slice(0,10)+'T00:00:00Z'),y=Date.parse(b.slice(0,10)+'T00:00:00Z');
-  return !isNaN(x)&&!isNaN(y)&&Math.abs(x-y)<=2*864e5;
-}
 /* a few image links in the database are cut short ("https://dyn1.heritagestatic.com/ha") and serve an error
    picture with HTTP 400, which never fires onerror: treat anything without a real path as no photo */
 const okImg=u=>/^https?:\/\/[^\/]+\/[^?#]{4,}/.test(String(u||''))?u:'';
-function mergeTop10(rows){
-  if(!Array.isArray(rows))return;
-  rows.forEach(r=>{
-    const d=r&&byId[r.driver_id];            /* shared Supabase project: ignore rows that aren't Pop characters */
-    if(!d)return;
-    const price=Math.round(Number(r.price_usd)||0);
-    if(!price)return;
-    const name=cleanTitle(r);
-    const dup=d.top10.find(e=>(r.url&&e.url===r.url)||(e.price===price&&(String(e.card).toLowerCase()===name.toLowerCase()||(r.sale_date&&e.date&&sameSaleDay(e.date,r.sale_date)))));
-    if(dup){
-      if(price>dup.price){dup.price=price;if(r.sale_date)dup.date=r.sale_date;if(r.url)dup.url=r.url;if(r.image_url)dup.img=r.image_url;}
-      /* curated records carry no photo or link: borrow the database row's */
-      if(!dup.img&&r.image_url)dup.img=r.image_url;
-      if(!dup.url&&r.url)dup.url=r.url;
-      /* the database's sale date is the source's own; the seed's often sits a day early */
-      if(r.sale_date&&dup.date!==r.sale_date&&sameSaleDay(dup.date,r.sale_date))dup.date=r.sale_date;
-      if(!dup.raw)dup.raw=rawTitle(r);
-    }else{
-      d.top10.push({card:name,raw:rawTitle(r),grade:r.grade||'Raw',price,date:r.sale_date||'',source:normSource(r.source),url:r.url||'',img:r.image_url||''});
-    }
-  });
+/* ---------- one sale, one entry ----------
+   A sale's own link tells it apart: two copies of a card can go for the same price on the same day, so sales with links of
+   their own are never folded together. The records entered by hand (hub.html) often have no link, are dated a day early (a
+   time-zone shift) or carry only a year. Those are matched by price and day, unless the year, print run, card number or copy
+   number says they are different cards. A pair shows once, and its old address still finds it (findSale). The newsletter
+   (api/_issue.js) runs these same functions; sets/market.js has the same rule. */
+const linkKey=u=>String(u||'').split(/[?#]/)[0].replace(/\/+$/,'').toLowerCase();
+const daysApart=(a,b)=>/^\d{4}$/.test(a)||/^\d{4}$/.test(b)?(String(a).slice(0,4)===String(b).slice(0,4)?0:366):Math.abs(Date.parse(dateKey(a))-Date.parse(dateKey(b)))/864e5;   /* a bare year fits any day in it; NaN without a date */
+function sameSale(a,b){                    /* two sales of one character */
+  const x=linkKey(a.url),y=linkKey(b.url),equal=Math.round(a.price)===Math.round(b.price),days=daysApart(a.date,b.date);
+  if(x&&x===y)return equal||!(days>7);     /* at another price on another day, the link was copied from the other sale */
+  if(!equal||x&&y&&!(Math.min(x.length,y.length)>40&&(x.startsWith(y)||y.startsWith(x))))return false;   /* a link cut short is still that link */
+  const A=cardSpec(a),B=cardSpec(b),copy=c=>c.serial&&c.serial.split('/').map(Number).join('/'),no=(p,q)=>p&&q&&p!==q,m=A.num.toUpperCase(),n=B.num.toUpperCase();
+  if(no(A.year,B.year)||no(A.run,B.run)||m&&n&&!m.startsWith(n)&&!n.startsWith(m)||no(copy(A),copy(B)))return false;   /* older database titles stop mid-word, so "#1" can be the start of "#11" */
+  if(isNaN(days))return a.card.toLowerCase()===b.card.toLowerCase();
+  return days<=(copy(A)&&copy(B)?7:2);
 }
-function buildSales(){
-  const seen=new Set(),out=[],days={};
-  const add=(d,e)=>{
+/* the hand-entered records as sales, one of each. list: [[character, record], ...] */
+function savedFrom(list){
+  const out=[],by={};
+  list.forEach(([d,e])=>{
     if(!d||!(e.price>0))return;
-    const k=d.id+'|'+(e.card||'')+'|'+e.price;
-    if(seen.has(k))return;
-    /* the curated feed repeats database sales under other wording: same character, price and day is one sale */
-    const pk=d.id+'|'+e.price;
-    if(e.date&&(days[pk]||[]).some(x=>sameSaleDay(x,e.date)))return;
-    seen.add(k);(days[pk]||(days[pk]=[])).push(e.date||'');
-    out.push({d,card:e.card||'',raw:e.raw||'',grade:gradeOf(e.card,e.grade),price:e.price,date:e.date||'',source:normSource(e.source),note:srcNote(e.source),url:e.url||'',img:e.img||'',imgNote:e.imgNote||''});
-  };
-  drivers.forEach(d=>(d.top10||[]).forEach(e=>add(d,e)));
-  (D.feed||[]).forEach(f=>add(byId[f.driver],f));
-  out.sort((a,b)=>b.price-a.price);
+    const s={d,card:e.card||'',raw:'',grade:gradeOf(e.card,e.grade),price:Math.round(e.price),date:e.date||'',source:normSource(e.source),note:srcNote(e.source),url:e.url||'',img:okImg(e.img),imgNote:e.imgNote||'',
+      id:d.id+'-'+hash36(e.url||(e.card||'')+'|'+e.price+'|'+(e.date||''))}, mine=by[d.id]||(by[d.id]=[]), twin=mine.find(x=>sameSale(x,s));
+    if(!twin){mine.push(s);out.push(s);return;}
+    (twin.was||(twin.was=[])).push(s.id);
+    if(!twin.img){twin.img=s.img;twin.imgNote=s.imgNote;}
+    ['url','grade','note'].forEach(k=>{if(!twin[k])twin[k]=s[k];});
+  });
+  return out;
+}
+/* a database row as a sale */
+function rowSale(d,r){
+  const card=cleanTitle(r);
+  return {d,card,raw:card,grade:gradeOf(card,r.grade||'Raw'),price:Math.round(Number(r.price_usd)||0),date:r.sale_date||'',source:normSource(r.source),note:'',url:r.url||'',img:okImg(r.image_url),imgNote:''};
+}
+/* records and database rows as one list, dearest first; each row meets one record at most */
+function mergeSales(saved,rows){
+  const out=[],by={},links=new Map();
+  rows.forEach(s=>{
+    const k=s.url&&s.d.id+linkKey(s.url),t=k&&links.get(k);
+    if(t&&sameSale(t,s))return;            /* the same row twice */
+    if(t)s.url='';else if(k)links.set(k,s);   /* a second sale under one link had it copied: it goes by its card, price and day */
+    out.push(s);(by[s.d.id]||(by[s.d.id]=[])).push(s);
+  });
+  saved.forEach(e=>{
+    const i=(by[e.d.id]||[]).findIndex(s=>sameSale(e,s)), s=i<0?null:by[e.d.id].splice(i,1)[0];
+    if(!s){const m=Object.assign({},e);if(e.url&&links.has(e.d.id+linkKey(e.url))){m.url=m.id='';m.id=saleId(m);}out.push(m);return;}
+    /* the record keeps its name, which is whole where the row's title stops mid-word; the row brings the title, link, date and photo */
+    const m=Object.assign({},e,{raw:s.raw,price:Math.max(e.price,s.price),date:s.date||e.date,url:s.url||e.url,grade:e.grade&&!/^raw$/i.test(e.grade)?e.grade:s.grade});
+    if(s.img&&(!e.img||e.imgNote)){m.img=s.img;m.imgNote='';}
+    if(m.url!==e.url||!m.url&&(m.date!==e.date||m.price!==e.price)){m.id='';m.was=(e.was||[]).concat(e.id);}
+    out[out.indexOf(s)]=m;
+  });
+  return out.sort((a,b)=>b.price-a.price);
+}
+let savedSales=null;
+const savedList=()=>savedSales||(savedSales=savedFrom(drivers.flatMap(d=>(d.top10||[]).map(e=>[d,e])).concat((D.feed||[]).map(f=>[byId[f.driver],f]))));
+function buildSales(rows){
+  /* the shared database holds other sites' sales too: only Pop's characters count */
+  const out=mergeSales(savedList(),(rows||[]).filter(r=>r&&byId[r.driver_id]).map(r=>rowSale(byId[r.driver_id],r)).filter(s=>s.price>0));
   DATA.sales=out;
   DATA.topByDriver={};DATA.topImgByDriver={};
   out.forEach(s=>{if(s.img&&!s.imgNote&&!DATA.topImgByDriver[s.d.id])DATA.topImgByDriver[s.d.id]=s;});   /* most valuable card with its own photo */
@@ -1625,12 +1879,12 @@ const SB=String(D.supabaseUrl||'').replace(/\/+$/,'');
 const SBH={apikey:D.supabaseAnonKey,Authorization:'Bearer '+D.supabaseAnonKey};
 const timeout=(p,ms)=>Promise.race([p,new Promise(r=>setTimeout(()=>r(null),ms))]);
 const sbGet=p=>timeout(fetch(SB+p,{headers:SBH}).then(r=>r.ok?r.json():null).catch(()=>null),8000);
-/* every page of a filtered read; null if the first page fails, partial if a later one does */
+/* every page of a filtered read; null if the first page fails, marked `part` if a later one does */
 async function sbAll(path,page=1000,max=10000){
   let out=[];
   for(let off=0;off<max;off+=page){
     const rows=await sbGet(path+'&limit='+page+'&offset='+off);
-    if(!Array.isArray(rows))return off?out:null;
+    if(!Array.isArray(rows)){if(!off)return null;out.part=true;break;}
     out=out.concat(rows);
     if(rows.length<page)break;
   }
@@ -2048,7 +2302,8 @@ function ckRun(t){
 }
 function compKey(d,card){
   const c=cardSpec({card});
-  if(!d||!c.num)return '';
+  if(!d||!c.num||isSketch(card))return '';      /* a sketch card is a drawing of its own: there is no second copy */
+  const one=isOne(card);
   let t=' '+String(card||'')+' ';
   const ym=t.match(/(?<![\/#\d])(?:19[5-9]\d|20[0-3]\d)(?!\d)/);
   if(!ym)return '';
@@ -2064,11 +2319,16 @@ function compKey(d,card){
     if(!tok||/^[a-z]{1,2}\d{3,}$/.test(tok))continue;          // seller codes: Q7872, PI08...
     for(let w of tok.replace(/([a-z])(\d)/g,'$1 $2').replace(/(\d)([a-z])/g,'$1 $2').split(' ')){
       if(w==='ref')w='refractor';
+      if(one&&/^(?:refractors?|original|box|encapsulated|encased|number)$/.test(w))continue;   // there is one SuperFractor of a card, whatever else its title adds
+      if(one&&/^(?:signed|signatures?|autos?|autograph(?:s|ed)?)$/.test(w))w='auto';
       if(w.length>1&&!CK_STOP.has(w)&&!name.has(w))words.add(w);   // single letters: cut-off words ("NM-M", "- P")
     }
   }
   return [d.id,ym[0],[...words].sort().join(' '),c.num.toLowerCase(),run].join('|');
 }
+/* the same for a sale on file: the listing's own title says it best, unless it is one of the older ones that stop at 74 characters */
+const cutShort=t=>t.length>70&&t.length<75;
+const ckOf=s=>s._ck===undefined?(s._ck=!cutShort(s.raw)&&compKey(s.d,s.raw)||compKey(s.d,s.card)||compKey(s.d,s.raw)):s._ck;
 function headline(d,head){
   const esc_=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
   const parts=String(d.name||'').trim().split(/\s+/).filter(Boolean).map(esc_);
@@ -2093,9 +2353,7 @@ function loadDriverSales(id){
   DRV_LOAD[id]=(d&&SB?sbGet('/rest/v1/pop_sales?driver_id=eq.'+encodeURIComponent(id)+'&status=eq.approved&select=title,grade,price_usd,sale_date,source,url,image_url&order=price_usd.desc&limit=200'):Promise.resolve(null))
     .then(rows=>{
       const mine=DATA.sales.filter(x=>x.d===d);
-      const urls=new Set(mine.map(x=>x.url).filter(Boolean)), keys=new Set(mine.map(x=>x.card.toLowerCase()+'|'+x.price));
-      DRV_EXTRA[id]=(Array.isArray(rows)?rows:[]).map(r=>{const card=cleanTitle(r);return {d,card,raw:rawTitle(r),grade:gradeOf(card,r.grade||'Raw'),price:Math.round(Number(r.price_usd)||0),date:r.sale_date||'',source:normSource(r.source),url:r.url||'',img:r.image_url||''};})
-        .filter(x=>x.price>0&&!(x.url&&urls.has(x.url))&&!keys.has(x.card.toLowerCase()+'|'+x.price));
+      DRV_EXTRA[id]=(Array.isArray(rows)?rows:[]).map(r=>rowSale(d,r)).filter(x=>x.price>0&&!mine.some(m=>sameSale(m,x)));
       return DRV_EXTRA[id];
     });
   return DRV_LOAD[id];
@@ -2108,7 +2366,7 @@ const oldFanUrl=u=>{const m=/^https:\/\/www\.fanaticscollect\.com\/(?:weekly|pre
 const oldSaleId=s=>{const o=oldFanUrl(s.url);return o?s.d.id+'-'+hash36(o):'';};
 function findSale(id){
   const hit=f=>DATA.sales.find(f)||Object.values(DRV_EXTRA).reduce((h,list)=>h||list.find(f),null);
-  return hit(s=>saleId(s)===id)||hit(s=>oldSaleId(s)===id);
+  return hit(s=>saleId(s)===id)||hit(s=>oldSaleId(s)===id)||hit(s=>(s.was||[]).includes(id));
 }
 function renderSaleDetail(id){
   const box=$('#sdBody');
@@ -2172,8 +2430,8 @@ function fillSaleContext(s){
   const d=s.d, ln=lastName(d.name);
   const mine=allDriverSales(d), rank=mine.indexOf(s)+1;
   const all=DATA.sales.length, above=DATA.sales.filter(x=>x.price>s.price).length, pct=Math.max(1,Math.ceil((above+1)/all*100));
-  const key=compKey(d,s.card);
-  const comps=key?mine.filter(x=>x!==s&&compKey(x.d,x.card)===key).sort((a,b)=>dateKey(b.date).localeCompare(dateKey(a.date))):[];
+  const key=ckOf(s);
+  const comps=key?mine.filter(x=>x!==s&&ckOf(x)===key).sort((a,b)=>dateKey(b.date).localeCompare(dateKey(a.date))):[];
   const more=mine.filter(x=>x!==s&&!comps.includes(x)).slice(0,8);
   /* the same card on the block right now, else the character's other live lots */
   const liveSame=key?DATA.auctions.filter(a=>compKey(byId[a.driver_id],a.title)===key).sort(byEnd):[];
@@ -2182,14 +2440,14 @@ function fillSaleContext(s){
   if(mine.length>1&&rank>0)ctx.push(rank===1?'The biggest of '+mine.length+' '+esc(ln)+' sales on file':'#'+rank+' of '+mine.length+' '+esc(ln)+' sales on file');
   if(all>20&&pct<=25)ctx.push('Top '+pct+'% of all '+all.toLocaleString('en-US')+' sales on the Index');
   if(comps.length){const hi=comps.reduce((a,x)=>x.price>a.price?x:a,comps[0]);
-    ctx.push(comps.length+' other cop'+(comps.length===1?'y':'ies')+' of this card on file'+(hi.price!==s.price?' — '+(hi.price>s.price?'top':'next best')+' '+money(hi.price)+(hi.grade?' ('+esc(hi.grade)+')':''):''));}
-  if(liveSame.length)ctx.push('Another copy is live right now'+(Number(liveSame[0].current_bid)>0?' — '+money(Number(liveSame[0].current_bid))+' current bid':''));
+    ctx.push(comps.length+' other sale'+(comps.length===1?'':'s')+' of this card on file'+(hi.price!==s.price?' — '+(hi.price>s.price?'top':'next best')+' '+money(hi.price)+(hi.grade?' ('+esc(hi.grade)+')':''):''));}
+  if(liveSame.length)ctx.push((saleOne(s)?'This card':'Another copy')+' is live right now'+(Number(liveSame[0].current_bid)>0?' — '+money(Number(liveSame[0].current_bid))+' current bid':''));
   const ul=$('#sdCtx'), rest=$('#sdRest');
   if(!ul||!rest)return;
   ul.innerHTML=ctx.map(x=>'<li>'+x+'</li>').join('');
   ul.hidden=!ctx.length;
   rest.innerHTML=
-    (comps.length?'<section class="sec" aria-labelledby="h-sdcomp"><div class="sec-h"><h2 id="h-sdcomp">Same card, other copies</h2><span class="label">'+comps.length+' on file</span></div>'+
+    (comps.length?'<section class="sec" aria-labelledby="h-sdcomp"><div class="sec-h"><h2 id="h-sdcomp">Other sales of this card</h2><span class="label">'+comps.length+' on file</span></div>'+
       '<div class="grid-cards">'+comps.slice(0,8).map(saleCard).join('')+'</div></section>':'')+
     (liveSame.length||liveDrv.length?'<section class="sec" aria-labelledby="h-sdlive"><div class="sec-h"><h2 id="h-sdlive">'+(liveSame.length?'This card is live now':'Live '+esc(ln)+' auctions')+'</h2><a class="more" href="#auctions" data-auct-go="'+esc(d.id)+'">All live '+esc(ln)+' lots &rarr;</a></div>'+
       '<div class="grid-cards">'+(liveSame.length?liveSame.concat(liveDrv).slice(0,4):liveMix(liveDrv,4,1)).map(x=>auctionCard(x)).join('')+'</div></section>':'')+
@@ -2218,16 +2476,66 @@ function shortCard(d,card){
   if(c.serial&&!h.replace(/[\s#]/g,'').includes(c.serial))h+=' \u00b7 '+c.serial;
   return h.length>=6?h:headline(d,c.head);
 }
+/* a listing's title as a caption: the card without its character, number, grade and "1/1" (where it's shown they all are one),
+   without the auction house's remarks, the seller's cheers and the capitals some listings shout in. Whoever signed it stays */
+const LINE_UP=/^(?:SSP|III|JSA|NSCC|NYCC|SDCC|NYC|USA|MCU|PMG|MLB|FOTR|LOTR|ROTJ|WOTC|JFK)$/;
+const plain=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const reText=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+/* the character's own name taken out, "as Han Solo" and "(Odin)" included. Where it is also the set's ("Topps Chrome Deadpool")
+   or the card shows two heroes ("Mickey Mouse/Pluto"), it stays */
+function plainName(d,t){
+  const full=lastName(d.name),parts=full.split(' '),odd=/^(?:the|captain|doctor|mister|black|iron|scarlet|winter|green|human|luke|miles|general|grand|lady|prince|princess|queen|king|baby|baron|star|ant|war|moon|beast|cat|man|america|widow|panther|strange|goblin|solo|mouse|duck|cage|storm|parr|jinn|binks|maul|hutt|boy|girl)$/i;
+  const names=[...new Set([full,plain(full)])].concat(parts.length>1?parts.filter(w=>w.length>3&&!odd.test(w)):[]);
+  for(const n of names){
+    const part=!plain(full).includes(n)||n===full||n===plain(full)?'':'part',w0=reText(n).replace(/[-\s]+/g,'[-\\s]+');
+    const w=part?'(?:(?<=\\bas\\s+)|(?<=\\bas\\s+the\\s+)|(?<=(?:^|-|#[\\w.-]+)\\s*))'+w0:'(?:the\\s+)?'+w0;
+    const shared=new RegExp('[/&]\\s*'+w+'(?![\\w-])|(?<![\\w-])'+w+'\\s*(?:[/&]|\\b(?:and|vs?)\\b)|\\b(?:and|vs?)\\.?\\s+'+w+'(?![\\w-])','i');
+    if(shared.test(t.replace(/\s\/\s?\d+/g,'')))return t;
+    const at=[...t.matchAll(new RegExp('\\(\\s*(?:as\\s+)?'+w+'\\s*\\)|(?<![\\w-])'+w+'(?![\\w-])(?:[\u2019\']s\\b)?','ig'))].filter(m=>!/\b(?:of|master|find(?:ing)?)\s+$/i.test(t.slice(0,m.index))&&!/^['\u2019]\s/.test(t.slice(m.index+m[0].length)));
+    if(!at.length)continue;
+    const own=new RegExp('\\b(?:chrome|chrome marvel|artbox|rittenhouse|topps|star wars)[:\\s]+'+w+'(?![\\w-])','i').test(t)&&/^(?:deadpool|harry potter|the mandalorian|mandalorian|lord of the rings|jurassic)/i.test(n);
+    return (own?at.slice(1):at).reduceRight((x,m)=>x.slice(0,m.index).replace(/,?\s*\bas\s+(?:the\s+)?$/i,' ')+' '+x.slice(m.index+m[0].length),t);
+  }
+  return t;
+}
+const GRADER='(?:BASBGS|PSA|BGS|SGC|CGC|TAG|HGA|CSG|BAS|MBA|Beckett)';
+const GRADED='(?:\\s*\\/?\\s*(?:(?:DNA|MBA|BGS|BAS|A(?:UTH|uth)(?:ENTIC|entic)?|PRISTINE|Pristine|PERFECT|B(?:LACK|lack) L(?:ABEL|abel|ab)|GEM|GM|MINT|MT|NM|NRMT|NMMT|EXMT|VGEX|EX|VG|GD|GOOD|FR|PR|A(?:UTO|uto)(?:GRAPH|graph)?)(?![A-Za-z])|\\+|\\d{1,2}(?:\\.5)?(?![\\d\\/])\\+?|-(?=[A-Z]{2}(?![a-z]))))';
+function cardLine(d,card){
+  const year=(String(card).match(/(?<![\/#\d])(?:19\d\d|20[0-3]\d)(?!\d)/)||[''])[0];
+  let t=String(card||'').replace(/\\'/g,"'").replace(/[\p{Extended_Pictographic}\uFE0F\u200D]+/gu,' ').replace(/[\u2018\u2019]/g,'\u2019').replace(/\s*[\u2248=]\s*1\/1\b/g,' ')
+    .replace(/\(?\bPWCC\b\)?|\b(?:True Gem|GRAIL|WOW|HOT|RARE|INVEST|[Ss](?:LAB|lab)(?:BED|bed)?)\b!*|\btopps certified auto(?:graph)?\b|[!*`]+/g,' ').replace(/\s+[\u2013\u2014\u00b7]\s+/g,' - ').replace(/\s+/g,' ').trim();
+  t=t.replace(/\s-\s(?:Topps|Panini|Upper Deck|Leaf)(?:\s(?:Encased|Encapsulated|Sealed|Certified|Enca?s?e?|En)?)?\s*$/i,'').replace(/\s-?\s*\bUnused Redem\w*.*$/i,'').replace(/\s*-?\s*\bPop\s*\d+\b/ig,' ')
+    .replace(new RegExp('[\\s(,-]*\\b'+GRADER+'\\b'+GRADED+'*(?:\\s*[,.(\\/]\\s*(?:'+GRADER+'\\b)?(?:\\s*(?:Auto|DNA))?'+GRADED+'+\\)?)*(?:\\s*\\))?','g'),' ')
+    .replace(/\bAuto(?:graph)?\s+(?:DNA\s*)?\d{1,2}(?:\.5)?(?![\d\/])/ig,'Auto').replace(/\bDNA\s*(?:\d{1,2}(?:\.5)?(?![\d\/]))?/g,' ').replace(/\b(?:Gem(?:\s?(?:Mint|Mt))?|MINT)\s+\d{1,2}(?:\.5)?(?![\d\/])/g,' ').replace(/\bGEM(?:\s?(?:MINT|MT))?\s+\d{1,2}(?:\.5)?(?![\d\/])/g,' ').replace(/\s+LOT\s*$/,' ')
+    .replace(/\s-\s*(?:P|PS|B|BG|C|CG|S|SG|T|TA|To|Top|Topp)?\s*$/,' ');
+  t=plainName(d,t);
+  t=t.replace(/\(?#{0,2}\s?\b1\s*(?:\/|of)\s*1\b\)?|\bone of one\b/gi,' ').replace(/\(?#?(?<![\w\/])\d{1,4}\s?\/\s?\d{1,5}\b\)?|(?<=[\s(#])#?\/\s?\d{1,5}\b\)?/g,' ').replace(/\s#+\s?[\w.\/-]+/g,' ').replace(/\s\(?#*\d*\/?\s*$/,' ')
+    .replace(/\b(?:Authentic\s+)?Autograph(?:s|ed)?\b/ig,'Auto').replace(/\bAuto(\s+[^,]*?)\s+Signed (?:Inscribed )?Card\b/ig,'Auto$1')
+    .replace(/\b(?:(?:Dual|Triple|Quad|Multi)[- ])?Signed\b,?\s*(?:Inscribed\b,?\s*)?((?:(?:Production[- ]Used|Relic|Booklet)\b,?\s*)*)Cards?\b/ig,(m,a)=>/auto|dual/i.test(t.replace(m,''))?a:/dual/i.test(m)?'Dual Auto':'Auto')
+    .replace(/\bSigned,? Sketched\b(?:\s*Card\b)?/ig,' ').replace(/\bSigned Auto\b/ig,'Auto').replace(/\bRookie\s+Cards?\b/ig,'RC').replace(/\b(?<!Index |Custom )(?:Trading )?Cards?\s*(?=$|-|,)/ig,'')
+    .replace(+year>=2000?/\bTopps\s+(?=(?:Chrome|Disney|Marvel|Star Wars|Finest|Pixar|Mint|Vault|Transcendent|Deadpool|Brooklyn|The|Universal|Sapphire)\b)/ig:/(?!)/g,'')
+    .replace(/\(\s*\)|\((?=[^)]*$)|(?<!\([^)]*)\)|["\u201c]\s*["\u201d]|(?<=\s)#+(?=\s|$)/g,' ')
+    .replace(/super ?fractors?/ig,'SuperFractor').replace(/foil ?fractors?/ig,'FoilFractor').replace(/princess ?fractors?/ig,'PrincessFractor')
+    .replace(/(?<![\w'\u2019])[A-Z][A-Z'\u2019]{2,}(?![\w])/g,w=>LINE_UP.test(w)?w:w[0]+w.slice(1).toLowerCase())
+    .replace(/\(encased\)/ig,' ').replace(/\s*(?:\s-|,)\s+(?=\S)/g,', ').replace(/,\s+(?=\(|by\s)/g,' ').replace(/(\bSketch(?:es)?\b.*?)\s+Sketch\s*$/i,'$1').replace(/\s{2,}/g,' ').replace(/(?:,\s*)+,/g,',').replace(/^(?:[\s,:-]+)|(?:[\s,:&-]+)$/g,'').replace(/\s+([,;:])/g,'$1')
+    .replace(/\b([A-Za-z]{3,}(?: [A-Za-z]{2,})?)(?:,?\s+\1\b)+/gi,'$1').replace(/^((?:19|20)\d\d(?:-\d\d)?),\s*/,'$1 ');
+  if(year&&t.includes(year)&&t.indexOf(year)>0)t=year+' '+t.replace(year,'').replace(/\s{2,}/g,' ').trim();
+  t=t.replace(/\s+\/(?=[A-Za-z])/g,'/').replace(/(\bAutos?\b.*[^,\s])\s+Auto$/,'$1').replace(/\bauto\b/,'Auto');
+  if(cutShort(card))t=t.replace(/\s(?:C|Ca|Car|Card|P|PS|PSA|B|BG|G|GE|GEM|M|MI|MIN)$/,m=>String(card).trim().endsWith(m)?'':m);
+  if(isAuto(card)&&!/\bautos?\b|\bsign|\binscri/i.test(t))t+=' Auto';   /* signed is worth saying, whichever way its title did */
+  if(cutShort(card)&&/[A-Za-z]$/.test(t)&&String(card).trim().endsWith(t.slice(-4)))t+='\u2026';   /* the database cut the older titles at 74 characters */
+  return t.length>=6?t:shortCard(d,card);
+}
 function saleCard(s,o){
   const d=s.d, board=o&&o.board, one=o&&o.one, au=o&&o.au;
   const open='<a class="media" href="'+saleHref(s)+'" aria-label="'+esc(d.name+': '+s.card+' \u2014 sold for '+money(s.price))+'">';
   return '<article class="card sale'+(one?' one':au?' au':'')+'" style="--tc:'+tc(d.color)+';--tct:'+tct(d.color)+'">'+open+tileHtml(d,!!s.img)+imgHtml(s.img)+
     (s.img&&s.imgNote?'<span class="repnote" title="'+esc(s.imgNote)+'">Another copy</span>':'')+
-    (s.grade?'<span class="badge">'+esc(s.grade)+'</span>':'')+(one?'<span class="badge oo">1/1</span>':au?'<span class="badge au">'+esc(autoBadge(s.card))+'</span>':'')+'</a>'+
+    (s.grade?'<span class="badge">'+esc(s.grade)+'</span>':'')+(one?'<span class="badge oo">1/1</span>':au?'<span class="badge au">'+esc(autoBadge(s.raw||s.card,o.run))+'</span>':'')+'</a>'+
     '<div class="sale-b">'+(board?'<p class="sale-t" title="'+esc(s.card)+'">'+esc(shortCard(d,s.card))+'</p>':
     '<a class="sale-d" href="'+boardHref(d.id)+'">'+esc(d.name)+'</a>'+
-    '<p class="sale-c" title="'+esc(s.card)+'">'+esc(s.card)+'</p>')+
-    ((one||au)&&o.times>1?'<p class="sale-x">'+(au?'Copy sold':'Sold')+' <b>'+o.times+'\u00d7</b> on the Index \u00b7 best shown</p>':'')+
+    '<p class="sale-c" title="'+esc(o&&o.line?s.raw||s.card:s.card)+'">'+esc(o&&o.line||s.card)+'</p>')+
+    (o&&o.note?'<p class="sale-x">'+o.note+'</p>':(one||au)&&o.times>1?'<p class="sale-x">'+(au?'This copy sold':'Sold')+' <b>'+o.times+'\u00d7</b> on the Index'+(au?'':' \u00b7 '+(o.late?'latest':'best')+' shown')+'</p>':'')+
     '<div class="sale-f"><span class="sale-p">'+money(s.price)+'</span><span class="sale-m">'+esc(s.source)+(s.source&&s.date?'<br>':'')+esc(fmtDate(s.date))+'</span></div></div></article>';
 }
 function renderLandmarks(){
@@ -2332,137 +2640,177 @@ function renderReleases(){
 function driverSales(d){return DATA.sales.filter(s=>s.d===d);}
 
 /* ---------- one of ones ----------
-   A 1/1 is a card whose title says so
-   (#1/1, SuperFractor, Padparadscha, printing plate). Each physical card shows once: sales of
-   the same card within a week are one sale reported twice (with and without buyer's premium),
-   later resales count as "sold N times". Multi-card lots are left out. */
-const isOne=t=>{t=String(t||'');return !/\bpair\s*\(\s*\d+\s*\)|\blot of\b/i.test(t)&&(cardSpec({card:t}).run===1||/superfractor|padparadscha|printing plate/i.test(t));};
+   A 1/1 is a card whose title says so (#1/1, SuperFractor, Padparadscha, printing plate). Each physical card shows once:
+   sales of the same card within a week are one sale reported twice (with and without buyer's premium), later resales count
+   as "sold N times". A sketch card is a drawing of its own, so two by the same artist are two cards. Several cards sold as
+   one lot are left out: their price isn't any one card's. So is one of five that its seller calls a 1/1. */
+const isLot=t=>/\b(?:pair|set|collection|lot)\s*(?:\(#\/\d+\)\s*)?\(\s*\d+(?:\s+(?:different|cards?))?\s*\)|\blot of\b|\b(?:set|collection) of \(?\d/i.test(t);
+const isSketch=t=>/\bsketch/i.test(t)&&!/\bsketch varia/i.test(t);   /* "Sketch Variation /99" is a printed parallel */
+const isOne=t=>{t=String(t||'');return !isLot(t)&&((cardSpec({card:t}).run===1||/#\s?1 of 1\b/i.test(t)||isSketch(t)&&/\b(?:1|one) of (?:1|one)\b/i.test(t))&&!/(?:^|\s)\/\s?(?:[2-9]|[1-9]\d+)\b/.test(t)||/super ?fractor|padparadscha|printing plate/i.test(t));};
+const lastSold=t=>isOne(t)?'Last sold':'Last copy sold';
 function oneKind(t){
-  t=String(t||'');
-  return /sketch/i.test(t)?'Sketch card':/superfractor/i.test(t)?'SuperFractor':/padparadscha/i.test(t)?'Padparadscha':/printing plate/i.test(t)?'Printing plate':
-    /foilfractor/i.test(t)?'FoilFractor':/\bblack\b/i.test(t)?'Black':/\bgold(?:en)?\b/i.test(t)?'Gold':/\bred\b/i.test(t)?'Red':'Other';
+  t=String(t||'').replace(/\bblack (?:panther|widow|bolt|cat|knight|diamond|& white)\b|\bchrome black\b|\bred (?:skull|hulk|guardian)\b/ig,' ');   /* names and sets, not colours */
+  return isSketch(t)?'Sketch card':/super ?fractor|\bstar wars super\b/i.test(t)?'SuperFractor':/padparadscha|\bfacsimile pad\b|\bpad auto\b/i.test(t)?'Padparadscha':
+    /printing (?:plate|proof)|\b(?:cyan|magenta|yellow|black) (?:plate|p\/p)\b|\bkrykna magenta\b/i.test(t)?'Printing plate':/foil ?fractor/i.test(t)?'FoilFractor':
+    /\bblack\b|\bonyx\b/i.test(t)?'Black':/\bgold(?:en)?\b/i.test(t)?'Gold':/\bred\b/i.test(t)?'Red':'Other';
 }
+const ONE_KINDS=['SuperFractor','Padparadscha','Sketch card','Printing plate','Black','Gold','Red','FoilFractor','Other'];
+/* drawings by art studios that no card maker had a hand in: the title names neither a maker nor a year */
+const MAKER=/\b(?:(?:19|20)\d{2}|topps|upper deck|ud|fleer|skybox|panini|rittenhouse|kakawow|artbox|leaf|impel|cryptozoic|ravensburger|lorcana)\b/i;
+const fanMade=t=>/\bsketch/i.test(t)&&(!MAKER.test(t)||/\bGGC\b|\bhand[- ]drawn sketch\b.*\bartist signed\b/i.test(t)&&!/\b(?:topps|upper deck|rittenhouse|cryptozoic)\b/i.test(t));
 /* ---------- autographs ----------
-   An autograph is a card whose title says auto / autograph / signed / signature. "Autos of '77" is
-   a car insert, multi-card lots are left out, and signed memorabilia (hats, passes, photos) only
-   counts when the title also reads as a card. */
+   An autograph is a card whose title says auto / autograph / signed / signature. "Autos of '77" is a car insert, lots of
+   several cards are left out, and signed memorabilia (hats, passes, photos) only counts when the title also reads as a card.
+   Where a title doesn't say, neither does the page. */
 const AUTO_RE=/\b(?:auto|autos|autograph|autographs|autographed|signed|signature|signatures)\b/i;
-/* facsimile autographs are printed signatures, not signed cards */
-const NOT_AUTO_RE=/\bautos of\b|\bunsigned\b|\bnon[- ]?auto\b|\bno auto\b|\bfacsimile\b/i;
+const NOT_AUTO_RE=/\bautos of\b|\bunsigned\b|\bnon[- ]?auto\b|\bno auto\b/i;
 const MEMO_RE=/\b(?:hat|cap|visor|helmet|race suit|fire ?suit|shirt|t-shirt|polo|jacket|photo|photograph|poster|canvas|flag|pass|lanyard|ticket|programme|program|die-?cast|scale model|shoe|boot|banner|mug)\b/i;
-const CARD_SIG=/\b(?:topps|panini|futera|leaf|upper deck|bowman|donruss|prizm|fleer|artbox|rittenhouse|kakawow|lorcana|cards?|rookie|rc|refractor|fractor|parallel|sapphire|chrome|finest|metal)\b/i;
-const isAuto=t=>{t=String(t||'');return AUTO_RE.test(t)&&!NOT_AUTO_RE.test(t)&&!/\bpair\s*\(\s*\d+\s*\)|\blot of\b/i.test(t)&&!(MEMO_RE.test(t)&&!CARD_SIG.test(t));};
+const CARD_SIG=/\b(?:topps|panini|futera|leaf|upper deck|bowman|donruss|prizm|fleer|artbox|rittenhouse|kakawow|lorcana|cards?|rookie|rc|refractor|fractor|parallel|sapphire|chrome|finest|metal|masterwork)\b/i;
+/* A cartoon character can't sign: Topps, Kakawow and SkyBox print those signatures on the card (facsimile autographs), and a
+   listing often calls them autos all the same. The set and the card number tell them apart from the ones an actor signed. */
+const PRINTED_RE=/\bfacsimile\b|\bcharacter (?:(?:dual|triple|quad) )?autograph|\bdisney ?100\b|#(?:DL|TR|QD|FA)-?\d|#MF[DTQ]?-[A-Z]|#PD-SIG\b|\bemotion signature\b|\bfoil signatures?\b|\bpower force\b/i;
+const PRINTS_RE=/\bchrome (?:sapphire )?disney\b(?! (?:neon|wonder|vault|mint))|(?<!(?<!\bgem )\bmint )\bdisney chrome\b|\bchrome marvel\b(?! (?:studios|vault|cinematic|deadpool))|(?<!(?<!\bgem )\bmint )\bmarvel chrome\b|\bkakawow\b|\bcenese\b|\bcard\.? ?fun\b/i;
+/* everyone the Chrome Disney and Chrome Marvel checklists name as a signer, by surname where that can't mean anything else */
+const SIGNERS='abdul-mateen|abraham|agustini|alonso|anselmo|atwell|bagley|bakalova|barberi|bassett|bautista|bedard|benson|bernal|bernthal|bethel|bettany|blanchett|brolin|bruhl|capullo|cassara|cavill|cetin|cheung|clarke|clements|colter|cooper|corrin|cravalho|crews|cumberbatch|cumming|cummings|d[\'\u2019]onofrio|dafoe|dalton|dawson|debicki|delaney|dennings|diamantopoulos|doohan|dunagan|eastman|eccleston|ehrenreich|ejiofor|epting|farmer|feige|feild|feore|fillion|foley|fontana|froushan|fucile|gandolfini|garfield|garrett|gillan|goodman|grammer|granov|gregg|grillo|hanks|harbour|hauser|hayek|henson|hiddleston|hildebrand|holland|hopkins|ineson|isaac|iwuji|jackson|jamil|johansson|john-kamen|jordan|kapicic|keoghan|kerry|kirby|klementieff|knightley|kubert|kurylenko|larkin|larsen|larson|levieva|lillard|lilly|livinalli|locke|louis-dreyfus|lumbly|lupone|lyonne|mackie|maguire|marquand|martino|maslany|mayhew|mcadams|mccarthy|mcguinness|mckellen|mckone|mcniven|medina|mejia|mendelsohn|menzel|meyers|mikkelsen|moayed|molina|mosaku|moss-bachrach|mullin|munoz|nyong[\'\u2019]o|o[\'\u2019]hara|olsen|oswalt|paltrow|pantoliano|parrillo|parris|pascal|pelletier|portman|poulter|pratt|pullman|quinn|ramirez|ramos|renner|ribic|ritter|robinson-smith|robrock|rockwell|romijn|rooker|rourke|ruffalo|sealy-smith|serkis|sienkiewicz|silvestri|skarsgard|smulders|snipes|stanford|stegman|steinfeld|stevens|stewart|stoll|swinton|talavera|tatum|taylor-johnson|thames|theron|thorne|uggams|vellani|waititi|waterson|whitaker|wilson|wright|zurer|aaron judge|aaron w. reed|alaqua cox|albert brooks|alexander gould|anson mount|ariel diaz|arthur adams|awkwafina katy chen|bd wong|benicio del toro|billy crystal|bradley baker|cal dodd|charlie cox|chris evans|chris hemsworth|chris pine|chris potter|christian bale|clancy brown|dafne keen|deborah ann woll|debra jo rupp|derrick chew|don cheadle|e.m. gist|florence pugh|frank miller|george buza|glenn close|greg horn|halle berry|harrison ford|hugh jackman|inhyuk lee|jade lye|jaimie alexander|james dryden|james marsden|jeff goldblum|josh gad|jude law|judith light|karan soni|kathryn hahn|kurt russell|lee pace|lenore zann|lewis tan|luke evans|lyric ross|mark brooks|mike zeck|naomi scott|nikki m. james|orlando bloom|paul rudd|phyllis smith|randall park|ray chase|richard e. grant|richard kind|robert downey|ron lim|ryan brown|ryan reynolds|scott williams|sebastian stan|simu liu|steve aoki|susan egan|tessa thompson|tim allen|todd williams|tyler mane|whilce portacio|winston duke|wu lei|wyatt russell|zoe saldana';
+const SIGNED_BY=new RegExp('#(?:AA|PA|EA|CA|CNA|CIA|VVA|MCBA|SA|DA|TA|QA|DDA|WMA|MZA|XM97A|XMA|DMA|STA|PC|AN)-?[A-Z\\d]|\\b(?:authentic|signed|inscribed|voice|'+SIGNERS+')\\b| as ','i');
+const isPrinted=t=>PRINTED_RE.test(t)||!isSketch(t)&&PRINTS_RE.test(t)&&!SIGNED_BY.test(plain(t));
+const isAuto=t=>{t=String(t||'');return AUTO_RE.test(t)&&!NOT_AUTO_RE.test(t)&&!isLot(t)&&!isPrinted(t)&&!(MEMO_RE.test(t)&&!CARD_SIG.test(t));};
+/* A card's typed-in name and the listing's own title each say things the other leaves out (older database titles stop at
+   74 characters), so a sale is asked with both */
+const titlesOf=s=>s.raw&&s.raw!==s.card?[s.card,s.raw]:[s.card];
+const saleOne=s=>titlesOf(s).some(isOne);
+const saleAuto=s=>{const t=titlesOf(s);return t.some(isAuto)&&!t.some(isPrinted);};
+/* the card's own words: without the grade at the end, or the maker's holder ("- Topps Encased") */
+const autoHead=t=>String(t||'').replace(/[\u2013\u2014\u00b7]/g,'-').replace(/\s+/g,' ')
+  .replace(/ - (?:(?:Panini|Topps|Upper Deck|Leaf) (?:Encased|Encapsulated|Sealed|Certified)|PSA|BGS|SGC|CGC|TAG|HGA|CSG|AC|JSA|BAS|Beckett|Pop \d)\b.*$/i,'')
+  .replace(/ (?:MBA )?(?:PSA|BGS|SGC|CGC|TAG|HGA|CSG|BAS|MBA) (?:\d{1,2}(?:\.5)?|AUTH(?:ENTIC)?)(?: [^#\/]*)?$/i,'').trim();
+/* How many signed it: said in a word, by the card number (#DA-, #DD-: dual autographs), or by a slash between the names */
+function autoSigners(h){
+  if(/\bsingle[- ]auto/i.test(h))return 1;
+  const w=(h.match(/\b(dual|triple|quad(?:ruple)?|multi)\b(?=[^#]*?(?:auto|sign|inscri|cut))/i)||[])[1];
+  if(w)return /dual/i.test(w)?2:3;
+  if(/\bradcliffe\b.*\bwatson\b.*\bgrint\b/i.test(h))return 3;
+  if(/#D[AD]-[A-Z]/i.test(h))return 2;
+  const names=h.replace(/^.*?#[\w.\/-]+\s/,'').replace(/\bpsa ?\/ ?dna\b/ig,' ').split(/\bsigned\b/i)[0].split(', ')[0];
+  return 1+(names.match(/[a-z.\u2019'\u00e0-\u024f]\s?\/\s?[A-Z\u201c"][a-z\u00c0-\u024f.]/g)||[]).length;
+}
+/* what kind of autograph, the most telling thing first */
+const AUTO_TYPES=['Triple+ auto','Cut signature','Dual auto','Signed vintage card','Relic auto','Signed sketch','Single auto'];
+function autoType(t,h=autoHead(t)){
+  const y=+(h.match(/(?<![\/#\d])(?:19\d\d|20[0-3]\d)(?!\d)/)||[0])[0],n=autoSigners(h);
+  if(isSketch(t))return 'Signed sketch';
+  if(/(?<!\bdie[- ])\bcut (?:auto|sig)|\bsigned cut\b|\bindex card\b/i.test(h))return 'Cut signature';
+  if(y&&y<1995)return 'Signed vintage card';                       /* packs hardly had autographs yet: signed afterwards */
+  if(n>1)return n>2?'Triple+ auto':'Dual auto';
+  return /\brelics?\b|\bpatch\b|\bcostume\b|\bproduction[- ]used\b|\bmemorabilia\b/i.test(h)?'Relic auto':'Single auto';
+}
+/* which set it's from */
+const AUTO_KINDS=['Chrome','Chrome Black','Sapphire','Masterwork','Stellar Signatures','Vault','Galaxy','Signature Series','High Tek','Finest','Lord of the Rings','More Topps','ArtBox','Upper Deck','Rittenhouse','Lorcana','Other'];
 function autoKind(t){
   t=String(t||'');
-  return /sapphire/i.test(t)?'Sapphire':/\bfinest\b/i.test(t)?'Finest':/\btopps now\b/i.test(t)?'Topps Now':/chrome/i.test(t)?'Chrome':
-    /artbox/i.test(t)?'ArtBox':/rittenhouse/i.test(t)?'Rittenhouse':/upper deck/i.test(t)?'Upper Deck':/fleer/i.test(t)?'Fleer':
-    /lorcana/i.test(t)?'Lorcana':/\btopps\b/i.test(t)?'Topps':'Other';
+  return /sapphire/i.test(t)?'Sapphire':/chrome black|black star wars/i.test(t)?'Chrome Black':/masterwork/i.test(t)?'Masterwork':/\bstellar\b/i.test(t)?'Stellar Signatures':
+    /\bvault\b/i.test(t)?'Vault':/\bstar wars galaxy\b/i.test(t)?'Galaxy':/high tek/i.test(t)?'High Tek':/\bfinest\b/i.test(t)?'Finest':/lord of the rings|\blotr\b/i.test(t)?'Lord of the Rings':
+    /chrome/i.test(t)?'Chrome':/\bsignature series\b/i.test(t)?'Signature Series':/art ?box/i.test(t)?'ArtBox':/rittenhouse/i.test(t)?'Rittenhouse':
+    /upper deck|skybox|fleer|black diamond|\bultra\b/i.test(t)?'Upper Deck':/lorcana/i.test(t)?'Lorcana':/\btopps\b|smugglers outpost|hyperspace/i.test(t)?'More Topps':'Other';
 }
-const AUTO_KINDS=['Chrome','Sapphire','Finest','Topps Now','Topps','ArtBox','Rittenhouse','Upper Deck','Fleer','Lorcana','Other'];
-function autoBadge(t){const c=cardSpec({card:t});return 'Auto'+(isOne(t)?' 1/1':c.run?' /'+c.run:'');}
+/* "(#04/10)", "04/10" or "/10": the copy's own number, and how many were made. Not the grade in "DNA 10/10" or "AUTO 10 /50" */
+function autoSerial(t,h=autoHead(t)){
+  h=h.replace(/\b(?:(?:DNA|PSA|BGS|SGC|CGC|TAG|MINT|MT|GEM) \d{1,2}(?:\.5)?(?= ?\/)|AUTO \d{1,2}(?:\.5)?(?= \/))/ig,' ').replace(/#[\w.-]*\/[\w.\/-]*[A-Za-z][\w.\/-]*/g,' ');
+  const all=[...h.matchAll(/(\(?)#?(?<![\d\/.\w-])(\d{1,5})\s?\/\s?(\d{1,5})(?![\d\/\w-])/g)].filter(m=>+m[2]>0&&+m[2]<=+m[3]),m=all.find(x=>x[1])||all[0];
+  if(m)return [+m[2],+m[3]];
+  if(/#\s?1 of 1\b/i.test(h))return [1,1];
+  const r=h.match(/(?:^|[\s(#])\/\s?(\d{1,5})(?![\d\/\w-])/);
+  return r&&+r[1]>0?[0,+r[1]]:/super ?fractor|padparadscha|printing plate/i.test(h)?[0,1]:null;
+}
+const AUTO_RUNS=[['1/1',1,1],['/2 to /5',2,5],['/6 to /10',6,10],['/11 to /25',11,25],['/26 to /50',26,50],['/51 to /99',51,99],['/100 and up',100,1e7],['No number listed',0,0]];
+/* One numbered copy, told by its character, year, card number, own number and all of its title's other words. Two titles
+   that differ in any of these stay apart: a wrong "sold again" is worse than a missed one */
+function autoCopy(id,t,h=autoHead(t),s=autoSerial(t,h)){
+  const y=(h.match(/(?<![\/#\d])(?:19\d\d|20[0-3]\d)(?!\d)/)||[])[0];
+  const n=[...h.matchAll(/#\s?([A-Za-z0-9]+(?:[-.\/][A-Za-z0-9]+)*)/g)].map(m=>m[1]).find(x=>!/^\d+\/\d+$/.test(x));
+  if(!s||!s[0]||s[1]<2||!n||!y)return '';
+  const w=new Set(h.toLowerCase().replace(y,' ').replace(/#\s?[\w.\/-]+|\(?#?\d+\s?\/\s?\d+\)?/g,' ').replace(/autograph(?:s|ed)?/g,'auto').replace(/\b(?:card|signed|the|as|and)\b/g,' ').split(/[^a-z]+/).filter(x=>x.length>1));
+  return [id,y,n.toUpperCase().replace(/[^A-Z0-9]/g,''),s.join('/'),[...w].sort().join(' ')].join('|');
+}
+const autoBadge=(t,run)=>{const n=autoSerial(t),r=run||(isOne(t)?1:n?n[1]:0);return 'Auto'+(r===1?' 1/1':r?' /'+r:'');};
 
 /* ---------- collections: one of ones + autographs ----------
-   One engine, two configs. Each builds a section on every driver board and a tab across all drivers.
-   Sales of the same copy within a week are one sale reported twice (with and without buyer's
-   premium); later resales of that copy count as "sold N times". A 1/1 is identified by its card; an
-   autograph copy only by card + serial number (#04/10), otherwise only exact duplicate reports merge. */
-const ONE_KINDS=['SuperFractor','Padparadscha','Sketch card','Printing plate','Black','Gold','Red','FoilFractor','Other'];
+   Each has a section on every character board and a page of its own. A 1/1 is told by its card and counted once, at its best
+   price: sales of the same card within a week are one sale reported twice (with and without buyer's premium), later resales
+   count as "sold N times". Every sale of an autograph counts; a numbered copy (#04/10) can be followed to its next one. */
 const ONES={driver:null,kind:'all',all:false}, AUTOS={driver:null,kind:'all',all:false};
-const OV={kind:'all',tier:'all',q:'',sort:'price-desc',limit:24};
-const AUV={kind:'all',tier:'all',q:'',sort:'price-desc',limit:24,show:'all',liveAll:false};
-const COLL={
-  ones:{test:isOne,kind:oneKind,kinds:ONE_KINDS,cls:'one',P:'Ones',board:ONES,view:OV,boardLive:true,liveLimit:Infinity,
-    copy:(d,s)=>compKey(d,s.card)||'u|'+s.card,
-    unit:'one-of-one',units:'one-of-ones',liveUnit:'1/1',kindAll:'All types',
-    tile1:'1/1s sold',tile1s:'each card counted once',tile3:'Characters with a 1/1',
-    headLabel:'One-of-ones sold',headSub:'each card counted once',resold:n=>n+' resold more than once',across:'at their best sale on file'},
-  autos:{test:isAuto,kind:autoKind,kinds:AUTO_KINDS,cls:'au',P:'Autos',board:AUTOS,view:AUV,boardLive:false,liveLimit:8,
-    copy:(d,s)=>{const k=compKey(d,s.card),c=cardSpec({card:s.card});return k&&c.serial?k+'#'+parseInt(c.serial,10):'x|'+s.card+'|'+s.price+'|'+dateKey(s.date);},
-    unit:'autograph',units:'autographs',liveUnit:'autograph',kindAll:'All sets',
-    tile1:'Autographs sold',tile1s:'duplicate reports merged',tile3:'Characters with an auto',
-    headLabel:'Autographs sold',headSub:'each sale counted once',resold:n=>n+' numbered cop'+(n===1?'y':'ies')+' resold',across:'across every sale on file'}
-};
+/* what each page's list shows · who: one character's own cards, from the header's link */
+const OV={kind:'all',tier:'all',q:'',who:'',sort:'price-desc',limit:24,show:'all',liveAll:false};
+const AUV={kind:'all',set:'all',run:'all',tier:'all',q:'',who:'',sort:'price-desc',limit:24,show:'all',liveAll:false};
 const plural=(n,one,many)=>n===1?one:many;
-function driverColl(key,d){
-  const C=COLL[key], groups=new Map();
-  driverSales(d).filter(s=>C.test(s.card)).forEach(s=>{
-    const k=C.copy(d,s);
-    (groups.get(k)||groups.set(k,[]).get(k)).push(s);
+const byTime=(a,b)=>(saleTime(a.date)||0)-(saleTime(b.date)||0);
+const weekApart=(a,b)=>{const x=saleTime(a.date),y=saleTime(b.date);return x===null||y===null||Math.abs(y-x)>7*864e5;};
+/* a card of two heroes, or one signed by two, can be on file under both characters: one sale, with both names on it. It is
+   told by its link, or by its year, card number and print run where the record entered by hand has no link */
+function eachSale(test){
+  const out=[],met=new Map(),full=s=>{const c=cardSpec(s);return c.year&&c.num&&c.run;};
+  DATA.sales.forEach(s=>{
+    if(!test(s))return;
+    const k=linkKey(s.url),at=met.get(s.price)||met.set(s.price,[]).get(s.price),twin=at.find(m=>m.s.d!==s.d&&(k&&k===linkKey(m.s.url)||full(s)&&full(m.s)&&sameSale(m.s,s)));
+    if(!twin){const m={s,also:[]};at.push(m);out.push(m);}
+    else if(twin.s.raw&&!s.raw){twin.also.push(twin.s.d);twin.s=s.img?s:Object.assign({},s,{img:twin.s.img,imgNote:twin.s.imgNote});}   /* the record entered by hand says whose card it is */
+    else twin.also.push(s.d);
   });
-  const out=[];
-  groups.forEach(list=>{
-    list.sort((a,b)=>(saleTime(a.date)||0)-(saleTime(b.date)||0));
+  return out;
+}
+/* whose card it is: one character, or the ones it's kept under */
+const namesOn=o=>[o.d].concat(o.also);
+/* both lists are worked out again only when the sales change, and stay in order of price */
+const salesSig=()=>DATA.sales.length+'|'+DATA.live;
+const ONES_ALL={sig:'',list:[]}, AU={sig:'',list:[],again:[]};
+function allOnes(){
+  if(ONES_ALL.sig===salesSig())return ONES_ALL.list;
+  const cards=new Map(),out=[];
+  /* a title without a year and a number can't say which card it is, so its sale stands alone */
+  eachSale(saleOne).forEach(({s,also})=>{const k=ckOf(s)||saleId(s),c=cards.get(k)||cards.set(k,{sales:[],also}).get(k);c.sales.push(s);});
+  cards.forEach(({sales:list,also})=>{
     const sales=[];
-    list.forEach(s=>{
-      const prev=sales[sales.length-1], t=saleTime(s.date);
-      if(prev&&t!==null&&saleTime(prev.date)!==null&&Math.abs(t-saleTime(prev.date))<=7*864e5){if(s.price>prev.price)sales[sales.length-1]=s;}
-      else sales.push(s);
-    });
-    const best=sales.reduce((a,b)=>b.price>a.price?b:a);
-    out.push({s:best,times:sales.length,kind:C.kind(best.card)});
+    list.sort(byTime).forEach(s=>{const n=sales.length-1;if(n<0||weekApart(sales[n],s))sales.push(s);else if(s.price>sales[n].price)sales[n]=s;});
+    const s=sales.reduce((a,b)=>b.price>a.price?b:a);
+    out.push({d:s.d,also,s,run:1,times:sales.length,kind:oneKind(titlesOf(s).join(' ')),first:sales[0],last:sales[sales.length-1]});
   });
-  return out.sort((a,b)=>b.s.price-a.s.price);
+  ONES_ALL.sig=salesSig();
+  return ONES_ALL.list=out.sort((a,b)=>b.s.price-a.s.price);
 }
-function driverOnes(d){return driverColl('ones',d);}
-/* every driver's collection, rebuilt only when the sales data changes */
-const COLL_CACHE={};
-function allColl(key){
-  const sig=DATA.sales.length+'|'+DATA.live, c=COLL_CACHE[key];
-  if(c&&c.sig===sig)return c.list;
-  const out=[];
-  drivers.forEach(d=>driverColl(key,d).forEach(o=>{o.d=d;out.push(o);}));
-  COLL_CACHE[key]={sig,list:out.sort((a,b)=>b.s.price-a.s.price)};
-  return COLL_CACHE[key].list;
+const autoOf=(s,also)=>{
+  const t=titlesOf(s),n=t.map(x=>autoSerial(x)).find(Boolean),kind=AUTO_TYPES[Math.min(...t.map(x=>AUTO_TYPES.indexOf(autoType(x))))],set=t.map(autoKind).sort((a,b)=>AUTO_KINDS.indexOf(a)-AUTO_KINDS.indexOf(b))[0];
+  return {d:s.d,also,s,kind,set,run:saleOne(s)?1:n?n[1]:0,times:1,first:s,last:s};
+};
+function allAutos(){
+  if(AU.sig===salesSig())return AU;
+  const copies=new Map();
+  AU.list=[];
+  eachSale(saleAuto).forEach(({s,also})=>{
+    const o=autoOf(s,also),c=o.run===1?ckOf(s):titlesOf(s).map(t=>autoCopy(s.d.id,t)).find(Boolean);
+    if(c)(copies.get(c)||copies.set(c,[]).get(c)).push(o);
+    AU.list.push(o);
+  });
+  /* two within a week are no resale: more likely one of the listings has the copy's number wrong */
+  AU.again=[...copies.values()].map(g=>g.sort((a,b)=>byTime(a.s,b.s))).filter(g=>g.length>1&&g.every((o,i)=>!i||weekApart(g[i-1].s,o.s)));
+  AU.again.forEach(g=>g.forEach(o=>{o.times=g.length;o.first=g[0].s;o.last=g[g.length-1].s;}));
+  AU.sig=salesSig();
+  return AU;
 }
-function allOnes(){return allColl('ones');}
-function showOk(o,v){
-  if(!v||v==='all')return true;
-  const c=cardSpec({card:o.s.card});
-  return v==='rookie'?c.rookie:v==='one'?isOne(o.s.card):c.run>0&&c.run<=+v;
-}
-function renderCollView(key,append){
-  const C=COLL[key], V=C.view, p=key;
-  const all=allColl(key);
-  const loading=DATA.live==='loading';
-  const vol=all.reduce((a,o)=>a+o.s.price,0), drvN=new Set(all.map(o=>o.d.id)).size;
-  const newest=all.filter(o=>o.s.date).sort((a,b)=>dateKey(b.s.date).localeCompare(dateKey(a.s.date)))[0];
-  const top=all[0];
-  $('#'+p+'Tiles').innerHTML=[
-    [C.tile1,loading&&!all.length?'—':all.length.toLocaleString('en-US'),loading?'loading the full archive\u2026':C.tile1s],
-    ['Combined value',loading&&!all.length?'—':moneyM(vol),top?'biggest '+money(top.s.price)+' \u00b7 '+esc(lastName(top.d.name)):''],
-    [C.tile3,loading&&!all.length?'—':String(drvN),'of '+drivers.length+' tracked'],
-    ['Most recent',newest?money(newest.s.price):'—',newest?esc(lastName(newest.d.name))+' \u00b7 '+esc(fmtDate(newest.s.date)):loading?'loading\u2026':'no dated sales']
-  ].map(x=>'<div class="card kpi"><div class="label">'+x[0]+'</div><div class="kpi-v">'+x[1]+'</div><div class="kpi-s">'+x[2]+'</div></div>').join('');
-  const kinds={};all.forEach(o=>{kinds[o.kind]=(kinds[o.kind]||0)+1;});
-  chips($('#'+p+'Kinds'),[['all',C.kindAll]].concat(C.kinds.filter(k=>kinds[k]).map(k=>[k,k+' '+kinds[k]])),V.kind);
-  chips($('#'+p+'Tier'),TIERS,V.tier);
-  const q=V.q.toLowerCase();
-  let list=all.filter(o=>(V.kind==='all'||o.kind===V.kind)&&(V.tier==='all'||tierOf(o.d)===V.tier)&&showOk(o,V.show)&&
-    (!q||(o.d.name+' '+o.d.team+' '+o.s.card+' '+o.kind).toLowerCase().includes(q)));
-  if(V.sort==='date-desc')list=list.slice().sort((a,b)=>dateKey(b.s.date).localeCompare(dateKey(a.s.date))||b.s.price-a.s.price);
-  const sum=list.reduce((a,o)=>a+o.s.price,0);
-  $('#'+p+'Count').textContent=loading&&!all.length?'Loading '+C.units+'\u2026':list.length?list.length.toLocaleString('en-US')+' '+plural(list.length,C.unit,C.units)+' \u00b7 '+moneyShort(sum)+' combined':'No '+C.units+' match these filters';
-  $('#'+p+'Grid').innerHTML=list.length?list.slice(0,V.limit).map(o=>saleCard(o.s,{[C.cls]:1,times:o.times})).join(''):(all.length?'<div class="card empty" style="grid-column:1/-1">Nothing matches that combination.<br><button type="button" class="btn ghost" data-reset="'+p+'">Reset filters</button></div>':'');
-  if(!append)refade($('#'+p+'Grid'));
-  $('#'+p+'More').hidden=list.length<=V.limit;
-  /* who holds the most */
-  const by={};all.forEach(o=>{const b=by[o.d.id]||(by[o.d.id]={d:o.d,n:0,v:0});b.n++;b.v+=o.s.price;});
-  const lb=Object.values(by).sort((a,b)=>b.n-a.n||b.v-a.v).slice(0,10);
-  $('#'+p+'Board').innerHTML=lb.map((b,i)=>'<li><a href="'+boardHref(b.d.id)+'" style="--tc:'+tc(b.d.color)+';--tct:'+tct(b.d.color)+'"><span class="rank'+(i<3?' pod p'+(i+1):'')+'">P'+(i+1)+'</span>'+
-    '<span class="abbr">'+esc(b.d.abbr)+'</span><span class="who"><b>'+esc(b.d.name)+'</b><span>'+b.n+' '+plural(b.n,C.unit,C.units)+'</span></span>'+
-    '<span class="price">'+moneyM(b.v)+'</span></a></li>').join('');
-}
-function renderOnesView(append){renderCollView('ones',append);}
-function renderAutosView(append){renderCollView('autos',append);}
+const COLL={
+  ones:{test:isOne,items:d=>allOnes().filter(o=>namesOn(o).includes(d)),kind:o=>o.kind,kinds:ONE_KINDS,cls:'one',P:'Ones',board:ONES,
+    units:'one-of-ones',headLabel:'One-of-ones sold',headSub:'each card counted once',resold:n=>n+' resold more than once',across:'at their best sale on file'},
+  autos:{test:isAuto,items:d=>allAutos().list.filter(o=>namesOn(o).includes(d)),kind:o=>o.set,kinds:AUTO_KINDS,cls:'au',P:'Autos',board:AUTOS,
+    units:'autographs',headLabel:'Autographs sold',headSub:'each sale counted once',resold:n=>n+' numbered cop'+(n===1?'y':'ies')+' resold',across:'across every sale on file'}
+};
 function renderCollBoard(key,d){
   const C=COLL[key], B=C.board, P='#d'+C.P;
   const sec=$(P+'Sec');
   if(B.driver!==d.id){B.driver=d.id;B.kind='all';B.all=false;}
-  const items=driverColl(key,d);
+  const items=C.items(d);
   sec.hidden=!items.length;
   if(sec.hidden)return;
-  const vol=items.reduce((a,o)=>a+o.s.price,0), top=items[0], resold=items.filter(o=>o.times>1).length;
-  const kinds={};items.forEach(o=>{kinds[o.kind]=(kinds[o.kind]||0)+1;});
+  const vol=items.reduce((a,o)=>a+o.s.price,0), top=items[0], resold=new Set(items.filter(o=>o.times>1).map(o=>o.first)).size;
+  const kinds={};items.forEach(o=>{const k=C.kind(o);kinds[k]=(kinds[k]||0)+1;});
   const order=C.kinds.filter(k=>kinds[k]);
   $(P+'Sub').textContent=items.length+' on the Index';
   $(P+'Head').innerHTML=
@@ -2471,13 +2819,573 @@ function renderCollBoard(key,d){
     (top?'<div class="kv"><span class="label">Biggest</span><b>'+money(top.s.price)+'</b><span>'+esc(shortCard(d,top.s.card))+'</span></div>':'<div></div>')+
     (order.length>1?'<div class="chips" role="group" aria-label="Filter '+C.units+'" id="d'+C.P+'Kinds">'+
       [['all','All '+items.length]].concat(order.map(k=>[k,k+' '+kinds[k]])).map(o=>'<button type="button" class="chip" data-v="'+esc(o[0])+'" aria-pressed="'+(o[0]===B.kind)+'">'+esc(o[1])+'</button>').join('')+'</div>':'');
-  const list=items.filter(o=>B.kind==='all'||o.kind===B.kind);
+  const list=items.filter(o=>B.kind==='all'||C.kind(o)===B.kind);
   const shown=B.all?list:list.slice(0,10);   /* two full rows on desktop */
-  $(P).innerHTML=shown.map(o=>saleCard(o.s,{board:1,[C.cls]:1,times:o.times})).join('');
+  $(P).innerHTML=shown.map(o=>saleCard(o.s,{board:1,[C.cls]:1,times:o.times,run:o.run})).join('');
   $(P+'More').innerHTML=list.length>shown.length?'<button type="button" data-'+key+'-all>Show all '+list.length+' &darr;</button>':'';
 }
 function renderOnes(d){renderCollBoard('ones',d);}
 function renderAutos(d){renderCollBoard('autos',d);}
+
+/* ---------- what the two pages share ---------- */
+const loadingSales=()=>DATA.live==='loading', wholeSales=()=>ARCHIVE_FULL&&!loadingSales();   /* counts wait for the full archive, so none of them jumps */
+/* every word typed has to be in the character's name, the title, the type or the set; a short one at the start of a word. A
+   franchise counts when the search as a whole names it, so that "star" finds Star-Lord and not every Star Wars character */
+const fold=s=>' '+plain(s).toLowerCase().replace(/[^a-z0-9\/&]+/g,' ').trim()+' ';
+function finder(q){
+  const f=fold(q).trimEnd(),words=f.trim().split(' ').filter(Boolean);
+  return o=>{
+    if(o.hay===undefined){o.hay=fold(namesOn(o).map(d=>d.name).concat(titlesOf(o.s),o.kind,o.set||'',o.run===1?'1/1':o.run?'/'+o.run:'').join(' '));o.team=fold(namesOn(o).map(d=>d.team).join(' '));}
+    return words.every(w=>o.hay.includes(w[0]==='/'?' '+w+' ':w.length>3?w:' '+w))||f.length>3&&o.team.includes(f);
+  };
+}
+/* a menu's options, redrawn only when they change */
+function setMenu(sel,opt,cur){
+  const html=opt.map(o=>'<option value="'+esc(o[0])+'">'+esc(o[1])+'</option>').join('');
+  if(sel.dataset.k!==html){sel.innerHTML=html;sel.dataset.k=html;}
+  sel.value=cur;
+}
+const noMatch=p=>'<div class="card empty" style="grid-column:1/-1">Nothing matches that combination.<br><button type="button" class="btn ghost" data-reset="'+p+'">Reset filters</button></div>';
+const SK_CARDS='<article class="card sale sk-card" aria-hidden="true"><span class="media"><span class="sk sk-block"></span></span><div class="sale-b"><span class="sk">Character</span><span class="sk">Set, parallel and grade</span><span class="sk">$0,000</span></div></article>'.repeat(10);
+/* cards and value per character; the cards come biggest first, so the first one met is a character's best */
+function tally(all){const m=new Map();all.forEach(o=>namesOn(o).forEach(d=>{let r=m.get(d.id);if(!r)m.set(d.id,r={d,n:0,v:0,top:o});r.n++;r.v+=o.s.price;}));return [...m.values()];}
+/* down to a list, its heading in focus */
+function toList(sec,again,resold){
+  const row=$(again).parentElement;row.scrollLeft=resold?row.scrollWidth:0;   /* on a phone the switch sits past the edge */
+  const t=$(sec);t.scrollIntoView({behavior:mkCalm()?'auto':'smooth',block:'start'});
+  const h=t.querySelector('h2');h.tabIndex=-1;h.focus({preventScroll:true});
+}
+/* a caption without its print run, where the run is said another way */
+const noRun=(t,run)=>run?t.replace(new RegExp('(?:^|\\s+)(?:\\u00b7\\s*)?[(\\[]?#?\\/?\\s?(?:\\d{1,5}\\s?)?\\/\\s?0*'+run+'-?[)\\]]?(?![\\w\\/-])','g'),' ').replace(/\(\s*\)/g,' ').replace(/\bAuto(?:\s+Auto)+\b/g,'Auto').replace(/\s+(?=[\s,;])/g,'').replace(/^\s+|[\s,(-]+$/g,''):t;
+/* the lots on the block: the next ones to close in a row, or all of them in a grid. New bids change the numbers in place */
+const LIVE_N=24;
+const liveMeta=a=>(Number(a.current_bid)>0?bidsText(a)+' \u00b7 ':'')+normSource(a.source);
+const liveLeft=a=>endMs(a)!==null?clockHtml(a,true,'jl-ago'):'<span class="jl-ago">'+esc(a.ends_on?fmtDate(a.ends_on).replace(/, \d+$/,''):'Live')+'</span>';
+const liveSay=a=>byId[a.driver_id].name+': '+String(a.title||'').trim()+' \u2014 live, '+(Number(a.current_bid)>0?'current bid '+bidMoney(a)+', '+bidsText(a):'no bids yet')+(closeTime(a)?', closes '+closeTime(a):a.ends_on?', '+endsText(a.ends_on).toLowerCase():'');
+function liveCard(a,one){
+  const d=byId[a.driver_id],t=String(a.title||'').trim(),run=one?1:(autoSerial(t)||[0,0])[1];
+  return '<li><a class="jl-card" style="--tc:'+tc(d.color)+'" href="'+lotHref(a)+'" aria-label="'+esc(liveSay(a))+'">'+
+    '<span class="jl-ph">'+(a.image_url?'<img src="'+esc(a.image_url)+'" alt="" loading="lazy" decoding="async">':'')+'<span class="jl-tag'+(one?'':' auto')+'">'+(one?'1/1'+(isAuto(t)?' Auto':''):esc(autoBadge(t)))+'</span>'+liveLeft(a)+'</span>'+
+    '<span class="jl-b"><span class="jl-d"><i></i><span>'+esc(d.name)+'</span></span><span class="jl-t" title="'+esc(t)+'">'+esc(noRun(cardLine(d,t),run))+'</span>'+
+    '<span class="jl-p">'+bidMoney(a)+'</span><span class="jl-m">'+esc(liveMeta(a))+'</span></span></a></li>';
+}
+function renderLive(p){
+  if(current!==p)return;
+  const one=p==='ones',V=one?OV:AUV,rail=$('#'+p+'Live'),all=$('#'+p+'LiveAll'),wait=DATA.auctLoad==='loading';
+  const live=DATA.auctions.filter(a=>byId[a.driver_id]&&(one?isOne:isAuto)(a.title)&&!fanMade(a.title)).sort(byEnd);
+  $('#'+p+'LiveSec').hidden=!wait&&!live.length;
+  if(wait&&!live.length){if(!rail.children.length)rail.innerHTML='<li aria-hidden="true"><span class="jl-card"><span class="jl-ph"><span class="sk sk-block"></span></span><span class="jl-b"><span class="jl-d"><span class="sk">Character</span></span><span class="jl-t"><span class="sk">Year, set and parallel</span></span><span class="jl-p"><span class="sk">$0,000</span></span><span class="jl-m"><span class="sk">00 bids</span></span></span></span></li>'.repeat(6);return;}
+  const list=V.liveAll?live:liveMix(live,LIVE_N,6),sig=(V.liveAll?'all ':'')+list.map(lotId).join(' ');
+  $('#'+p+'LiveSub').textContent=mkN(live.length)+' live \u00b7 '+moneyShort(live.reduce((n,a)=>n+(Number(a.current_bid)||0),0))+' in bids';
+  all.hidden=live.length<=LIVE_N;all.textContent=V.liveAll?'Show fewer':'Show all';all.setAttribute('aria-expanded',String(V.liveAll));
+  if(rail.dataset.sig===sig){list.forEach((a,i)=>{const c=rail.children[i].firstElementChild;c.setAttribute('aria-label',liveSay(a));c.querySelector('.jl-p').textContent=bidMoney(a);c.querySelector('.jl-m').textContent=liveMeta(a);c.querySelector('.jl-ago').outerHTML=liveLeft(a);});return;}
+  rail.dataset.sig=sig;rail.classList.toggle('all',V.liveAll);
+  swapHtml(rail,list.map(a=>liveCard(a,one)).join(''));
+}
+
+/* ---------- the stage: the header of the registry and of the autographs ----------
+   Four ways through the same cards, each a row of slabs to page through (arrows, swipe, drag, trackpad, arrow keys): the
+   biggest sales, the latest, the character with the most, and the cards that sold more than once. Every figure is counted
+   from the list further down. The archive holds more of the recent months than of the years before, so nothing here says
+   the market is up or down: the only comparison is between one card's own two prices.
+   o: {p: what its ids start with, box: its element, view, tabs: [story, name, name on a phone],
+       read(): {wait, whole, all}, stories(all): [{k, v, s, text, it: [{o, s}], go: [where, words]}], go(where),
+       head: [after one, after many, second line, and the two lines without a count], hold: the text's placeholder,
+       aria(story): what its row shows, plain: types that say too little to name, line(o, s): a card in a few words} */
+const VT_MAX=12,VT_NEAR=3;
+const byLast=(a,b)=>dateKey(b.last.date).localeCompare(dateKey(a.last.date))||b.last.price-a.last.price;
+/* "+389%", or "80x" from ten times up */
+const vtPct=(a,b)=>{const p=Math.round((b/a-1)*100);return p>=900?Math.round(b/a)+'\u00d7':(p>0?'+':p<0?'\u2212':'')+Math.abs(p)+'%';};
+function makeStage(o){
+  const VT={k:'top',S:[],it:[],el:[],x:0,to:0,v:0,at:-1,raf:0,t:0,unit:190,s:320,wide:400,w:0,sig:'',html:'',drag:null,seen:false,idle:0,land:false,moved:false};
+  const id=k=>$('#'+o.p+k), box=()=>$(o.box);
+  function render(){
+    if(current!==o.view)return;
+    const {wait,whole,all}=o.read(), S=o.stories(all);
+    VT.S=whole?S:S.slice(0,1);               /* without every card, only the biggest are known */
+    const st=VT.S.find(s=>s.k===VT.k)||VT.S[0];
+    box().classList.toggle('empty',!st);
+    if(whole){const t=mkN(all.length);if(id('N').dataset.n!==t){id('N').dataset.n=t;id('N').innerHTML='<span class="vt-foil">'+t+'</span> '+plural(all.length,o.head[0],o.head[1]);}id('N2').textContent=o.head[2];}
+    else if(!wait){id('Pre').textContent='';id('N').textContent=o.head[3];id('N2').textContent=o.head[4];}
+    id('Text').innerHTML=wait?'<div class="vt-p on"><p>'+o.hold.map(x=>'<span class="sk">'+x+'</span>').join(' ')+'</p></div>'
+      :VT.S.map(s=>'<div class="vt-p'+(s===st?' on':'')+'" data-k="'+s.k+'"><p>'+(whole?s.text:'The full list didn\u2019t load, so these are some of the biggest on file. Reload the page to try again.')+'</p>'+
+        (whole?'<button type="button" class="more" data-go="'+esc(s.go[0])+'">'+esc(s.go[1])+' &darr;</button>':'')+'</div>').join('');
+    const html=o.tabs.map(([k,tag,sm])=>{const s=whole&&VT.S.find(x=>x.k===k);return s
+      ?'<button type="button" class="mk-tab" data-k="'+k+'" aria-pressed="'+(s===st)+'"><span class="label" data-s="'+sm+'"><span>'+tag+'</span></span><span class="v">'+esc(s.v)+'</span><span class="s">'+esc(s.s)+'</span></button>'
+      :wait?'<span class="mk-tab"><span class="label" data-s="'+sm+'"><span>'+tag+'</span></span><span class="v"><span class="sk">$00,000</span></span><span class="s"><span class="sk">Character and date of sale</span></span></span>':'';}).join('');
+    id('Tabs').hidden=!wait&&!whole;
+    if(html!==VT.html){swapHtml(id('Tabs'),html);VT.html=html;}
+    if(st)show(st);
+  }
+  /* put a story's cards on the rail; the one at the front keeps its place if it's in the new row too */
+  function show(st,fresh){
+    const sig=st.k+':'+st.it.map(i=>saleId(i.s)).join(' '),was=VT.it.length?saleId(VT.it[now()].s):'';
+    VT.k=st.k;
+    id('Stage').setAttribute('aria-label',o.aria(st));
+    if(sig!==VT.sig){
+      /* cards already on the rail stay as they are, photo and all, so nothing blinks when the full list arrives */
+      const rail=id('Rail'),foc=rail.contains(document.activeElement),had=new Map(VT.it.map((i,n)=>[saleId(i.s),[VT.el[n],i.r]])),tmp=document.createElement('div');
+      const lag=VT.land?VT.x-VT.to:0;
+      if(fresh)VT.moved=false;
+      VT.sig=sig;VT.it=st.it;VT.at=-1;VT.v=0;
+      id('Stage').classList.toggle('solo',VT.it.length<2);   /* one card: nowhere for the arrows to go */
+      VT.el=st.it.map((i,n)=>{
+        const sid=saleId(i.s),old=had.get(sid);had.delete(sid);
+        if(old)i.r=old[1];else tmp.innerHTML='<a class="vt-card" href="'+saleHref(i.s)+'" draggable="false" style="'+tcv(i.o.d.color)+'"><span class="vt-slab">'+tileHtml(i.o.d)+'</span></a>';
+        const el=old?old[0]:tmp.firstChild;el.dataset.n=n;if(!old)rail.append(el);return el;
+      });
+      had.forEach(h=>h[0].remove());
+      /* a row somebody has moved keeps the card at its front; any other leads with the story's first, and rolls on to it
+         when the full list has a bigger one than the saved copy did */
+      const keep=fresh?-1:st.it.findIndex(i=>saleId(i.s)===was),at=VT.moved||foc?Math.max(0,keep):0;
+      VT.to=at;VT.x=mkCalm()?at:!VT.seen||fresh?at-1.7:keep<0?at:keep+lag;   /* a new row glides in from the side */
+      VT.land=VT.x!==VT.to;
+      VT.seen=true;
+      mark();
+      if(foc)VT.el[now()].focus({preventScroll:true});
+    }
+    size();
+    if(VT.x!==VT.to)run();
+  }
+  /* the card at the front; while a new row glides in, the one it lands on, so the caption doesn't run through the others */
+  const now=()=>{const n=VT.it.length;return n?((Math.round(VT.land?VT.to:VT.x)%n)+n)%n:0;};
+  /* how far card i is from x, the short way round: the row is a ring */
+  function off(i,x){const n=VT.it.length;let k=i-x;if(n>2){k=((k%n)+n)%n;if(k>n/2)k-=n;}return k;}
+  /* a card's size: tall slabs stand as high as the stage allows, wide ones get as much width as leaves their neighbours room */
+  function dim(i){const r=VT.it[i].r||.62;return r<1?[VT.s*r,VT.s]:[VT.wide,VT.wide/r];}
+  function fit(i){const [w,h]=dim(i);VT.el[i].style.cssText=tcv(VT.it[i].o.d.color)+';width:'+w.toFixed(1)+'px;height:'+h.toFixed(1)+'px;margin:'+(-h/2).toFixed(1)+'px 0 0 '+(-w/2).toFixed(1)+'px';}
+  function size(){
+    const w=id('Stage').clientWidth;
+    if(w&&w!==VT.w){VT.w=w;VT.s=parseFloat(getComputedStyle(box()).getPropertyValue('--s'))||300;VT.unit=VT.s*.6;VT.wide=Math.min(VT.s*1.28,w*(w<560?.78:.56));}
+    VT.el.forEach((el,i)=>fit(i));
+    lay();
+  }
+  /* the row, for wherever it is between two cards */
+  function lay(){
+    const n=VT.it.length;if(!n)return;
+    const mod=i=>((i%n)+n)%n,i0=Math.floor(VT.x),f=VT.x-i0,half=(dim(mod(i0))[0]*(1-f)+dim(mod(i0+1))[0]*f)/2,edge=n>2?Math.min(3.6,n/2):3.6;
+    VT.el.forEach((el,i)=>{
+      const k=off(i,VT.x),a=Math.abs(k),g=k<0?-1:1,t=Math.min(1,a),far=Math.max(0,a-1),w=dim(i)[0];
+      const x=g*(t*(half+VT.s*.075+w*.3)+far*VT.s*.27),sc=1-.17*t-.07*far,op=Math.max(0,Math.min(1,(edge-a)/.6));
+      el.style.transform='translate3d('+x.toFixed(1)+'px,0,'+(-t*60-far*50).toFixed(1)+'px) rotateY('+(-g*t*46).toFixed(2)+'deg) scale('+sc.toFixed(3)+')';
+      el.style.zIndex=String(50-Math.round(a*10));el.style.opacity=op.toFixed(2);el.style.visibility=op?'':'hidden';
+      el.style.setProperty('--dim',Math.min(.8,t*.44+far*.15).toFixed(3));
+    });
+  }
+  /* the card at the front: its caption, its light, its place in the tab order, and photos for the ones about to come */
+  function mark(say){
+    const c=now(),i=VT.it[c];if(!i)return;
+    if(c!==VT.at){
+      VT.at=c;
+      const c1=i.o,s=i.s,d=c1.d,two=VT.k==='again',g=s.grade&&s.grade!=='Raw'?s.grade:'',line=o.line(c1,s),foc=id('Rail').contains(document.activeElement);
+      const kind=o.plain.test(c1.kind)?'':c1.kind,day=x=>mkIso(x)?fmtDate(mkIso(x)):String(x.date||''),mon=x=>mkIso(x)?day(x).replace(/ \d+,/,''):day(x);
+      VT.el.forEach((el,n)=>{const on=n===c;el.classList.toggle('on',on);el.tabIndex=on?0:-1;if(on)el.removeAttribute('aria-hidden');else el.setAttribute('aria-hidden','true');});
+      VT.el[c].setAttribute('aria-label',d.name+', '+(two?'sold for '+money(c1.first.price)+' in '+mon(c1.first)+', then for '+money(c1.last.price)+' in '+mon(c1.last):'sold for '+money(s.price)+' on '+day(s))+': '+line);
+      if(foc)VT.el[c].focus({preventScroll:true});
+      box().style.cssText=tcv(d.color);
+      id('Cap').innerHTML='<p class="vt-top">'+(kind?'<b>'+esc(kind)+'</b> \u00b7 ':'')+(c+1)+' / '+VT.it.length+'</p>'+
+        '<p class="vt-price">'+(two?'<span class="was"><span class="vh">First sold for </span>'+money(c1.first.price)+'</span><span class="ar" aria-hidden="true">\u2192</span><span class="vh">then for </span>'+money(c1.last.price)+
+          '<span class="ch '+(c1.last.price>c1.first.price?'up':c1.last.price<c1.first.price?'dn':'')+'">'+vtPct(c1.first.price,c1.last.price)+'</span>':money(s.price))+'</p>'+
+        '<p class="vt-who">'+esc(d.name)+'</p><p class="vt-card-l">'+esc(line)+'</p>'+
+        '<p class="vt-meta">'+esc((two?[g,mon(c1.first)+' \u2192 '+mon(c1.last)]:[g,s.source,day(s)]).filter(Boolean).join(' \u00b7 '))+'</p>';
+      for(let k=0;k<=VT_NEAR;k++)[k,-k].forEach(j=>photo(((c+j)%VT.it.length+VT.it.length)%VT.it.length));   /* its own first */
+    }
+    if(say)id('Live').textContent=(c+1)+' of '+VT.it.length+': '+VT.el[c].getAttribute('aria-label');
+  }
+  function photo(n){
+    const el=VT.el[n],i=VT.it[n],u=i&&(i.s.img||i.o.s.img);if(!u||el.dataset.ph)return;
+    el.dataset.ph='1';
+    const im=new Image();im.alt='';im.draggable=false;im.decoding='async';if(n===VT.at)im.fetchPriority='high';
+    im.onload=()=>{
+      const at=VT.el.indexOf(el);if(at<0||!im.naturalWidth)return;      /* the row may have changed since */
+      VT.it[at].r=im.naturalWidth/im.naturalHeight;el.querySelector('.tile').hidden=true;el.querySelector('.vt-slab').append(im);fit(at);lay();
+    };
+    im.src=u;
+  }
+  /* the row runs on a spring; quick presses add up */
+  function run(){if(!VT.raf){VT.t=performance.now();VT.raf=requestAnimationFrame(step);}}
+  function step(t){
+    VT.raf=0;if(VT.drag&&VT.drag.on)return;
+    const h=Math.min(.034,Math.max(.001,(t-VT.t)/1000))/2;VT.t=t;
+    for(let j=0;j<2;j++){VT.v+=(-150*(VT.x-VT.to)-24*VT.v)*h;VT.x+=VT.v*h;}
+    if(Math.abs(VT.x-VT.to)<.002&&Math.abs(VT.v)<.02){VT.x=VT.to;VT.v=0;VT.land=false;}
+    mark();lay();
+    if(VT.x!==VT.to)VT.raf=requestAnimationFrame(step);
+  }
+  function go(by,say){
+    const n=VT.it.length;if(n<2)return;
+    VT.moved=true;VT.to=Math.round(VT.to)+by;
+    if(n<3)VT.to=Math.max(0,Math.min(n-1,VT.to));
+    if(mkCalm()){VT.x=VT.to;VT.v=0;mark(say);lay();return;}
+    run();
+    clearTimeout(VT.sayT);if(say)VT.sayT=setTimeout(()=>mark(true),650);   /* spoken once the row has settled */
+  }
+  function init(){
+    const stage=id('Stage');let stop=0;      /* stop: a drag that ends on a card isn't a click on it */
+    id('Text').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)o.go(b.dataset.go);});
+    id('Tabs').addEventListener('click',e=>{
+      const b=e.target.closest('button');if(!b)return;
+      const st=VT.S.find(s=>s.k===b.dataset.k);if(!st||st.k===VT.k)return;
+      [...id('Tabs').querySelectorAll('button')].forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+      [...id('Text').querySelectorAll('.vt-p')].forEach(p=>p.classList.toggle('on',p.dataset.k===st.k));
+      show(st,true);VT.html='';
+      const t=id('Text').querySelector('.on p');id('Live').textContent=t?t.textContent:'';
+    });
+    /* a story's first photos start loading as the pointer nears its tab */
+    id('Tabs').addEventListener('pointerover',e=>{const b=e.target.closest('button'),st=b&&VT.S.find(s=>s.k===b.dataset.k);if(st&&!st.warm){st.warm=true;st.it.slice(0,3).forEach(i=>{const u=i.s.img||i.o.s.img;if(u)new Image().src=u;});}});
+    stage.addEventListener('click',e=>{
+      const a=e.target.closest('.vt-card'),r=e.target.closest('.vt-ar');
+      if(r){go(+r.dataset.vt,true);return;}
+      if(!a)return;
+      if(Date.now()-stop<60){e.preventDefault();return;}
+      if(!a.classList.contains('on')){e.preventDefault();go(Math.round(off(+a.dataset.n,VT.to)),true);}
+    });
+    stage.addEventListener('keydown',e=>{const s={ArrowLeft:-1,ArrowRight:1}[e.key];if(s){e.preventDefault();go(s,true);}});
+    stage.addEventListener('dragstart',e=>e.preventDefault());
+    stage.addEventListener('pointerdown',e=>{if(e.button||e.target.closest('.vt-ar')||VT.it.length<2)return;VT.drag={id:e.pointerId,x:e.clientX,from:VT.x,on:false,px:e.clientX,pt:e.timeStamp,v:0};});
+    stage.addEventListener('pointermove',e=>{
+      const d=VT.drag;if(!d||d.id!==e.pointerId)return;
+      if(!d.on){if(Math.abs(e.clientX-d.x)<7)return;d.on=VT.moved=true;VT.land=false;d.x=e.clientX;d.from=VT.x;stage.setPointerCapture(d.id);stage.classList.add('drag');}
+      const dt=Math.max(1,e.timeStamp-d.pt);d.v=.7*d.v+.3*((d.px-e.clientX)/dt);d.px=e.clientX;d.pt=e.timeStamp;
+      VT.x=d.from-(e.clientX-d.x)/VT.unit;if(VT.it.length<3)VT.x=Math.max(-.3,Math.min(VT.it.length-.7,VT.x));
+      mark();lay();
+    });
+    const drop=e=>{
+      const d=VT.drag;if(!d||d.id!==e.pointerId)return;VT.drag=null;stage.classList.remove('drag');
+      if(!d.on)return;
+      stop=Date.now();
+      const fling=e.timeStamp-d.pt<80?Math.max(-2.4,Math.min(2.4,d.v*170/VT.unit)):0;
+      VT.to=Math.round(VT.x+fling);if(VT.it.length<3)VT.to=Math.max(0,Math.min(VT.it.length-1,VT.to));
+      if(mkCalm()){VT.x=VT.to;mark(true);lay();}else run();
+    };
+    stage.addEventListener('pointerup',drop);stage.addEventListener('pointercancel',drop);
+    /* sideways on a trackpad moves the row under the fingers, then settles on a card */
+    stage.addEventListener('wheel',e=>{
+      if(Math.abs(e.deltaX)<=Math.abs(e.deltaY)||VT.it.length<3)return;
+      e.preventDefault();VT.moved=true;VT.land=false;VT.x+=e.deltaX/(VT.unit*1.6);VT.to=VT.x;VT.v=0;mark();lay();
+      clearTimeout(VT.idle);VT.idle=setTimeout(()=>{VT.to=Math.round(VT.x);if(mkCalm()){VT.x=VT.to;lay();}else run();},110);
+    },{passive:false});
+    if('ResizeObserver' in window)new ResizeObserver(()=>{if(VT.it.length&&stage.clientWidth&&stage.clientWidth!==VT.w)size();}).observe(stage);
+  }
+  return {render,init};
+}
+/* ---------- what they sell for, and whose they are ----------
+   A row for each kind with three cards or more. Every dot is one of them on a log scale of prices, stacked where they
+   crowd, so a row's shape shows where most of them sell; the line is the middle one. A row's name filters the list below;
+   a dot opens its card.
+   o: {p: what its ids start with, box: its section, view, read(): {wait, whole, rows: [{k, list: [{d, s}] dearest first, mid}]},
+       name(k), unit: what a dot is, cur(): the row the list is set to, pick(k or null), line(item), open(item)} */
+const middle=a=>{const s=a.slice().sort((x,y)=>x-y),n=s.length;return n?(n%2?s[n>>1]:Math.round((s[n/2-1]+s[n/2])/2)):0;};
+/* 1, 2 or 5 times a power of ten: the round price at or beyond p */
+const roundTo=(p,up)=>{const e=Math.pow(10,Math.floor(Math.log10(p)));return up?[1,2,5,10].map(m=>m*e).find(v=>v>=p):[5,2,1].map(m=>m*e).find(v=>v<=p);};
+function makePrices(o){
+  const OP={rows:[],geo:null,hot:null,row:-1,sig:''}, id=k=>$('#'+o.p+k);
+  function render(){
+    if(current!==o.view)return;
+    const {wait,whole,rows}=o.read(), plot=id('Plot');
+    $(o.box).hidden=!wait&&!whole;           /* counted from a part of them, these would be wrong */
+    if(!whole){                              /* placeholders hold the room until every card is in */
+      if(!id('Rows').children.length)id('Rows').innerHTML='<li><span class="sk">Type of card 000</span><span class="mid"><span class="sk">$00,000</span></span></li>'.repeat(parseInt(getComputedStyle(plot).getPropertyValue('--n'))||16);
+      return;
+    }
+    plot.closest('.card').hidden=!rows.length;
+    pick(null);OP.rows=rows;
+    const html=rows.map((r,i)=>'<li><button type="button" data-i="'+i+'" aria-pressed="'+(o.cur()===r.k)+'" aria-label="'+esc(o.name(r.k)+': '+mkCount(r.list.length,o.unit)+', middle price '+money(r.mid)+', highest '+money(r.list[0].s.price)+'. Show them in the list')+'">'+
+      '<b>'+esc(o.name(r.k))+'</b><span>'+mkN(r.list.length)+'</span></button><span class="mid" aria-hidden="true">'+(r.mid>=1e6?moneyM(r.mid):money(r.mid))+'</span></li>').join('');
+    if(html!==OP.sig){OP.sig=html;swapHtml(id('Rows'),html);plot.style.setProperty('--n',rows.length);plot.classList.remove('wait');}
+    layout();
+  }
+  function layout(){
+    const cv=id('Cv'),W=cv.clientWidth,H=cv.clientHeight,n=OP.rows.length;
+    if(!W||!H||!n)return;
+    let lo=Infinity,hi=0;OP.rows.forEach(r=>r.list.forEach(c=>{lo=Math.min(lo,c.s.price);hi=Math.max(hi,c.s.price);}));
+    const l0=Math.log10(roundTo(lo)),l1=Math.log10(roundTo(hi,true)),pad=7,x=p=>pad+(Math.log10(p)-l0)/(l1-l0)*(W-2*pad),rh=H/n,all=OP.rows.reduce((a,r)=>a+r.list.length,0),rad=W<260?1.7:all<500?2.9:2.1,band=Math.min(rh-8,42),dots=[];
+    OP.rows.forEach((r,ri)=>{
+      const bins=new Map(),cy=ri*rh+rh/2;
+      r.list.forEach(c=>{const px=x(c.s.price),b=Math.round(px/(rad*1.7));if(!bins.has(b))bins.set(b,[]);bins.get(b).push({o:c,x:px,ri});});
+      const tall=Math.max(...[...bins.values()].map(b=>b.length)),step=Math.min(rad*1.9,tall>1?band/(tall-1):0);
+      bins.forEach(b=>b.forEach((p,j)=>{p.y=cy+(j-(b.length-1)/2)*step;dots.push(p);}));
+    });
+    OP.geo={W,H,rh,rad,x,dots};
+    const ticks=[];for(let e=Math.ceil(l0-1e-9);e<=l1+1e-9;e++)ticks.push(Math.pow(10,e));
+    OP.geo.ticks=ticks;
+    const thin=(x(ticks[1]||ticks[0])-x(ticks[0]))<44;           /* narrow plots name every other line */
+    id('Ax').innerHTML=ticks.filter((t,i)=>!thin||i%2===0).map(t=>'<span style="left:'+x(t).toFixed(1)+'px">'+moneyShort(t).replace('.0M','M').replace(/^\$(\d),000$/,'$$$1K')+'</span>').join('');
+    paint();
+  }
+  function paint(){
+    const g=OP.geo;if(!g)return;
+    const cv=id('Cv'),c=cv.getContext('2d'),dpr=Math.min(3,window.devicePixelRatio||1),st=getComputedStyle(id('Plot')),v=k=>st.getPropertyValue(k).trim();
+    const dot=v('--op-dot'),txt=v('--txt'),panel=v('--panel'),line=v('--line'),only=OP.row>=0?OP.row:OP.rows.findIndex(r=>r.k===o.cur());
+    if(cv.width!==Math.round(g.W*dpr)||cv.height!==Math.round(g.H*dpr)){cv.width=Math.round(g.W*dpr);cv.height=Math.round(g.H*dpr);}
+    c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,g.W,g.H);
+    c.fillStyle=line;g.ticks.forEach(t=>c.fillRect(Math.round(g.x(t)),0,1,g.H));
+    /* the middle line goes over a crowd of dots, but under a handful: there it would hide the very card it marks */
+    const few=i=>OP.rows[i].list.length<20,own=OP.rows.map(r=>{const k=Math.max(0,1-r.list.length/70);return [.55+.3*k,Math.min(3.2,g.rad*(1+.35*k))];});   /* the fewer the cards, the bolder their dots */
+    const dots=t=>{c.fillStyle=dot;g.dots.forEach(p=>{if(few(p.ri)!==t)return;const [al,rr]=own[p.ri];c.globalAlpha=only<0?al:p.ri===only?.85:.14;c.beginPath();c.arc(p.x,p.y,rr,0,6.2832);c.fill();});};
+    dots(false);
+    OP.rows.forEach((r,i)=>{
+      const mx=Math.round(g.x(r.mid)),h=Math.min(34,g.rh-8),y=i*g.rh+(g.rh-h)/2;c.globalAlpha=only<0||i===only?1:.35;
+      if(!few(i)){c.fillStyle=panel;c.fillRect(mx-3,y-1,6,h+2);}
+      c.fillStyle=txt;c.fillRect(mx-1,y,2,h);
+    });
+    dots(true);
+    c.globalAlpha=1;
+    if(OP.hot){c.beginPath();c.arc(OP.hot.x,OP.hot.y,g.rad+3.5,0,6.2832);c.fillStyle=panel;c.fill();c.beginPath();c.arc(OP.hot.x,OP.hot.y,g.rad+2,0,6.2832);c.fillStyle=txt;c.fill();}
+  }
+  /* the card under the pointer */
+  function pick(p,touch){
+    if(OP.hot===p)return;
+    OP.hot=p;paint();
+    if(!p){id('Tip').hidden=true;return;}
+    label(p,touch);
+  }
+  function label(p,touch){
+    const tip=id('Tip'),c=p.o,d=c.d,s=c.s;
+    tip.href=saleHref(s);
+    tip.style.cssText=tcv(d.color);tip.classList.toggle('touch',!!touch);
+    tip.innerHTML='<span class="op-ph">'+tileHtml(d,!!s.img)+imgHtml(s.img).replace('loading="lazy" ','')+'</span><span><b>'+money(s.price)+'</b><span class="n">'+esc(d.name)+'</span><span class="m">'+esc(o.line(c))+'</span></span>';
+    tip.hidden=false;
+    const cv=id('Cv'),x=cv.offsetLeft+p.x,w=tip.offsetWidth,h=tip.offsetHeight,W=id('Plot').clientWidth,above=p.y-h-14;
+    tip.style.left=Math.max(0,Math.min(W-w,x-w/2)).toFixed(0)+'px';tip.style.top=(above>-60?above:p.y+16).toFixed(0)+'px';
+  }
+  function init(){
+    const plot=id('Plot'),cv=id('Cv');let how='mouse';
+    /* a type opens its whole list; the same type again lets go of it */
+    const type=i=>{const r=OP.rows[i];if(r)o.pick(o.cur()===r.k?null:r.k);};
+    id('Rows').addEventListener('click',e=>{const b=e.target.closest('button');if(b)type(+b.dataset.i);});
+    const hot=i=>{if(i!==OP.row){OP.row=i;[...id('Rows').children].forEach((li,n)=>li.classList.toggle('hot',n===i));paint();}};
+    id('Rows').addEventListener('pointerover',e=>{const b=e.target.closest('button');if(e.pointerType==='mouse')hot(b?+b.dataset.i:-1);});
+    id('Rows').addEventListener('pointerleave',()=>hot(-1));
+    const near=(e,reach)=>{
+      const g=OP.geo;if(!g)return null;
+      const r=cv.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;let best=null,bd=reach;
+      g.dots.forEach(p=>{const k=Math.hypot(p.x-px,p.y-py);if(k<bd){bd=k;best=p;}});return best;
+    };
+    const row=e=>{const g=OP.geo,r=cv.getBoundingClientRect();return g?Math.max(0,Math.min(OP.rows.length-1,Math.floor((e.clientY-r.top)/g.rh))):-1;};
+    cv.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const p=near(e,16);hot(p?p.ri:row(e));pick(p);});
+    cv.addEventListener('pointerleave',e=>{if(e.pointerType!=='mouse')return;hot(-1);pick(null);});
+    cv.addEventListener('pointerdown',e=>{how=e.pointerType||'mouse';});
+    cv.addEventListener('click',e=>{
+      const touch=(e.pointerType||how)!=='mouse',p=near(e,touch?30:16);
+      if(!p){pick(null);hot(-1);if(!touch)type(row(e));return;}
+      if(touch){hot(p.ri);pick(p,true);}else o.open(p.o);
+    });
+    document.addEventListener('pointerdown',e=>{if(OP.hot&&e.pointerType!=='mouse'&&!plot.contains(e.target)){pick(null);hot(-1);}});
+    if('ResizeObserver' in window)new ResizeObserver(()=>{const g=OP.geo;if(OP.rows.length&&(!g||g.W!==cv.clientWidth||g.H!==cv.clientHeight))layout();}).observe(cv);
+    new MutationObserver(()=>paint()).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+  }
+  return {render,init};
+}
+/* the characters with the most cards, or the most money in them.
+   o: {list, by: their elements, view, opts: the two buttons, unit, many(n): so many of them, in short, read(most): {whole, rows: the ten [{d, n, v, top: {s}}]}} */
+function makeWhose(o){
+  let by='n';
+  function render(){
+    if(current!==o.view)return;
+    const n=by==='n',{whole,rows}=o.read(n),list=$(o.list),max=rows.length?(n?rows[0].n:rows[0].v):1;
+    if(!whole){
+      if(!list.children.length)list.innerHTML='<li><span class="ob-w"><span></span><span class="ob-ph"></span><span class="who"><b><span class="sk">Name of character</span></b><span><span class="sk">$0.00M in all, best $000K</span></span><i></i></span><span class="price"><span class="sk">000</span></span></span></li>'.repeat(10);
+      return;
+    }
+    chips($(o.by),o.opts,by);
+    list.innerHTML=rows.map((b,i)=>{const best=b.top.s;return '<li><a href="'+boardHref(b.d.id)+'" style="'+tcv(b.d.color)+'"><span class="rank'+(i<3?' pod p'+(i+1):'')+'">'+(i+1)+'</span>'+
+      '<span class="ob-ph">'+tileHtml(b.d,!!best.img)+imgHtml(best.img)+'</span>'+
+      '<span class="who"><b>'+esc(b.d.name)+'</b><span>'+(n?moneyM(b.v)+'<em> in all</em>':o.many(b.n))+' \u00b7 best '+(best.price>=1e6?moneyM(best.price):best.price>=1e5?moneyShort(best.price):money(best.price))+'</span><i aria-hidden="true" style="width:'+Math.max(2,(n?b.n:b.v)/max*100).toFixed(1)+'%"></i></span>'+
+      '<span class="price">'+(n?mkN(b.n)+'<span class="vh"> '+o.unit+'s</span>':moneyM(b.v))+'</span></a></li>';}).join('');
+  }
+  const init=()=>$(o.by).addEventListener('click',e=>{const b=e.target.closest('.chip');if(b&&b.dataset.v!==by){by=b.dataset.v;render();refade($(o.list));}});
+  return {render,init};
+}
+
+/* ---------- the 1/1 registry ---------- */
+/* the round price that at least ten reach, for "N of them made $X or more"; the list is dearest first */
+function reach(list){
+  const over=p=>{const i=list.findIndex(o=>o.s.price<p);return i<0?list.length:i;},p=[1e6,5e5,25e4,1e5,5e4,25e3,1e4,5e3,1e3].find(x=>over(x)>=10);
+  return p?[over(p),moneyShort(p).replace('.0M','M')]:null;
+}
+const stB=x=>'<b>'+x+'</b>', stCard=o=>({o,s:o.s}), lately=list=>list.filter(o=>mkIso(o.last)>=mkAgo(30)).length;
+/* how the resales went, in a tab's few words */
+const upSay=(n,up)=>n===1?(up?'For more than before':'Not for more'):up===n?'All for more':up?mkN(up)+' for more, '+mkN(n-up)+' not':'None for more';
+/* the character with the most of them, for either page */
+function mostStory(all,unit){
+  const by=tally(all),most=by.slice().sort((a,b)=>b.n-a.n||b.v-a.v)[0],rich=by.slice().sort((a,b)=>b.v-a.v)[0];
+  return {k:'most',v:lastName(most.d.name),s:mkCount(most.n,unit),it:all.filter(o=>namesOn(o).includes(most.d)).slice(0,VT_MAX).map(stCard),go:['who:'+most.d.id,'See all '+mkN(most.n)],
+    text:stB(esc(most.d.name))+' has the most on file'+(rich===most?', and they add up to the most money too: '+stB(moneyM(most.v))+'.':'. The highest total is '+stB(esc(rich.d.name))+': '+mkCount(rich.n,unit)+', '+stB(moneyM(rich.v))+'.')+' '+
+      (by.length===drivers.length?'Every character here has at least one.':stB(mkN(by.length))+' of the '+mkN(drivers.length)+' characters here have at least one.')};
+}
+function onesStories(all){
+  if(!all.length)return [];
+  const n=all.length,bar=reach(all),S=[];
+  S.push({k:'top',v:money(all[0].s.price),s:all[0].d.name,it:all.slice(0,VT_MAX).map(stCard),go:['all','See all '+mkN(n)],
+    text:'Every one-of-one sold on the Index, each counted once. At their best prices they add up to '+stB(moneyM(all.reduce((a,o)=>a+o.s.price,0)))+(bar?', and '+stB(mkN(bar[0]))+' made '+bar[1]+' or more':'')+'.'});
+  if(!wholeSales())return S;
+  const late=all.filter(o=>mkIso(o.last)).sort(byLast),month=lately(late),again=all.filter(o=>o.times>1),up=again.filter(o=>o.last.price>o.first.price).length;
+  if(late.length)S.push({k:'new',v:money(late[0].last.price),s:lastName(late[0].d.name)+' \u00b7 '+mkWhen(late[0].last),it:late.slice(0,VT_MAX).map(o=>({o,s:o.last})),go:['new','See them all, newest first'],
+    text:'The latest to sell, newest first.'+(month?' '+stB(mkN(month))+' of the one-of-ones on file sold in the last 30 days.':'')});
+  S.push(mostStory(all,'card'));
+  if(again.length)S.push({k:'again',v:mkCount(again.length,'card'),s:upSay(again.length,up),it:again.slice(0,VT_MAX).map(o=>({o,s:o.last})),go:['resold','See all '+mkN(again.length)],
+    text:'With one copy, the only way in is a resale. '+stB(mkN(again.length))+' of these cards sold more than once: '+stB(mkN(up))+' for more the last time than the first, '+stB(mkN(again.length-up))+' for the same or less.'});
+  return S;
+}
+/* the copy saved with the page already has the biggest of them, so the stage is set before the database answers */
+const EARLY={};
+function early(key,test,make){
+  if(EARLY[key])return EARLY[key];
+  const seen=new Set();
+  return EARLY[key]=savedList().filter(test).sort((a,b)=>b.price-a.price).filter(s=>{const k=key==='ones'?compKey(s.d,s.card):linkKey(s.url);if(k&&seen.has(k))return false;seen.add(k);return true;}).slice(0,60).map(make);
+}
+const onesEarly=()=>early('ones',saleOne,s=>({d:s.d,also:[],s,times:1,kind:oneKind(s.card),first:s,last:s}));
+const VAULT=makeStage({p:'vt',box:'#vault',view:'ones',tabs:[['top','Biggest sale','Biggest'],['new','Just sold','Latest'],['most','Most 1/1s','Most'],['again','Sold again','Resold']],
+  read:()=>({wait:loadingSales(),whole:wholeSales()&&allOnes().length>0,all:loadingSales()?onesEarly():allOnes()}),stories:onesStories,go:w=>onesTo(w),
+  head:['card.','cards.','One of each.','The 1/1 ','registry.'],
+  hold:['Every one-of-one sold on the Index, each counted once.','At their best prices they add up to $00.0M.'],
+  aria:st=>({top:'The biggest one-of-one sales',new:'The latest one-of-ones to sell',most:'The biggest one-of-ones of '+(st.it[0]?st.it[0].o.d.name:''),again:'One-of-ones that sold more than once'})[st.k],
+  plain:/^Other$/,line:(o,s)=>cardLine(o.d,s.card)});
+/* every type of 1/1, dearest middle price first */
+function onesByKind(all){
+  const m=new Map();all.forEach(o=>{(m.get(o.kind)||m.set(o.kind,[]).get(o.kind)).push(o);});
+  return [...m.entries()].map(([k,list])=>({k,list,mid:middle(list.map(o=>o.s.price))})).sort((a,b)=>(a.k==='Other')-(b.k==='Other')||b.mid-a.mid||b.list.length-a.list.length);
+}
+const kindName=k=>/^Other/.test(k)?'Everything else':k;
+const ONES_PRICES=makePrices({p:'op',box:'#opSec',view:'ones',unit:'card',
+  read:()=>{const whole=wholeSales()&&allOnes().length>0;return {wait:loadingSales(),whole,rows:whole?onesByKind(allOnes()).filter(r=>r.list.length>2):[]};},
+  name:kindName,cur:()=>OV.kind,pick:k=>k?onesTo('k:'+k):onesSet({kind:'all'}),
+  line:o=>cardLine(o.d,o.s.card),open:o=>{location.hash=saleHref(o.s).slice(1);}});
+const ONES_WHOSE=makeWhose({list:'#onesBoard',by:'#obBy',view:'ones',opts:[['n','Most cards'],['v','Most money']],unit:'card',many:n=>mkCount(n,'card'),
+  read:n=>({whole:wholeSales()&&allOnes().length>0,rows:wholeSales()?tally(allOnes()).sort((a,b)=>n?b.n-a.n||b.v-a.v:b.v-a.v).slice(0,10):[]})});
+/* the registry's list; its types are a menu in the price chart's order, and "sold more than once" a switch */
+function renderOnesList(append){
+  const V=OV, all=allOnes(), loading=loadingSales(), whole=wholeSales();
+  setMenu($('#onesKind'),[['all','All types']].concat(loading?[]:onesByKind(all).map(r=>[r.k,kindName(r.k)+(whole?' ('+mkN(r.list.length)+')':'')])),V.kind);
+  const re=$('#onesAgain'),ra=loading?0:all.filter(o=>o.times>1).length;re.hidden=!ra&&V.show!=='resold';re.setAttribute('aria-pressed',String(V.show==='resold'));re.textContent='Sold more than once'+(ra&&whole?' '+mkN(ra):'');
+  chips($('#onesTier'),TIERS,V.tier);
+  const ok=V.who?o=>namesOn(o).some(d=>d.id===V.who):finder(V.q);
+  let list=all.filter(o=>(V.kind==='all'||o.kind===V.kind)&&(V.tier==='all'||namesOn(o).some(d=>tierOf(d)===V.tier))&&(V.show!=='resold'||o.times>1)&&ok(o));
+  /* by date, a card that sold more than once goes by its latest sale, and shows that one */
+  const late=V.sort==='date-desc';
+  if(late)list=list.slice().sort(byLast);
+  $('#onesCount').textContent=loading?'Loading one-of-ones\u2026':list.length?mkN(list.length)+' '+plural(list.length,'one-of-one','one-of-ones')+(whole?' \u00b7 '+moneyShort(list.reduce((a,o)=>a+o.s.price,0))+' combined':' here \u00b7 the full list didn\u2019t load'):all.length?'No one-of-ones match these filters':'The list didn\u2019t load. Reload the page to try again.';
+  const html=loading?SK_CARDS:list.length?list.slice(0,V.limit).map(o=>saleCard(late?o.last:o.s,{one:1,times:o.times,late,line:cardLine(o.d,(late?o.last:o.s).card)})).join(''):(all.length?noMatch('ones'):'');
+  if(html!==V.html){V.html=html;$('#onesGrid').innerHTML=html;}   /* the same cards stay as they are, photos and all */
+  if(!append)refade($('#onesGrid'));
+  $('#onesMore').hidden=loading||list.length<=V.limit;
+}
+function renderOnesView(){
+  if(current!=='ones')return;                /* drawn when it opens */
+  renderOnesList();VAULT.render();renderLive('ones');ONES_PRICES.render();ONES_WHOSE.render();
+}
+function onesSet(v){Object.assign(OV,{limit:24},v);renderOnesList();ONES_PRICES.render();}
+/* to the list, set to what was asked for: 'all' | 'new' | 'resold' | 'k:<type>' | 'who:<character>' */
+function onesTo(go){
+  const at=p=>go.startsWith(p)?go.slice(p.length):'',who=at('who:');
+  onesSet({kind:at('k:')||'all',tier:'all',show:go==='resold'?go:'all',who,q:who?byId[who].name:'',sort:go==='new'?'date-desc':'price-desc'});
+  $('#onesQ').value=OV.q;$('#onesSort').value=OV.sort;
+  toList('#onesAll','#onesAgain',OV.show==='resold');
+}
+function initOnes(){
+  VAULT.init();ONES_PRICES.init();ONES_WHOSE.init();
+  $('#onesKind').addEventListener('change',e=>onesSet({kind:e.target.value}));
+  $('#onesSort').addEventListener('change',e=>onesSet({sort:e.target.value}));
+  onChip($('#onesTier'),v=>onesSet({tier:v}));
+  $('#onesAgain').addEventListener('click',()=>onesSet({show:OV.show==='resold'?'all':'resold'}));
+  $('#onesQ').addEventListener('input',e=>onesSet({who:'',q:e.target.value.trim()}));
+  $('#onesMore').addEventListener('click',()=>{OV.limit+=24;renderOnesList(true);});
+  $('#onesLiveAll').addEventListener('click',()=>{OV.liveAll=!OV.liveAll;renderLive('ones');});
+}
+
+/* ---------- the autographs ---------- */
+function autosStories(all){
+  if(!all.length)return [];
+  const bar=reach(all),S=[];
+  S.push({k:'top',v:money(all[0].s.price),s:all[0].d.name,it:all.slice(0,VT_MAX).map(stCard),go:['all','See all '+mkN(all.length)],
+    text:'Every autograph sold on the Index, from film stars to sketch artists; printed signatures aren\u2019t counted. Together they made '+stB(moneyM(all.reduce((a,o)=>a+o.s.price,0)))+(bar?', and '+stB(mkN(bar[0]))+' of them sold for '+bar[1]+' or more':'')+'.'});
+  if(!wholeSales())return S;
+  const late=all.filter(o=>mkIso(o.s)).sort((a,b)=>dateKey(b.s.date).localeCompare(dateKey(a.s.date))||b.s.price-a.s.price),month=late.filter(o=>mkIso(o.s)>=mkAgo(30)).length;
+  const back=AU.again.map(g=>g[g.length-1]).sort((a,b)=>b.s.price-a.s.price),up=back.filter(o=>o.last.price>o.first.price).length;
+  if(late.length)S.push({k:'new',v:money(late[0].s.price),s:lastName(late[0].d.name)+' \u00b7 '+mkWhen(late[0].s),it:late.slice(0,VT_MAX).map(stCard),go:['new','See them all, newest first'],
+    text:'The latest to sell, newest first.'+(month?' '+stB(mkN(month))+' of the autographs on file sold in the last 30 days.':'')});
+  S.push(mostStory(all,'autograph'));
+  if(back.length)S.push({k:'again',v:mkN(back.length)+' '+plural(back.length,'copy','copies'),s:upSay(back.length,up),it:back.slice(0,VT_MAX).map(stCard),go:['resold',back.length===1?'See it in the list':'See all '+mkN(back.length)],
+    text:'A numbered copy can be followed from one sale to the next. '+(back.length===1?stB('One')+' of these came back: it went from '+stB(money(back[0].first.price))+' to '+stB(money(back[0].last.price))+'.':stB(mkN(back.length))+' of these came back: '+stB(mkN(up))+' sold for more the last time than the first, '+stB(mkN(back.length-up))+' for the same or less.')});
+  return S;
+}
+/* a card's line with its number at the end: which copy it is, when its title says ("11/25"), or how many there are ("/25") */
+const autoLine=(o,s)=>{
+  const n=titlesOf(s).map(t=>autoSerial(t)).find(Boolean),run=n?n[1]:o.run,t=cardLine(o.d,s.card);if(!run)return t;
+  return noRun(t,run)+' \u00b7 '+(run===1?'1/1':(n&&n[0]||'')+'/'+run);
+};
+const autosEarly=()=>early('autos',saleAuto,s=>autoOf(s,[]));
+const INK=makeStage({p:'au',box:'#auVault',view:'autos',tabs:[['top','Biggest sale','Biggest'],['new','Just sold','Latest'],['most','Most autographs','Most'],['again','Sold again','Resold']],
+  read:()=>({wait:loadingSales(),whole:wholeSales()&&allAutos().list.length>0,all:loadingSales()?autosEarly():allAutos().list}),stories:autosStories,go:w=>autosTo(w),
+  head:['sold.','sold.','All signed.','Signed','cards.'],
+  hold:['Every autograph sold on the Index, from film stars to sketch artists; printed signatures aren\u2019t counted.','Together they made $000K.'],
+  aria:st=>({top:'The biggest autograph sales',new:'The latest autographs to sell',most:'The biggest autographs of '+(st.it[0]?st.it[0].o.d.name:''),again:'Autographs that sold more than once'})[st.k],
+  plain:/^(?:Other|Single auto)$/,line:autoLine});
+/* the price chart sorts the sales three ways */
+const AUP={by:'kind'};
+const AU_BY={kind:['Type','a type'],set:['Set','a set'],run:['Print run','a print run']};
+const auName=k=>/^Other/.test(k)?'Everything else':k==='No number listed'?'No number':AUTO_TYPES.includes(k)?k.replace(/ (?:auto|card)$/,''):k;   /* short enough for the chart's first column */
+const auKey=(o,by)=>by==='run'?(AUTO_RUNS.find(r=>o.run>=r[1]&&o.run<=r[2])||AUTO_RUNS[AUTO_RUNS.length-1])[0]:o[by];
+/* rows by key; anything that isn't one kind goes last */
+function auGroups(list,by){
+  const m=new Map();list.forEach(o=>{const k=auKey(o,by);(m.get(k)||m.set(k,[]).get(k)).push(o);});
+  const last=k=>/^Other/.test(k),rows=[...m.entries()].map(([k,l])=>({k,list:l,mid:middle(l.map(o=>o.s.price))}));
+  return by==='run'?AUTO_RUNS.map(r=>rows.find(x=>x.k===r[0])).filter(Boolean):rows.sort((a,b)=>last(a.k)-last(b.k)||b.mid-a.mid||b.list.length-a.list.length);
+}
+const AUTO_PRICES=makePrices({p:'ap',box:'#apSec',view:'autos',unit:'sale',
+  read(){
+    const whole=wholeSales()&&allAutos().list.length>0,by=AUP.by,rows=whole?auGroups(AU.list,by).filter(r=>r.list.length>2):[];
+    chips($('#apBy'),Object.keys(AU_BY).map(k=>[k,AU_BY[k][0]]),by);
+    $('#apKey').firstElementChild.textContent=AU_BY[by][0];
+    $('#apNote').textContent='Each dot is one sale, and the line marks the middle one. For most characters the Index keeps only the ten biggest sales, so these run high. Choose a dot to see the card, or '+AU_BY[by][1]+' to list its cards below.';
+    return {wait:loadingSales(),whole,rows};
+  },
+  name:auName,cur:()=>AUV[AUP.by],pick:k=>k?autosTo(AUP.by+':'+k):autosSet({[AUP.by]:'all'}),
+  line:o=>autoLine(o,o.s),open:o=>{location.hash=saleHref(o.s).slice(1);}});
+const AUTO_WHOSE=makeWhose({list:'#autosBoard',by:'#abBy',view:'autos',opts:[['n','Most sold'],['v','Most money']],unit:'autograph',many:n=>mkN(n)+' sold',
+  read:n=>({whole:wholeSales()&&allAutos().list.length>0,rows:wholeSales()?tally(allAutos().list).sort((a,b)=>n?b.n-a.n||b.v-a.v:b.v-a.v).slice(0,10):[]})});
+function renderAutosList(append){
+  const V=AUV,loading=loadingSales(),whole=wholeSales(),all=loading?[]:allAutos().list,n=l=>whole?' ('+mkN(l)+')':'';
+  const count=by=>{const m=new Map();all.forEach(o=>{const k=auKey(o,by);m.set(k,(m.get(k)||0)+1);});return m;},kinds=count('kind'),sets=count('set'),runs=count('run'),last=k=>/^Other/.test(k);
+  setMenu($('#autosKind'),[['all','All types']].concat(AUTO_TYPES.filter(k=>kinds.has(k)).map(k=>[k,(last(k)?'Everything else':k)+n(kinds.get(k))])),V.kind);
+  setMenu($('#autosSet'),[['all','All sets']].concat([...sets].sort((a,b)=>last(a[0])-last(b[0])||b[1]-a[1]).map(([k,c])=>[k,auName(k)+n(c)])),V.set);
+  setMenu($('#autosRun'),[['all','Any print run']].concat(AUTO_RUNS.filter(r=>runs.has(r[0])).map(r=>[r[0],r[0]+n(runs.get(r[0]))])),V.run);
+  $('#autosSort').value=V.sort;
+  const again=loading?[]:AU.again,re=$('#autosAgain'),resold=V.show==='resold';re.hidden=!again.length&&!resold;re.setAttribute('aria-pressed',String(resold));re.textContent='Sold more than once'+(again.length&&whole?' '+mkN(again.length):'');
+  chips($('#autosTier'),TIERS,V.tier);
+  const ok=V.who?o=>namesOn(o).some(d=>d.id===V.who):finder(V.q);
+  /* a copy that sold more than once shows once there, at its latest sale */
+  let list=(resold?again.map(g=>g[g.length-1]).sort((a,b)=>b.s.price-a.s.price):all).filter(o=>(V.kind==='all'||o.kind===V.kind)&&(V.set==='all'||o.set===V.set)&&(V.run==='all'||auKey(o,'run')===V.run)&&(V.tier==='all'||namesOn(o).some(d=>tierOf(d)===V.tier))&&ok(o));
+  if(V.sort==='date-desc')list=list.slice().sort((a,b)=>dateKey(b.s.date).localeCompare(dateKey(a.s.date))||b.s.price-a.s.price);
+  $('#autosCount').textContent=loading?'Loading autographs\u2026':list.length?mkN(list.length)+' '+(resold?plural(list.length,'numbered copy','numbered copies'):plural(list.length,'autograph','autographs'))+(whole?' \u00b7 '+moneyShort(list.reduce((a,o)=>a+o.s.price,0))+(resold?' at their latest sale':' combined'):' here \u00b7 the full list didn\u2019t load'):all.length?'No autographs match these filters':'The list didn\u2019t load. Reload the page to try again.';
+  const html=loading?SK_CARDS:list.length?list.slice(0,V.limit).map(o=>saleCard(o.s,{au:1,run:o.run,line:autoLine(o,o.s),times:o.times,note:resold?'Sold <b>'+o.times+'\u00d7</b>: first for '+money(o.first.price)+' in '+fmtDate(o.first.date).replace(/ \d+,/,''):''})).join(''):all.length?noMatch('autos'):'';
+  if(html!==V.html){V.html=html;$('#autosGrid').innerHTML=html;}
+  if(!append)refade($('#autosGrid'));
+  $('#autosMore').hidden=loading||list.length<=V.limit;
+}
+function renderAutosView(){
+  if(current!=='autos')return;
+  renderAutosList();INK.render();renderLive('autos');AUTO_PRICES.render();AUTO_WHOSE.render();
+}
+function autosSet(v){Object.assign(AUV,{limit:24},v);renderAutosList();AUTO_PRICES.render();}
+/* to the list, set to what was asked for: 'all' | 'new' | 'resold' | 'who:<character>' | 'kind:', 'set:' or 'run:' and a row of the chart */
+function autosTo(go){
+  const at=p=>go.startsWith(p)?go.slice(p.length):'',who=at('who:');
+  autosSet({kind:at('kind:')||'all',set:at('set:')||'all',run:at('run:')||'all',tier:'all',show:go==='resold'?go:'all',who,q:who?byId[who].name:'',sort:go==='new'?'date-desc':'price-desc'});
+  $('#autosQ').value=AUV.q;
+  toList('#autosAll','#autosAgain',AUV.show==='resold');
+}
+function initAutos(){
+  INK.init();AUTO_PRICES.init();AUTO_WHOSE.init();
+  onChip($('#apBy'),v=>{if(v!==AUP.by){AUP.by=v;AUTO_PRICES.render();}});
+  [['#autosKind','kind'],['#autosSet','set'],['#autosRun','run'],['#autosSort','sort']].forEach(([s,k])=>$(s).addEventListener('change',e=>autosSet({[k]:e.target.value})));
+  onChip($('#autosTier'),v=>autosSet({tier:v}));
+  $('#autosAgain').addEventListener('click',()=>autosSet({show:AUV.show==='resold'?'all':'resold'}));
+  $('#autosQ').addEventListener('input',e=>autosSet({who:'',q:e.target.value.trim()}));
+  $('#autosMore').addEventListener('click',()=>{AUV.limit+=24;renderAutosList(true);});
+  $('#autosLiveAll').addEventListener('click',()=>{AUV.liveAll=!AUV.liveAll;renderLive('autos');});
+}
 
 /* ---------- sales history chart: one dot per verified sale, price over time ---------- */
 function saleTime(s){
@@ -2664,7 +3572,7 @@ function renderDriverBoard(d){
   $('#dEbay').innerHTML=ebayTiles(d,{tag:'board'});
 
   const wait=DATA.live==='loading';
-  const ones=driverColl('ones',d), autos=driverColl('autos',d);
+  const ones=COLL.ones.items(d), autos=COLL.autos.items(d);
   const tiles=[['Top recorded sale',top[0]?money(top[0].price):'—',top[0]?esc([top[0].grade,fmtDate(top[0].date)].filter(Boolean).join(' · ')):wait?'loading…':'no sales on file'],
                ['Sales on file',wait&&!sales.length?'—':String(sales.length),wait?'loading the full archive…':'verified across all sources'],
                ['Latest sale',latest?money(latest.price):'—',latest?esc([latest.grade,fmtDate(latest.date)].filter(Boolean).join(' · ')):wait?'loading…':'no dated sales'],
@@ -2799,7 +3707,7 @@ function refreshLive(before){
       const pl=$('#ldPoll');if(pl)pl.hidden=!inPollWindow(a);
     }
   }
-  renderMarket();renderOvAuctions();
+  renderMarket();renderOvAuctions();renderLive('ones');renderLive('autos');
   if(current==='auctions')renderAuctions();
   if(current==='driver'&&currentDriver)renderDriverBoard(byId[currentDriver]);
 }
@@ -2825,7 +3733,7 @@ function jlCard(it,i){
     esc(d.name+': '+it.title+' — '+(it.auction?'auction, current bid '+money(it.price)+', '+bids:'Buy It Now '+money(it.price))+', listed '+agoText(it.listed_at)+' (opens eBay)')+'">'+
     '<span class="jl-ph">'+(it.img?'<img src="'+esc(it.img)+'" alt="" loading="lazy" decoding="async">':'')+
     '<span class="jl-tag'+(one?'':' auto')+'">'+(one&&auto?'1/1 Auto':one?'1/1':'Auto')+'</span><time class="jl-ago" datetime="'+esc(it.listed_at||'')+'" data-listed="'+esc(it.listed_at||'')+'">'+agoText(it.listed_at)+'</time></span>'+
-    '<span class="jl-b"><span class="jl-d"><i></i><span>'+esc(d.name)+'</span></span><span class="jl-t" title="'+esc(it.title)+'">'+esc(shortCard(d,it.title))+'</span>'+
+    '<span class="jl-b"><span class="jl-d"><i></i><span>'+esc(d.name)+'</span></span><span class="jl-t" title="'+esc(it.title)+'">'+esc(shortCard(d,tidyListing(it.title)))+'</span>'+
     '<span class="jl-p">'+money(it.price)+'</span><span class="jl-m">'+(it.auction?'Auction · '+bids:'Buy It Now')+' · eBay ↗</span></span></a></li>';
 }
 function paintJust(){
@@ -2922,16 +3830,17 @@ function fillLotContext(a,s){
   const d=s.d, ln=lastName(d.name);
   const key=compKey(d,a.title);
   const sold=allDriverSales(d);
-  const comps=key?sold.filter(x=>compKey(x.d,x.card)===key).sort((x,y)=>dateKey(y.date).localeCompare(dateKey(x.date))):[];
+  const comps=key?sold.filter(x=>ckOf(x)===key).sort((x,y)=>dateKey(y.date).localeCompare(dateKey(x.date))):[];
   const others=DATA.auctions.filter(x=>x!==a&&x.driver_id===d.id).sort(byEnd);
   const liveRank=DATA.auctions.filter(x=>x.driver_id===d.id).sort((x,y)=>y.current_bid-x.current_bid).indexOf(a)+1;
   const recent=sold.filter(x=>x.date&&!comps.includes(x)).sort((x,y)=>dateKey(y.date).localeCompare(dateKey(x.date))).slice(0,8);
   const ctx=[];
   if(comps.length){
     const last=comps[0];
-    ctx.push('Last copy sold for <b>'+money(last.price)+'</b>'+(last.grade?' ('+esc(last.grade)+')':'')+(last.date?' on '+esc(fmtDate(last.date)):''));
-    if(comps.length>1){const ps=comps.map(x=>x.price);ctx.push(comps.length+' copies on file, '+money(Math.min(...ps))+' to '+money(Math.max(...ps)));}
-    if(s.price>0&&last.price>0)ctx.push('Current bid is '+Math.round(s.price/last.price*100)+'% of the last sale');
+    ctx.push(lastSold(a.title)+' for <b>'+money(last.price)+'</b>'+(last.grade?' ('+esc(last.grade)+')':'')+(last.date?' on '+esc(fmtDate(last.date)):''));
+    if(comps.length>1){const ps=comps.map(x=>x.price);ctx.push(comps.length+' sales of this card on file, '+money(Math.min(...ps))+' to '+money(Math.max(...ps)));}
+    const pct=last.price>0?Math.round(s.price/last.price*100):0;
+    if(pct>0)ctx.push('Current bid is '+pct+'% of the last sale');
   }else ctx.push('No completed sale of this exact card on file yet');
   if(others.length)ctx.push(liveRank===1?'The top live '+esc(ln)+' lot by current bid':'#'+liveRank+' of '+(others.length+1)+' live '+esc(ln)+' lots by current bid');
   const ul=$('#ldCtx'), rest=$('#ldRest');
@@ -2955,7 +3864,7 @@ function auctionCard(a,o){
     '<div class="sale-b">'+(board?'<p class="sale-t" title="'+esc(a.title)+'">'+esc(shortCard(d,a.title))+'</p>':
     '<a class="sale-d" href="'+boardHref(d.id)+'">'+esc(d.name)+'</a>'+
     '<p class="sale-c" title="'+esc(a.title)+'">'+esc(a.title)+'</p>')+
-    (ls?'<p class="sale-x">Last copy sold <b>'+money(ls.price)+'</b>'+(ls.grade?' \u00b7 '+esc(ls.grade):'')+'</p>':'')+
+    (ls?'<p class="sale-x">'+lastSold(a.title)+' <b>'+money(ls.price)+'</b>'+(ls.grade?' \u00b7 '+esc(ls.grade):'')+'</p>':'')+
     '<div class="sale-f"><span><span class="label" style="display:block">Current bid \u00b7 '+esc(normSource(a.source))+'</span><span class="sale-p">'+bidMoney(a)+'</span></span>'+
     '<span class="sale-m">'+bidsText(a)+'<br><span class="ends">'+endsLabel(a)+'</span></span></div></div></article>';
 }
@@ -2963,7 +3872,7 @@ function auctionCard(a,o){
 function lotLastSale(a){
   const d=byId[a.driver_id], key=d&&compKey(d,a.title);
   if(!key)return null;
-  return allDriverSales(d).filter(x=>(x._ck===undefined?(x._ck=compKey(x.d,x.card)):x._ck)===key).sort((x,y)=>dateKey(y.date).localeCompare(dateKey(x.date)))[0]||null;
+  return allDriverSales(d).filter(x=>ckOf(x)===key).sort((x,y)=>dateKey(y.date).localeCompare(dateKey(x.date)))[0]||null;
 }
 /* a lot still taking bids (a Goldin lot stays in the feed for an hour past its close; extended bidding can move it) */
 const isRunning=a=>{const t=endMs(a);return t===null||t>Date.now();};
@@ -2989,7 +3898,7 @@ function blkPick(all){
 function blkInner(f){
   const d=byId[f.driver_id], c=cardSpec({card:tidyListing(f.title)}), grade=gradeOf(f.title,f.grade), href=f.url?wrapEbay(f.url):'';
   const n=daysUntil(f.ends_on), last=lotLastSale(f);
-  const pct=last&&last.price>0&&Number(f.current_bid)>0?Math.round(Number(f.current_bid)/last.price*100):null;
+  const pct=last&&last.price>0&&Number(f.current_bid)>0?Math.round(Number(f.current_bid)/last.price*100)||null:null;
   return '<a class="media blk-art" href="'+lotHref(f)+'" aria-label="'+esc(d.name+': '+String(f.title||'').trim()+' \u2014 live, current bid '+bidMoney(f))+'">'+
       tileHtml(d,!!f.image_url)+imgHtml(f.image_url)+(grade&&grade!=='Raw'?'<span class="badge">'+esc(grade)+'</span>':'')+'<span class="badge r hot">Live</span></a>'+
     '<div class="blk-info">'+
@@ -2998,7 +3907,7 @@ function blkInner(f){
         :'<p class="blk-when">'+(n<=1?'<span class="ld-live">'+esc(endsShort(f.ends_on))+'</span>':esc(endsShort(f.ends_on)))+'<span>'+esc(fmtDate(f.ends_on))+'</span></p>')+
       '<a class="team-pill" href="'+boardHref(d.id)+'" style="align-self:flex-start"><span class="dot"></span>'+esc(d.name)+' \u00b7 '+esc(d.team)+'</a>'+
       '<h3 class="blk-name"><a href="'+lotHref(f)+'">'+esc(headline(d,c.head))+'</a></h3>'+
-      (last?'<div class="blk-comp"><p>Last copy sold for <b>'+money(last.price)+'</b>'+([last.grade,fmtDate(last.date)].filter(Boolean).length?' <span style="color:var(--muted)">('+esc([last.grade,fmtDate(last.date)].filter(Boolean).join(' \u00b7 '))+')</span>':'')+'</p>'+
+      (last?'<div class="blk-comp"><p>'+lastSold(f.title)+' for <b>'+money(last.price)+'</b>'+([last.grade,fmtDate(last.date)].filter(Boolean).length?' <span style="color:var(--muted)">('+esc([last.grade,fmtDate(last.date)].filter(Boolean).join(' \u00b7 '))+')</span>':'')+'</p>'+
         (pct!=null?'<div class="meter" role="img" aria-label="Current bid is '+pct+'% of the last sale"><i style="width:'+Math.min(100,Math.max(2,pct))+'%"></i></div><p class="label" style="margin:0">'+(pct<100?'Bid at '+pct+'% of the last sale':pct===100?'Bid matches the last sale':(pct-100)+'% above the last sale')+'</p>':'')+'</div>':'')+
       '<div class="blk-bid"><span class="label" style="width:100%">Current bid</span><span class="blk-p">'+bidMoney(f)+'</span><span class="blk-n">'+bidsText(f)+'</span></div>'+
       '<div class="btn-row"><a class="btn" href="'+lotHref(f)+'">View lot &rarr;</a>'+
@@ -3221,8 +4130,8 @@ function wireControls(){
     const b=e.target.closest('[data-reset]');
     if(!b)return;
     if(b.dataset.reset==='sales'){SV.source='all';SV.tier='all';SV.q='';SV.limit=24;$('#salesQ').value='';renderSales();const c=$('#salesSource .chip');if(c)c.focus();}
-    else if(b.dataset.reset==='ones'){OV.kind='all';OV.tier='all';OV.q='';OV.limit=24;$('#onesQ').value='';renderOnesView();const c=$('#onesKinds .chip');if(c)c.focus();}
-    else if(b.dataset.reset==='autos'){AUV.kind='all';AUV.tier='all';AUV.q='';AUV.show='all';AUV.limit=24;$('#autosQ').value='';$('#autosShow').value='all';renderAutosView();const c=$('#autosKinds .chip');if(c)c.focus();}
+    else if(b.dataset.reset==='ones'){$('#onesQ').value='';onesSet({kind:'all',tier:'all',q:'',who:'',show:'all'});$('#onesQ').focus();}
+    else if(b.dataset.reset==='autos'){$('#autosQ').value='';autosSet({kind:'all',set:'all',run:'all',tier:'all',q:'',who:'',show:'all'});$('#autosQ').focus();}
     else if(b.dataset.reset==='auctions'){AV.driver='all';AV.source='all';AV.limit=48;renderAuctions();}
     else if(b.dataset.reset==='drivers'){DV.tier='all';DV.q='';$('#drvQ').value='';renderDrivers();const c=$('#drvTier .chip');if(c)c.focus();}
   });
@@ -3251,17 +4160,7 @@ function wireControls(){
     if(ak){AUTOS.kind=ak.dataset.v;AUTOS.all=false;renderAutos(byId[AUTOS.driver]);return;}
     if(e.target.closest('[data-autos-all]')){AUTOS.all=true;renderAutos(byId[AUTOS.driver]);}
   });
-  onChip($('#onesKinds'),v=>{OV.kind=v;OV.limit=24;renderOnesView();});
-  onChip($('#onesTier'),v=>{OV.tier=v;OV.limit=24;renderOnesView();});
-  $('#onesSort').addEventListener('change',e=>{OV.sort=e.target.value;OV.limit=24;renderOnesView();});
-  $('#onesQ').addEventListener('input',e=>{OV.q=e.target.value.trim();OV.limit=24;renderOnesView();});
-  $('#onesMore').addEventListener('click',()=>{OV.limit+=24;renderOnesView(true);});
-  onChip($('#autosKinds'),v=>{AUV.kind=v;AUV.limit=24;renderAutosView();});
-  onChip($('#autosTier'),v=>{AUV.tier=v;AUV.limit=24;renderAutosView();});
-  $('#autosSort').addEventListener('change',e=>{AUV.sort=e.target.value;AUV.limit=24;renderAutosView();});
-  $('#autosShow').addEventListener('change',e=>{AUV.show=e.target.value;AUV.limit=24;renderAutosView();});
-  $('#autosQ').addEventListener('input',e=>{AUV.q=e.target.value.trim();AUV.limit=24;renderAutosView();});
-  $('#autosMore').addEventListener('click',()=>{AUV.limit+=24;renderAutosView(true);});
+  initOnes();initAutos();
   onChip($('#dChartRange'),v=>{if(!CHART.driver)return;CHART.picked={id:CHART.driver.id,range:v};renderSalesChart(CHART.driver);});
   document.addEventListener('click',e=>{const a=e.target.closest('[data-tier-go]');if(a){DV.tier=a.dataset.tierGo;renderDrivers();}});
   document.addEventListener('click',e=>{
@@ -3418,6 +4317,7 @@ function applyRoute(v,drv,first,sid){
   if(v==='sale')renderSaleDetail(sid);
   if(v==='lot')renderLotDetail(sid);
   $$('[data-view]').forEach(s=>{s.hidden=s.dataset.view!==v;});
+  renderOnesView();renderAutosView();
   if(v==='overview'&&blkAt){blkGo(blkNow(),true);blkMark();}
   $$('[data-nav]').forEach(a=>{if(a.dataset.nav===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   if(DETAIL[v]){
@@ -3458,7 +4358,7 @@ function initFoil(){
   };
   document.addEventListener('pointermove',e=>{
     if(!ok.matches||e.pointerType!=='mouse')return;
-    const m=e.target.closest?e.target.closest('a.media,.sd-art'):null;
+    const m=e.target.closest?e.target.closest('a.media,.sd-art,.vt-card.on'):null;
     if(m!==target){if(target)clear(target);target=m;}
     if(!m)return;
     px=e.clientX;py=e.clientY;
@@ -3470,7 +4370,7 @@ function initMorph(){
   document.addEventListener('click',e=>{
     const a=e.target.closest?e.target.closest('a[href^="#"]'):null;
     if(!a)return;
-    if(a.matches('a.media[href^="#sale/"],a.media[href^="#lot/"],a.mk-art')){pendingArt=a.querySelector('img');return;}
+    if(a.matches('a.media[href^="#sale/"],a.media[href^="#lot/"],a.mk-art,a.vt-card.on')){pendingArt=a.querySelector('img');return;}
     const id=decodeURIComponent(a.getAttribute('href').slice(1)).toLowerCase();
     if(!byId[id])return;
     pendingMorph=a.matches('.sale-d')?a:a.querySelector('b');
@@ -3504,23 +4404,21 @@ async function loadBlogStrip(){
   sec.hidden=false;
 }
 initSearch();initTheme();initSignup();initMarket();wireControls();initFoil();initMorph();initBlk();initSalesChart();initPrint();loadJust(true);loadBlogStrip();
-renderRace();renderCalendar();renderReleases();renderDrivers();renderChecklists();renderOnesView();renderAutosView();
+renderRace();renderCalendar();renderReleases();renderDrivers();renderChecklists();
 
 (async()=>{
-  /* Pop's own sales table: the shared driver_top10 view also carries F1 rows (mergeTop10 drops
+  /* Pop's own sales table: the shared driver_top10 view also carries F1 rows (buildSales drops
      anything that isn't a Pop character), so it's only the fallback */
   /* plus the sold prices for the characters added from the set checklists: a static file the build writes
      (tools/fetch_sales.py -> tools/build_data.js), same row shape as pop_sales */
   const [all,extra]=await Promise.all([
     sbAll('/rest/v1/pop_sales?status=eq.approved&driver_id=not.is.null&price_usd=not.is.null&select=driver_id,title,grade,price_usd,sale_date,source,url,image_url&order=price_usd.desc'),
     D.extraSales?fetch(D.extraSales).then(r=>r.ok?r.json():null).catch(()=>null):Promise.resolve(null)]);
-  ARCHIVE_FULL=Array.isArray(all);
-  const top=ARCHIVE_FULL?all:await sbGet('/rest/v1/driver_top10?select=*');
-  const rows=(Array.isArray(top)?top:[]).concat(Array.isArray(extra)?extra:[]);
-  rows.forEach(r=>{if(r)r.image_url=okImg(r.image_url);});
-  mergeTop10(rows);
+  const got=Array.isArray(all);
+  ARCHIVE_FULL=got&&!all.part;
+  const top=got?all:await sbGet('/rest/v1/driver_top10?select=*');
   DATA.live=top?'live':'curated';
-  buildSales();
+  buildSales((Array.isArray(top)?top:[]).concat(Array.isArray(extra)?extra:[]));
   renderAll();
   if(currentDriver)renderDriverBoard(byId[currentDriver]);
   if(current==='sale')renderSaleDetail(currentSale);
@@ -3531,7 +4429,7 @@ renderRace();renderCalendar();renderReleases();renderDrivers();renderChecklists(
   const j=await loadLive();
   DATA.auctions=j?keepLive(j.lots):[];
   DATA.auctLoad=j?'ok':'failed';
-  renderMarket();renderOvAuctions();renderAuctions();
+  renderMarket();renderOvAuctions();renderAuctions();renderLive('ones');renderLive('autos');
   if(currentDriver)renderDriverBoard(byId[currentDriver]);
   if(current==='lot')renderLotDetail(currentSale);
   if(current==='sale')renderSaleDetail(currentSale);

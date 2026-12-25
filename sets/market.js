@@ -54,19 +54,33 @@
     return s;
   };
 
-  /* the homepage's "same sale" test (mergeTop10): same character, and the same listing URL, or the
-     same price with the same title or a sale date within two days (a year-only date: the same year) */
-  function sameDay(a, b) {
-    a = String(a || ''); b = String(b || '');
-    if (/^\d{4}$/.test(a) || /^\d{4}$/.test(b)) return a.slice(0, 4) === b.slice(0, 4);
-    const x = Date.parse(a.slice(0, 10) + 'T00:00:00Z'), y = Date.parse(b.slice(0, 10) + 'T00:00:00Z');
-    return !isNaN(x) && !isNaN(y) && Math.abs(x - y) <= 2 * 864e5;
+  /* the homepage's "same sale" test (sameSale in index.html), kept the same here. A sale's own link tells it apart: two
+     copies of a card can go for the same price on the same day. A record entered by hand often has no link, is dated a day
+     early or carries only a year, so those are matched by price and day, unless the year, print run, card number or copy
+     number says they are different cards. */
+  const linkKey = u => String(u || '').split(/[?#]/)[0].replace(/\/+$/, '').toLowerCase();
+  const dateKey = d => { d = String(d || ''); return /^\d{4}-\d{2}-\d{2}/.test(d) ? d.slice(0, 10) : /^\d{4}$/.test(d) ? d + '-00-00' : '0000'; };
+  const daysApart = (a, b) => /^\d{4}$/.test(a) || /^\d{4}$/.test(b) ? (String(a).slice(0, 4) === String(b).slice(0, 4) ? 0 : 366)
+    : Math.abs(Date.parse(dateKey(a)) - Date.parse(dateKey(b))) / 864e5;   /* a bare year fits any day in it; NaN without a date */
+  function marks(title) {                      /* what a title says about which card it is: cardSpec in index.html */
+    const t = normT(title), head = t.split(/\s+-\s+(?=(?:PSA|BGS|SGC|CGC|TAG|HGA|CSG|Topps Encased|Pop\b))/i)[0].trim();
+    const n = head.match(/\(#?(\d{1,4})\s*\/\s*(\d{1,4})\)/) || head.match(/(?:^|\s)#?(\d{1,4})\/(\d{1,4})(?=\s|$|\))/);
+    return {
+      year: (t.match(/^(?:19|20)\d{2}\b/) || [''])[0],
+      num: ((head.match(/#([A-Za-z0-9]+(?:-[A-Za-z0-9]+)*)(?![\/\d])/) || ['', ''])[1]).toUpperCase(),
+      run: n ? +n[2] : 0,
+      copy: n ? +n[1] + '/' + +n[2] : ''
+    };
   }
   function sameSale(a, b) {
     if (a.d !== b.d) return false;
-    if (a.u && b.u && a.u === b.u) return true;
-    return Math.round(a.p) === Math.round(b.p) &&
-      (normT(a.t).toLowerCase() === normT(b.t).toLowerCase() || (!!a.dt && !!b.dt && sameDay(a.dt, b.dt)));
+    const x = linkKey(a.u), y = linkKey(b.u), equal = Math.round(a.p) === Math.round(b.p), days = daysApart(a.dt, b.dt);
+    if (x && x === y) return equal || !(days > 7);     /* at another price on another day, the link was copied from the other sale */
+    if (!equal || x && y && !(Math.min(x.length, y.length) > 40 && (x.startsWith(y) || y.startsWith(x)))) return false;   /* a link cut short is still that link */
+    const A = marks(a.t), B = marks(b.t), no = (p, q) => p && q && p !== q;
+    if (no(A.year, B.year) || no(A.run, B.run) || no(A.copy, B.copy) || A.num && B.num && !A.num.startsWith(B.num) && !B.num.startsWith(A.num)) return false;   /* older titles stop mid-word, so "#1" can be the start of "#11" */
+    if (isNaN(days)) return normT(a.t).toLowerCase() === normT(b.t).toLowerCase();
+    return days <= (A.copy && B.copy ? 7 : 2);
   }
   /* one entry per sale, the higher price kept (a record without a link or photo borrows its twin's),
      highest first */

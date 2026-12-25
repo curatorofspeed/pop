@@ -56,22 +56,18 @@ async function approvedSales(D) {
   return rows.filter(r => chars.has(r.driver_id)).map(T.fromRow);
 }
 
-/* a hand-entered record and its database twin are one sale on the homepage (mergeTop10): the record
-   keeps its wording, takes the twin's price (and date, link, photo) when the twin's is higher, and
-   borrows the twin's link and photo when it has none — its sale page is then keyed by that link. The
-   twin may not name the set ("HUGH JACKMAN RYAN REYNOLDS 2025 TOPPS CHROME DEADPOOL…"), so this looks
-   at every database sale of the character, not just the set's. */
+/* a hand-entered record and its database row are one sale on the homepage (mergeSales in index.html): the record keeps its
+   wording, the row brings its date and link, a photo where the record has none, and the higher price counts; a row meets one
+   record at most. The row may not name the set ("HUGH JACKMAN RYAN REYNOLDS 2025 TOPPS CHROME DEADPOOL…"), so this looks at
+   every database sale of the character, not just the set's. */
 function withTwins(cur, db) {
   const byChar = {};
   db.forEach(r => (byChar[r.d] || (byChar[r.d] = [])).push(r));
   return cur.map(c => {
-    const twin = (byChar[c.d] || []).filter(r => T.sameSale(r, c)).sort((a, b) => b.p - a.p)[0];
-    if (!twin) return c;
-    const m = Object.assign({}, c);
-    if (twin.p > m.p) { m.p = twin.p; if (twin.dt) m.dt = twin.dt; if (twin.u) m.u = twin.u; if (twin.img) m.img = twin.img; }
-    if (!m.u && twin.u) m.u = twin.u;
-    if (!m.img && twin.img) m.img = twin.img;
-    return m;
+    const list = byChar[c.d] || [], i = list.findIndex(r => T.sameSale(c, r));
+    if (i < 0) return c;
+    const r = list.splice(i, 1)[0];
+    return Object.assign({}, c, { p: Math.max(c.p, r.p), dt: r.dt || c.dt, u: r.u || c.u, img: c.img || r.img });
   });
 }
 

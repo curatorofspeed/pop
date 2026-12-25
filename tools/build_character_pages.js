@@ -7,7 +7,7 @@
 
    Each page is rebuilt from: the character (index-data.js), its sales for the photo rail and Top values
    (the homepage's own sale list — api/_issue.js siteSales, the newsletter's copy of index.html's
-   mergeTop10 + buildSales — so every sale links to a sale page that exists), the original pages' own
+   savedFrom + mergeSales — so every sale links to a sale page that exists), the original pages' own
    sections (tools/data/checklist-hand.json) and the set sections tools/build_sets.js put in last time
    (kept until build_sets.js replaces them). */
 const fs = require('fs');

@@ -72,6 +72,9 @@ const saleLine = s => ({ character: nameOf(s.d), card: tidyCard(s.short), grade:
 const saleCard = s => ({ title: tidyCard(s.short), character: nameOf(s.d), price: money(s.price), note: [s.grade, fmtDate(s.date), s.source].filter(Boolean).join(' · '),
   img: /^https:\/\//.test(s.img || '') ? s.img : '', href: SITE + '/#sale/' + s.id, label: 'Sold' });
 
+// a one-of-one has no other copies: its earlier sale was this very card
+const sameCard = s => S.saleOne(s) ? { note: 'a one-of-one, so this very card, not another copy' } : {};
+
 async function saleFacts(s, issue) {
   const last = issue.lastCopy(s);
   const rec = (issue.allRecords || []).find(r => r.s === s);
@@ -89,7 +92,7 @@ async function saleFacts(s, issue) {
         +row.price_original < 86.36 && Math.round(+row.price_usd) === Math.round(+row.price_original + 19) ? '$19 minimum' : bp + '%'} buyer's premium` } : {}) },
     franchise: s.d.team || undefined,
     newRecordForCharacter: rec ? { previousBestOnFile: money(rec.prev), above: '+' + rec.pct + '%' } : 'no',
-    lastCopyOfThisCard: last ? { price: money(last.price), date: fmtDate(last.date), grade: last.grade || 'Raw', change: change(s.price, last.price) } : 'none on file',
+    lastCopyOfThisCard: last ? { price: money(last.price), date: fmtDate(last.date), grade: last.grade || 'Raw', change: change(s.price, last.price), ...sameCard(s) } : 'none on file',
     rankAmongCharacterSalesOnFile: rank > 0 && rank <= 15 ? ordinal(rank) + ' highest' : undefined,
     characterTopSalesOnFile: tops.slice(0, 5).map(t => ({ card: tidyCard(t.short), price: money(t.price), date: anyDate(t.date) })),
   };
@@ -109,7 +112,7 @@ function roundupFacts(issue, now) {
     period: { from: fmtDate(issue.since), to: fmtDate(isoDay(now.getTime())) },
     salesTracked: issue.totals.sales,
     totalVolume: money(issue.totals.volume),
-    topSale: { ...saleLine(issue.lead), lastCopyOfThisCard: L ? { price: money(L.price), date: fmtDate(L.date), grade: L.grade || 'Raw', change: change(issue.lead.price, L.price) } : 'none on file' },
+    topSale: { ...saleLine(issue.lead), lastCopyOfThisCard: L ? { price: money(L.price), date: fmtDate(L.date), grade: L.grade || 'Raw', change: change(issue.lead.price, L.price), ...sameCard(issue.lead) } : 'none on file' },
     nextBiggestSales: issue.topSales.map(saleLine),
     newCharacterRecords: (issue.allRecords || []).filter(r => r.s !== issue.lead).slice(0, 6)
       .map(r => ({ character: nameOf(r.s.d), card: tidyCard(r.s.short), price: money(r.s.price), previousBestOnFile: money(r.prev), above: '+' + r.pct + '%' })),

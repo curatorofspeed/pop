@@ -9,32 +9,17 @@
 //  auctions and Buy It Now, refreshed at most every 15 minutes.
 //
 //  Each listing goes through api/_match.js (the matcher every sale on the Index went through), and what
-//  counts as a 1/1 or an autograph is the homepage's own test (isOne / isAuto in index.html), repeated
-//  here so the rail and the 1/1s and Autographs pages agree. Sketch cards with no card maker and no year
-//  in the title (fan-made "original sketch cards" from art studios) aren't official cards and stay off.
+//  counts as a 1/1 or an autograph is the homepage's own test (isOne / isAuto, from api/_site.js), so
+//  the rail and the 1/1s and Autographs pages agree. Fan-made "original sketch cards" from art studios
+//  (fanMade) aren't official cards and stay off.
 //  The newest 30 of each kind are kept.
 // =============================================================================
 
 const { classify } = require('./_match');
+const { isOne, isAuto, fanMade } = require('./_site');
 
 const FEED = 'https://www.f1cardindex.com/api/ebay-pop?key=new';
 const PER_KIND = 30;
-
-// ---- index.html: cardSpec() print run, isOne(), isAuto() ----
-const LOT = /\bpair\s*\(\s*\d+\s*\)|\blot of\b/i;
-function printRun(t) {
-  const head = t.split(/\s+-\s+(?=(?:PSA|BGS|SGC|CGC|TAG|HGA|CSG|Topps Encased|Pop\b))/i)[0].trim();
-  const ser = head.match(/\(#?(\d{1,4})\s*\/\s*(\d{1,4})\)/) || head.match(/(?:^|\s)#?(\d{1,4})\/(\d{1,4})(?=\s|$|\))/);
-  return ser ? +ser[2] : 0;
-}
-const isOne = t => !LOT.test(t) && (printRun(t) === 1 || /superfractor|padparadscha|printing plate/i.test(t));
-const AUTO_RE = /\b(?:auto|autos|autograph|autographs|autographed|signed|signature|signatures)\b/i;
-const NOT_AUTO_RE = /\bautos of\b|\bunsigned\b|\bnon[- ]?auto\b|\bno auto\b|\bfacsimile\b/i;
-const MEMO_RE = /\b(?:hat|cap|visor|helmet|race suit|fire ?suit|shirt|t-shirt|polo|jacket|photo|photograph|poster|canvas|flag|pass|lanyard|ticket|programme|program|die-?cast|scale model|shoe|boot|banner|mug)\b/i;
-const CARD_SIG = /\b(?:topps|panini|futera|leaf|upper deck|bowman|donruss|prizm|fleer|artbox|rittenhouse|kakawow|lorcana|cards?|rookie|rc|refractor|fractor|parallel|sapphire|chrome|finest|metal)\b/i;
-const isAuto = t => AUTO_RE.test(t) && !NOT_AUTO_RE.test(t) && !LOT.test(t) && !(MEMO_RE.test(t) && !CARD_SIG.test(t));
-const MAKER = /\b(?:(?:19|20)\d{2}|topps|upper deck|ud|fleer|skybox|panini|rittenhouse|kakawow|artbox|leaf|impel|cryptozoic|ravensburger|lorcana)\b/i;
-const fanMade = t => /\bsketch/i.test(t) && !MAKER.test(t);
 
 async function justListed() {
   let j = null;
