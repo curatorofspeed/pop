@@ -4337,7 +4337,8 @@ function applyRoute(v,drv,first,sid){
     /* coming back from a detail page lands where the visitor left the list, focus on the card they opened */
     const y=DETAIL[prev]?scrollMem[routeKey(v,drv,sid)]:0;
     window.scrollTo(0,y||0);
-    const opened=DETAIL[prev]&&prevSale&&$('[data-view="'+v+'"] a[href="#'+prev+'/'+prevSale+'"]');
+    const links=DETAIL[prev]&&prevSale?$$('[data-view="'+v+'"] a[href="#'+prev+'/'+prevSale+'"]').filter(a=>a.tabIndex>-1):[];
+    const opened=links.find(a=>{const r=a.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight;})||links[0];   /* a sale can be on a stage and in a list */
     const h1=$('[data-view="'+v+'"] h1');
     if(opened)opened.focus({preventScroll:true});else if(h1)h1.focus({preventScroll:true});
   }
