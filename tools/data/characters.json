@@ -5,7 +5,7 @@
   "abbr": "ALA",
   "team": "Disney",
   "tier": "disney",
-  "color": "#343eb2",
+  "color": "#7a4fb8",
   "checklist": "aladdin-card-checklist"
  },
  {
@@ -14,7 +14,7 @@
   "abbr": "ALI",
   "team": "Disney",
   "tier": "disney",
-  "color": "#77b234",
+  "color": "#4a9fe0",
   "checklist": "alice-card-checklist"
  },
  {
@@ -23,7 +23,7 @@
   "abbr": "ARI",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b23457",
+  "color": "#1fa58f",
   "checklist": "ariel-card-checklist"
  },
  {
@@ -32,7 +32,7 @@
   "abbr": "BAL",
   "team": "Disney",
   "tier": "disney",
-  "color": "#34b24f",
+  "color": "#6f8fae",
   "checklist": "baloo-card-checklist"
  },
  {
@@ -41,7 +41,7 @@
   "abbr": "BAM",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b2347d",
+  "color": "#b5763a",
   "checklist": "bambi-card-checklist"
  },
  {
@@ -50,7 +50,7 @@
   "abbr": "BAY",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b24934",
+  "color": "#c93a3a",
   "checklist": "baymax-card-checklist"
  },
  {
@@ -59,7 +59,7 @@
   "abbr": "BEA",
   "team": "Disney",
   "tier": "disney",
-  "color": "#34b253",
+  "color": "#3f5fb8",
   "checklist": "beast-disney-card-checklist"
  },
  {
@@ -68,7 +68,7 @@
   "abbr": "BEL",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b27b34",
+  "color": "#e3b02c",
   "checklist": "belle-card-checklist"
  },
  {
@@ -77,7 +77,7 @@
   "abbr": "BCL",
   "team": "Disney",
   "tier": "disney",
-  "color": "#3492b2",
+  "color": "#d99a3a",
   "checklist": "benjamin-clawhauser-card-checklist"
  },
  {
@@ -86,7 +86,7 @@
   "abbr": "CHO",
   "team": "Disney",
   "tier": "disney",
-  "color": "#3479b2",
+  "color": "#c0283a",
   "checklist": "captain-hook-card-checklist"
  },
  {
@@ -95,7 +95,7 @@
   "abbr": "CCA",
   "team": "Disney",
   "tier": "disney",
-  "color": "#4f34b2",
+  "color": "#d2458f",
   "checklist": "cheshire-cat-card-checklist"
  },
  {
@@ -104,7 +104,7 @@
   "abbr": "CIN",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b26034",
+  "color": "#63aee6",
   "checklist": "cinderella-card-checklist"
  },
  {
@@ -113,7 +113,7 @@
   "abbr": "DDU",
   "team": "Disney",
   "tier": "disney",
-  "color": "#36b234",
+  "color": "#a862c8",
   "checklist": "daisy-duck-card-checklist"
  },
  {
@@ -122,7 +122,7 @@
   "abbr": "DDU",
   "team": "Disney",
   "tier": "disney",
-  "color": "#6c34b2",
+  "color": "#2f86d8",
   "checklist": "donald-duck-card-checklist"
  },
  {
@@ -131,7 +131,7 @@
   "abbr": "DUM",
   "team": "Disney",
   "tier": "disney",
-  "color": "#3442b2",
+  "color": "#8a97b5",
   "checklist": "dumbo-card-checklist"
  },
  {
@@ -140,7 +140,7 @@
   "abbr": "EEY",
   "team": "Disney",
   "tier": "disney",
-  "color": "#34b257",
+  "color": "#6a7fb0",
   "checklist": "eeyore-card-checklist"
  },
  {
@@ -149,7 +149,7 @@
   "abbr": "FLA",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b23455",
+  "color": "#a08a5a",
   "checklist": "flash-card-checklist"
  },
  {
@@ -158,7 +158,7 @@
   "abbr": "GOO",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b234a5",
+  "color": "#e58a1f",
   "checklist": "goofy-card-checklist"
  },
  {
@@ -167,7 +167,7 @@
   "abbr": "HHA",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b23490",
+  "color": "#6a50c0",
   "checklist": "hiro-hamada-card-checklist"
  },
  {
@@ -176,7 +176,7 @@
   "abbr": "JCR",
   "team": "Disney",
   "tier": "disney",
-  "color": "#5334b2",
+  "color": "#3f9a5a",
   "checklist": "jiminy-cricket-card-checklist"
  },
  {
@@ -185,7 +185,7 @@
   "abbr": "JHO",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b27f34",
+  "color": "#7f8fc4",
   "checklist": "judy-hopps-card-checklist"
  },
  {
@@ -194,7 +194,7 @@
   "abbr": "LAD",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b27b34",
+  "color": "#c08a5a",
   "checklist": "lady-card-checklist"
  },
  {
@@ -203,7 +203,7 @@
   "abbr": "LTR",
   "team": "Disney",
   "tier": "disney",
-  "color": "#344fb2",
+  "color": "#8a3f5f",
   "checklist": "lady-tremaine-card-checklist"
  },
  {
@@ -212,7 +212,7 @@
   "abbr": "LSH",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b29d34",
+  "color": "#b03a2f",
   "checklist": "li-shang-card-checklist"
  },
  {
@@ -221,7 +221,7 @@
   "abbr": "MMO",
   "team": "Disney",
   "tier": "disney",
-  "color": "#6034b2",
+  "color": "#e84a8a",
   "checklist": "minnie-mouse-card-checklist"
  },
  {
@@ -230,7 +230,7 @@
   "abbr": "MOA",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b28c34",
+  "color": "#e0663a",
   "checklist": "moana-card-checklist"
  },
  {
@@ -239,7 +239,7 @@
   "abbr": "MOW",
   "team": "Disney",
   "tier": "disney",
-  "color": "#6434b2",
+  "color": "#c8502f",
   "checklist": "mowgli-card-checklist"
  },
  {
@@ -248,7 +248,7 @@
   "abbr": "MUF",
   "team": "Disney",
   "tier": "disney",
-  "color": "#34a7b2",
+  "color": "#d08a2c",
   "checklist": "mufasa-card-checklist"
  },
  {
@@ -257,7 +257,7 @@
   "abbr": "NWI",
   "team": "Disney",
   "tier": "disney",
-  "color": "#6234b2",
+  "color": "#d8702a",
   "checklist": "nick-wilde-card-checklist"
  },
  {
@@ -266,7 +266,7 @@
   "abbr": "OLA",
   "team": "Disney",
   "tier": "disney",
-  "color": "#34b26a",
+  "color": "#5fb0e0",
   "checklist": "olaf-card-checklist"
  },
  {
@@ -275,7 +275,7 @@
   "abbr": "PPA",
   "team": "Disney",
   "tier": "disney",
-  "color": "#3486b2",
+  "color": "#4fa33a",
   "checklist": "peter-pan-card-checklist"
  },
  {
@@ -284,7 +284,7 @@
   "abbr": "PIG",
   "team": "Disney",
   "tier": "disney",
-  "color": "#4f34b2",
+  "color": "#e87fa8",
   "checklist": "piglet-card-checklist"
  },
  {
@@ -293,7 +293,7 @@
   "abbr": "PIN",
   "team": "Disney",
   "tier": "disney",
-  "color": "#7fb234",
+  "color": "#dfa32a",
   "checklist": "pinocchio-card-checklist"
  },
  {
@@ -302,7 +302,7 @@
   "abbr": "PLU",
   "team": "Disney",
   "tier": "disney",
-  "color": "#a134b2",
+  "color": "#e0a02c",
   "checklist": "pluto-card-checklist"
  },
  {
@@ -311,7 +311,7 @@
   "abbr": "POC",
   "team": "Disney",
   "tier": "disney",
-  "color": "#34b25e",
+  "color": "#2f9fa5",
   "checklist": "pocahontas-card-checklist"
  },
  {
@@ -320,7 +320,7 @@
   "abbr": "PCH",
   "team": "Disney",
   "tier": "disney",
-  "color": "#4934b2",
+  "color": "#b8913f",
   "checklist": "prince-charming-card-checklist"
  },
  {
@@ -329,7 +329,7 @@
   "abbr": "PPH",
   "team": "Disney",
   "tier": "disney",
-  "color": "#97b234",
+  "color": "#b0332f",
   "checklist": "prince-phillip-card-checklist"
  },
  {
@@ -338,7 +338,7 @@
   "abbr": "PUM",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b2ae34",
+  "color": "#a8543a",
   "checklist": "pumbaa-card-checklist"
  },
  {
@@ -347,7 +347,7 @@
   "abbr": "RAP",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b28634",
+  "color": "#a26bd0",
   "checklist": "rapunzel-card-checklist"
  },
  {
@@ -356,7 +356,7 @@
   "abbr": "RAY",
   "team": "Disney",
   "tier": "disney",
-  "color": "#34b242",
+  "color": "#2f9a8f",
   "checklist": "raya-card-checklist"
  },
  {
@@ -365,7 +365,7 @@
   "abbr": "SIM",
   "team": "Disney",
   "tier": "disney",
-  "color": "#345ab2",
+  "color": "#e09a2c",
   "checklist": "simba-card-checklist"
  },
  {
@@ -374,7 +374,7 @@
   "abbr": "SIS",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b23434",
+  "color": "#4fb5d8",
   "checklist": "sisu-card-checklist"
  },
  {
@@ -383,7 +383,7 @@
   "abbr": "SVE",
   "team": "Disney",
   "tier": "disney",
-  "color": "#34b2a1",
+  "color": "#9a6f4a",
   "checklist": "sven-card-checklist"
  },
  {
@@ -392,7 +392,7 @@
   "abbr": "WRA",
   "team": "Disney",
   "tier": "disney",
-  "color": "#44b234",
+  "color": "#c8404a",
   "checklist": "the-white-rabbit-card-checklist"
  },
  {
@@ -401,7 +401,7 @@
   "abbr": "TIG",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b24934",
+  "color": "#ef7f1f",
   "checklist": "tigger-card-checklist"
  },
  {
@@ -410,7 +410,7 @@
   "abbr": "TIM",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b28634",
+  "color": "#c99550",
   "checklist": "timon-card-checklist"
  },
  {
@@ -419,7 +419,7 @@
   "abbr": "TBE",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b23490",
+  "color": "#5fae3a",
   "checklist": "tinker-bell-card-checklist"
  },
  {
@@ -428,7 +428,7 @@
   "abbr": "TRA",
   "team": "Disney",
   "tier": "disney",
-  "color": "#4034b2",
+  "color": "#8f9298",
   "checklist": "tramp-card-checklist"
  },
  {
@@ -437,7 +437,7 @@
   "abbr": "URS",
   "team": "Disney",
   "tier": "disney",
-  "color": "#34b27f",
+  "color": "#7a3fa8",
   "checklist": "ursula-card-checklist"
  },
  {
@@ -446,7 +446,7 @@
   "abbr": "WPO",
   "team": "Disney",
   "tier": "disney",
-  "color": "#75b234",
+  "color": "#e8a91c",
   "checklist": "winnie-the-pooh-card-checklist"
  },
  {
@@ -455,7 +455,7 @@
   "abbr": "WRA",
   "team": "Disney",
   "tier": "disney",
-  "color": "#b2344f",
+  "color": "#c4542f",
   "checklist": "wreck-it-ralph-card-checklist"
  },
  {
@@ -464,7 +464,7 @@
   "abbr": "AWA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#51b234",
+  "color": "#e0a420",
   "checklist": "adam-warlock-card-checklist"
  },
  {
@@ -473,7 +473,7 @@
   "abbr": "AHA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#3468b2",
+  "color": "#8a3fc0",
   "checklist": "agatha-harkness-card-checklist"
  },
  {
@@ -482,7 +482,7 @@
   "abbr": "ACH",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b28a",
+  "color": "#3a66d8",
   "checklist": "america-chavez-card-checklist"
  },
  {
@@ -491,7 +491,7 @@
   "abbr": "AMA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b25e",
+  "color": "#c8302c",
   "checklist": "ant-man-card-checklist"
  },
  {
@@ -500,7 +500,7 @@
   "abbr": "BZE",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#4b34b2",
+  "color": "#7a4fb8",
   "checklist": "baron-zemo-card-checklist"
  },
  {
@@ -509,7 +509,7 @@
   "abbr": "BEA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b253",
+  "color": "#3a6fd0",
   "checklist": "beast-marvel-card-checklist"
  },
  {
@@ -518,7 +518,7 @@
   "abbr": "BBO",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b2349d",
+  "color": "#4a5fa8",
   "checklist": "black-bolt-card-checklist"
  },
  {
@@ -527,7 +527,7 @@
   "abbr": "BCA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b2349f",
+  "color": "#a8b4c4",
   "checklist": "black-cat-card-checklist"
  },
  {
@@ -536,7 +536,7 @@
   "abbr": "BPA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b234b0",
+  "color": "#6c5bd0",
   "checklist": "black-panther-card-checklist"
  },
  {
@@ -545,7 +545,7 @@
   "abbr": "BWI",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#8a34b2",
+  "color": "#b81f2a",
   "checklist": "black-widow-card-checklist"
  },
  {
@@ -554,7 +554,7 @@
   "abbr": "BLA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#44b234",
+  "color": "#a01f2a",
   "checklist": "blade-card-checklist"
  },
  {
@@ -563,7 +563,7 @@
   "abbr": "BUL",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b2ac",
+  "color": "#4a64c8",
   "checklist": "bullseye-card-checklist"
  },
  {
@@ -572,7 +572,7 @@
   "abbr": "CAM",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b23451",
+  "color": "#2f6fd6",
   "checklist": "captain-america-card-checklist"
  },
  {
@@ -581,7 +581,7 @@
   "abbr": "CMA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#3471b2",
+  "color": "#d43c34",
   "checklist": "captain-marvel-card-checklist"
  },
  {
@@ -590,7 +590,7 @@
   "abbr": "CAR",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b27134",
+  "color": "#d02a2a",
   "checklist": "carnage-card-checklist"
  },
  {
@@ -599,7 +599,7 @@
   "abbr": "CHA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34a1b2",
+  "color": "#9aa88f",
   "checklist": "chameleon-card-checklist"
  },
  {
@@ -608,7 +608,7 @@
   "abbr": "CLE",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#4f34b2",
+  "color": "#9a5fd0",
   "checklist": "clea-card-checklist"
  },
  {
@@ -617,7 +617,7 @@
   "abbr": "COL",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#344bb2",
+  "color": "#a0aeba",
   "checklist": "colossus-card-checklist"
  },
  {
@@ -626,7 +626,7 @@
   "abbr": "CYC",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#8e34b2",
+  "color": "#2f62c8",
   "checklist": "cyclops-card-checklist"
  },
  {
@@ -635,7 +635,7 @@
   "abbr": "DAR",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#3499b2",
+  "color": "#c4202a",
   "checklist": "daredevil-card-checklist"
  },
  {
@@ -644,7 +644,7 @@
   "abbr": "DDO",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b23473",
+  "color": "#3f8f4a",
   "checklist": "doctor-doom-card-checklist"
  },
  {
@@ -653,7 +653,7 @@
   "abbr": "DOC",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b23449",
+  "color": "#6fa02f",
   "checklist": "doctor-octopus-card-checklist"
  },
  {
@@ -662,7 +662,7 @@
   "abbr": "DST",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#3eb234",
+  "color": "#c5352f",
   "checklist": "doctor-strange-card-checklist"
  },
  {
@@ -671,7 +671,7 @@
   "abbr": "DOM",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b23455",
+  "color": "#5a78a8",
   "checklist": "domino-card-checklist"
  },
  {
@@ -680,7 +680,7 @@
   "abbr": "ELE",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#6f34b2",
+  "color": "#c9c21f",
   "checklist": "electro-card-checklist"
  },
  {
@@ -689,7 +689,7 @@
   "abbr": "ELE",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#6234b2",
+  "color": "#c8202a",
   "checklist": "elektra-card-checklist"
  },
  {
@@ -698,7 +698,7 @@
   "abbr": "FAL",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b268",
+  "color": "#d0402f",
   "checklist": "falcon-card-checklist"
  },
  {
@@ -707,7 +707,7 @@
   "abbr": "GAL",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b2349d",
+  "color": "#8b4fd0",
   "checklist": "galactus-card-checklist"
  },
  {
@@ -716,7 +716,7 @@
   "abbr": "GAM",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b26a",
+  "color": "#c23a8c",
   "checklist": "gambit-card-checklist"
  },
  {
@@ -725,7 +725,7 @@
   "abbr": "GAM",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b034b2",
+  "color": "#3f9a5f",
   "checklist": "gamora-card-checklist"
  },
  {
@@ -734,7 +734,7 @@
   "abbr": "GSP",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b234a3",
+  "color": "#e05fa8",
   "checklist": "ghost-spider-card-checklist"
  },
  {
@@ -743,7 +743,7 @@
   "abbr": "GRA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b2346a",
+  "color": "#d2a02c",
   "checklist": "grandmaster-card-checklist"
  },
  {
@@ -752,7 +752,7 @@
   "abbr": "GGO",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#a134b2",
+  "color": "#5fa53a",
   "checklist": "green-goblin-card-checklist"
  },
  {
@@ -761,7 +761,7 @@
   "abbr": "GRO",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b23497",
+  "color": "#8a6a3a",
   "checklist": "groot-card-checklist"
  },
  {
@@ -770,7 +770,7 @@
   "abbr": "HHO",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b2344b",
+  "color": "#5f6f82",
   "checklist": "happy-hogan-card-checklist"
  },
  {
@@ -779,7 +779,7 @@
   "abbr": "HAW",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#6f34b2",
+  "color": "#7a4fc0",
   "checklist": "hawkeye-card-checklist"
  },
  {
@@ -788,7 +788,7 @@
   "abbr": "HOB",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b23451",
+  "color": "#e07a1f",
   "checklist": "hobgoblin-card-checklist"
  },
  {
@@ -797,7 +797,7 @@
   "abbr": "HUL",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b29034",
+  "color": "#4fa83d",
   "checklist": "hulk-card-checklist"
  },
  {
@@ -806,7 +806,7 @@
   "abbr": "HTO",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#75b234",
+  "color": "#f0701f",
   "checklist": "human-torch-card-checklist"
  },
  {
@@ -815,7 +815,7 @@
   "abbr": "IKA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#5cb234",
+  "color": "#3a72c8",
   "checklist": "ikaris-card-checklist"
  },
  {
@@ -824,7 +824,7 @@
   "abbr": "IWO",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b286",
+  "color": "#4a9fe0",
   "checklist": "invisible-woman-card-checklist"
  },
  {
@@ -833,7 +833,7 @@
   "abbr": "IFI",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b27f34",
+  "color": "#4a9f3f",
   "checklist": "iron-fist-card-checklist"
  },
  {
@@ -842,7 +842,7 @@
   "abbr": "IMA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b27b",
+  "color": "#c8252c",
   "checklist": "iron-man-card-checklist"
  },
  {
@@ -851,7 +851,7 @@
   "abbr": "IRO",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#9db234",
+  "color": "#c8324f",
   "checklist": "ironheart-card-checklist"
  },
  {
@@ -860,7 +860,7 @@
   "abbr": "JJO",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b25c",
+  "color": "#7a5aa8",
   "checklist": "jessica-jones-card-checklist"
  },
  {
@@ -869,7 +869,7 @@
   "abbr": "JUG",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b23834",
+  "color": "#a83a2a",
   "checklist": "juggernaut-card-checklist"
  },
  {
@@ -878,7 +878,7 @@
   "abbr": "KBI",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#5134b2",
+  "color": "#8a5fd0",
   "checklist": "kate-bishop-card-checklist"
  },
  {
@@ -887,7 +887,7 @@
   "abbr": "KIN",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b27334",
+  "color": "#b5a98f",
   "checklist": "kingpin-card-checklist"
  },
  {
@@ -896,7 +896,7 @@
   "abbr": "KNU",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b23462",
+  "color": "#76808e",
   "checklist": "knull-card-checklist"
  },
  {
@@ -905,7 +905,7 @@
   "abbr": "LIZ",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b25134",
+  "color": "#5f9a3a",
   "checklist": "lizard-card-checklist"
  },
  {
@@ -914,7 +914,7 @@
   "abbr": "LOK",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b24734",
+  "color": "#3f9a52",
   "checklist": "loki-card-checklist"
  },
  {
@@ -923,7 +923,7 @@
   "abbr": "LCA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b23486",
+  "color": "#e0b02a",
   "checklist": "luke-cage-card-checklist"
  },
  {
@@ -932,7 +932,7 @@
   "abbr": "MKX",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34a1b2",
+  "color": "#d0772a",
   "checklist": "modok-card-checklist"
  },
  {
@@ -941,7 +941,7 @@
   "abbr": "MAG",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#7db234",
+  "color": "#a32a5a",
   "checklist": "magneto-card-checklist"
  },
  {
@@ -950,7 +950,7 @@
   "abbr": "MTH",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#343eb2",
+  "color": "#5a8a3a",
   "checklist": "man-thing-card-checklist"
  },
  {
@@ -959,7 +959,7 @@
   "abbr": "MAN",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#5e34b2",
+  "color": "#5faa4a",
   "checklist": "mantis-card-checklist"
  },
  {
@@ -968,7 +968,7 @@
   "abbr": "MEP",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b0b234",
+  "color": "#c01f2f",
   "checklist": "mephisto-card-checklist"
  },
  {
@@ -977,7 +977,7 @@
   "abbr": "MMO",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#7534b2",
+  "color": "#d8232a",
   "checklist": "miles-morales-card-checklist"
  },
  {
@@ -986,7 +986,7 @@
   "abbr": "MFA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#347db2",
+  "color": "#3a78c0",
   "checklist": "mister-fantastic-card-checklist"
  },
  {
@@ -995,7 +995,7 @@
   "abbr": "MSI",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b2349f",
+  "color": "#a8324a",
   "checklist": "mister-sinister-card-checklist"
  },
  {
@@ -1004,7 +1004,7 @@
   "abbr": "MKN",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b23c34",
+  "color": "#b8c2cc",
   "checklist": "moon-knight-card-checklist"
  },
  {
@@ -1013,7 +1013,7 @@
   "abbr": "MMA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#5334b2",
+  "color": "#3a7fc8",
   "checklist": "ms-marvel-card-checklist"
  },
  {
@@ -1022,7 +1022,7 @@
   "abbr": "MYS",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b23488",
+  "color": "#4f9f6f",
   "checklist": "mysterio-card-checklist"
  },
  {
@@ -1031,7 +1031,7 @@
   "abbr": "MYS",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#7db234",
+  "color": "#3f62c8",
   "checklist": "mystique-card-checklist"
  },
  {
@@ -1040,7 +1040,7 @@
   "abbr": "NFU",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b23a",
+  "color": "#56677a",
   "checklist": "nick-fury-card-checklist"
  },
  {
@@ -1049,7 +1049,7 @@
   "abbr": "NIG",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#6f34b2",
+  "color": "#4a56c4",
   "checklist": "nightcrawler-card-checklist"
  },
  {
@@ -1058,7 +1058,7 @@
   "abbr": "NOV",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b290",
+  "color": "#d8a820",
   "checklist": "nova-card-checklist"
  },
  {
@@ -1067,7 +1067,7 @@
   "abbr": "PXX",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b234ac",
+  "color": "#d0a630",
   "checklist": "professor-x-card-checklist"
  },
  {
@@ -1076,7 +1076,7 @@
   "abbr": "PSY",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#346fb2",
+  "color": "#a24fd0",
   "checklist": "psylocke-card-checklist"
  },
  {
@@ -1085,7 +1085,7 @@
   "abbr": "RHI",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b2346f",
+  "color": "#8a939c",
   "checklist": "rhino-card-checklist"
  },
  {
@@ -1094,7 +1094,7 @@
   "abbr": "SAB",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#3634b2",
+  "color": "#c8862f",
   "checklist": "sabretooth-card-checklist"
  },
  {
@@ -1103,7 +1103,7 @@
   "abbr": "SSP",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b23492",
+  "color": "#cc2f3a",
   "checklist": "scarlet-spider-card-checklist"
  },
  {
@@ -1112,7 +1112,7 @@
   "abbr": "SWI",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#3634b2",
+  "color": "#c8202c",
   "checklist": "scarlet-witch-card-checklist"
  },
  {
@@ -1121,7 +1121,7 @@
   "abbr": "SCO",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#7d34b2",
+  "color": "#3f9a3a",
   "checklist": "scorpion-card-checklist"
  },
  {
@@ -1130,7 +1130,7 @@
   "abbr": "SCR",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#acb234",
+  "color": "#d8922a",
   "checklist": "scream-card-checklist"
  },
  {
@@ -1139,7 +1139,7 @@
   "abbr": "SEN",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b253",
+  "color": "#e0b42a",
   "checklist": "sentry-card-checklist"
  },
  {
@@ -1148,7 +1148,7 @@
   "abbr": "SCH",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34a1b2",
+  "color": "#c8302a",
   "checklist": "shang-chi-card-checklist"
  },
  {
@@ -1157,7 +1157,7 @@
   "abbr": "SHU",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b25734",
+  "color": "#5fae4a",
   "checklist": "she-hulk-card-checklist"
  },
  {
@@ -1166,7 +1166,7 @@
   "abbr": "SHO",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#36b234",
+  "color": "#c2952c",
   "checklist": "shocker-card-checklist"
  },
  {
@@ -1175,7 +1175,7 @@
   "abbr": "SIL",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b24f",
+  "color": "#d0353f",
   "checklist": "silk-card-checklist"
  },
  {
@@ -1184,7 +1184,7 @@
   "abbr": "SSA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b23462",
+  "color": "#a8b2bf",
   "checklist": "silver-sable-card-checklist"
  },
  {
@@ -1193,7 +1193,7 @@
   "abbr": "SSU",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#aeb234",
+  "color": "#8fa6b8",
   "checklist": "silver-surfer-card-checklist"
  },
  {
@@ -1202,7 +1202,7 @@
   "abbr": "SDR",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b29f",
+  "color": "#4a6fd0",
   "checklist": "sp-dr-card-checklist"
  },
  {
@@ -1211,7 +1211,7 @@
   "abbr": "S20",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b2344d",
+  "color": "#2f4fc8",
   "checklist": "spider-man-2099-card-checklist"
  },
  {
@@ -1220,7 +1220,7 @@
   "abbr": "SNO",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34a9b2",
+  "color": "#6a7078",
   "checklist": "spider-man-noir-card-checklist"
  },
  {
@@ -1229,7 +1229,7 @@
   "abbr": "SPU",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#3440b2",
+  "color": "#3f5fd0",
   "checklist": "spider-punk-card-checklist"
  },
  {
@@ -1238,7 +1238,7 @@
   "abbr": "SWO",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#7b34b2",
+  "color": "#e04a2a",
   "checklist": "spider-woman-card-checklist"
  },
  {
@@ -1247,7 +1247,7 @@
   "abbr": "SLO",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b255",
+  "color": "#b5432a",
   "checklist": "star-lord-card-checklist"
  },
  {
@@ -1256,7 +1256,7 @@
   "abbr": "TAS",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b23468",
+  "color": "#e07f2a",
   "checklist": "taskmaster-card-checklist"
  },
  {
@@ -1265,7 +1265,7 @@
   "abbr": "THA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#6034b2",
+  "color": "#7a55c0",
   "checklist": "thanos-card-checklist"
  },
  {
@@ -1274,7 +1274,7 @@
   "abbr": "THI",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b297",
+  "color": "#d8782a",
   "checklist": "the-thing-card-checklist"
  },
  {
@@ -1283,7 +1283,7 @@
   "abbr": "THO",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#6434b2",
+  "color": "#4a7fd0",
   "checklist": "thor-card-checklist"
  },
  {
@@ -1292,7 +1292,7 @@
   "abbr": "TOM",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#7db234",
+  "color": "#9aa0a8",
   "checklist": "tombstone-card-checklist"
  },
  {
@@ -1301,7 +1301,7 @@
   "abbr": "TOX",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b29d",
+  "color": "#b5333f",
   "checklist": "toxin-card-checklist"
  },
  {
@@ -1310,7 +1310,7 @@
   "abbr": "ULT",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b290",
+  "color": "#9aa4ae",
   "checklist": "ultron-card-checklist"
  },
  {
@@ -1319,7 +1319,7 @@
   "abbr": "VIS",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b27734",
+  "color": "#a83a52",
   "checklist": "vision-card-checklist"
  },
  {
@@ -1328,7 +1328,7 @@
   "abbr": "VUL",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#34b247",
+  "color": "#4f9248",
   "checklist": "vulture-card-checklist"
  },
  {
@@ -1337,7 +1337,7 @@
   "abbr": "WMA",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#b234ac",
+  "color": "#7a8694",
   "checklist": "war-machine-card-checklist"
  },
  {
@@ -1346,7 +1346,7 @@
   "abbr": "WTI",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#7734b2",
+  "color": "#aab6c0",
   "checklist": "white-tiger-card-checklist"
  },
  {
@@ -1355,7 +1355,7 @@
   "abbr": "WIC",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#79b234",
+  "color": "#5a6fe0",
   "checklist": "wiccan-card-checklist"
  },
  {
@@ -1364,7 +1364,7 @@
   "abbr": "WSO",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#4234b2",
+  "color": "#a2383a",
   "checklist": "winter-soldier-card-checklist"
  },
  {
@@ -1373,7 +1373,7 @@
   "abbr": "X23",
   "team": "Marvel",
   "tier": "marvel",
-  "color": "#a534b2",
+  "color": "#d9ae1c",
   "checklist": "x-23-card-checklist"
  },
  {
@@ -1382,7 +1382,7 @@
   "abbr": "22X",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#34b288",
+  "color": "#5fc8e0",
   "checklist": "22-card-checklist"
  },
  {
@@ -1391,7 +1391,7 @@
   "abbr": "ASC",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#3499b2",
+  "color": "#7a5fc0",
   "checklist": "alberto-scorfano-card-checklist"
  },
  {
@@ -1400,7 +1400,7 @@
   "abbr": "CFR",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#3440b2",
+  "color": "#9a6a40",
   "checklist": "carl-fredricksen-card-checklist"
  },
  {
@@ -1409,7 +1409,7 @@
   "abbr": "EVE",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#9034b2",
+  "color": "#5aa8e0",
   "checklist": "eve-card-checklist"
  },
  {
@@ -1418,7 +1418,7 @@
   "abbr": "HAM",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#ac34b2",
+  "color": "#e88fa0",
   "checklist": "hamm-card-checklist"
  },
  {
@@ -1427,7 +1427,7 @@
   "abbr": "JPA",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#b27f34",
+  "color": "#d8302a",
   "checklist": "jack-jack-parr-card-checklist"
  },
  {
@@ -1436,7 +1436,7 @@
   "abbr": "JES",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#b2349b",
+  "color": "#d0402f",
   "checklist": "jessie-card-checklist"
  },
  {
@@ -1445,7 +1445,7 @@
   "abbr": "JGA",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#b23468",
+  "color": "#3a8fa8",
   "checklist": "joe-gardner-card-checklist"
  },
  {
@@ -1454,7 +1454,7 @@
   "abbr": "JOY",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#34b27f",
+  "color": "#f0c420",
   "checklist": "joy-card-checklist"
  },
  {
@@ -1463,7 +1463,7 @@
   "abbr": "LPA",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#34b2a3",
+  "color": "#2f9f8a",
   "checklist": "luca-paguro-card-checklist"
  },
  {
@@ -1472,7 +1472,7 @@
   "abbr": "MIG",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#34b28a",
+  "color": "#d0302f",
   "checklist": "miguel-card-checklist"
  },
  {
@@ -1481,7 +1481,7 @@
   "abbr": "MWA",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#b2343e",
+  "color": "#7fc02f",
   "checklist": "mike-wazowski-card-checklist"
  },
  {
@@ -1490,7 +1490,7 @@
   "abbr": "NEM",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#b24734",
+  "color": "#f0762a",
   "checklist": "nemo-card-checklist"
  },
  {
@@ -1499,7 +1499,7 @@
   "abbr": "REM",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#b26434",
+  "color": "#6a86a8",
   "checklist": "remy-card-checklist"
  },
  {
@@ -1508,7 +1508,7 @@
   "abbr": "REX",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#b2346c",
+  "color": "#5fa04a",
   "checklist": "rex-card-checklist"
  },
  {
@@ -1517,7 +1517,7 @@
   "abbr": "RUS",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#6a34b2",
+  "color": "#d8a82f",
   "checklist": "russell-card-checklist"
  },
  {
@@ -1526,7 +1526,7 @@
   "abbr": "SAD",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#b0b234",
+  "color": "#3f7fd0",
   "checklist": "sadness-card-checklist"
  },
  {
@@ -1535,7 +1535,7 @@
   "abbr": "SDO",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#b29934",
+  "color": "#b5763a",
   "checklist": "slinky-dog-card-checklist"
  },
  {
@@ -1544,7 +1544,7 @@
   "abbr": "VPA",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#3494b2",
+  "color": "#6f4fb8",
   "checklist": "violet-parr-card-checklist"
  },
  {
@@ -1553,7 +1553,7 @@
   "abbr": "WOO",
   "team": "Pixar",
   "tier": "pixar",
-  "color": "#b25e34",
+  "color": "#c98a2b",
   "checklist": "woody-card-checklist"
  },
  {
@@ -1562,7 +1562,7 @@
   "abbr": "AAC",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#34b25e",
+  "color": "#c8743c",
   "checklist": "admiral-ackbar-card-checklist"
  },
  {
@@ -1571,7 +1571,7 @@
   "abbr": "ASK",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b23481",
+  "color": "#3f7fd0",
   "checklist": "anakin-skywalker-card-checklist"
  },
  {
@@ -1580,7 +1580,7 @@
   "abbr": "AVE",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b23475",
+  "color": "#b8324a",
   "checklist": "asajj-ventress-card-checklist"
  },
  {
@@ -1589,7 +1589,7 @@
   "abbr": "BOR",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#348cb2",
+  "color": "#5a7fa6",
   "checklist": "bail-organa-card-checklist"
  },
  {
@@ -1598,7 +1598,7 @@
   "abbr": "BSK",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b28434",
+  "color": "#d9622b",
   "checklist": "baylan-skoll-card-checklist"
  },
  {
@@ -1607,7 +1607,7 @@
   "abbr": "B8X",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b23481",
+  "color": "#e8822a",
   "checklist": "bb-8-card-checklist"
  },
  {
@@ -1616,7 +1616,7 @@
   "abbr": "BCA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b24234",
+  "color": "#b0713c",
   "checklist": "bix-caleen-card-checklist"
  },
  {
@@ -1625,7 +1625,7 @@
   "abbr": "BKR",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#3444b2",
+  "color": "#3f7cc4",
   "checklist": "bo-katan-kryze-card-checklist"
  },
  {
@@ -1634,7 +1634,7 @@
   "abbr": "BFE",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b26c34",
+  "color": "#5f8f5a",
   "checklist": "boba-fett-card-checklist"
  },
  {
@@ -1643,7 +1643,7 @@
   "abbr": "BOS",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b2346a",
+  "color": "#c79a3a",
   "checklist": "bossk-card-checklist"
  },
  {
@@ -1652,7 +1652,7 @@
   "abbr": "C3P",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#3444b2",
+  "color": "#d4a32a",
   "checklist": "c-3po-card-checklist"
  },
  {
@@ -1661,7 +1661,7 @@
   "abbr": "CBA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b28834",
+  "color": "#3f86b8",
   "checklist": "cad-bane-card-checklist"
  },
  {
@@ -1670,7 +1670,7 @@
   "abbr": "CPH",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b25a34",
+  "color": "#9aa6b2",
   "checklist": "captain-phasma-card-checklist"
  },
  {
@@ -1679,7 +1679,7 @@
   "abbr": "CSI",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#71b234",
+  "color": "#9a6a3a",
   "checklist": "captain-silvo-card-checklist"
  },
  {
@@ -1688,7 +1688,7 @@
   "abbr": "CTY",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b28434",
+  "color": "#8a4a3a",
   "checklist": "captain-typho-card-checklist"
  },
  {
@@ -1697,7 +1697,7 @@
   "abbr": "CAN",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b23462",
+  "color": "#8a7350",
   "checklist": "cassian-andor-card-checklist"
  },
  {
@@ -1706,7 +1706,7 @@
   "abbr": "CHE",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b24b34",
+  "color": "#9a6a3c",
   "checklist": "chewbacca-card-checklist"
  },
  {
@@ -1715,7 +1715,7 @@
   "abbr": "CIM",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#3494b2",
+  "color": "#a8443c",
   "checklist": "chirrut-imwe-card-checklist"
  },
  {
@@ -1724,7 +1724,7 @@
   "abbr": "CHO",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#34b275",
+  "color": "#e2862b",
   "checklist": "chopper-card-checklist"
  },
  {
@@ -1733,7 +1733,7 @@
   "abbr": "CKA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#34b28a",
+  "color": "#5f7a6a",
   "checklist": "cinta-kaz-card-checklist"
  },
  {
@@ -1742,7 +1742,7 @@
   "abbr": "CRE",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b28434",
+  "color": "#3a78c8",
   "checklist": "clone-captain-rex-card-checklist"
  },
  {
@@ -1751,7 +1751,7 @@
   "abbr": "CVA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#5c34b2",
+  "color": "#c23b32",
   "checklist": "cobb-vanth-card-checklist"
  },
  {
@@ -1760,7 +1760,7 @@
   "abbr": "CWA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#34b240",
+  "color": "#d0702e",
   "checklist": "colonel-ward-card-checklist"
  },
  {
@@ -1769,7 +1769,7 @@
   "abbr": "CDO",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b2348e",
+  "color": "#9a3230",
   "checklist": "count-dooku-card-checklist"
  },
  {
@@ -1778,7 +1778,7 @@
   "abbr": "DOX",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#345ab2",
+  "color": "#6fa06a",
   "checklist": "d-o-card-checklist"
  },
  {
@@ -1787,7 +1787,7 @@
   "abbr": "DMA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b23473",
+  "color": "#c4201f",
   "checklist": "darth-maul-card-checklist"
  },
  {
@@ -1796,7 +1796,7 @@
   "abbr": "DME",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b2343c",
+  "color": "#8f9aa8",
   "checklist": "dedra-meero-card-checklist"
  },
  {
@@ -1805,7 +1805,7 @@
   "abbr": "DRA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#9934b2",
+  "color": "#c24f5e",
   "checklist": "drash-card-checklist"
  },
  {
@@ -1814,7 +1814,7 @@
   "abbr": "DVO",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b26f34",
+  "color": "#c79a3c",
   "checklist": "dryden-vos-card-checklist"
  },
  {
@@ -1823,7 +1823,7 @@
   "abbr": "EKA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#9fb234",
+  "color": "#7a86b0",
   "checklist": "eedy-karn-card-checklist"
  },
  {
@@ -1832,7 +1832,7 @@
   "abbr": "EMB",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#343ab2",
+  "color": "#6f8f4a",
   "checklist": "embo-card-checklist"
  },
  {
@@ -1841,7 +1841,7 @@
   "abbr": "EPA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#34b244",
+  "color": "#6a5acd",
   "checklist": "emperor-palpatine-card-checklist"
  },
  {
@@ -1850,7 +1850,7 @@
   "abbr": "EBR",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b2343a",
+  "color": "#e07a2a",
   "checklist": "ezra-bridger-card-checklist"
  },
  {
@@ -1859,7 +1859,7 @@
   "abbr": "FSH",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b24234",
+  "color": "#d9642a",
   "checklist": "fennec-shand-card-checklist"
  },
  {
@@ -1868,7 +1868,7 @@
   "abbr": "FIN",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#7d34b2",
+  "color": "#a5663a",
   "checklist": "finn-card-checklist"
  },
  {
@@ -1877,7 +1877,7 @@
   "abbr": "GGR",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b2347b",
+  "color": "#b5a98a",
   "checklist": "general-grievous-card-checklist"
  },
  {
@@ -1886,7 +1886,7 @@
   "abbr": "GHU",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#81b234",
+  "color": "#b5532e",
   "checklist": "general-hux-card-checklist"
  },
  {
@@ -1895,7 +1895,7 @@
   "abbr": "GPR",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#3488b2",
+  "color": "#6a7480",
   "checklist": "general-pryde-card-checklist"
  },
  {
@@ -1904,7 +1904,7 @@
   "abbr": "GTH",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#44b234",
+  "color": "#3f6fd0",
   "checklist": "grand-admiral-thrawn-card-checklist"
  },
  {
@@ -1913,7 +1913,7 @@
   "abbr": "GKA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#34b257",
+  "color": "#b5553a",
   "checklist": "greef-karga-card-checklist"
  },
  {
@@ -1922,7 +1922,7 @@
   "abbr": "HSO",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#7b34b2",
+  "color": "#8a6b46",
   "checklist": "han-solo-card-checklist"
  },
  {
@@ -1931,7 +1931,7 @@
   "abbr": "HSY",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#34b2b2",
+  "color": "#5aa84a",
   "checklist": "hera-syndulla-card-checklist"
  },
  {
@@ -1940,7 +1940,7 @@
   "abbr": "I88",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b27534",
+  "color": "#8a9099",
   "checklist": "ig-88-card-checklist"
  },
  {
@@ -1949,7 +1949,7 @@
   "abbr": "JHU",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#34b249",
+  "color": "#9a8a3a",
   "checklist": "jabba-the-hutt-card-checklist"
  },
  {
@@ -1958,7 +1958,7 @@
   "abbr": "JBI",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#3ab234",
+  "color": "#cf7f4c",
   "checklist": "jar-jar-binks-card-checklist"
  },
  {
@@ -1967,7 +1967,7 @@
   "abbr": "JAW",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b2ac34",
+  "color": "#b5792e",
   "checklist": "jawa-card-checklist"
  },
  {
@@ -1976,7 +1976,7 @@
   "abbr": "JNA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b2b234",
+  "color": "#8a5a4a",
   "checklist": "jod-na-nawood-card-checklist"
  },
  {
@@ -1985,7 +1985,7 @@
   "abbr": "JER",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b26a34",
+  "color": "#8f6f4c",
   "checklist": "jyn-erso-card-checklist"
  },
  {
@@ -1994,7 +1994,7 @@
   "abbr": "K2S",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b2346f",
+  "color": "#64758a",
   "checklist": "k-2so-card-checklist"
  },
  {
@@ -2003,7 +2003,7 @@
   "abbr": "KJA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#3499b2",
+  "color": "#3f8f62",
   "checklist": "kanan-jarrus-card-checklist"
  },
  {
@@ -2012,7 +2012,7 @@
   "abbr": "KCO",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b26c34",
+  "color": "#c2964a",
   "checklist": "kaydel-connix-card-checklist"
  },
  {
@@ -2021,7 +2021,7 @@
   "abbr": "KMA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b23455",
+  "color": "#a8506a",
   "checklist": "kleya-marki-card-checklist"
  },
  {
@@ -2030,7 +2030,7 @@
   "abbr": "KRE",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#9234b2",
+  "color": "#4f86c0",
   "checklist": "koska-reeves-card-checklist"
  },
  {
@@ -2039,7 +2039,7 @@
   "abbr": "KRE",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#34b25e",
+  "color": "#bf2f22",
   "checklist": "kylo-ren-card-checklist"
  },
  {
@@ -2048,7 +2048,7 @@
   "abbr": "L37",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#3462b2",
+  "color": "#5f8a8f",
   "checklist": "l3-37-card-checklist"
  },
  {
@@ -2057,7 +2057,7 @@
   "abbr": "LCA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#34b271",
+  "color": "#d8a32c",
   "checklist": "lando-calrissian-card-checklist"
  },
  {
@@ -2066,7 +2066,7 @@
   "abbr": "LOR",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b23447",
+  "color": "#d9c7a8",
   "checklist": "leia-organa-card-checklist"
  },
  {
@@ -2075,7 +2075,7 @@
   "abbr": "LRA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b26634",
+  "color": "#7f5a94",
   "checklist": "luthen-rael-card-checklist"
  },
  {
@@ -2084,7 +2084,7 @@
   "abbr": "MWI",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b2343e",
+  "color": "#8a4fd0",
   "checklist": "mace-windu-card-checklist"
  },
  {
@@ -2093,7 +2093,7 @@
   "abbr": "MKA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#3488b2",
+  "color": "#d18336",
   "checklist": "maz-kanata-card-checklist"
  },
  {
@@ -2102,7 +2102,7 @@
   "abbr": "MGI",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#34b277",
+  "color": "#a32f36",
   "checklist": "moff-gideon-card-checklist"
  },
  {
@@ -2111,7 +2111,7 @@
   "abbr": "MMO",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b25134",
+  "color": "#c9c2ae",
   "checklist": "mon-mothma-card-checklist"
  },
  {
@@ -2120,7 +2120,7 @@
   "abbr": "MEL",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#3468b2",
+  "color": "#5a9a52",
   "checklist": "morgan-elsbeth-card-checklist"
  },
  {
@@ -2129,7 +2129,7 @@
   "abbr": "NEE",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#38b234",
+  "color": "#5a8fc8",
   "checklist": "neel-card-checklist"
  },
  {
@@ -2138,7 +2138,7 @@
   "abbr": "OKE",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#34b2a3",
+  "color": "#3f93d8",
   "checklist": "obi-wan-kenobi-card-checklist"
  },
  {
@@ -2147,7 +2147,7 @@
   "abbr": "PAM",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#5ab234",
+  "color": "#c2414a",
   "checklist": "padme-amidala-card-checklist"
  },
  {
@@ -2156,7 +2156,7 @@
   "abbr": "PDA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#3494b2",
+  "color": "#e8702a",
   "checklist": "poe-dameron-card-checklist"
  },
  {
@@ -2165,7 +2165,7 @@
   "abbr": "POR",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#344db2",
+  "color": "#cf8f55",
   "checklist": "porg-card-checklist"
  },
  {
@@ -2174,7 +2174,7 @@
   "abbr": "QRA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#34b294",
+  "color": "#b5352f",
   "checklist": "qira-card-checklist"
  },
  {
@@ -2183,7 +2183,7 @@
   "abbr": "QJI",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#3486b2",
+  "color": "#4fa64a",
   "checklist": "qui-gon-jinn-card-checklist"
  },
  {
@@ -2192,7 +2192,7 @@
   "abbr": "RD2",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#3eb234",
+  "color": "#2f6fd0",
   "checklist": "r2-d2-card-checklist"
  },
  {
@@ -2201,7 +2201,7 @@
   "abbr": "REY",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b2346a",
+  "color": "#d8b84a",
   "checklist": "rey-card-checklist"
  },
  {
@@ -2210,7 +2210,7 @@
   "abbr": "RTI",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#73b234",
+  "color": "#a86a4a",
   "checklist": "rose-tico-card-checklist"
  },
  {
@@ -2219,7 +2219,7 @@
   "abbr": "SWR",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#9934b2",
+  "color": "#c23fb0",
   "checklist": "sabine-wren-card-checklist"
  },
  {
@@ -2228,7 +2228,7 @@
   "abbr": "SOP",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#8134b2",
+  "color": "#d8a820",
   "checklist": "savage-opress-card-checklist"
  },
  {
@@ -2237,7 +2237,7 @@
   "abbr": "SGE",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#6434b2",
+  "color": "#8a7a4a",
   "checklist": "saw-gerrera-card-checklist"
  },
  {
@@ -2246,7 +2246,7 @@
   "abbr": "SHA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b29034",
+  "color": "#d8693a",
   "checklist": "shin-hati-card-checklist"
  },
  {
@@ -2255,7 +2255,7 @@
   "abbr": "S33",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#34a3b2",
+  "color": "#c05a3a",
   "checklist": "sm-33-card-checklist"
  },
  {
@@ -2264,7 +2264,7 @@
   "abbr": "SSN",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#5ab234",
+  "color": "#c9a24a",
   "checklist": "supreme-leader-snoke-card-checklist"
  },
  {
@@ -2273,7 +2273,7 @@
   "abbr": "ARM",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#34b271",
+  "color": "#c8902f",
   "checklist": "the-armorer-card-checklist"
  },
  {
@@ -2282,7 +2282,7 @@
   "abbr": "GIN",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#3c34b2",
+  "color": "#a82a2a",
   "checklist": "the-grand-inquisitor-card-checklist"
  },
  {
@@ -2291,7 +2291,7 @@
   "abbr": "MAN",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#4234b2",
+  "color": "#8fa0ae",
   "checklist": "the-mandalorian-card-checklist"
  },
  {
@@ -2300,7 +2300,7 @@
   "abbr": "STR",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#4bb234",
+  "color": "#a02f3c",
   "checklist": "the-stranger-card-checklist"
  },
  {
@@ -2309,7 +2309,7 @@
   "abbr": "VSA",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b234a1",
+  "color": "#6a8a5a",
   "checklist": "vel-sartha-card-checklist"
  },
  {
@@ -2318,7 +2318,7 @@
   "abbr": "YOD",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#a3b234",
+  "color": "#6fa83a",
   "checklist": "yoda-card-checklist"
  },
  {
@@ -2327,7 +2327,7 @@
   "abbr": "ZWE",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#34b25a",
+  "color": "#8a5fb0",
   "checklist": "zam-wesell-card-checklist"
  },
  {
@@ -2336,7 +2336,7 @@
   "abbr": "ZOR",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#77b234",
+  "color": "#7a5fc0",
   "checklist": "zeb-orrelios-card-checklist"
  },
  {
@@ -2345,7 +2345,7 @@
   "abbr": "ZBL",
   "team": "Star Wars",
   "tier": "starwars",
-  "color": "#b23490",
+  "color": "#b8483c",
   "checklist": "zorii-bliss-card-checklist"
  }
 ]

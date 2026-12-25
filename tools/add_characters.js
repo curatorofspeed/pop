@@ -33,7 +33,7 @@ function abbr(n) {
   const a = w.length > 1 ? (w[0][0] + w[w.length - 1].slice(0, 2)) : w[0].slice(0, 3);
   return a.toUpperCase().padEnd(3, 'X').slice(0, 3);
 }
-function color(n) {   // a steady colour per name: hue from the name, mid saturation and lightness
+function color(n) {   // a stand-in for a newcomer (hue from the name): give them their own colour in characters.json by hand
   let h = 0; for (const ch of n) h = (h * 31 + ch.charCodeAt(0)) % 360;
   const s = .55, l = .45, k = x => (x + h / 30) % 12, a = s * Math.min(l, 1 - l);
   const f = x => Math.round(255 * (l - a * Math.max(-1, Math.min(k(x) - 3, 9 - k(x), 1)))).toString(16).padStart(2, '0');

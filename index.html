@@ -356,9 +356,9 @@ button.mk-tab:hover,.mk-tab[aria-pressed="true"]{background:var(--panel2)}
 @media (prefers-reduced-motion:reduce){.ld-poll .dot,.sd-p.bump{animation:none}}
 /* ---------- the vault: the 1/1 registry's header ----------
    One dark room in both themes: slab photos stand out on it, and the card on show is lit in its character's colour. It
-   restates the theme's own tokens, so labels, links and placeholders inside follow along. The two pages measure their own
+   restates the theme's own tokens, so labels, links and placeholders inside follow along. These pages measure their own
    width, which the sidebar makes narrower than the window. */
-section[data-view="ones"],section[data-view="autos"]{container:reg/inline-size}
+section[data-view="ones"],section[data-view="autos"],section[data-view="drivers"]{container:reg/inline-size}
 @property --vt-c{syntax:'<color>';inherits:true;initial-value:#8a968f}
 .vault{--bg:#08090c;--panel:#12141a;--panel2:#1b1e26;--line:#2d313c;--txt:#faf2e1;--muted:#b0ada4;--gold:#f0c75f;--red:#f4484f;--up:#4fd58d;--down:#ff7a74;--btn-ink:#14110a;--field-line:#626774;
   --s:320px;--say:360px;--vt-c:var(--tcd,#8a968f);position:relative;isolation:isolate;overflow:hidden;overflow:clip;color:var(--txt);border-radius:var(--r);
@@ -695,11 +695,109 @@ a.media:hover img{transform:scale(1.03)}
 .dlinks a{display:inline-flex;align-items:center;min-height:24px;font:600 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);text-decoration:none}
 .dlinks a:hover{text-decoration:underline}
 
+/* ---------- the characters page: the wall, and the list under it ----------
+   The wall stands in the registry's dark room. Each tile is a character: their best card, cropped to the card inside its
+   slab, as large as the figure the story on show measures. From one story to the next the tiles slide and grow. */
+.cast{margin-bottom:26px}
+.cast .more{background:none;border:0;padding:0;cursor:pointer}
+.cw-main{display:grid;grid-template-columns:292px minmax(0,1fr);gap:0 26px;padding:24px 24px 14px 32px}
+.cw-say{display:flex;flex-direction:column;min-width:0;padding:6px 0}
+.cw-say .eyebrow{color:var(--gold);margin:0 0 14px}
+.cw-h{font:800 58px/.88 var(--disp);letter-spacing:0}
+.cw-t{margin:18px 0 0;color:var(--muted);line-height:1.55;text-wrap:pretty}
+.cw-t b{color:var(--txt);font-weight:600}
+.cw-t a{color:var(--txt);font-weight:600;text-decoration-color:var(--field-line);text-underline-offset:3px}
+.cw-t a:hover{text-decoration-color:currentColor}
+.cw-go{margin:auto 0 0;padding-top:16px;min-height:40px}
+.cw-map{min-width:0}
+.cw{position:relative;height:calc(432px + var(--room,0px))}
+.cw>.sk{position:absolute;min-width:0;border-radius:7px}
+.cw a{position:absolute;display:block;overflow:hidden;border-radius:7px;background:#1a1d25;color:#fffaf0;text-decoration:none;contain:strict;transform-origin:0 0;transition:opacity .3s,filter .2s,box-shadow .2s}
+.cw a.off{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s,visibility 0s .3s}
+.cw.deal a{transform-origin:50% 50%;animation:cwDeal .6s calc(var(--i)*22ms) var(--ease) backwards}
+@keyframes cwDeal{from{opacity:0;transform:translateY(26px) scale(.86) rotate(-3deg)}}
+.cw img{position:absolute;left:0;top:0;max-width:none;opacity:0;transform-origin:0 0;transition:opacity .3s}
+.cw img.in{opacity:1}
+.cw .ab{position:absolute;inset:0;display:grid;place-items:center;font:800 22px var(--disp);color:var(--tcd,#8a968f)}
+.cw .cap{position:absolute;left:0;right:0;bottom:0;padding:34px 10px 9px 11px;background:linear-gradient(0deg,rgba(6,7,10,.9),rgba(6,7,10,.56) 46%,transparent);transition:opacity .25s}
+.cw .cap b{display:block;font:800 20px/.92 var(--disp);text-transform:uppercase;letter-spacing:.2px;text-wrap:balance}
+.cw .cap span{display:block;margin-top:4px;font:600 11px/1.2 var(--mono);color:#f0c75f;white-space:nowrap}
+.cw a.s .cap{padding:22px 6px 6px 7px}.cw a.s .cap span{font-size:10px;margin-top:3px}
+.cw a.xs .cap{opacity:0}.cw.move .cap{opacity:0;transition:none}
+.cw a:focus-visible{outline:3px solid #fffaf0;outline-offset:2px;z-index:4}
+@media (hover:hover){.cw:has(a:hover) a:not(:hover){filter:saturate(.55) brightness(.62)}.cw a:hover{box-shadow:0 0 0 2px var(--tcd,#f0c75f);z-index:3}}
+.cw-line{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;margin:6px 0 0;min-height:36px;font-size:12px;line-height:1.5;color:var(--muted)}
+.cw-line b{color:var(--txt);font-weight:600}
+.cw-r{flex:none;display:inline-flex;align-items:center;gap:12px;font:500 11px var(--mono)}
+.cw-r .mk-play{background:var(--panel2);border-color:var(--field-line);color:var(--txt)}
+.cw-r .mk-play:hover{border-color:var(--gold)}
+.cw-keys{display:none}
+.cw:has(a:focus-visible)+.cw-line .cw-keys{display:inline}
+/* the list: rank, how deep the ten biggest sales go, and what is live */
+.toolbar.dr-tools{display:grid;grid-template-columns:minmax(0,1fr) auto auto;margin-bottom:10px}
+.dr-tools .field{width:230px}
+.chips.dr-quick{gap:8px;margin:0 0 14px}
+.dr-quick .chip b{font:600 11px var(--mono);color:var(--muted);margin-left:-2px}
+.dr-quick .chip[aria-pressed="true"] b{color:inherit}
+.dr-quick .chip:disabled{opacity:.5;cursor:default}
+.cc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:12px}
+.cc{position:relative;display:grid;grid-template-columns:92px minmax(0,1fr);grid-template-rows:1fr auto;gap:0 15px;padding:12px 14px 12px 12px}
+.cc:hover{border-color:var(--tc)}
+.cc-pic{position:relative;display:grid;place-items:center;width:92px;height:128px;border-radius:9px;overflow:hidden;background:var(--panel2)}
+.cc-pic::after{content:"";position:absolute;inset:0;border-radius:9px;box-shadow:inset 0 0 0 1px rgba(10,14,12,.14),inset 0 -3px 0 var(--tc)}
+.cc-pic img{position:absolute;left:0;top:0;max-width:none;opacity:0;transition:opacity .25s,transform .35s var(--ease)}
+.cc-pic img.in{opacity:1}
+.cc-pic .abbr{border:0;background:none}
+@media (hover:hover){.cc:hover .cc-pic img{transform:scale(1.05)}}
+.cc-rk{position:absolute;z-index:1;left:6px;top:6px;font:700 11px/1 var(--mono);color:#fff;background:rgba(8,9,12,.78);border-radius:5px;padding:4px 5px;font-variant-numeric:tabular-nums}
+.cc-hi{position:absolute;z-index:1;left:0;right:0;bottom:0;padding:5px 2px 6px;text-align:center;font:700 9.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;color:#1d1503;background:#f0c75f}
+.cc-b{min-width:0}
+.cc-b .stretch{font-size:15px;line-height:1.25;text-decoration:none}
+.cc-b .stretch b{font-weight:600}
+.cc-b .f{display:block;margin-top:1px;font-size:12.5px;color:var(--muted)}
+.cc-b .p{display:flex;align-items:baseline;gap:7px;margin-top:7px;white-space:nowrap;font-size:11.5px;color:var(--muted)}
+.cc-b .p b{font:700 17px/1 var(--mono);letter-spacing:-.3px;color:var(--txt)}
+.cc-ten{display:flex;align-items:flex-end;gap:2px;height:26px;max-width:150px;margin-top:8px}
+.cc-ten i{flex:1;min-height:2px;border-radius:2px 2px 0 0;background:var(--tct);opacity:.88}
+html[data-theme="tron"] .cc-ten i{background:var(--tcd)}
+.cc-ten i.no{background:var(--line);opacity:1}
+.cc-b .n{display:block;margin-top:5px;font-size:11.5px;line-height:1.3;color:var(--muted);white-space:nowrap}
+.cc-f{grid-column:1/-1;position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;min-height:36px;margin-top:11px;padding-top:9px;border-top:1px dashed var(--line);pointer-events:none}
+.cc-f a{pointer-events:auto}
+.cc-live{display:inline-flex;align-items:center;gap:6px;min-height:24px;font-size:12px;color:var(--muted);white-space:nowrap}
+.cc-live b{color:var(--txt);font-weight:600}
+.cc-live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--line)}
+.cc-live.on::before{background:var(--up);box-shadow:0 0 0 3px color-mix(in srgb,var(--up) 20%,transparent)}
+.cc-l{display:flex;gap:12px;margin-left:auto}
+.cc-l a{display:inline-flex;align-items:center;min-height:24px;font:600 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);text-decoration:none}
+.cc-l a:hover{text-decoration:underline}
+.cc.sk-card .cc-b{display:grid;grid-template-columns:minmax(0,1fr);align-content:start;justify-items:start;gap:8px}
+.cc.sk-card .sk{max-width:100%}
+.cc.sk-card .cc-b .sk:nth-child(3){height:26px;width:150px;max-width:100%}
+@container reg (max-width:1000px){.cw-main{grid-template-columns:240px minmax(0,1fr);gap:0 20px;padding-left:24px}.cw-h{font-size:46px}.cw{height:calc(400px + var(--room,0px))}}
+@container reg (max-width:756px){
+  .cast{margin-inline:-6px}
+  .cw-main{grid-template-columns:minmax(0,1fr);padding:20px 14px 12px}
+  .cw-say{padding:0 4px 16px}.cw-h{font-size:clamp(38px,12.4cqw,60px)}.cw-t{margin-top:12px}.cw-go{padding-top:10px;min-height:34px}
+  .cw{height:calc(clamp(360px,104cqw,540px) + var(--room,0px))}
+  #cwTop{display:none}
+  .toolbar.dr-tools{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}.dr-tools .field,.dr-tools select{width:100%}
+  .dr-tools .chips{grid-column:1/-1}
+  .dr-tools .chips,.chips.dr-quick{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px;max-width:none}
+  .dr-tools .chip,.dr-quick .chip{flex:none}
+  .cc-f{column-gap:8px}.cc-l{gap:10px}.cc-l a{letter-spacing:.04em}
+}
+@container reg (min-width:448.02px) and (max-width:756px){.cast .mk-tab{padding-inline:13px 6px}}
+@container reg (max-width:335px){.cast .mk-tab .label{letter-spacing:0;font-size:9px}}
+@container reg (max-width:310px){.cw-line{min-height:54px}}
+@media (forced-colors:active){.cw a,.cc-pic{border:1px solid CanvasText}.cc-ten i{background:CanvasText}.cc-ten i.no{background:GrayText}}
+@media print{.cast{background:none;color:#000;box-shadow:none;--txt:#000;--muted:#3d4843;--gold:#6e4d12}.cast .cw-map,.cast .mk-tabs,.cast .cw-go{display:none}.cw-main{display:block;padding:0}.cw-say{min-height:0!important}}
+
 .back{display:inline-flex;align-items:center;gap:7px;min-height:24px;font:600 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none;margin-bottom:16px}
 .back:hover{color:var(--gold)}
 .dhead{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .dnum{font:800 clamp(44px,7vw,64px)/.85 var(--disp);color:var(--tct,var(--tc,var(--muted)));letter-spacing:-1px}
-html[data-theme="tron"] .dnum,html[data-theme="tron"] .tile{color:var(--tc,var(--muted))}
+html[data-theme="tron"] .dnum,html[data-theme="tron"] .tile{color:var(--tcd,var(--tc,var(--muted)))}
 /* ---------- driver sales history chart ---------- */
 .chart-wrap{position:relative}
 .chart{border-radius:8px;touch-action:pan-y}
@@ -707,7 +805,7 @@ html[data-theme="tron"] .dnum,html[data-theme="tron"] .tile{color:var(--tc,var(-
 .chart .gl{stroke:var(--line);stroke-width:1;shape-rendering:crispEdges}
 .chart .ax{fill:var(--muted);font:500 11px var(--mono);font-variant-numeric:tabular-nums}
 .chart .dot{fill:var(--tct,var(--tc,var(--muted)));stroke:var(--panel);stroke-width:2}
-html[data-theme="tron"] .chart .dot{fill:var(--tc,var(--muted))}
+html[data-theme="tron"] .chart .dot{fill:var(--tcd,var(--tc,var(--muted)))}
 .chart .dot.on{stroke-width:3}
 .chart .lbl{fill:var(--txt);font:700 11px var(--mono);font-variant-numeric:tabular-nums}
 .chart .band{fill:var(--txt);opacity:.05}
@@ -1384,23 +1482,41 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
         <div class="center"><button type="button" class="btn ghost more-btn" id="auctMore" hidden>Show more</button></div>
       </section>
 
-      <!-- ===== CHARACTERS ===== -->
+      <!-- ===== CHARACTERS (#characters): the wall, and the list under it ===== -->
       <section data-view="drivers" aria-labelledby="h-drivers" hidden>
-        <div class="view-head">
-          <div>
-            <p class="eyebrow">Star Wars to Lorcana</p>
-            <h1 id="h-drivers" tabindex="-1">The character index</h1>
-            <p class="lede">Every character’s market board — record sales, top sales, one-of-ones and autographs — plus collection checklists.</p>
+        <div class="vault cast" id="cast">
+          <div class="cw-main">
+            <div class="cw-say">
+              <h1 class="eyebrow" id="h-drivers" tabindex="-1">The character index</h1>
+              <h2 class="cw-h" id="cwHead"><span class="sk">Reading</span> <span class="sk">the wall</span></h2>
+              <p class="cw-t" id="cwText"><span class="sk">Every character’s biggest sales,</span> <span class="sk">live bids and new highs,</span> <span class="sk">side by side.</span></p>
+              <p class="cw-go"><button type="button" class="more" id="cwGo" hidden></button></p>
+            </div>
+            <div class="cw-map">
+              <div class="cw" id="cw" role="group" aria-label="The wall of characters"></div>
+              <p class="cw-line"><span id="cwLine"></span><span class="cw-r"><span class="cw-keys" aria-hidden="true">Arrow keys move</span><span id="cwTop"></span><button type="button" class="mk-play" id="cwPlay" hidden></button></span></p>
+            </div>
           </div>
+          <div class="mk-tabs vt-tabs" id="cwTabs" role="group" aria-label="Four ways to size the wall">
+            <span class="mk-tab"><span class="label" data-s="All time"><span>All time</span></span><span class="v"><span class="sk">Character</span></span><span class="s"><span class="sk">$000K for ten sales</span></span></span>
+            <span class="mk-tab"><span class="label" data-s="Now"><span>Right now</span></span><span class="v"><span class="sk">Character</span></span><span class="s"><span class="sk">000 bids on 00 live lots</span></span></span>
+            <span class="mk-tab"><span class="label" data-s="30 days"><span>Last 30 days</span></span><span class="v"><span class="sk">00 new highs</span></span><span class="s"><span class="sk">led by a character</span></span></span>
+            <span class="mk-tab"><span class="label" data-s="Dark horses"><span>Dark horses</span></span><span class="v"><span class="sk">Character</span></span><span class="s"><span class="sk">0th in bids, 00th in price</span></span></span>
+          </div>
+          <p class="vh" id="cwLive" aria-live="polite"></p>
         </div>
-        <div class="toolbar">
+        <h2 class="vh">Every character</h2>
+        <div class="toolbar dr-tools" id="drvBar">
           <div class="chips" role="group" aria-label="Filter by franchise" id="drvTier"></div>
-          <span class="grow"></span>
-          <label class="vh" for="drvQ">Filter characters</label>
-          <input class="field" id="drvQ" type="search" placeholder="Filter by name or franchise…" autocomplete="off">
+          <label class="vh" for="drvQ">Find a character</label>
+          <input class="field" id="drvQ" type="search" placeholder="Find a character…" autocomplete="off">
+          <label class="vh" for="drvSort">Sort characters</label>
+          <select id="drvSort"><option value="best">Highest sale</option><option value="sum">Ten biggest</option><option value="bids">Most live bids</option><option value="soon">Ending soonest</option><option value="az">A to Z</option></select>
         </div>
-        <p class="count" id="drvCount" aria-live="polite"></p>
-        <div class="drivers" id="drvGrid"></div>
+        <div class="chips dr-quick" role="group" aria-label="Show only" id="drvQuick"><button type="button" class="chip" disabled>Live now</button><button type="button" class="chip" disabled>New high, 30 days</button><button type="button" class="chip" disabled>1/1 sold</button><button type="button" class="chip" disabled>Autograph sold</button></div>
+        <p class="count" id="drvCount" tabindex="-1" aria-live="polite"><span class="sk">000 characters</span></p>
+        <div class="cc-grid" id="drvGrid"></div>
+        <div class="center"><button type="button" class="btn ghost more-btn" id="drvMore" hidden>Show more characters</button></div>
       </section>
 
       <!-- ===== CHARACTER BOARD ===== -->
@@ -1762,7 +1878,7 @@ function ebayShortcuts(d,o){
 const ebayTiles=(d,o)=>ebayShortcuts(d,o).map(([t,sub,href])=>'<a class="eshop-t" href="'+esc(href)+'" target="_blank" rel="noopener sponsored"><b>'+esc(t)+'</b><span>'+esc(sub)+'</span><i aria-hidden="true">&nearr;</i><span class="vh"> (opens eBay)</span></a>').join('');
 /* the same panel on sale and lot pages, scoped to the driver and led by the card on screen */
 function ebayPanel(d,o){
-  return '<section class="sec" aria-labelledby="'+o.id+'"><div class="card pad eshop" style="--tc:'+tc(d.color)+';--tct:'+tct(d.color)+'">'+
+  return '<section class="sec" aria-labelledby="'+o.id+'"><div class="card pad eshop" style="'+tcv(d.color)+'">'+
     '<div class="eshop-h"><div><p class="eyebrow" style="margin:0">Shop on eBay</p><h2 id="'+o.id+'">Find your next '+esc(lastName(d.name))+' card</h2></div>'+
     '<span class="label">Affiliate links &middot; we may earn a commission</span></div>'+
     '<div class="eshop-g">'+ebayTiles(d,o)+'</div></div></section>';
@@ -2249,7 +2365,7 @@ function renderSpot(){
 function renderHolders(){
   const rows=drivers.filter(d=>DATA.topByDriver[d.id]).sort((a,b)=>DATA.topByDriver[b.id].price-DATA.topByDriver[a.id].price).slice(0,5);
   $('#holders').innerHTML=rows.map((d,i)=>
-    '<li><a href="'+boardHref(d.id)+'" style="--tc:'+tc(d.color)+';--tct:'+tct(d.color)+'"><span class="rank'+(i<3?' pod p'+(i+1):'')+'">P'+(i+1)+'</span>'+
+    '<li><a href="'+boardHref(d.id)+'" style="'+tcv(d.color)+'"><span class="rank'+(i<3?' pod p'+(i+1):'')+'">P'+(i+1)+'</span>'+
     '<span class="abbr">'+esc(d.abbr)+'</span><span class="who"><b>'+esc(d.name)+'</b><span>'+esc(d.team)+'</span></span>'+
     '<span class="price">'+money(DATA.topByDriver[d.id].price)+'</span></a></li>').join('');
 }
@@ -2391,7 +2507,7 @@ function renderSaleDetail(id){
   const spec=[c.year,c.num?'#'+c.num:'',c.run===1?'1/1':c.serial?c.serial:'',s.grade].filter(Boolean).map(x=>'<li>'+esc(x)+'</li>')
     .concat([c.rookie?'<li class="hl">Rookie</li>':'',c.auto?'<li class="hl">Autograph</li>':'',c.patch?'<li class="hl">Patch</li>':'',c.run===1?'<li class="hl">One of one</li>':'']).join('');
 
-  box.innerHTML='<div class="sd" style="--tc:'+tc(d.color)+';--tct:'+tct(d.color)+'">'+
+  box.innerHTML='<div class="sd" style="'+tcv(d.color)+'">'+
     '<div class="card sd-media"><div class="media sd-art" id="sdArt">'+tileHtml(d,!!s.img)+
       (s.img?'<img src="'+esc(s.img)+'" alt="'+esc(d.name+' — '+c.head)+'" decoding="async" onerror="this.previousElementSibling.hidden=false;this.remove()">':'')+
       (s.grade?'<span class="badge">'+esc(s.grade)+'</span>':'')+(s.img&&s.imgNote?'<span class="repnote">Another copy</span>':'')+'</div>'+
@@ -2529,7 +2645,7 @@ function cardLine(d,card){
 function saleCard(s,o){
   const d=s.d, board=o&&o.board, one=o&&o.one, au=o&&o.au;
   const open='<a class="media" href="'+saleHref(s)+'" aria-label="'+esc(d.name+': '+s.card+' \u2014 sold for '+money(s.price))+'">';
-  return '<article class="card sale'+(one?' one':au?' au':'')+'" style="--tc:'+tc(d.color)+';--tct:'+tct(d.color)+'">'+open+tileHtml(d,!!s.img)+imgHtml(s.img)+
+  return '<article class="card sale'+(one?' one':au?' au':'')+'" style="'+tcv(d.color)+'">'+open+tileHtml(d,!!s.img)+imgHtml(s.img)+
     (s.img&&s.imgNote?'<span class="repnote" title="'+esc(s.imgNote)+'">Another copy</span>':'')+
     (s.grade?'<span class="badge">'+esc(s.grade)+'</span>':'')+(one?'<span class="badge oo">1/1</span>':au?'<span class="badge au">'+esc(autoBadge(s.raw||s.card,o.run))+'</span>':'')+'</a>'+
     '<div class="sale-b">'+(board?'<p class="sale-t" title="'+esc(s.card)+'">'+esc(shortCard(d,s.card))+'</p>':
@@ -2551,7 +2667,7 @@ const REL=(D.releases||[]).slice().sort((a,b)=>a.date.localeCompare(b.date));
 const relNext=()=>REL.find(r=>r.date>=TODAY);
 function watchChips(r){
   const w=(r.watch||[]).map(id=>byId[id]).filter(Boolean);
-  return w.length?'<div class="rel-watch"><span class="label">Watch</span><div class="chips" role="list" aria-label="Characters to watch">'+w.map(d=>'<a class="chip" role="listitem" href="'+boardHref(d.id)+'" style="--tc:'+tc(d.color)+';--tct:'+tct(d.color)+'"><span class="dot"></span>'+esc(lastName(d.name))+'</a>').join('')+'</div></div>':'';
+  return w.length?'<div class="rel-watch"><span class="label">Watch</span><div class="chips" role="list" aria-label="Characters to watch">'+w.map(d=>'<a class="chip" role="listitem" href="'+boardHref(d.id)+'" style="'+tcv(d.color)+'"><span class="dot"></span>'+esc(lastName(d.name))+'</a>').join('')+'</div></div>':'';
 }
 /* a release with a set page has box art (img/sets/<slug>.webp, tools/data/set-boxes.js) */
 const SET_SLUGS=new Set(Array.isArray(D.setPages)?D.setPages:Object.keys(D.setPages||{}));
@@ -3552,7 +3668,7 @@ function renderDriverBoard(d){
   const cl=D.checklistPages[d.id], nm=lastName(d.name);
   const view=document.querySelector('[data-view="driver"]');
   view.style.setProperty('--tc',tc(d.color));
-  view.style.setProperty('--tct',tct(d.color));
+  view.style.setProperty('--tct',tct(d.color));view.style.setProperty('--tcd',tcd(d.color));
 
   $('#dHead').innerHTML='<p class="eyebrow" style="margin:0">'+esc(TIER_LABEL[tierOf(d)]||d.team)+'</p>'+
     '<div class="dhead"><span class="dnum ab" aria-hidden="true">'+esc(d.abbr)+'</span>'+
@@ -3649,6 +3765,7 @@ function startTicker(){
       el.classList.toggle('urgent',left<36e5);el.classList.toggle('done',left<=0);
     });
     if(blkDue&&now>=blkDue)renderOvAuctions();   /* a lot on the block has closed: the next one takes its place */
+    if(CAST&&now>=CAST.due)castTick();           /* and the same for the characters' next lots */
   },1000);
 }
 function ebaySearch(name){
@@ -3709,6 +3826,7 @@ function refreshLive(before){
   }
   renderMarket();renderOvAuctions();renderLive('ones');renderLive('autos');
   if(current==='auctions')renderAuctions();
+  castTick();
   if(current==='driver'&&currentDriver)renderDriverBoard(byId[currentDriver]);
 }
 
@@ -3798,7 +3916,7 @@ function renderLotDetail(id){
   const cl=D.checklistPages[d.id], ln=lastName(d.name);
   const spec=[c.year,c.num?'#'+c.num:'',c.run===1?'1/1':c.serial?c.serial:'',s.grade].filter(Boolean).map(x=>'<li>'+esc(x)+'</li>')
     .concat([c.rookie?'<li class="hl">Rookie</li>':'',c.auto?'<li class="hl">Autograph</li>':'',c.patch?'<li class="hl">Patch</li>':'',c.run===1?'<li class="hl">One of one</li>':'']).join('');
-  box.innerHTML='<div class="sd" style="--tc:'+tc(d.color)+';--tct:'+tct(d.color)+'">'+
+  box.innerHTML='<div class="sd" style="'+tcv(d.color)+'">'+
     '<div class="card sd-media"><div class="media sd-art" id="ldArt">'+tileHtml(d,!!s.img)+
       (s.img?'<img src="'+esc(s.img)+'" alt="'+esc(d.name+' \u2014 '+c.head)+'" decoding="async" onerror="this.previousElementSibling.hidden=false;this.remove()">':'')+
       (s.grade?'<span class="badge">'+esc(s.grade)+'</span>':'')+'<span class="badge r hot">Live</span></div></div>'+
@@ -3857,7 +3975,7 @@ function fillLotContext(a,s){
 }
 function auctionCard(a,o){
   const d=byId[a.driver_id], board=o&&o.board, ls=lotLastSale(a), g=gradeOf(a.title,a.grade);
-  return '<article class="card sale" style="--tc:'+tc(d.color)+';--tct:'+tct(d.color)+'">'+
+  return '<article class="card sale" style="'+tcv(d.color)+'">'+
     '<a class="media" href="'+lotHref(a)+'" aria-label="'+esc(d.name+': '+String(a.title||'').trim()+' \u2014 live, current bid '+bidMoney(a))+'">'+
     tileHtml(d,!!a.image_url)+imgHtml(a.image_url)+
     (g&&g!=='Raw'?'<span class="badge">'+esc(g)+'</span>':'')+'<span class="badge r hot">Live</span></a>'+
@@ -3916,7 +4034,7 @@ function blkInner(f){
 }
 const blkRow=a=>{
   const rd=byId[a.driver_id], rn=daysUntil(a.ends_on), rt=endMs(a);
-  return '<li><a class="blk-row" href="'+lotHref(a)+'" style="--tc:'+tc(rd.color)+';--tct:'+tct(rd.color)+'">'+
+  return '<li><a class="blk-row" href="'+lotHref(a)+'" style="'+tcv(rd.color)+'">'+
     '<span class="blk-th">'+tileHtml(rd,!!a.image_url)+imgHtml(a.image_url)+'</span>'+
     '<span class="blk-rw"><b>'+esc(lastName(rd.name))+'</b><span>'+esc(headline(rd,cardSpec({card:tidyListing(a.title)}).head))+'</span></span>'+
     '<span class="blk-rb"><b>'+bidMoney(a)+'</b><span'+((rt!==null?rt-Date.now()<864e5:rn<=0)?' class="today"':'')+'>'+(rt!==null?(rt-Date.now()<=0?'':'Ends in ')+clockHtml(a,true):esc(endsShort(a.ends_on)))+'</span></span></a></li>';
@@ -3955,7 +4073,7 @@ function renderOvAuctions(){
     const f=document.activeElement, fs=box.contains(f)?f.closest('.blk-slide'):null, fk=fs?[...fs.querySelectorAll('a')].indexOf(f):-1;
     const m=$('#blkMain');
     m.innerHTML=picks.map((a,i)=>{const d=byId[a.driver_id];return '<div class="blk-slide" data-lot="'+esc(lotId(a))+'" data-k="'+esc(key(a))+'"'+(n>1?' role="group" aria-roledescription="slide" aria-label="'+(i+1)+' of '+n+'"':'')+
-      ' style="--tc:'+tc(d.color)+';--tct:'+tct(d.color)+'">'+blkInner(a)+'</div>';}).join('');
+      ' style="'+tcv(d.color)+'">'+blkInner(a)+'</div>';}).join('');
     [['role','group'],['aria-roledescription','carousel'],['aria-label','The biggest bids closing soon']].forEach(([k,v])=>{if(n>1)m.setAttribute(k,v);else m.removeAttribute(k);});
     blkSig=sig;
     $('#blkNav').hidden=n<2;
@@ -4006,7 +4124,7 @@ function blkMark(){
   s.forEach((el,x)=>{el.inert=x!==i;});
   if(k>=0){const t=s[i].querySelectorAll('a');(t[k]||t[0]).focus({preventScroll:true});}
   const box=$('#ovAuctions');
-  ['--tc','--tct'].forEach(v=>box.style.setProperty(v,s[i].style.getPropertyValue(v)));
+  ['--tc','--tct','--tcd'].forEach(v=>box.style.setProperty(v,s[i].style.getPropertyValue(v)));
   $$('#blkNav .blk-dots button').forEach((b,x)=>{if(x===i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});
   $('#blkNav .blk-of').textContent=(i+1)+' / '+s.length;
   blkPlace();
@@ -4103,14 +4221,389 @@ function renderSales(append){
   $('#salesMore').hidden=list.length<=SV.limit;
 }
 
-const DV={tier:'all',q:''};
-function renderDrivers(){
-  chips($('#drvTier'),TIERS,DV.tier);
+/* ---------- the characters page ----------
+   A wall of the characters over the list of them. Four stories size the wall's tiles: each character's ten biggest sales
+   added up, the bids on their live lots, the new highs of the last 30 days, and the characters who draw far more bids than
+   their best price suggests. For most of them the ten biggest sales are all that's on file, so nobody is compared by how
+   many sales they have, and nothing here says the market is up or down. */
+const DV={tier:'all',q:'',quick:'',sort:'best',limit:48};
+const CW={i:0,S:[],at:[],el:new Map(),stop:'',play:null,hold:new Set(),seen:false,dealt:false,tabs:'',text:'',fit:'',key:''}, CW_MS=6500;
+/* photos with little of the character left once cropped (a signature, a card's back): the next one on file stands in */
+const CW_SKIP=new Set(('deadpool-97ugto elsa-lorcana-1v01g9s stitch-disney-dydt4g mcqueen-1tgxea3 loki-1b68ykl loki-16x3brz loki-1b5wrx5 bullseye-kba5o7 '+
+  'juggernaut-19vgpyq juggernaut-lbind0 juggernaut-1qde0ha juggernaut-1i8jp1c war-machine-14eghez war-machine-1wxldo4 fennec-shand-n6wbjc dedra-meero-1162y69 '+
+  'marilyn-12x6pxb marilyn-91lgi6 marilyn-6mznyf marilyn-9glvn9 marilyn-fu7vfb marilyn-z2mraw').split(' '));
+/* where the face is, in shares of the photo's width and height, when it isn't in the middle of the card */
+const CW_FOCUS={luke:[.5,.42],spiderman:[.55,.42],'doctor-doom':[.52,.46],wolverine:[.5,.4],'captain-america':[.5,.42],'iron-man':[.5,.44],'mickey-disney':[.5,.44],'minnie-mouse':[.5,.4],
+  'donald-duck':[.47,.45],'cheshire-cat':[.5,.5],vader:[.5,.5],thor:[.5,.42],cinderella:[.5,.42],'judy-hopps':[.5,.42],'elsa-disney':[.5,.42],mufasa:[.46,.45],hulk:[.5,.45],'han-solo':[.48,.45],
+  woody:[.47,.42],belle:[.5,.42],ariel:[.5,.4],rapunzel:[.52,.48]};
+const nth=n=>n+(n%100>10&&n%100<14?'th':['th','st','nd','rd'][n%10]||'th');
+/* a few characters are here twice, once for their Lorcana cards */
+const castName=d=>tierOf(d)==='lorcana'&&DV.tier!=='lorcana'?'Lorcana '+lastName(d.name).split(' ')[0]:lastName(d.name);
+const castLink=o=>'<a href="'+boardHref(o.d.id)+'">'+esc(castName(o.d))+'</a>';
+
+/* what the page says about each character; worked out again when sales or bids arrive, or once a lot has closed */
+let CAST=null;
+function castFacts(){
+  const whole=wholeSales();
+  if(CAST&&CAST.sales===DATA.sales&&CAST.lots===DATA.auctions&&CAST.whole===whole&&Date.now()<CAST.due)return CAST;
+  const by={},A=drivers.map(d=>by[d.id]={d,s:[],lots:[],bids:0,next:null,ones:0,autos:0});let due=Infinity;
+  DATA.sales.forEach(s=>by[s.d.id].s.push(s));                          /* biggest first, like the list they come from */
+  DATA.auctions.forEach(a=>{
+    const o=by[a.driver_id],t=endMs(a);if(!o||!isRunning(a))return;
+    o.lots.push(a);o.bids+=Number(a.bids)||0;
+    if(t!==null){if(!o.next||t<endMs(o.next))o.next=a;due=Math.min(due,t);}
+  });
+  A.forEach(o=>{
+    o.ten=o.s.slice(0,10);o.sum=o.ten.reduce((n,s)=>n+s.price,0);o.best=o.s[0]||null;o.bp=o.best?o.best.price:0;
+    const iso=whole&&o.best?mkIso(o.best):'',old=iso&&iso>=mkAgo(30)?o.s.find(s=>dateKey(s.date)<iso):null;
+    o.high=old?{old,iso}:null;                                           /* a new high, by the homepage's rule (mkHighs) */
+  });
+  if(whole){
+    allOnes().forEach(c=>namesOn(c).forEach(d=>{by[d.id].ones++;}));
+    allAutos().list.forEach(c=>namesOn(c).forEach(d=>{by[d.id].autos++;}));
+  }
+  [['bp','rBest'],['bids','rBids']].forEach(([k,r])=>A.slice().sort((a,b)=>b[k]-a[k]||a.d.name.localeCompare(b.d.name)).forEach((o,i)=>{o[r]=i+1;}));
+  return CAST={A,by,whole,due,sales:DATA.sales,lots:DATA.auctions};
+}
+
+/* ---------- a character's picture ----------
+   Their biggest sale with a photo of its own, cropped to the card inside its slab; before a first sale, a live lot's photo.
+   The auction houses keep lighter copies of most photos, which are plenty at these sizes. */
+function castArt(o){
+  if(o.art===undefined){
+    const own=o.s.filter(s=>s.img&&!s.imgNote),s=own.find(s=>!CW_SKIP.has(saleId(s)))||own[0]||o.s.find(s=>s.img);
+    const a=s?null:o.lots.slice().sort(byBid).find(a=>a.image_url);
+    o.art=s?s.img:a?a.image_url:'';
+  }
+  return o.art;
+}
+const castSrc=u=>u.replace(/@[2-4]x$/,'@1x').replace(/(fanaticscollect\.com\/.*)\/medium\//,'$1/small/');
+const castImg=(u,attr)=>'<img '+attr+' decoding="async" alt="" src="'+esc(castSrc(u))+'"'+(castSrc(u)===u?'':' data-full="'+esc(u)+'"')+'>';
+/* the part of a photo that is card, by the photo's shape (lying down, square, a tight crop, a slab): left, right, top and
+   bottom, then the point to centre on */
+const castWin=r=>r>1.2?[.05,.76,.1,.9,.36,.48]:r>=.7?[.16,.84,.27,.88,.5,.52]:r>=.662?[.1,.9,.16,.92,.5,.45]:[.125,.875,.285,.925,.5,.46];
+function castCrop(im,w,h,id){
+  const W=im.naturalWidth,H=im.naturalHeight;if(!W||!H)return;
+  const [l,r,t,b,fx,fy]=castWin(W/H),[cx,cy]=W<H&&CW_FOCUS[id]||[fx,fy],k=Math.max(w/((r-l)*W),h/((b-t)*H)),iw=W*k,ih=H*k;
+  const x=Math.min(-l*iw,Math.max(w-r*iw,w/2-cx*iw)),y=Math.min(-t*ih,Math.max(h-b*ih,h/2-cy*ih));
+  im.style.cssText='width:'+iw.toFixed(1)+'px;height:'+ih.toFixed(1)+'px;left:'+x.toFixed(1)+'px;top:'+y.toFixed(1)+'px';im.box={x,y,w:iw,h:ih};
+  if(im.complete)im.classList.add('in');   /* it shows once it has all come in */
+  const u=im.dataset.full;if(u&&iw*devicePixelRatio>W*1.8){delete im.dataset.full;im.src=u;}   /* one tile filling the wall wants the full photo */
+}
+/* photos are fitted as they load; one without a lighter copy loads whole, and one that's gone leaves the initials */
+function castPhotos(box,fit){
+  box.addEventListener('load',e=>{if(e.target.tagName==='IMG')fit(e.target);},true);
+  box.addEventListener('error',e=>{const im=e.target,u=im.dataset&&im.dataset.full;if(im.tagName!=='IMG')return;if(u){delete im.dataset.full;im.src=u;}else im.remove();},true);
+}
+
+/* ---------- the wall ---------- */
+function castStories(tier){
+  const f=castFacts(),all=tier==='all',A=all?f.A:f.A.filter(o=>tierOf(o.d)===tier),fl=all?'':TIERS.find(t=>t[0]===tier)[1],who=(fl?fl+' ':'')+'characters',wait=DATA.auctLoad==='loading',S=[];
+  const big=A.filter(o=>o.sum).sort((a,b)=>b.sum-a.sum),[x,y,z]=big,tot=big.reduce((n,o)=>n+o.sum,0),sales=o=>(o.ten.length===10?'ten':o.ten.length)+' sale'+(o.ten.length===1?'':'s');
+  const rank='Rank the list this way',size={items:big,val:o=>o.sum,cap:o=>moneyShort(o.sum),k:'sum',tag:'All time',sm:'All time',sort:'sum',go:rank};
+  if(!f.whole)return x?[Object.assign(size,{v:'',s:'',head:'Some of the biggest names.',text:'The full list of sales didn\u2019t load, so the wall shows some of the biggest on file. Reload the page to try again.',note:'Tiles sized by the sales that did load.'})]:[];
+  if(x){
+    const two=all&&z&&y.sum>1.5*z.sum;
+    S.push(Object.assign(size,{v:castName(x.d),s:moneyShort(x.sum)+' for '+sales(x),
+      head:two?'Two names hold '+Math.round((x.sum+y.sum)/tot*100)+'% of the money.':castName(x.d)+' leads '+(fl||'the way')+'.',
+      text:(two?castLink(x)+' ('+moneyShort(x.sum)+') and '+castLink(y)+' ('+moneyShort(y.sum)+') tower over the rest, counting each character\u2019s ten biggest sales.'
+        :'<b>'+moneyShort(x.sum)+'</b> for '+sales(x)+(y?'. Next is '+castLink(y)+' on '+moneyShort(y.sum)+', counting each character\u2019s ten biggest.':'.'))+
+        (A.length>1?' '+(A.length===2?'Both':'All '+mkN(A.length))+' come to <b>'+moneyShort(tot)+'</b>.':''),
+      note:'Bigger tile, bigger market: each character\u2019s ten biggest sales, added up.'}));
+  }
+  const hot=A.filter(o=>o.bids).sort((a,b)=>b.bids-a.bids);
+  if(hot.length>3){
+    const [a,b,c]=hot;
+    S.push({k:'bids',tag:'Right now',sm:'Now',v:castName(a.d),s:mkCount(a.bids,'bid')+' on '+mkCount(a.lots.length,'lot'),items:hot,val:o=>o.bids,cap:o=>mkCount(o.bids,'bid'),
+      head:castName(a.d)+' is drawing the crowd.',
+      text:'<b>'+mkCount(a.bids,'bid')+'</b> on <b>'+mkCount(a.lots.length,'live lot')+'</b>'+(a.bids>b.bids+c.bids?', more than '+castLink(b)+' and '+castLink(c)+' put together.':', ahead of '+castLink(b)+' on '+mkN(b.bids)+'.')+
+        ' '+mkN(hot.length)+' '+who+' have bids on them right now.',
+      note:'Tiles sized by the bids on live Goldin and eBay lots.',sort:'bids',go:rank});
+  }else if(wait)S.push({tag:'Right now',sm:'Now',wait:1});
+  const hi=A.filter(o=>o.high).sort((a,b)=>b.bp-a.bp),h=hi[0];
+  if(h)S.push({k:'high',tag:'Last 30 days',sm:'30 days',v:mkCount(hi.length,'new high'),s:'led by '+castName(h.d),items:hi,val:o=>o.bp,cap:o=>money(o.bp),
+    head:hi.length>1?mkN(hi.length)+' '+who+' just set a new high.':castName(h.d)+' just set a new high.',
+    text:castLink(h)+(hi.length>1?' leads: <b>':' sold for <b>')+money(h.bp)+'</b> on '+mkDay(h.high.iso)+', up from '+money(h.high.old.price)+'.'+(hi.length>1?' Everyone here beat their best price on file in the last 30 days.':''),
+    note:'Tiles sized by the new high.',sort:'best',quick:'high',go:hi.length>1?'See all '+mkN(hi.length)+' in the list':'See it in the list'});
+  const dark=hot.filter(o=>o.rBids<=70&&o.rBest-o.rBids>=45).slice(0,24),k=dark[0];
+  if(dark.length>2)S.push({k:'dark',tag:'Dark horses',sm:'Dark horses',v:castName(k.d),s:nth(k.rBids)+' in bids, '+nth(k.rBest)+' in price',items:dark,val:o=>o.bids,cap:o=>nth(o.rBids)+' in bids',
+    head:castName(k.d)+': '+nth(k.rBids)+' in bids, '+nth(k.rBest)+' in price.',
+    text:'The crowd is here, the big sale isn\u2019t. Of all '+mkN(drivers.length)+', these <b>'+dark.length+'</b> draw far more bids than their best price on file suggests.',
+    note:'Tiles sized by live bids. All rank 45 places or more higher in bids than in price.',sort:'bids',go:'Rank by live bids'});
+  else if(wait)S.push({tag:'Dark horses',sm:'Dark horses',wait:1});
+  return S;
+}
+/* a squarified treemap: tiles in rows along the shorter side, each as near to square as it gets. It is worked out on a
+   canvas a fifth wider than the wall, so the tiles come out a little taller than wide, as cards are */
+function cwRects(v,W,H){
+  const Q=1.2,k=W*Q*H/v.reduce((a,b)=>a+b,0),a=v.map(n=>n*k),out=[];let x=0,y=0,w=W*Q,h=H,i=0;
+  const worst=(r,s,l)=>Math.max(l*l*Math.max(...r)/(s*s),s*s/(l*l*Math.min(...r)));
+  while(i<a.length){
+    const l=Math.min(w,h);let row=[a[i]],s=a[i],j=i+1;
+    for(;j<a.length;j++){const r=row.concat(a[j]);if(worst(r,s+a[j],l)>worst(row,s,l))break;row=r;s+=a[j];}
+    const t=s/l,across=w>=h;let p=0;
+    row.forEach(n=>{const q=n/t;out.push(across?{x:x/Q,y:y+p,w:t/Q,h:q}:{x:(x+p)/Q,y,w:q/Q,h:t});p+=q;});
+    if(across){x+=t;w-=t;}else{y+=t;h-=t;}
+    i=j;
+  }
+  return out;
+}
+/* as many tiles as fit without one getting too small to make out */
+function cwTiles(v,W,H){
+  const phone=W<420,min=phone?46:41;let n=Math.min(phone?24:46,v.length),r=[];
+  const ok=q=>q.w>=min&&q.h>=min;
+  for(;n;n--){r=cwRects(v.slice(0,n),W,H);if(n===1||r.every(ok))break;}
+  /* a handful far apart in size would lose all but the first: they're drawn closer in size, and the wall says so */
+  if(v.length<6&&r.length<v.length)for(const e of [.5,.33,.2]){const l=cwRects(v.map(n=>Math.pow(n,e)),W,H);if(l.every(ok)){l.loose=true;return l;}}
+  return r;
+}
+const cwBox=q=>({x:q.x,y:q.y,w:Math.max(8,q.w-3),h:Math.max(8,q.h-3)}), cwPx=(el,b)=>['left','top','width','height'].forEach((p,i)=>{el.style[p]=[b.x,b.y,b.w,b.h][i].toFixed(1)+'px';});
+/* a move is left to the graphics chip: a tile goes to its new place at once, is shown scaled back to where it was, and is
+   let go. Its photo is scaled against it all the way, so nothing looks stretched. Caught halfway, it sets off from there. */
+const CW_GO=750, cwEase=p=>1-Math.pow(1-p,4), cwMix=(a,b,e)=>({x:a.x+(b.x-a.x)*e,y:a.y+(b.y-a.y)*e,w:a.w+(b.w-a.w)*e,h:a.h+(b.h-a.h)*e});
+const cwAs=(a,b,sx,sy)=>({transform:'translate('+(a.x/sx-b.x).toFixed(2)+'px,'+(a.y/sy-b.y).toFixed(2)+'px) scale('+(a.w/sx/b.w).toFixed(4)+','+(a.h/sy/b.h).toFixed(4)+')'});
+function cwSeen(t){                          /* a tile and its photo as they look right now */
+  const to=[{x:t.x,y:t.y,w:t.w,h:t.h},t.im&&t.im.box],g=t.glide,p=g?g.a[0].effect.getComputedTiming().progress:null;
+  if(g)g.a.forEach(a=>a.cancel());t.glide=null;
+  return p===null?to:to.map((b,i)=>b&&g.from[i]?cwMix(g.from[i],b,cwEase(p)):b);
+}
+function cwGlide(t,from){
+  const b={x:t.x,y:t.y,w:t.w,h:t.h},m=t.im&&t.im.box,tile=[],pic=[];
+  if(['x','y','w','h'].every(k=>Math.abs(from[0][k]-b[k])<.5))return;
+  for(let n=0;n<=20;n++){
+    const e=cwEase(n/20),q=cwMix(from[0],b,e);tile.push(cwAs(q,b,1,1));
+    if(m&&from[1])pic.push(cwAs(cwMix(from[1],m,e),m,q.w/b.w,q.h/b.h));
+  }
+  t.glide={from,a:[t.el.animate(tile,CW_GO)]};if(pic.length)t.glide.a.push(t.im.animate(pic,CW_GO));
+}
+function cwPlace(go){
+  const st=CW.S[CW.i],box=$('#cw'),W=box.clientWidth,H=box.clientHeight,fresh=[];
+  if(W<100)return;
+  if(!st){                                 /* until the sales land, a wall of blanks */
+    box.innerHTML='';
+    cwTiles(Array.from({length:46},(n,i)=>Math.pow(i+1.6,-.75)),W,H).forEach(q=>{const g=document.createElement('span');g.className='sk';cwPx(g,cwBox(q));box.append(g);});
+    return;
+  }
+  if(!CW.el.size)box.innerHTML='';
+  const r=cwTiles(st.items.map(st.val),W,H),on=st.items.slice(0,r.length);
+  CW.at=on.map(o=>o.d.id);go=go&&!mkCalm();
+  on.forEach((o,i)=>{
+    const d=o.d,b=cwBox(r[i]),was=CW.el.get(d.id),t=was||{el:document.createElement('a')},el=t.el,from=was?cwSeen(t):null;
+    if(!was){
+      const u=castArt(o);
+      el.id='cw-'+d.id;el.href=boardHref(d.id);el.dataset.id=d.id;el.style.cssText=tcv(d.color);
+      el.innerHTML='<span class="ab" aria-hidden="true">'+esc(d.abbr)+'</span>'+(u?castImg(u,'fetchpriority="'+(i<8?'high':'low')+'"'):'')+'<span class="cap"><b></b><span></span></span>';
+      t.im=el.querySelector('img');
+      if(CW.dealt){el.classList.add('off');fresh.push(d.id);}   /* fades in where it belongs */
+      box.append(el);CW.el.set(d.id,t);
+    }
+    Object.assign(t,b);cwPx(el,b);el.style.setProperty('--i',i);
+    const nm=castName(d),cap=st.cap(o),[name,num]=el.querySelector('.cap').children;
+    const words=nm.split(/[\s-]+/),small=b.w<112||b.h<96;
+    const fs=Math.min(44,Math.max(12.5,b.w*.19),(b.w-(small?14:22))/(Math.max(...words.map(w=>w.length))*.5),(b.h-(small?24:34))/(words.length>1?1.84:.92)),xs=b.w<66||b.h<58||fs<11,s=small&&!xs;
+    el.classList.toggle('xs',xs);el.classList.toggle('s',s);
+    name.textContent=nm;num.textContent=cap.length*6+14>b.w?cap.split(' ')[0]:cap;
+    if(!xs)name.style.fontSize=fs.toFixed(1)+'px';
+    el.setAttribute('aria-label',nm+', '+cap+(o.lots.length?', '+mkCount(o.lots.length,'live lot'):''));
+    if(t.im)castCrop(t.im,b.w,b.h,d.id);
+    if(go&&from&&!el.classList.contains('off'))cwGlide(t,from);
+    if(was)el.classList.remove('off');
+  });
+  if(fresh.length)requestAnimationFrame(()=>requestAnimationFrame(()=>fresh.forEach(id=>CW.el.get(id).el.classList.toggle('off',!CW.at.includes(id)))));
+  CW.el.forEach((t,id)=>{if(!CW.at.includes(id)){t.el.classList.add('off');t.el.tabIndex=-1;}});
+  box.setAttribute('aria-owns',CW.at.map(id=>'cw-'+id).join(' '));   /* read out in order of size, whatever order they arrived in */
+  const lost=document.activeElement&&document.activeElement.classList.contains('off')&&box.contains(document.activeElement),stop=cwStop(CW.at.includes(CW.stop)?CW.stop:CW.at[0]);
+  if(lost)stop.focus({preventScroll:true});
+  $('#cwTop').textContent=r.loose?'Not to scale':r.length<st.items.length?'Top '+r.length+' of '+mkN(st.items.length):r.length>2?'All '+r.length:'';
+  if(!CW.dealt){CW.dealt=true;box.classList.add('deal');setTimeout(()=>box.classList.remove('deal'),1700);}
+}
+/* the wall is one stop for the Tab key; the arrows go to the tile next door */
+function cwStop(id){CW.at.forEach(k=>{CW.el.get(k).el.tabIndex=k===id?0:-1;});CW.stop=id;return CW.el.get(id).el;}
+function cwNext(id,dx,dy){
+  const c=CW.el.get(id);let best='',low=Infinity;
+  CW.at.forEach(k=>{
+    const t=CW.el.get(k),gap=dx>0?t.x-c.x-c.w:dx<0?c.x-t.x-t.w:dy>0?t.y-c.y-c.h:c.y-t.y-t.h;if(t===c||gap<0)return;
+    const lap=dx?Math.min(c.y+c.h,t.y+t.h)-Math.max(c.y,t.y):Math.min(c.x+c.w,t.x+t.w)-Math.max(c.x,t.x),off=dx?t.y+t.h/2-c.y-c.h/2:t.x+t.w/2-c.x-c.w/2,s=gap+(lap>0?0:500)+Math.abs(off)*.3;
+    if(s<low){low=s;best=k;}
+  });
+  return best;
+}
+/* under the wall: who the pointer or the keyboard is on, else what the sizes mean */
+function cwTell(id){
+  const o=id&&castFacts().by[id],st=CW.S[CW.i];
+  if(!o){$('#cwLine').textContent=st?st.note:'';return;}
+  $('#cwLine').innerHTML='<b>'+esc(o.d.name)+'</b> \u00b7 '+[o.best?'best sale '+money(o.bp)+' ('+nth(o.rBest)+')':'no sale on file yet',
+    DATA.auctLoad!=='ok'?'':o.lots.length?mkCount(o.lots.length,'live lot')+', '+mkCount(o.bids,'bid'):'nothing live',o.high?'new high '+mkDay(o.high.iso):''].filter(Boolean).join(' \u00b7 ');
+}
+function cwShow(say){
+  const st=CW.S[CW.i],h=$('#cwHead'),t=$('#cwText'),box=$('#cw'),at=box.querySelector('a:hover,a:focus');
+  if(!st)return;
+  if(h.textContent!==st.head){h.textContent=st.head;refade(h);refade(t);}
+  if(CW.text!==st.text){swapHtml(t,st.text);CW.text=st.text;}
+  $('#cwGo').innerHTML=esc(st.go)+' &darr;';$('#cwGo').hidden=false;
+  $$('#cwTabs button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.i===CW.i)));
+  box.setAttribute('aria-label',st.tag+': the characters as a wall of cards. '+st.note+' Arrow keys move between them, Enter opens a board.');
+  if(say)$('#cwLive').textContent=st.head+' '+t.textContent;
+  /* tiles slide to a new size or place; for another story or franchise their names step aside while they travel */
+  const key=DV.tier+' '+st.k,other=CW.key!==key;CW.key=key;
+  if(CW.dealt&&other){clearTimeout(CW.t1);box.classList.remove('deal');box.classList.add('move');CW.t1=setTimeout(()=>box.classList.remove('move'),520);}
+  cwPlace(CW.dealt);cwTell(at&&CW.at.includes(at.dataset.id)?at.dataset.id:'');
+}
+/* the longest story sets the height of the words, so nothing below them moves as they change */
+function cwFit(){
+  const say=$('#cast .cw-say'),h=$('#cwHead'),t=$('#cwText'),key=say.clientWidth+'|'+CW.S.map(s=>s.head+s.text).join('|');
+  if(CW.fit===key||!say.clientWidth||t.contains(document.activeElement))return;
+  const was=[h.textContent,t.innerHTML];let max=0;
+  CW.fit=key;say.style.minHeight='0';say.style.alignSelf='start';
+  CW.S.forEach(s=>{if(s.wait)return;h.textContent=s.head;t.innerHTML=s.text;max=Math.max(max,Math.ceil(say.getBoundingClientRect().height));});
+  h.textContent=was[0];t.innerHTML=was[1];say.style.alignSelf='';say.style.minHeight=max+'px';
+}
+function renderWall(){
+  if(!DATA.sales.length){cwPlace();return;}
+  const was=CW.S[CW.i];
+  CW.S=castStories(DV.tier);if(!CW.S.length)CW.S=castStories('all');
+  CW.i=Math.max(0,CW.S.findIndex(s=>was&&s.k===was.k));
+  const html=CW.S.map((s,i)=>s.wait
+    ?'<span class="mk-tab"><span class="label" data-s="'+s.sm+'"><span>'+s.tag+'</span></span><span class="v"><span class="sk">Character</span></span><span class="s"><span class="sk">000 bids on 00 lots</span></span></span>'
+    :'<button type="button" class="mk-tab" data-i="'+i+'" aria-pressed="false"><span class="label" data-s="'+s.sm+'"><span>'+s.tag+'</span></span><span class="v">'+esc(s.v)+'</span><span class="s">'+esc(s.s)+'</span></button>').join('');
+  const tabs=$('#cwTabs'),one=CW.S.length<2;
+  if(one!==tabs.hidden){$('#cw').style.setProperty('--room',one?tabs.offsetHeight+'px':'0px');tabs.hidden=one;}
+  if(CW.tabs!==html){swapHtml(tabs,html);CW.tabs=html;}
+  cwFit();cwShow();
+  if(!CW.seen&&DATA.auctLoad!=='loading')cwPlay(!mkCalm()&&!one&&!(navigator.connection&&navigator.connection.saveData));
+  else if(CW.seen)$('#cwPlay').hidden=mkCalm()||one;
+}
+/* like the homepage's, the stories play through once and rest on the first; pointing at them, focus, another tab or
+   scrolling past holds them */
+function cwPlay(on){
+  const box=$('#cwTabs'),b=$('#cwPlay');clearTimeout(CW.play&&CW.play.t);
+  CW.seen=true;CW.play=on?{left:CW_MS}:null;
+  box.classList.toggle('playing',on);box.style.setProperty('--mk-dur',CW_MS+'ms');
+  b.innerHTML='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="'+(on?'M2 1h3v10H2zM7 1h3v10H7z':'M2.5 1 11 6l-8.5 5z')+'"/></svg>';
+  b.setAttribute('aria-label',on?'Pause the stories':'Play the stories');b.hidden=mkCalm()||CW.S.length<2;
+  if(on)cwBeat();
+}
+function cwBeat(){
+  const p=CW.play;if(!p)return;
+  clearTimeout(p.t);const held=CW.hold.size>0;$('#cwTabs').classList.toggle('held',held);
+  if(held)return;
+  p.at=Date.now();cwAhead(CW.S[CW.i+1]);
+  p.t=setTimeout(()=>{
+    const n=CW.i+1,end=n>=CW.S.length||CW.S[n].wait;
+    CW.i=end?0:n;p.left=CW_MS;if(end)cwPlay(false);
+    cwShow();if(!end)cwBeat();
+  },p.left);
+}
+/* the next story's photos are fetched while this one is on show */
+function cwAhead(st){
+  const W=$('#cw').clientWidth;if(!st||st.wait||!W)return;
+  st.items.slice(0,cwTiles(st.items.map(st.val),W,$('#cw').clientHeight).length).forEach(o=>{const u=castArt(o);if(u&&!CW.el.has(o.d.id))new Image().src=castSrc(u);});
+}
+function cwHold(why,on){
+  if(on===CW.hold.has(why))return;
+  const was=CW.hold.size>0;CW.hold[on?'add':'delete'](why);const is=CW.hold.size>0,p=CW.play;
+  if(p&&was!==is){if(is&&p.at)p.left=Math.max(600,p.left-(Date.now()-p.at));cwBeat();}
+}
+
+/* ---------- the list ---------- */
+const CAST_SORT={best:[(a,b)=>b.bp-a.bp,'by highest sale'],sum:[(a,b)=>b.sum-a.sum,'by ten biggest sales'],bids:[(a,b)=>b.bids-a.bids,'by live bids'],
+  soon:[(a,b)=>(a.next?endMs(a.next):1e15)-(b.next?endMs(b.next):1e15),'next to close first'],az:[(a,b)=>a.d.name.localeCompare(b.d.name),'A to Z']};
+const CAST_ONLY={live:['Live now',o=>o.lots.length],high:['New high, 30 days',o=>o.high],ones:['1/1 sold',o=>o.ones],autos:['Autograph sold',o=>o.autos]};
+const CAST_SK='<article class="card cc sk-card" aria-hidden="true"><span class="cc-pic"><span class="sk sk-block"></span></span><div class="cc-b"><span class="sk">Character name</span><span class="sk">$000,000 best sale</span><span class="sk">Ten biggest</span></div><div class="cc-f"><span class="sk">00 live lots</span></div></article>'.repeat(12);
+const castKey=o=>DATA.auctLoad+o.lots.length+'|'+(o.next?endMs(o.next):'');
+const castLive=o=>'<span class="cc-live'+(o.lots.length?' on':'')+'" data-lv="'+o.d.id+'" data-k="'+castKey(o)+'"'+(DATA.auctLoad==='failed'?' hidden':'')+'>'+(DATA.auctLoad==='loading'?'<span class="sk">00 live lots</span>'
+  :'<span>'+(o.lots.length?'<b>'+mkN(o.lots.length)+' live</b>'+(o.next?' \u00b7 next in '+clockHtml(o.next,true):''):'Nothing live')+'</span>')+'</span>';
+function castCard(o,i){
+  const d=o.d,u=castArt(o),n=o.ten.length,cl=D.checklistPages[d.id];
+  return '<article class="card cc" style="'+tcv(d.color)+'"><span class="cc-pic" data-id="'+d.id+'" aria-hidden="true"><span class="abbr">'+esc(d.abbr)+'</span>'+(u?castImg(u,'loading="lazy"'):'')+
+      (DV.sort==='az'?'':'<span class="cc-rk">'+(i+1)+'</span>')+(o.high?'<span class="cc-hi">New high</span>':'')+'</span>'+
+    '<div class="cc-b"><a class="stretch" href="'+boardHref(d.id)+'"><b>'+esc(d.name)+'</b></a><span class="f">'+esc(d.team)+'</span>'+
+      '<span class="p">'+(o.best?'<b>'+money(o.bp)+'</b> best sale':'No sale on file yet')+'</span>'+(o.high?'<span class="vh">New high on '+mkDay(o.high.iso)+', up from '+money(o.high.old.price)+'</span>':'')+
+      /* their ten biggest sales side by side: one card far ahead, or a deep bench */
+      (n>1?'<span class="cc-ten" aria-hidden="true">'+Array.from({length:10},(x,k)=>o.ten[k]?'<i style="height:'+Math.max(8,o.ten[k].price/o.bp*100).toFixed(0)+'%"></i>':'<i class="no"></i>').join('')+'</span>'+
+        '<span class="n">'+moneyShort(o.sum)+' for '+(n===10?'the top ten':n+' sales')+'</span>':'')+'</div>'+
+    '<div class="cc-f">'+castLive(o)+'<span class="cc-l">'+(cl?'<a href="/'+esc(cl)+'" aria-label="'+esc(d.name)+' checklist">Checklist</a>':'')+
+      '<a href="'+esc(ebayShortcuts(d,{tag:'grid'})[0][2])+'" target="_blank" rel="noopener sponsored" aria-label="'+esc('Ending soon: '+d.name+' auctions on eBay (opens eBay)')+'">Ending soon &nearr;</a></span></div></article>';
+}
+const castLines=()=>$$('#drvGrid [data-lv]').forEach(el=>{const o=castFacts().by[el.dataset.lv];if(el.dataset.k!==castKey(o))el.outerHTML=castLive(o);});
+/* the franchise and the search first, then the quick filters over what is left, each with its count */
+function castBase(){
   const q=DV.q.toLowerCase();
-  const list=drivers.filter(d=>(DV.tier==='all'||tierOf(d)===DV.tier)&&(!q||(d.name+' '+d.team+' '+d.abbr).toLowerCase().includes(q))).sort(byTopSale);
-  $('#drvCount').textContent=list.length+' character'+(list.length===1?'':'s');
-  $('#drvGrid').innerHTML=list.length?list.map(d=>driverCard(d,'full')).join(''):'<div class="card empty" style="grid-column:1/-1">No character by that name.<br><button type="button" class="btn ghost" data-reset="drivers">Clear filters</button></div>';
-  refade($('#drvGrid'));
+  return castFacts().A.filter(o=>(DV.tier==='all'||tierOf(o.d)===DV.tier)&&(!q||(o.d.name+' '+o.d.team+' '+o.d.abbr).toLowerCase().includes(q)));
+}
+function castQuick(base){
+  swapHtml($('#drvQuick'),Object.entries(CAST_ONLY).filter(([k])=>k==='live'?DATA.auctLoad!=='failed':castFacts().whole).map(([k,[t,ok]])=>{
+    const n=base.filter(ok).length,wait=k==='live'&&DATA.auctLoad==='loading';
+    return '<button type="button" class="chip" data-v="'+k+'" aria-pressed="'+(DV.quick===k)+'"'+(n||DV.quick===k?'':' disabled')+'>'+t+(wait?'':' <b>'+n+'</b>')+'</button>';}).join(''));
+}
+function renderCast(){
+  const grid=$('#drvGrid'),count=$('#drvCount');
+  chips($('#drvTier'),TIERS,DV.tier);
+  if(!DATA.sales.length){if(!grid.children.length)grid.innerHTML=CAST_SK;return;}
+  const [by,say]=CAST_SORT[DV.sort];
+  $$('#drvSort option').forEach(o=>{o.disabled=o.hidden=DATA.auctLoad==='failed'&&(o.value==='bids'||o.value==='soon');});
+  const base=castBase();castQuick(base);
+  const list=(DV.quick?base.filter(CAST_ONLY[DV.quick][1]):base).sort((a,b)=>by(a,b)||b.bp-a.bp||a.d.name.localeCompare(b.d.name)),shown=list.slice(0,DV.limit);
+  const n=mkCount(list.length,'character')+(list.length>1?' \u00b7 '+say:'');if(count.textContent!==n)count.textContent=n;
+  $('#drvMore').hidden=list.length<=DV.limit;
+  /* the same cards in the same order keep their photos, and more of them go on the end; only the live lots are written again */
+  const sig=salesSig()+(DV.sort==='az'?'az ':' ')+shown.map(o=>o.d.id).join(' ')+' ',old=grid.dataset.sig||'';
+  grid.dataset.sig=sig;
+  if(old===sig)castLines();
+  else if(old&&shown.length&&sig.startsWith(old)){const n=grid.children.length;grid.insertAdjacentHTML('beforeend',shown.slice(n).map((o,i)=>castCard(o,n+i)).join(''));}
+  else{
+    grid.innerHTML=shown.length?shown.map(castCard).join(''):'<div class="card empty" style="grid-column:1/-1">Nobody matches that.<br><button type="button" class="btn ghost" data-reset="drivers">Show every character</button></div>';
+    refade(grid);
+  }
+}
+function renderDrivers(){
+  if(current!=='drivers')return;           /* the wall measures its own room, so the page is drawn once it's open */
+  renderWall();renderCast();
+}
+/* a lot has closed or new bids are in: the figures move, but a list in order of bids stays put under the reader */
+function castTick(){
+  if(current!=='drivers')return;
+  renderWall();if(DV.quick==='live')castLines();else if(DV.sort==='bids'||DV.sort==='soon'){castLines();castQuick(castBase());}else renderCast();
+}
+function castSet(o){Object.assign(DV,{limit:48},o);$('#drvQ').value=DV.q;$('#drvSort').value=DV.sort;renderDrivers();}
+function initCast(){
+  const box=$('#cast'),wall=$('#cw'),tile=e=>{const a=e.target.closest('a[data-id]');return a?a.dataset.id:'';};
+  castPhotos(wall,im=>{const id=im.parentElement.dataset.id,t=CW.el.get(id);castCrop(im,t.w,t.h,id);});
+  castPhotos($('#drvGrid'),im=>castCrop(im,92,128,im.parentElement.dataset.id));
+  $('#cwTabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cwPlay(false);CW.i=+b.dataset.i;cwShow(true);});
+  $('#cwPlay').addEventListener('click',()=>{const on=!CW.play;if(on)['mouse','focus'].forEach(k=>CW.hold.delete(k));cwPlay(on);});
+  $('#cwGo').addEventListener('click',()=>{
+    const st=CW.S[CW.i],calm=mkCalm();cwPlay(false);castSet({sort:st.sort,quick:st.quick||'',q:''});
+    $('#drvBar').scrollIntoView({behavior:calm?'auto':'smooth',block:'start'});$('#drvCount').focus({preventScroll:true});
+  });
+  wall.addEventListener('pointerover',e=>{if(e.pointerType==='mouse'&&tile(e))cwTell(tile(e));});
+  wall.addEventListener('pointerleave',()=>cwTell(''));
+  wall.addEventListener('focusin',e=>cwTell(tile(e)));
+  wall.addEventListener('focusout',()=>cwTell(''));
+  wall.addEventListener('click',e=>{if(tile(e))cwStop(tile(e));});    /* Back returns to the tile that was opened */
+  wall.addEventListener('keydown',e=>{
+    const id=tile(e),v={ArrowRight:[1,0],ArrowLeft:[-1,0],ArrowDown:[0,1],ArrowUp:[0,-1]}[e.key];if(!id)return;
+    const to=e.key==='Home'?CW.at[0]:e.key==='End'?CW.at[CW.at.length-1]:v?cwNext(id,...v):null;if(to===null)return;
+    e.preventDefault();if(to)cwStop(to).focus();
+  });
+  box.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')cwHold('mouse',true);});
+  box.addEventListener('pointerleave',()=>cwHold('mouse',false));
+  box.addEventListener('focusin',()=>cwHold('focus',true));
+  box.addEventListener('focusout',e=>{if(!box.contains(e.relatedTarget))cwHold('focus',false);});
+  if(document.hidden)CW.hold.add('hidden');
+  document.addEventListener('visibilitychange',()=>cwHold('hidden',document.hidden));
+  if('IntersectionObserver' in window)new IntersectionObserver(es=>cwHold('away',!es[es.length-1].isIntersecting),{threshold:.35}).observe(box);
+  if('ResizeObserver' in window){let w=0;new ResizeObserver(()=>{if(w===wall.clientWidth||!wall.clientWidth)return;w=wall.clientWidth;if(CW.S.length)cwFit();cwPlace();}).observe(wall);}
+  if(document.fonts)document.fonts.ready.then(()=>{CW.fit='';if(CW.S.length&&current==='drivers')cwFit();});
+  onChip($('#drvTier'),v=>{
+    const bar=$('#drvBar'),y=bar.getBoundingClientRect().top;
+    cwPlay(false);castSet({tier:v});$('#cwLive').textContent=$('#cwHead').textContent+' '+$('#cwText').textContent;
+    window.scrollBy({top:bar.getBoundingClientRect().top-y,behavior:'instant'});   /* the buttons stay under the finger when the wall changes height */
+  });
+  onChip($('#drvQuick'),v=>{DV.quick=DV.quick===v?'':v;DV.limit=48;renderCast();});
+  $('#drvSort').addEventListener('change',e=>{DV.sort=e.target.value;DV.limit=48;renderCast();});
+  $('#drvQ').addEventListener('input',e=>{DV.q=e.target.value.trim();DV.limit=48;renderCast();});
+  $('#drvMore').addEventListener('click',e=>{const n=$('#drvGrid').children.length;DV.limit+=48;renderCast();if(!e.detail){const c=$('#drvGrid').children[n];if(c)c.querySelector('a').focus();}});
 }
 
 const CV={tier:'all'};
@@ -4133,14 +4626,13 @@ function wireControls(){
     else if(b.dataset.reset==='ones'){$('#onesQ').value='';onesSet({kind:'all',tier:'all',q:'',who:'',show:'all'});$('#onesQ').focus();}
     else if(b.dataset.reset==='autos'){$('#autosQ').value='';autosSet({kind:'all',set:'all',run:'all',tier:'all',q:'',who:'',show:'all'});$('#autosQ').focus();}
     else if(b.dataset.reset==='auctions'){AV.driver='all';AV.source='all';AV.limit=48;renderAuctions();}
-    else if(b.dataset.reset==='drivers'){DV.tier='all';DV.q='';$('#drvQ').value='';renderDrivers();const c=$('#drvTier .chip');if(c)c.focus();}
+    else if(b.dataset.reset==='drivers'){castSet({tier:'all',q:'',quick:''});const c=$('#drvTier .chip');if(c)c.focus();}
   });
   onChip($('#salesSource'),v=>{SV.source=v;SV.limit=24;renderSales();});
   onChip($('#salesTier'),v=>{SV.tier=v;SV.limit=24;renderSales();});
   $('#salesSort').addEventListener('change',e=>{SV.sort=e.target.value;SV.limit=24;renderSales();});
   $('#salesQ').addEventListener('input',e=>{SV.q=e.target.value.trim();SV.limit=24;renderSales();});
   $('#salesMore').addEventListener('click',()=>{SV.limit+=24;renderSales(true);});
-  onChip($('#drvTier'),v=>{DV.tier=v;renderDrivers();});
   onChip($('#auctSources'),v=>{AV.source=v;AV.limit=48;renderAuctions();});
   $('#auctDriver').addEventListener('change',e=>{AV.driver=e.target.value;AV.limit=48;renderAuctions();});
   $('#auctSort').addEventListener('change',e=>{AV.sort=e.target.value;AV.limit=48;renderAuctions();});
@@ -4162,7 +4654,7 @@ function wireControls(){
   });
   initOnes();initAutos();
   onChip($('#dChartRange'),v=>{if(!CHART.driver)return;CHART.picked={id:CHART.driver.id,range:v};renderSalesChart(CHART.driver);});
-  document.addEventListener('click',e=>{const a=e.target.closest('[data-tier-go]');if(a){DV.tier=a.dataset.tierGo;renderDrivers();}});
+  document.addEventListener('click',e=>{const a=e.target.closest('[data-tier-go]');if(a)castSet({tier:a.dataset.tierGo,q:'',quick:''});});
   document.addEventListener('click',e=>{
     const ag=e.target.closest('[data-auct-go]');
     if(ag&&byId[ag.dataset.auctGo]){AV.driver=ag.dataset.auctGo;AV.source='all';AV.limit=48;renderAuctions();return;}
@@ -4177,7 +4669,6 @@ function wireControls(){
     const pl=e.target.closest('a[href="#sales"]:not(.back)');
     if(pl&&SV.driver!=='all'){SV.driver='all';renderSales();}
   });
-  $('#drvQ').addEventListener('input',e=>{DV.q=e.target.value.trim();renderDrivers();});
   onChip($('#clTier'),v=>{CV.tier=v;renderChecklists();});
 }
 
@@ -4189,7 +4680,7 @@ function initSearch(){
     const v=inp.value.trim().toLowerCase();
     if(!v){close();return;}
     const m=drivers.filter(d=>(d.name+' '+d.team+' '+d.abbr).toLowerCase().includes(v)).sort(byTopSale).slice(0,8);
-    box.innerHTML=m.length?m.map(d=>'<li><a href="'+boardHref(d.id)+'" style="--tc:'+tc(d.color)+';--tct:'+tct(d.color)+'"><span class="abbr">'+esc(d.abbr)+'</span><span class="who"><b>'+esc(d.name)+'</b><span>'+esc(d.team)+'</span></span></a></li>').join(''):'<li class="qempty">No character matches “'+esc(inp.value.trim())+'”</li>';
+    box.innerHTML=m.length?m.map(d=>'<li><a href="'+boardHref(d.id)+'" style="'+tcv(d.color)+'"><span class="abbr">'+esc(d.abbr)+'</span><span class="who"><b>'+esc(d.name)+'</b><span>'+esc(d.team)+'</span></span></a></li>').join(''):'<li class="qempty">No character matches “'+esc(inp.value.trim())+'”</li>';
     box.hidden=false;inp.setAttribute('aria-expanded','true');
   });
   inp.addEventListener('keydown',e=>{
@@ -4303,7 +4794,7 @@ function route(){
 }
 function applyRoute(v,drv,first,sid){
   if(!first)document.documentElement.classList.add('motion-ready');
-  const prev=current, prevSale=currentSale;
+  const prev=current, prevSale=currentSale, prevDrv=currentDriver;
   if(prev)scrollMem[routeKey(prev,currentDriver,prevSale)]=window.scrollY;
   /* a detail page's back link returns to wherever the visitor came from: a list or board,
      or the other kind of detail page (sale -> live lot -> back to that sale) */
@@ -4317,7 +4808,7 @@ function applyRoute(v,drv,first,sid){
   if(v==='sale')renderSaleDetail(sid);
   if(v==='lot')renderLotDetail(sid);
   $$('[data-view]').forEach(s=>{s.hidden=s.dataset.view!==v;});
-  renderOnesView();renderAutosView();
+  renderOnesView();renderAutosView();renderDrivers();
   if(v==='overview'&&blkAt){blkGo(blkNow(),true);blkMark();}
   $$('[data-nav]').forEach(a=>{if(a.dataset.nav===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   if(DETAIL[v]){
@@ -4334,10 +4825,11 @@ function applyRoute(v,drv,first,sid){
       : VIEWS[v]+' · Pop Card Index';
   }
   if(!first){
-    /* coming back from a detail page lands where the visitor left the list, focus on the card they opened */
-    const y=DETAIL[prev]?scrollMem[routeKey(v,drv,sid)]:0;
-    window.scrollTo(0,y||0);
-    const links=DETAIL[prev]&&prevSale?$$('[data-view="'+v+'"] a[href="#'+prev+'/'+prevSale+'"]').filter(a=>a.tabIndex>-1):[];
+    /* coming back from a detail page lands where the visitor left the list, focus on the card they opened; so does
+       coming back to the characters from one's board */
+    const from=DETAIL[prev]?'#'+prev+'/'+prevSale:prev==='driver'&&v==='drivers'?boardHref(prevDrv):'';
+    window.scrollTo(0,from&&scrollMem[routeKey(v,drv,sid)]||0);
+    const links=from?$$('[data-view="'+v+'"] a[href="'+from+'"]').filter(a=>a.tabIndex>-1):[];
     const opened=links.find(a=>{const r=a.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight;})||links[0];   /* a sale can be on a stage and in a list */
     const h1=$('[data-view="'+v+'"] h1');
     if(opened)opened.focus({preventScroll:true});else if(h1)h1.focus({preventScroll:true});
@@ -4404,7 +4896,7 @@ async function loadBlogStrip(){
   }).join('');
   sec.hidden=false;
 }
-initSearch();initTheme();initSignup();initMarket();wireControls();initFoil();initMorph();initBlk();initSalesChart();initPrint();loadJust(true);loadBlogStrip();
+initSearch();initTheme();initSignup();initMarket();wireControls();initCast();initFoil();initMorph();initBlk();initSalesChart();initPrint();loadJust(true);loadBlogStrip();
 renderRace();renderCalendar();renderReleases();renderDrivers();renderChecklists();
 
 (async()=>{
@@ -4430,7 +4922,7 @@ renderRace();renderCalendar();renderReleases();renderDrivers();renderChecklists(
   const j=await loadLive();
   DATA.auctions=j?keepLive(j.lots):[];
   DATA.auctLoad=j?'ok':'failed';
-  renderMarket();renderOvAuctions();renderAuctions();renderLive('ones');renderLive('autos');
+  renderMarket();renderOvAuctions();renderAuctions();renderLive('ones');renderLive('autos');renderDrivers();
   if(currentDriver)renderDriverBoard(byId[currentDriver]);
   if(current==='lot')renderLotDetail(currentSale);
   if(current==='sale')renderSaleDetail(currentSale);
