@@ -827,6 +827,13 @@ for (const set of sets) {
   const from = new Date(Date.parse(set.release + 'T12:00:00Z') - 30 * 864e5).toISOString().slice(0, 10);
   set.match = Object.assign({ none: [] }, MATCH[set.slug], { from });
 }
+/* two sets that go by one name (sets/market.js: ofTwo): each rule gets both sets' card numbers, by character */
+const numbers = set => Object.fromEntries(charactersIn(set).map(x => [x.d.id, [...new Set(x.cards.map(y => T.noKey(y.c.no)))].join(' ')]));
+for (const [set, twin] of sets.filter(s => s.match.twin).map(s => [s, sets.find(x => x.slug === s.match.twin)])) {
+  if (!twin) throw new Error('tools/data/set-match.json: ' + set.slug + ' has a twin that is not a set: ' + set.match.twin);
+  set.match.nos = numbers(set);
+  set.match.twin = { slug: twin.slug, from: twin.match.from, named: twin.match.named, words: twin.match.words, nos: numbers(twin) };
+}
 const mk = await MK.setMarket(sets);
 fs.mkdirSync(path.join(root, 'sets'), { recursive: true });
 for (const set of sets) fs.writeFileSync(path.join(root, 'sets', set.slug + '.html'), setPage(set, mk));
@@ -854,5 +861,7 @@ for (const cl of Object.values(D.checklistPages)) {
 const setChars = Object.fromEntries(sets.map(set => [set.slug,
   charactersIn(set).sort((a, b) => b.cards.length - a.cards.length).map(x => ({ id: x.d.id, cards: x.cards.length }))]));
 fs.writeFileSync(path.join(__dirname, 'data', 'set_characters.json'), JSON.stringify(setChars, null, 1) + '\n');
-console.log('sets: ' + sets.map(s => s.slug).join(', ') + ' + sets/index.html + tools/data/set_characters.json');
+/* each set's whole sales rule, for the release calendar (tools/build_releases.js) */
+fs.writeFileSync(path.join(__dirname, 'data', 'set_rules.json'), '{\n' + sets.map(s => JSON.stringify(s.slug) + ': ' + JSON.stringify(s.match)).join(',\n') + '\n}\n');
+console.log('sets: ' + sets.map(s => s.slug).join(', ') + ' + sets/index.html + tools/data/set_characters.json + set_rules.json');
 })().catch(e => { console.error(e); process.exit(1); });

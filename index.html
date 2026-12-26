@@ -441,6 +441,14 @@ html[data-theme="tron"] .vault{box-shadow:0 0 0 1px #1d2a31}
   .vt-ar{top:calc(28px + var(--s)/2 - 22px)}.vt-ar[data-vt="-1"]{left:8px}.vt-ar[data-vt="1"]{right:8px}
   .vt-tabs .mk-tab{padding:10px 4px 10px 10px}.vt-tabs .mk-tab .v{font-size:17px}
 }
+/* the Release calendar's room: its own styles come with releases.css, so it holds its place and stays dark until they do */
+section[data-view="releases"]{container:reg/inline-size}
+.rl:not(.on){min-height:734px;margin-bottom:100vh}
+.rl>*{transition:opacity .25s var(--ease)}
+.rl:not(.on)>*{opacity:0}
+@container reg (max-width:896px){.rl:not(.on){min-height:666px}}
+@container reg (max-width:756px){.rl:not(.on){min-height:1266px}}
+@container reg (max-width:560px){.rl:not(.on){min-height:1440px}}
 @media (forced-colors:active){.vt-foil{background:none;color:CanvasText}.vt-slab{border:1px solid CanvasText}}
 
 /* ---------- what a 1/1 sells for, and whose they are ---------- */
@@ -1740,15 +1748,29 @@ h1[tabindex="-1"]:focus,h1[tabindex="-1"]:focus-visible,main:focus,main:focus-vi
 
       <!-- ===== RELEASE CALENDAR ===== -->
       <section data-view="releases" aria-labelledby="h-releases" hidden>
-        <div class="view-head">
-          <div>
-            <p class="eyebrow">What’s out, what’s next</p>
-            <h1 id="h-releases" tabindex="-1">Release calendar</h1>
-            <p class="lede">Topps Chrome, Lorcana, Marvel and more — the release windows the Index is watching, with the characters to watch in each.</p>
+        <div class="vault rl" id="rl">
+          <p class="vh" id="rlLive" aria-live="polite"></p>
+          <div class="rl-top">
+            <div class="rl-say">
+              <h1 class="eyebrow" id="h-releases" tabindex="-1">Release calendar</h1>
+              <div class="rl-in" id="rlSay"></div>
+            </div>
+            <div class="rl-stand" id="rlStand"></div>
+            <div class="rl-side" id="rlSide"></div>
+          </div>
+          <div class="rl-shelf">
+            <button type="button" class="rl-edge l" aria-label="Earlier releases" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+            <ul class="rl-row" id="rlRow" aria-label="Every release, oldest first. The arrow keys move along the shelf."></ul>
+            <button type="button" class="rl-edge r" aria-label="Later releases" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
           </div>
         </div>
-        <p class="count" id="relCount" aria-live="polite"></p>
-        <div class="cal" id="relRows"></div>
+        <section class="sec rl-led" id="rlLed" aria-labelledby="h-rlled" hidden>
+          <div class="sec-h"><h2 id="h-rlled">Release day is only the start</h2><div class="chips sm" id="rlChips" role="group" aria-label="Show one line of sets"></div></div>
+          <p class="op-note" id="rlNote"></p>
+          <div class="card rl-tbl" id="rlTbl"><div id="rlRows"></div><div class="rl-pop" id="rlPop" aria-hidden="true"></div></div>
+          <p class="rl-key" aria-hidden="true"><span><i class="k"></i>$1,000 or more</span><span><i></i>under $1,000</span><span><i class="e"></i>today</span><span>A bigger dot is a bigger price.</span></p>
+        </section>
+        <div class="cal" id="relRows" hidden></div>
       </section>
 
     </main>
@@ -2658,13 +2680,14 @@ function renderLandmarks(){
   const seen=new Set();
   $('#landmarks').innerHTML=DATA.sales.filter(s=>s.img&&!seen.has(s.d.id)&&seen.add(s.d.id)).slice(0,8).map(saleCard).join('');
 }
-const daysTo=date=>Math.ceil((Date.parse(date+'T00:00:00Z')-Date.now())/864e5);
+/* calendar days from today to a date, by the reader's own calendar: a release on the 30th is a day away all through the 29th */
+const daysTo=date=>{const n=new Date();return Math.round((Date.parse(date+'T00:00:00Z')-Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);};
 const moneyM=n=>n>=1e6?'$'+(n/1e6).toFixed(2)+'M':moneyShort(n);
 /* ---------- releases ----------
    The calendar is hub.html's RACES list, where each entry is a product release window. The overview
    card shows the next window, or the latest one once the calendar has run out. */
 const REL=(D.releases||[]).slice().sort((a,b)=>a.date.localeCompare(b.date));
-const relNext=()=>REL.find(r=>r.date>=TODAY);
+const relNext=()=>REL.find(r=>daysTo(r.date)>=0);
 function watchChips(r){
   const w=(r.watch||[]).map(id=>byId[id]).filter(Boolean);
   return w.length?'<div class="rel-watch"><span class="label">Watch</span><div class="chips" role="list" aria-label="Characters to watch">'+w.map(d=>'<a class="chip" role="listitem" href="'+boardHref(d.id)+'" style="'+tcv(d.color)+'"><span class="dot"></span>'+esc(lastName(d.name))+'</a>').join('')+'</div></div>':'';
@@ -2746,10 +2769,31 @@ function renderCalendar(){
   $('#calMore').innerHTML='All '+REL.length+' releases &rarr;';
   $('#calRows').innerHTML=list.length?list.map(r=>calRow(r,next)).join(''):'<div class="card empty">No release windows on the calendar yet.</div>';
 }
+/* The page is a room of its own: releases.js and releases.css, fetched the first time it is opened, with what
+   tools/build_releases.js knows about each release (releases-data.js) and the set pages' rule for which sales and
+   lots are a set's (sets/market.js). If one of them doesn't load, a plain list takes its place. */
+let ROOM=null,roomT=0;
 function renderReleases(){
-  const next=relNext();
-  $('#relCount').textContent=REL.length+' release window'+(REL.length===1?'':'s')+(next?' · next: '+next.short:' · newest first');
-  $('#relRows').innerHTML=REL.slice().reverse().map(r=>calRow(r,next)).join('');
+  if(current!=='releases')return;
+  if(ROOM){ROOM.update();return;}
+  if(roomT)return;
+  const file=(tag,src)=>new Promise((ok,no)=>{const e=document.createElement(tag);e.onload=ok;e.onerror=no;
+    if(tag==='link'){e.rel='stylesheet';e.href=src;}else e.src=src;document.head.append(e);});
+  roomT=setTimeout(()=>plainReleases(true),12000);
+  Promise.all([file('link','/releases.css'),file('script','/sets/market.js'),file('script','/releases-data.js'),file('script','/releases.js')]).then(()=>{
+    clearTimeout(roomT);plainReleases(false);
+    ROOM=window.POPCI_ROOM({rel:REL,byId,sales:()=>DATA.sales,lots:()=>keepLive(DATA.auctions),
+      data:()=>({sales:loadingSales()?'wait':ARCHIVE_FULL?'ok':'off',lots:DATA.auctLoad==='loading'?'wait':DATA.auctLoad==='ok'?'ok':'off'}),
+      esc,money,boardHref,wrapEbay,daysTo,saleHref,lotHref,endMs,tcv});
+    renderReleases();
+  }).catch(e=>{clearTimeout(roomT);ROOM=null;console.error(e);plainReleases(true);});
+}
+function plainReleases(on){
+  $('#rl').hidden=on;$('#relRows').hidden=!on;
+  (on?$('[data-view="releases"]'):$('.rl-say')).prepend($('#h-releases'));   /* the page's heading goes with whichever one shows */
+  if(!on)return;
+  $('#rlLed').hidden=true;
+  $('#relRows').innerHTML=REL.slice().reverse().map(r=>calRow(r,relNext())).join('');
 }
 
 /* ---------- driver board ---------- */
@@ -3826,7 +3870,7 @@ function refreshLive(before){
   }
   renderMarket();renderOvAuctions();renderLive('ones');renderLive('autos');
   if(current==='auctions')renderAuctions();
-  castTick();
+  castTick();renderReleases();
   if(current==='driver'&&currentDriver)renderDriverBoard(byId[currentDriver]);
 }
 
@@ -4808,7 +4852,7 @@ function applyRoute(v,drv,first,sid){
   if(v==='sale')renderSaleDetail(sid);
   if(v==='lot')renderLotDetail(sid);
   $$('[data-view]').forEach(s=>{s.hidden=s.dataset.view!==v;});
-  renderOnesView();renderAutosView();renderDrivers();
+  renderOnesView();renderAutosView();renderDrivers();renderReleases();
   if(v==='overview'&&blkAt){blkGo(blkNow(),true);blkMark();}
   $$('[data-nav]').forEach(a=>{if(a.dataset.nav===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   if(DETAIL[v]){
@@ -4922,7 +4966,7 @@ renderRace();renderCalendar();renderReleases();renderDrivers();renderChecklists(
   const j=await loadLive();
   DATA.auctions=j?keepLive(j.lots):[];
   DATA.auctLoad=j?'ok':'failed';
-  renderMarket();renderOvAuctions();renderAuctions();renderLive('ones');renderLive('autos');renderDrivers();
+  renderMarket();renderOvAuctions();renderAuctions();renderLive('ones');renderLive('autos');renderDrivers();renderReleases();
   if(currentDriver)renderDriverBoard(byId[currentDriver]);
   if(current==='lot')renderLotDetail(currentSale);
   if(current==='sale')renderSaleDetail(currentSale);

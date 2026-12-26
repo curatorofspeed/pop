@@ -10,8 +10,9 @@
    sold no earlier than a month before the release: each set's "match" (tools/data/set-match.json,
    plus "from", which tools/build_sets.js sets from the release date) — {year, all: words it must
    have, none: words that mark a sister product (Sapphire Edition, Chrome Black, Mint…), from}.
-   inSet() is that rule here, and restFilter() is the same rule as Supabase (PostgREST) filters, so
-   the live query returns exactly the rows the build counted. Sale cards link to the homepage's sale pages (/#sale/<character>-<id>). */
+   inSet() is that rule here. restFilter() asks Supabase (PostgREST) for the same words, and inSet()
+   then checks each row, so the page counts exactly the rows the build counted. The homepage's release
+   calendar (releases.js) counts sales and live lots with inSet() too. Sale cards link to the homepage's sale pages (/#sale/<character>-<id>). */
 (function () {
   'use strict';
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -30,13 +31,28 @@
   const okImg = u => /^https?:\/\/[^\/]+\/[^?#]{4,}/.test(String(u || '')) ? u : '';
 
   /* ---------- the set rule ---------- */
-  function inSet(title, m, date) {
+  function inSet(title, m, date, who) {                    /* who = the sale's character */
     if (!m) return false;
     if (m.from && !(day(date) >= m.from)) return false;     /* "2026 Masterwork" sold in July 2026 is last year's set */
-    const t = String(title || '').toLowerCase();
+    const t = String(title || '').toLowerCase().replace(/[\u2018\u2019]/g, "'");
     if (m.year && t.slice(0, m.year.length + 1) !== m.year + ' ') return false;
-    return (m.all || []).every(w => t.includes(w)) && !(m.none || []).some(w => t.includes(w));
+    return (m.all || []).every(w => t.includes(w)) && !(m.none || []).some(w => t.includes(w)) && (!m.twin || ofTwo(t, m, date, who));
   }
+  /* "2026 Topps Chrome Marvel" is both the Comics set (July) and the Studios set (December), and many listings say no more than
+     that. In this order: the set the listing names; the older set, if it sold before the newer one was due; the set where this
+     character has that card number (nos: tools/build_sets.js); the set whose own words it uses. With nothing to go on it counts
+     for neither. */
+  function ofTwo(t, m, date, who) {
+    const b = m.twin, has = l => (l || []).some(w => t.includes(w));
+    if (has(m.named) !== has(b.named)) return has(m.named);
+    if (m.from < b.from && day(date) < b.from) return true;
+    const nos = cardNos(t), on = x => { const l = ' ' + ((x.nos || {})[who] || '') + ' '; return nos.some(n => l.includes(' ' + n + ' ')); };
+    if (on(m) !== on(b)) return on(m);
+    return has(m.words) && !has(b.words);
+  }
+  /* the card numbers in a listing: "#028", "#FF-37", "AA-KGR"; not a copy number ("#08/10") */
+  const noKey = n => String(n).toLowerCase().replace(/(^|-)0+(?=\d)/g, '$1');
+  const cardNos = t => (t.match(/#\s?[a-z0-9]+(?:-[a-z0-9]+)*(?![a-z0-9-]*\/)|\b[a-z]{1,5}\d{0,2}[a-z]?-[a-z0-9]{1,4}\b/g) || []).map(n => noKey(n.replace(/^#\s?/, '')));
   function restFilter(m) {
     const f = [];
     if (m.from) f.push('sale_date=gte.' + encodeURIComponent(m.from));
@@ -237,7 +253,7 @@
     return `<span class="label">Market</span> <b>${moneyShort(m.volume)}</b> across ${num(m.sales)} verified sale${m.sales === 1 ? '' : 's'}` +
       (top ? ` · record <b>${money(top.p)}</b>` : '') + ` <a href="#panel-market" data-go="market">See the market &rarr;</a>`;
   }
-  const T = { esc, inSet, restFilter, SELECT, fromRow, sameSale, mergeTop, stats, saleHref, hash36, shortTitle, money, moneyShort, num, fmtDate, srcName, tc, okImg,
+  const T = { esc, inSet, noKey, restFilter, SELECT, fromRow, sameSale, mergeTop, stats, saleHref, hash36, shortTitle, money, moneyShort, num, fmtDate, srcName, tc, okImg,
     saleCard, saleRow, marketBody, cardMarket, cardArt, leaders, gallery, headStrip, boxArt , charGallery, topValues};
   if (typeof module === 'object' && module.exports) { module.exports = T; return; }
   window.POPCI_T = T;                                  /* the character checklist pages draw their photos and top values with these */
@@ -299,7 +315,7 @@
       '&select=' + SELECT + '&order=price_usd.desc&limit=2000', { headers: { apikey: d.supabaseAnonKey, Authorization: 'Bearer ' + d.supabaseAnonKey } });
     if (!r.ok) throw new Error('pop_sales ' + r.status);
     const rows = await r.json();
-    return (Array.isArray(rows) ? rows : []).filter(x => chars[x.driver_id] && inSet(x.title, match, x.sale_date)).map(fromRow);
+    return (Array.isArray(rows) ? rows : []).filter(x => chars[x.driver_id] && inSet(x.title, match, x.sale_date, x.driver_id)).map(fromRow);
   }
   async function refresh() {
     const d = D();

@@ -78,8 +78,8 @@ async function setMarket(sets) {
   const db = await approvedSales(D), cur = withTwins(curatedSales(D), db);
   const bySet = {};
   for (const set of sets) {
-    const x = cur.filter(c => T.inSet(c.t, set.match, c.dt));
-    const rows = db.filter(r => T.inSet(r.t, set.match, r.dt));
+    const x = cur.filter(c => T.inSet(c.t, set.match, c.dt, c.d));
+    const rows = db.filter(r => T.inSet(r.t, set.match, r.dt, r.d));
     bySet[set.slug] = { x, m: T.stats(T.mergeTop([x, rows])), nDb: rows.length };
   }
   return { D, bySet };
