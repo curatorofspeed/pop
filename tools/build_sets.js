@@ -824,8 +824,8 @@ const sets = fs.readdirSync(dataDir).filter(f => f.endsWith('.json')).sort().map
 for (const set of sets) {
   if (!MATCH[set.slug]) throw new Error('tools/data/set-match.json has no rule for ' + set.slug);
   /* no sale from before a set came out is its sale ("2026 Masterwork" sold in July 2026 was last year's set) */
-  const from = new Date(Date.parse(set.release + 'T12:00:00Z') - 30 * 864e5).toISOString().slice(0, 10);
-  set.match = Object.assign({ none: [] }, MATCH[set.slug], { from });
+  const m = MATCH[set.slug], after = d => new Date(Date.parse(set.release + 'T12:00:00Z') + d * 864e5).toISOString().slice(0, 10);
+  set.match = Object.assign({ none: [] }, m, { from: after(m.older ? 0 : -30) }, m.older ? { graded: after(30) } : {});
 }
 /* two sets that go by one name (sets/market.js: ofTwo): each rule gets both sets' card numbers, by character */
 const numbers = set => Object.fromEntries(charactersIn(set).map(x => [x.d.id, [...new Set(x.cards.map(y => T.noKey(y.c.no)))].join(' ')]));

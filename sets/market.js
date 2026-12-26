@@ -31,9 +31,11 @@
   const okImg = u => /^https?:\/\/[^\/]+\/[^?#]{4,}/.test(String(u || '')) ? u : '';
 
   /* ---------- the set rule ---------- */
+  const SLAB = /\b(PSA|BGS|BAS|BECKETT|SGC|CGC|CSG|HGA|MBA|TAG)\b/i;
   function inSet(title, m, date, who) {                    /* who = the sale's character */
     if (!m) return false;
     if (m.from && !(day(date) >= m.from)) return false;     /* "2026 Masterwork" sold in July 2026 is last year's set */
+    if (m.graded && day(date) < m.graded && SLAB.test(title)) return false;   /* and so is one already graded weeks after release */
     const t = String(title || '').toLowerCase().replace(/[\u2018\u2019]/g, "'");
     if (m.year && t.slice(0, m.year.length + 1) !== m.year + ' ') return false;
     return (m.all || []).every(w => t.includes(w)) && !(m.none || []).some(w => t.includes(w)) && (!m.twin || ofTwo(t, m, date, who));

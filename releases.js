@@ -53,12 +53,12 @@ window.POPCI_ROOM = function (H) {
   let D = { sales: 'wait', lots: 'wait' }, SOLD = [];
   function read() {
     D = H.data();
-    const today = new Date().toISOString().slice(0, 10), lots = D.lots === 'ok' ? H.lots() : [];
+    const now = new Date(), two = n => String(n).padStart(2, '0'), today = now.getFullYear() + '-' + two(now.getMonth() + 1) + '-' + two(now.getDate()), lots = D.lots === 'ok' ? H.lots() : [];
     SOLD = D.sales === 'ok' ? H.sales() : [];
     R.forEach(r => {
-      const inIt = (t, d, id) => T.inSet(t, r.match, d, id);
+      const inIt = (t, d, id) => T.inSet(t, r.match, d, id), graded = s => s.grade && !/^raw$/i.test(s.grade) ? ' ' + s.grade : '';
       r.to = H.daysTo(r.date); r.out = -r.to;
-      const rows = r.match ? SOLD.filter(s => inIt(s.card, s.date, s.d.id) || s.raw && s.raw !== s.card && inIt(s.raw, s.date, s.d.id)) : [];
+      const rows = r.match ? SOLD.filter(s => inIt(s.card + graded(s), s.date, s.d.id) || s.raw && s.raw !== s.card && inIt(s.raw + graded(s), s.date, s.d.id)) : [];
       r.sold = rows.map(s => sale(s, r)); r.top = r.sold[0] || null; r.n = rows.length; r.vol = rows.reduce((a, s) => a + s.price, 0);
       r.dots = r.sold.filter(s => !isNaN(s.day));
       /* a listing that names a set before release day is an earlier edition's, so lots count from release day on */
