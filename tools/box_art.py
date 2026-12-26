@@ -53,6 +53,8 @@ def box_art(slug, src):
     im = Image.open(src).convert('RGBA')
     if (np.asarray(im.getchannel('A')) < 250).mean() < 0.02:     # no real transparency: a white backdrop
         im = cut_white(im)
+    else:                                                        # a soft shadow fades out before the crop, not at a hard edge
+        im.putalpha(im.getchannel('A').point(lambda v: max(0, v - 12) * 255 // 243))
     im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 12 else 0).getbbox())
     im.thumbnail((760, 760), Image.LANCZOS)
     dst = os.path.join(ROOT, 'img', 'sets', slug + '.webp')

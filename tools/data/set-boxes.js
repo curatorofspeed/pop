@@ -5,6 +5,9 @@
    maker's product shot as published by Cardsmith's Breaks (Chrome Star Wars 2025, Chrome Marvel Comics
    2026, Marvel Studios 2026, Kakawow Phantom), Miniature Market (Whispers in the Well) and Remi Card
    Trader (Upper Deck Metal Universe Spider-Man).
+   Added Dec 25 2026: disneylorcana.com's product pages for Winterspell, Wilds Unknown (a loose card stood
+   in front of the box and was cut away), Attack of the Vine! and Hyperia City; The Awesome Card Shop's
+   photos for Masterwork 2025 and Chrome Disney 2026.
    Each entry places the box on its colour panel, as on F1 Card Index:
      size  — height as a share of the panel's height
      ox/oy — the box's centre within the panel
@@ -16,11 +19,17 @@ module.exports = {
   '2025-topps-chrome-deadpool':            { size: '88%', ox: '50%', oy: '50%' },
   '2025-topps-chrome-disney':              { size: '80%', ox: '50%', oy: '51%' },
   '2025-topps-chrome-star-wars':           { size: '88%', ox: '50%', oy: '50%' },
+  '2025-topps-star-wars-masterwork':       { size: '52%', ox: '50%', oy: '52%' },
+  '2026-topps-chrome-disney':              { size: '64%', ox: '50%', oy: '52%' },
   '2026-topps-chrome-marvel-comics':       { size: '80%', ox: '50%', oy: '51%' },
   '2026-topps-chrome-marvel-studios':      { size: '80%', ox: '50%', oy: '51%' },
   '2026-topps-chrome-star-wars-sapphire':  { size: '88%', ox: '50%', oy: '50%' },
   '2026-topps-star-wars-masterwork':       { size: '70%', ox: '50%', oy: '52%' },
+  'disney-lorcana-attack-of-the-vine':     { size: '80%', ox: '50%', oy: '51%' },
   'disney-lorcana-fabled':                 { size: '80%', ox: '50%', oy: '51%' },
+  'disney-lorcana-hyperia-city':           { size: '80%', ox: '50%', oy: '51%' },
   'disney-lorcana-reign-of-jafar':         { size: '80%', ox: '50%', oy: '51%' },
-  'disney-lorcana-whispers-in-the-well':   { size: '80%', ox: '50%', oy: '51%' }
+  'disney-lorcana-whispers-in-the-well':   { size: '80%', ox: '50%', oy: '51%' },
+  'disney-lorcana-wilds-unknown':          { size: '80%', ox: '50%', oy: '51%' },
+  'disney-lorcana-winterspell':            { size: '80%', ox: '50%', oy: '51%' }
 };
