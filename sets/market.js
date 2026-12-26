@@ -228,7 +228,8 @@
     if (set.box) {
       const stage = `<div class="sp-gal-stage">${boxArt(set.box, set.name + ' box')}<span class="sp-gal-credit">Box: ${esc(set.maker || 'Topps')}</span></div>`;
       if (!pics.length) return stage + `<p class="sp-gal-cap">${note}</p>`;
-      return stage + `<p class="sp-gal-cap"><span class="sp-gal-n">Top sales</span><span class="sp-gal-rec">record <b>${money(pics[0].p)}</b></span></p>` +
+      const all = pics.every((s, i) => s === m.top[i]);   // the record is the top sale itself, photo or not
+      return stage + `<p class="sp-gal-cap"><span class="sp-gal-n">Top sales${all ? '' : ' with photos'}</span><span class="sp-gal-rec">record <b>${money(m.top[0].p)}</b></span></p>` +
         `<div class="sp-gal-ths">${pics.map((s, i) => item(s, i, true)).join('')}</div>`;
     }
     if (!pics.length) {

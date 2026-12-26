@@ -14,12 +14,19 @@
    2026, Midwest Cards for Into the Inkdark. Topps NOW's Mandalorian and Grogu never had a box: its
    picture is the card itself in its sealed case, squared up from the seller's photo on eBay listing
    236904525104. If one of them gets a set page, give it an entry here.
+   The four 1990-93 Marvel Universe sets, also added Dec 25 2026: photos of real sealed boxes from
+   Baseball Card Exchange (1990), Midwest Cards (1991), StockX (1992) and ToyWiz (1993), each cut to
+   the front of the box and squared up; nothing on the boxes was changed.
    Each entry places the box on its colour panel, as on F1 Card Index:
      size  — height as a share of the panel's height
      ox/oy — the box's centre within the panel
    A set without an entry (or without its image) keeps its top-sale photo.
    tools/build_sets.js reads this; sets/market.js draws the box (boxArt). */
 module.exports = {
+  '1990-impel-marvel-universe':            { size: '88%', ox: '50%', oy: '50%' },
+  '1991-impel-marvel-universe':            { size: '88%', ox: '50%', oy: '50%' },
+  '1992-impel-marvel-universe':            { size: '88%', ox: '50%', oy: '50%' },
+  '1993-skybox-marvel-universe':           { size: '64%', ox: '50%', oy: '55%' },
   '2022-marvel-metal-universe-spider-man': { size: '70%', ox: '50%', oy: '52%' },
   '2023-kakawow-phantom-disney-100':       { size: '78%', ox: '50%', oy: '52%' },
   '2025-topps-chrome-deadpool':            { size: '88%', ox: '50%', oy: '50%' },
