@@ -170,7 +170,7 @@ def build(slug, cfg):
         'franchise': 'marvel', 'franchises': ['marvel'],
         'release': cfg['year'] + '-01-01', 'releaseText': cfg['year'],   # the year is certain, the month isn't: pages show the year
         'page': PC + cfg['console'], 'pageLabel': 'PriceCharting card list', 'checklist': '', 'odds': '', 'channels': ['Packs'],
-        'about': cfg['about'], 'sourceNote': cfg['sourceNote'],
+        'about': cfg['about'], 'compiledFrom': 'PriceCharting\u2019s card list', 'sourceNote': cfg['sourceNote'],
         'searchWithNumber': True,   # sellers of these cards put the number in the title
         'sketch': {'artists': 0, 'odds': []}, 'oddsTable': [], 'sections': sections,
     }

@@ -42,6 +42,7 @@ def main():
         data = {'slug': slug, 'name': cfg['name'], 'short': cfg['short'], 'maker': 'Kakawow', 'franchise': cfg['franchises'][0],
                 'franchises': cfg['franchises'], 'release': cfg['release'], 'page': cfg['url'], 'pageLabel': 'Cardsmiths Breaks checklist',
                 'checklist': '', 'odds': '', 'channels': ['Hobby'], 'about': cfg['about'],
+                'compiledFrom': 'Cardsmiths Breaks\u2019 checklist',
                 'sourceNote': 'Card list from Cardsmiths Breaks, a third-party checklist site \u2014 Kakawow publishes no English checklist '
                               'file for this release, and no odds or print runs.',
                 'sections': sections, 'sketch': {'artists': 0, 'odds': []}, 'oddsTable': []}

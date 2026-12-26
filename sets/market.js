@@ -6,10 +6,12 @@
        record sales baked into the page (<script id="setx">) the way the homepage merges them; plus
        the /sets filters, sorting and release countdown.
 
-   A sale belongs to a set when its title starts with the set's year and names the product, and it
-   sold no earlier than a month before the release: each set's "match" (tools/data/set-match.json,
-   plus "from", which tools/build_sets.js sets from the release date) — {year, all: words it must
-   have, none: words that mark a sister product (Sapphire Edition, Chrome Black, Mint…), from}.
+   A sale belongs to a set when its title gives the set's year and names the product, and it sold no
+   earlier than a month before the release: each set's "match" (tools/data/set-match.json, plus "by" and
+   "from", the maker and the release date, which tools/build_sets.js adds) — {year (or a list of them):
+   the title starts with it, or has it right before the maker's name ("Rosario Dawson ... 2025 Topps"),
+   all: words it must have, any: at least one of these, none: words that mark a sister product (Sapphire
+   Edition, Chrome Black, Mint…), from}.
    inSet() is that rule here. restFilter() asks Supabase (PostgREST) for the same words, and inSet()
    then checks each row, so the page counts exactly the rows the build counted. The homepage's release
    calendar (releases.js) counts sales and live lots with inSet() too. Sale cards link to the homepage's sale pages (/#sale/<character>-<id>). */
@@ -37,17 +39,19 @@
     if (m.from && !(day(date) >= m.from)) return false;     /* "2026 Masterwork" sold in July 2026 is last year's set */
     if (m.graded && day(date) < m.graded && SLAB.test(title)) return false;   /* and so is one already graded weeks after release */
     const t = String(title || '').toLowerCase().replace(/[\u2018\u2019]/g, "'");
-    if (m.year && t.slice(0, m.year.length + 1) !== m.year + ' ') return false;
+    if (m.year && ![].concat(m.year).some(y => t.startsWith(y + ' ') || m.by && t.includes(' ' + y + ' ' + m.by + ' '))) return false;
+    if (m.any && !m.any.some(w => t.includes(w))) return false;
     return (m.all || []).every(w => t.includes(w)) && !(m.none || []).some(w => t.includes(w)) && (!m.twin || ofTwo(t, m, date, who));
   }
   /* "2026 Topps Chrome Marvel" is both the Comics set (July) and the Studios set (December), and many listings say no more than
-     that. In this order: the set the listing names; the older set, if it sold before the newer one was due; the set where this
-     character has that card number (nos: tools/build_sets.js); the set whose own words it uses. With nothing to go on it counts
-     for neither. */
+     that; "2026 Star Wars Masterwork" is the set of that year and, to many, the 2025 one that came out that June. In this order:
+     the set the listing names; the older set, if it sold before the newer one was due (or already graded, in the newer one's first
+     weeks); the set where this character has that card number (nos: tools/build_sets.js); the set whose own words it uses. With
+     nothing to go on it counts for neither. */
   function ofTwo(t, m, date, who) {
     const b = m.twin, has = l => (l || []).some(w => t.includes(w));
     if (has(m.named) !== has(b.named)) return has(m.named);
-    if (m.from < b.from && day(date) < b.from) return true;
+    if (m.from < b.from && (day(date) < b.from || b.graded && day(date) < b.graded && SLAB.test(t))) return true;
     const nos = cardNos(t), on = x => { const l = ' ' + ((x.nos || {})[who] || '') + ' '; return nos.some(n => l.includes(' ' + n + ' ')); };
     if (on(m) !== on(b)) return on(m);
     return has(m.words) && !has(b.words);
@@ -56,9 +60,10 @@
   const noKey = n => String(n).toLowerCase().replace(/(^|-)0+(?=\d)/g, '$1');
   const cardNos = t => (t.match(/#\s?[a-z0-9]+(?:-[a-z0-9]+)*(?![a-z0-9-]*\/)|\b[a-z]{1,5}\d{0,2}[a-z]?-[a-z0-9]{1,4}\b/g) || []).map(n => noKey(n.replace(/^#\s?/, '')));
   function restFilter(m) {
-    const f = [];
+    const f = [], like = l => l.length > 1 ? 'or=(' + l.map(w => 'title.ilike.' + encodeURIComponent(w)).join(',') + ')' : 'title=ilike.' + encodeURIComponent(l[0]);
     if (m.from) f.push('sale_date=gte.' + encodeURIComponent(m.from));
-    if (m.year) f.push('title=ilike.' + encodeURIComponent(m.year + ' *'));
+    if (m.year) f.push(like([].concat(m.year).flatMap(y => m.by ? [y + ' *', '* ' + y + ' ' + m.by + ' *'] : [y + ' *'])));
+    if (m.any) f.push(like(m.any.map(w => '*' + w + '*')));
     (m.all || []).forEach(w => f.push('title=ilike.' + encodeURIComponent('*' + w + '*')));
     (m.none || []).forEach(w => f.push('title=not.ilike.' + encodeURIComponent('*' + w + '*')));
     return f.join('&');
@@ -144,9 +149,11 @@
       const words = new Set(sn.split(/[\s\u2014\u2013-]+/).concat(sn.split(/\s+/)).filter(Boolean).concat(BRANDS));   /* "spider-man" whole and in parts */
       const parts = h.split(' ');
       while (parts.length > 1 && words.has(parts[0].toLowerCase())) parts.shift();
+      let end = parts.length; while (end > 1 && words.has(parts[end - 1].toLowerCase())) end--;   /* "... Auto Relic 3/5 2025 Topps Star Wars Masterwork" */
+      if (end > 1 && /^(?:19|20)\d{2}$/.test(parts[end - 1]) && parts.length - end > 1) parts.length = end - 1;
       h = parts.join(' ');
     }
-    if (name) for (const n of [name, baseName(name)]) if (n) h = h.replace(new RegExp('\\s*(?<![A-Za-z0-9])' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![A-Za-z0-9])', 'gi'), '');
+    if (name) for (const n of [name, baseName(name)]) if (n) h = h.replace(new RegExp('\\s*(?<![A-Za-z0-9]|(?:&|\\band|[A-Za-z]\\s?\\/)\\s*)' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![A-Za-z0-9]|\\s*(?:&|and\\b|\\/\\s*[A-Za-z]))', 'gi'), '');   /* "Luke Skywalker & Emperor Palpatine" stays whole */
     h = h.replace(/\s{2,}/g, ' ').replace(/^[\s·,–—-]+|[\s·,–—-]+$/g, '').trim();
     if (/^#\S+$/.test(h)) h = 'Base ' + h;
     return h || normT(t);

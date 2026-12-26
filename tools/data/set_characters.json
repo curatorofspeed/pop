@@ -1372,7 +1372,7 @@
  "2025-topps-chrome-disney": [
   {
    "id": "mickey-disney",
-   "cards": 17
+   "cards": 18
   },
   {
    "id": "donald-duck",
@@ -1400,6 +1400,10 @@
   },
   {
    "id": "peter-pan",
+   "cards": 6
+  },
+  {
+   "id": "wreck-it-ralph",
    "cards": 6
   },
   {
@@ -1492,10 +1496,6 @@
   },
   {
    "id": "ursula",
-   "cards": 3
-  },
-  {
-   "id": "wreck-it-ralph",
    "cards": 3
   },
   {
@@ -1685,11 +1685,19 @@
    "cards": 16
   },
   {
+   "id": "jod-na-nawood",
+   "cards": 14
+  },
+  {
    "id": "luke",
    "cards": 13
   },
   {
    "id": "lando-calrissian",
+   "cards": 13
+  },
+  {
+   "id": "the-stranger",
    "cards": 13
   },
   {
@@ -1706,10 +1714,6 @@
   },
   {
    "id": "padme-amidala",
-   "cards": 11
-  },
-  {
-   "id": "the-stranger",
    "cards": 11
   },
   {
@@ -1737,6 +1741,10 @@
    "cards": 10
   },
   {
+   "id": "emperor-palpatine",
+   "cards": 10
+  },
+  {
    "id": "grand-admiral-thrawn",
    "cards": 10
   },
@@ -1746,10 +1754,6 @@
   },
   {
    "id": "hera-syndulla",
-   "cards": 10
-  },
-  {
-   "id": "jod-na-nawood",
    "cards": 10
   },
   {
@@ -1766,10 +1770,6 @@
   },
   {
    "id": "cassian-andor",
-   "cards": 9
-  },
-  {
-   "id": "emperor-palpatine",
    "cards": 9
   },
   {
@@ -1794,6 +1794,10 @@
   },
   {
    "id": "jar-jar-binks",
+   "cards": 8
+  },
+  {
+   "id": "kylo-ren",
    "cards": 8
   },
   {
@@ -1837,15 +1841,15 @@
    "cards": 7
   },
   {
+   "id": "chirrut-imwe",
+   "cards": 7
+  },
+  {
    "id": "dedra-meero",
    "cards": 7
   },
   {
    "id": "jyn-erso",
-   "cards": 7
-  },
-  {
-   "id": "kylo-ren",
    "cards": 7
   },
   {
@@ -1858,10 +1862,6 @@
   },
   {
    "id": "grogu",
-   "cards": 6
-  },
-  {
-   "id": "chirrut-imwe",
    "cards": 6
   },
   {
@@ -2014,6 +2014,570 @@
   },
   {
    "id": "cobb-vanth",
+   "cards": 1
+  },
+  {
+   "id": "zeb-orrelios",
+   "cards": 1
+  }
+ ],
+ "2025-topps-star-wars-masterwork": [
+  {
+   "id": "luke",
+   "cards": 20
+  },
+  {
+   "id": "emperor-palpatine",
+   "cards": 20
+  },
+  {
+   "id": "lando-calrissian",
+   "cards": 16
+  },
+  {
+   "id": "bb-8",
+   "cards": 15
+  },
+  {
+   "id": "c-3po",
+   "cards": 15
+  },
+  {
+   "id": "han-solo",
+   "cards": 15
+  },
+  {
+   "id": "boba-fett",
+   "cards": 12
+  },
+  {
+   "id": "vader",
+   "cards": 11
+  },
+  {
+   "id": "leia-organa",
+   "cards": 11
+  },
+  {
+   "id": "ahsoka",
+   "cards": 10
+  },
+  {
+   "id": "admiral-ackbar",
+   "cards": 10
+  },
+  {
+   "id": "anakin-skywalker",
+   "cards": 10
+  },
+  {
+   "id": "chewbacca",
+   "cards": 8
+  },
+  {
+   "id": "r2-d2",
+   "cards": 8
+  },
+  {
+   "id": "cassian-andor",
+   "cards": 7
+  },
+  {
+   "id": "dedra-meero",
+   "cards": 7
+  },
+  {
+   "id": "jod-na-nawood",
+   "cards": 7
+  },
+  {
+   "id": "sm-33",
+   "cards": 7
+  },
+  {
+   "id": "bix-caleen",
+   "cards": 6
+  },
+  {
+   "id": "mace-windu",
+   "cards": 6
+  },
+  {
+   "id": "moff-gideon",
+   "cards": 6
+  },
+  {
+   "id": "mon-mothma",
+   "cards": 6
+  },
+  {
+   "id": "padme-amidala",
+   "cards": 6
+  },
+  {
+   "id": "rey",
+   "cards": 6
+  },
+  {
+   "id": "the-mandalorian",
+   "cards": 6
+  },
+  {
+   "id": "the-stranger",
+   "cards": 6
+  },
+  {
+   "id": "bo-katan-kryze",
+   "cards": 5
+  },
+  {
+   "id": "darth-maul",
+   "cards": 5
+  },
+  {
+   "id": "ezra-bridger",
+   "cards": 5
+  },
+  {
+   "id": "fennec-shand",
+   "cards": 5
+  },
+  {
+   "id": "jar-jar-binks",
+   "cards": 5
+  },
+  {
+   "id": "obi-wan-kenobi",
+   "cards": 5
+  },
+  {
+   "id": "sabine-wren",
+   "cards": 5
+  },
+  {
+   "id": "finn",
+   "cards": 4
+  },
+  {
+   "id": "general-grievous",
+   "cards": 4
+  },
+  {
+   "id": "hera-syndulla",
+   "cards": 4
+  },
+  {
+   "id": "jabba-the-hutt",
+   "cards": 4
+  },
+  {
+   "id": "kaydel-connix",
+   "cards": 4
+  },
+  {
+   "id": "neel",
+   "cards": 4
+  },
+  {
+   "id": "saw-gerrera",
+   "cards": 4
+  },
+  {
+   "id": "the-grand-inquisitor",
+   "cards": 4
+  },
+  {
+   "id": "cad-bane",
+   "cards": 3
+  },
+  {
+   "id": "captain-phasma",
+   "cards": 3
+  },
+  {
+   "id": "general-hux",
+   "cards": 3
+  },
+  {
+   "id": "grand-admiral-thrawn",
+   "cards": 3
+  },
+  {
+   "id": "jawa",
+   "cards": 3
+  },
+  {
+   "id": "jyn-erso",
+   "cards": 3
+  },
+  {
+   "id": "k-2so",
+   "cards": 3
+  },
+  {
+   "id": "kanan-jarrus",
+   "cards": 3
+  },
+  {
+   "id": "kylo-ren",
+   "cards": 3
+  },
+  {
+   "id": "luthen-rael",
+   "cards": 3
+  },
+  {
+   "id": "morgan-elsbeth",
+   "cards": 3
+  },
+  {
+   "id": "poe-dameron",
+   "cards": 3
+  },
+  {
+   "id": "qira",
+   "cards": 3
+  },
+  {
+   "id": "shin-hati",
+   "cards": 3
+  },
+  {
+   "id": "the-armorer",
+   "cards": 3
+  },
+  {
+   "id": "yoda",
+   "cards": 3
+  },
+  {
+   "id": "zorii-bliss",
+   "cards": 3
+  },
+  {
+   "id": "bail-organa",
+   "cards": 2
+  },
+  {
+   "id": "chopper",
+   "cards": 2
+  },
+  {
+   "id": "cobb-vanth",
+   "cards": 2
+  },
+  {
+   "id": "d-o",
+   "cards": 2
+  },
+  {
+   "id": "dryden-vos",
+   "cards": 2
+  },
+  {
+   "id": "rose-tico",
+   "cards": 2
+  },
+  {
+   "id": "supreme-leader-snoke",
+   "cards": 2
+  },
+  {
+   "id": "grogu",
+   "cards": 1
+  },
+  {
+   "id": "asajj-ventress",
+   "cards": 1
+  },
+  {
+   "id": "baylan-skoll",
+   "cards": 1
+  },
+  {
+   "id": "captain-silvo",
+   "cards": 1
+  },
+  {
+   "id": "chirrut-imwe",
+   "cards": 1
+  },
+  {
+   "id": "cinta-kaz",
+   "cards": 1
+  },
+  {
+   "id": "clone-captain-rex",
+   "cards": 1
+  },
+  {
+   "id": "count-dooku",
+   "cards": 1
+  },
+  {
+   "id": "drash",
+   "cards": 1
+  },
+  {
+   "id": "greef-karga",
+   "cards": 1
+  },
+  {
+   "id": "kleya-marki",
+   "cards": 1
+  },
+  {
+   "id": "koska-reeves",
+   "cards": 1
+  },
+  {
+   "id": "maz-kanata",
+   "cards": 1
+  },
+  {
+   "id": "qui-gon-jinn",
+   "cards": 1
+  },
+  {
+   "id": "vel-sartha",
+   "cards": 1
+  }
+ ],
+ "2026-topps-chrome-disney": [
+  {
+   "id": "mickey-disney",
+   "cards": 19
+  },
+  {
+   "id": "donald-duck",
+   "cards": 15
+  },
+  {
+   "id": "goofy",
+   "cards": 15
+  },
+  {
+   "id": "belle",
+   "cards": 9
+  },
+  {
+   "id": "ariel",
+   "cards": 8
+  },
+  {
+   "id": "moana",
+   "cards": 8
+  },
+  {
+   "id": "dumbo",
+   "cards": 7
+  },
+  {
+   "id": "aladdin",
+   "cards": 6
+  },
+  {
+   "id": "bambi",
+   "cards": 6
+  },
+  {
+   "id": "beast-disney",
+   "cards": 6
+  },
+  {
+   "id": "minnie-mouse",
+   "cards": 6
+  },
+  {
+   "id": "winnie-the-pooh",
+   "cards": 6
+  },
+  {
+   "id": "buzz",
+   "cards": 5
+  },
+  {
+   "id": "mcqueen",
+   "cards": 5
+  },
+  {
+   "id": "alice",
+   "cards": 5
+  },
+  {
+   "id": "woody",
+   "cards": 5
+  },
+  {
+   "id": "stitch-disney",
+   "cards": 4
+  },
+  {
+   "id": "pluto",
+   "cards": 4
+  },
+  {
+   "id": "pocahontas",
+   "cards": 4
+  },
+  {
+   "id": "simba",
+   "cards": 4
+  },
+  {
+   "id": "nemo",
+   "cards": 4
+  },
+  {
+   "id": "elsa-disney",
+   "cards": 3
+  },
+  {
+   "id": "the-white-rabbit",
+   "cards": 3
+  },
+  {
+   "id": "tigger",
+   "cards": 3
+  },
+  {
+   "id": "miguel",
+   "cards": 3
+  },
+  {
+   "id": "mike-wazowski",
+   "cards": 3
+  },
+  {
+   "id": "remy",
+   "cards": 3
+  },
+  {
+   "id": "baymax",
+   "cards": 2
+  },
+  {
+   "id": "daisy-duck",
+   "cards": 2
+  },
+  {
+   "id": "eeyore",
+   "cards": 2
+  },
+  {
+   "id": "judy-hopps",
+   "cards": 2
+  },
+  {
+   "id": "mufasa",
+   "cards": 2
+  },
+  {
+   "id": "olaf",
+   "cards": 2
+  },
+  {
+   "id": "peter-pan",
+   "cards": 2
+  },
+  {
+   "id": "piglet",
+   "cards": 2
+  },
+  {
+   "id": "pinocchio",
+   "cards": 2
+  },
+  {
+   "id": "pumbaa",
+   "cards": 2
+  },
+  {
+   "id": "rapunzel",
+   "cards": 2
+  },
+  {
+   "id": "timon",
+   "cards": 2
+  },
+  {
+   "id": "tinker-bell",
+   "cards": 2
+  },
+  {
+   "id": "ursula",
+   "cards": 2
+  },
+  {
+   "id": "eve",
+   "cards": 2
+  },
+  {
+   "id": "sadness",
+   "cards": 2
+  },
+  {
+   "id": "captain-hook",
+   "cards": 1
+  },
+  {
+   "id": "cheshire-cat",
+   "cards": 1
+  },
+  {
+   "id": "cinderella",
+   "cards": 1
+  },
+  {
+   "id": "jiminy-cricket",
+   "cards": 1
+  },
+  {
+   "id": "li-shang",
+   "cards": 1
+  },
+  {
+   "id": "mowgli",
+   "cards": 1
+  },
+  {
+   "id": "nick-wilde",
+   "cards": 1
+  },
+  {
+   "id": "raya",
+   "cards": 1
+  },
+  {
+   "id": "sisu",
+   "cards": 1
+  },
+  {
+   "id": "sven",
+   "cards": 1
+  },
+  {
+   "id": "wreck-it-ralph",
+   "cards": 1
+  },
+  {
+   "id": "carl-fredricksen",
+   "cards": 1
+  },
+  {
+   "id": "jessie",
+   "cards": 1
+  },
+  {
+   "id": "joe-gardner",
+   "cards": 1
+  },
+  {
+   "id": "joy",
+   "cards": 1
+  },
+  {
+   "id": "russell",
    "cards": 1
   }
  ],
@@ -2735,6 +3299,10 @@
    "cards": 6
   },
   {
+   "id": "emperor-palpatine",
+   "cards": 6
+  },
+  {
    "id": "mon-mothma",
    "cards": 6
   },
@@ -2820,6 +3388,10 @@
   },
   {
    "id": "captain-phasma",
+   "cards": 3
+  },
+  {
+   "id": "clone-captain-rex",
    "cards": 3
   },
   {
@@ -2923,15 +3495,7 @@
    "cards": 2
   },
   {
-   "id": "clone-captain-rex",
-   "cards": 2
-  },
-  {
    "id": "cobb-vanth",
-   "cards": 2
-  },
-  {
-   "id": "emperor-palpatine",
    "cards": 2
   },
   {
@@ -3089,7 +3653,15 @@
    "cards": 7
   },
   {
+   "id": "zeb-orrelios",
+   "cards": 7
+  },
+  {
    "id": "boba-fett",
+   "cards": 6
+  },
+  {
+   "id": "emperor-palpatine",
    "cards": 6
   },
   {
@@ -3102,10 +3674,6 @@
   },
   {
    "id": "rey",
-   "cards": 6
-  },
-  {
-   "id": "zeb-orrelios",
    "cards": 6
   },
   {
@@ -3170,6 +3738,10 @@
   },
   {
    "id": "sabine-wren",
+   "cards": 4
+  },
+  {
+   "id": "the-stranger",
    "cards": 4
   },
   {
@@ -3242,10 +3814,6 @@
   },
   {
    "id": "shin-hati",
-   "cards": 3
-  },
-  {
-   "id": "the-stranger",
    "cards": 3
   },
   {
@@ -3389,6 +3957,7 @@
    "cards": 1
   }
  ],
+ "disney-lorcana-attack-of-the-vine": [],
  "disney-lorcana-fabled": [
   {
    "id": "stitch-lorcana",
@@ -3399,6 +3968,14 @@
    "cards": 1
   }
  ],
+ "disney-lorcana-hyperia-city": [],
  "disney-lorcana-reign-of-jafar": [],
- "disney-lorcana-whispers-in-the-well": []
+ "disney-lorcana-whispers-in-the-well": [],
+ "disney-lorcana-wilds-unknown": [
+  {
+   "id": "buzz-lorcana",
+   "cards": 2
+  }
+ ],
+ "disney-lorcana-winterspell": []
 }

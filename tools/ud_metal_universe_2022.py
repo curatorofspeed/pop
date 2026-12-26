@@ -118,6 +118,7 @@ def main():
         'checklist': '', 'odds': '', 'channels': CH,
         'about': 'A 100-card base set plus a 100-card High Series with Light FX and Precious Metal Gems parallels, Planet Metal, Palladium '
                  'and Z-Force Rave inserts, Skyscraper Shadow Boxes, and Comic Cuts relic cards built around Amazing Spider-Man issues.',
+        'compiledFrom': 'Upper Deck\u2019s own checklist page',
         'sourceNote': 'Card list, odds and serial numbering from Upper Deck\u2019s own checklist page for this set.',
         'sections': S, 'sketch': {'artists': 54, 'odds': [par('Sketch card', odds('1:144', '1:144', '1:1,440'))]}, 'oddsTable': [],
     }

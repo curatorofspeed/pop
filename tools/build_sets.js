@@ -34,12 +34,17 @@ const TODAY = new Date().toISOString().slice(0, 10);
    characters signed for on autographs — never the film title, or every "Deadpool & Wolverine"
    cast autograph would land on both boards */
 const ALIASES = { spiderman: ['Peter Parker'], wolverine: ['Logan'], 'darth-maul': ['Maul'],
+  'emperor-palpatine': ['The Emperor', 'Darth Sidious', 'Palpatine'], 'count-dooku': ['Dooku'], 'clone-captain-rex': ['Rex'], 'kylo-ren': ['Ben Solo'],
+  'the-stranger': ['Qimir'], 'zeb-orrelios': ['Orrelios'], 'kaydel-connix': ['Kaydel Ko Connix'], 'jod-na-nawood': ['Jod'], 'chirrut-imwe': ['Chirrut Imwe'],
+  'mickey-disney': ["Sorcerer's Apprentice Mickey"], 'the-white-rabbit': ['White Rabbit'], mcqueen: ['Mater Meets Lightning'], 'wreck-it-ralph': ['Ralph'],
   'the-thing': ['Thing'], 'luke-cage': ['Power Man', 'Cage'],   /* 1990 Impel: "Thing" #6, "Thing vs. Hulk" #88, "Power Man" #12; 1992: "Cage" #18 */
   'doctor-strange': ['Dr. Strange'], 'doctor-octopus': ['Dr. Octopus'],   /* Impel: "Dr. Strange" #44, "Dr. Octopus's Arms" #136 (1991) */
   'mister-fantastic': ['Mr. Fantastic'], 'mister-sinister': ['Mr. Sinister'], 'doctor-doom': ['Dr. Doom'] };   /* 1992 Impel #33, #135, #78 */
 /* a different person under the character's name: not their card */
 const EXCLUDE = { spiderman: /Spider-Man 2099/i, venom: /Anti-Venom|She-Venom|Kid Venom|Agent Venom/i, wolverine: /Laura Kinney|X-23/i,
   deadpool: /Lady Deadpool|Deadpool 2099/i, 'the-thing': /Man-Thing|Wild Thing/i, vulture: /Vulture 2099/i };
+/* a card that shares a character's exact name: by set and card number */
+const NOT_THEIRS = { jessie: ['2026-topps-chrome-disney DC-17'] };   /* the Disney Channel show, not Toy Story's cowgirl */
 const rx = w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 function matcher(d) {
   const words = [baseName(d.name)].concat(ALIASES[d.id] || []);
@@ -65,7 +70,7 @@ function charactersIn(set) {
   } else {
     set.sections.forEach(sec => sec.cards.forEach(c => cardFields(c).forEach(f => {
       if (!f) return;
-      const hits = cands.filter(x => x.re.test(f) && !(x.ex && x.ex.test(f)));
+      const hits = cands.filter(x => x.re.test(f) && !(x.ex && x.ex.test(f)) && !(NOT_THEIRS[x.d.id] || []).includes(set.slug + ' ' + c.no));
       hits.filter(x => !hits.some(y => y !== x && y.base.length > x.base.length && y.base.includes(x.base))).forEach(x => add(x.d, sec, c));
     })));
   }
@@ -123,7 +128,7 @@ const verLabel = p => p.name + (p.only ? ' (' + p.only + ' only)' : '');
    so the full label stays in data-k and data-txt while the row shows just the parallel. */
 function cardTitle(sec, c) {
   if (sec.kind === 'base') return '#' + c.no;
-  if (sec.kind === 'auto') return c.no + ' ' + c.name + ' Auto';
+  if (sec.kind === 'auto') return c.no + ' ' + c.name + ' ' + (sec.tag || 'Auto');   /* the 2025 Masterwork's pen relics share the on-card autographs' numbers */
   return c.no + ' ' + sec.name;
 }
 function rowLabel(sec, c, p) {
@@ -150,6 +155,9 @@ function cardHead(set, sec, c) {
    insert's name without checklist filler ("Characters I", "Short Print", "Variations", "SP", "(Hobby Exclusive)")
    and the character — the page's character's own name when the card's title is a description ("Darth Vader
    Force Chokes Orson Krennic" is searched as Darth Vader).
+   A section's own words, when its data has them (tools/guide_set.py): "search", what sellers call it ("Film Cel" for
+   "ROTJ Film Cel Relics"); "word", the kind of signed card ("relic", "pen"); "scenes", its cards are titled by the scene
+   alone; "searchSub", one character's cards differ by their second line (ten Goofy jerseys: "Dodgers").
    No card number: 44% of the live eBay titles for these sets leave it out (Dec 2026), and set + card +
    parallel + run already narrows a search to the card. eBay matches every word, so each is one sellers use. */
 const RARITY_Q = /^(?:enchanted|epics?|iconics?)$/i;
@@ -163,12 +171,14 @@ const SELLER_NAME = {
   '1990-impel-marvel-universe': '1990 Marvel Universe',   /* "1990 MARVEL UNIVERSE #2 SPIDER-MAN": not every title says Impel */
   '1991-impel-marvel-universe': '1991 Marvel Universe',   /* 6 of 8 live 1991 titles leave out Impel */
   '1992-impel-marvel-universe': '1992 Marvel Universe',
+  'disney-lorcana-wilds-unknown': 'Lorcana',   /* 3 of 4 "Buzz Lightyear Jungle Ranger" titles leave the set out, and the card is in no other */
   '1993-skybox-marvel-universe': '1993 Marvel Universe'   /* "1993 MARVEL UNIVERSE 3-D HOLOGRAMS #H-IV": half the titles leave out SkyBox */
 };
 /* words as sellers write them: the checklist's "Galactic Grafitti" is "Galactic Graffiti", "Precious Metal Gems"
    is PMG, a facsimile "Autographs" insert is an auto, and Disney's nine-word Toy Story 3 lava parallel is "Lava" */
 const SELLER_WORDS = [[/\bGrafitti\b/g, 'Graffiti'], [/\bPrecious Metal Gems\b/g, '(pmg,precious)'], [/\bAutographs\b/g, '(auto,autograph,autographs)'],
   /* holograms are titled "Hologram", "Holograms" or "Holo", and 1993's as "3-D" or "3D"; a tint as its colour; "Red Foil" singular */
+  [/\bColored Metal\b/g, 'Metal'],   /* the 2025 Masterwork's BB-8 cards sell as "Chase Metal" */
   [/(?:\b3-D )?\bHolograms?\b/g, '(hologram,holograms,holo)'], [/\b(Red|Green|Blue) Tint\b/g, '$1'], [/\bFoils\b/g, 'foil'],
   [/\bToy Story 3 15th Anniversary Red and Orange Incinerator Lava\b/g, 'Lava']];
 const surname = n => { const w = String(n).trim().split(/\s+/).filter(x => !/^(?:jr|sr|ii|iii|iv)\.?$/i.test(x)); return w[w.length - 1] || ''; };
@@ -178,23 +188,33 @@ function rowQuery(set, sec, c, p, d) {
   let card;
   if (sec.kind === 'auto') {
     const who = c.signers && c.signers.length ? c.signers.map(s => s.name) : String(c.name).split(/\s+\/\s+/);
-    card = who.length === 1 ? [who[0], '(auto,autograph)'] : who.length <= 4 ? who.map(surname).concat('(auto,autograph)') : [sec.name];
+    card = who.length === 1 ? [who[0], sec.word || '', '(auto,autograph)'] : who.length <= 4 ? who.map(surname).concat('(auto,autograph)') : [sec.search || sec.name];
   } else {
     let name = c.name;
-    if (d && String(name).split(/\s+/).length > 4) { const re = matcher(d), m = re instanceof RegExp ? re.exec(name) : null; name = m ? m[0] : CP.baseName(d.name); }
-    card = sec.kind === 'base' ? [name, RARITY_Q.test(sec.name) ? sec.name.replace(/s$/i, '') : ''] : [sec.name.replace(INSERT_FILLER, ' '), name];
+    if (d && !set.matchExact && String(name).split(/\s+/).length > 4) { const re = matcher(d), m = re instanceof RegExp ? re.exec(name) : null; name = m ? m[0] : CP.baseName(d.name); }
+    if (sec.searchSub) name += ' ' + String(c.sub).replace(/[^\w\s-]/g, '').trim().split(/\s+/).pop();
+    card = sec.kind === 'base' ? [name, RARITY_Q.test(sec.name) ? sec.name.replace(/s$/i, '') : ''] : [sec.scenes ? '' : sec.search || sec.name.replace(INSERT_FILLER, ' '), name];
   }
   /* a set whose sellers put the card number in the title (searchWithNumber: vintage) gets it; holograms "MH1" don't need it */
   const no = set.searchWithNumber && /^\d+$/.test(String(c.no)) ? '#' + c.no : '';
   return SELLER_WORDS.reduce((q, [re, w]) => q.replace(re, w), [setQ].concat(card, [no, par, CP.runQ(p.name, p.oneOfOne, p.run)]).join(' '));
 }
+/* a whole section's search on the set page, in the same words: "Commons" are sold as "Common" */
+function sectionQuery(set, s) {
+  const q = s.search || (s.word ? s.word + ' (auto,autograph)' : set.franchise === 'lorcana' ? s.name.replace(/ies$/, 'y').replace(/s$/, '')
+    : SELLER_WORDS.reduce((t, [re, w]) => t.replace(re, w), s.name.replace(/\s*\((?:Hobby|Value Box|Mega Box)[^)]*\)/g, '')));
+  return ebayQ(set) + ' ' + q.replace(/[\u2014\u2013]/g, ' ');
+}
+/* cards that had a hand-made row before their set's checklist existed: the set's row keeps the old tick key, so a saved tick
+   stays (the hand-made section itself is gone from tools/data/checklist-hand.json) */
+const OLD_KEYS = { 'Disney Lorcana \u2014 Wilds Unknown|#241 Base': '2026 Lorcana Wilds|Buzz Lightyear Jungle Ranger \u2014 Iconic #241' };
 function checklistSection(set, cards, d) {
   const blocks = [];
   let n = 0;
   for (const { sec, c } of cards) {
     const vs = versions(sec), bows = [], rows = [];
     for (const p of vs) {
-      const label = rowLabel(sec, c, p), k = set.name + '|' + label, sw = swatch(p.name);
+      const label = rowLabel(sec, c, p), k = OLD_KEYS[set.name + '|' + label] || set.name + '|' + label, sw = swatch(p.name);
       const kind = sec.kind === 'base' ? (p.name === 'Base' ? 'base' : 'parallel') : sec.kind === 'relic' ? 'insert' : sec.kind;
       const pr = p.oneOfOne ? '1/1' : p.run ? '/' + p.run : '\u2014';
       const txt = [label, sec.name, set.name, c.sub, c.extra].filter(Boolean).join(' ').toLowerCase();
@@ -262,7 +282,7 @@ const nPars = set => set.matchExact ? 0 : set.sections.reduce((a, s) => a + s.pa
 const allBase = set => set.sections.every(s => s.kind === 'base');     /* Lorcana: every rarity is a "base" section */
 const setMeta = set => ({ short: set.short, name: set.name, upcoming: isUpcoming(set), released: relLong(set), year: yearOf(set),
   line: frOf(set).name, maker: set.maker, box: boxOf(set), match: set.match });
-const ebayQ = set => set.franchise === 'lorcana' ? set.name.replace(/\s+[\u2014\u2013]\s+/, ' ') : set.name;
+const ebayQ = set => set.franchise === 'lorcana' ? set.name.replace(/\s+[\u2014\u2013]\s+/, ' ').replace(/!$/, '') : set.name;
 const ebayCat = set => set.franchise === 'lorcana' ? '&_sacat=183454' : '&_sacat=183050';
 
 const SETPAGE_CSS = `
@@ -476,7 +496,7 @@ function sectionHtml(set, s, ours, tab, withHead) {
   const cols = auto ? ['#', 'Signer', 'Character'] : ['#', 'Card'].concat(hasExtra ? [set.franchise === 'lorcana' ? 'Artist' : 'From'] : []);
   const vs = versions(s);
   const pars = vs.length > 1 || (vs[0] && !vs[0].implied) ? '<div class="pars" aria-label="Versions">' + vs.map(p => parChip(p, set.channels)).join('') + '</div>' : '';
-  const shop = `<a class="shop" href="${esc(ebayUrl(ebayQ(set) + ' ' + s.name.replace(/\s*\((?:Hobby|Value Box|Mega Box)[^)]*\)/g, '').replace(/[\u2014\u2013]/g, ' '), ebayCat(set), 'set-' + set.slug))}" target="_blank" rel="noopener sponsored">Shop ↗</a>`;
+  const shop = `<a class="shop" href="${esc(ebayUrl(sectionQuery(set, s), ebayCat(set), 'set-' + set.slug))}" target="_blank" rel="noopener sponsored">Shop ↗</a>`;
   return `<section class="grp-sec" id="${id}" data-grp="${esc(s.name)}" data-tab="${tab}" aria-label="${esc(s.name)}">` +
     (withHead ? `<h3 class="grp">${esc(s.name)} <span class="d">${s.cards.length} card${s.cards.length === 1 ? '' : 's'}${vs.length > 1 ? ' \u00b7 ' + vs.length + ' versions' : ''}</span>${shop}</h3>` : '') +
     pars + `<div class="panel scroll"><table><thead><tr>${cols.map((c, i) => '<th' + (i === 2 && hasExtra ? ' class="hide-s"' : '') + '>' + c + '</th>').join('')}</tr></thead><tbody>${rows}</tbody></table></div></section>`;
@@ -509,7 +529,7 @@ function spBody(set, m, chars) {
   const lad = ladders(set);
   if (lad) {
     nodes.push(`<h2 data-tab="parallels">Parallel ladder <span class="d">${set.sections.find(s => s.kind === 'base' && versions(s).length > 2) ? 'every version of a base card' : ''}</span></h2>`);
-    nodes.push(`<p class="config" data-tab="parallels">${set.oddsTable.length ? `Odds are ${esc(poss(set.maker))} published pack odds${set.channels.length > 1 ? ' by box type' : ''}; print runs where the odds sheet prints them, 1/1 for SuperFractors, printing plates and the one-of-ones ${esc(set.maker)} names.` : 'The versions each base card comes in.'}</p>`);
+    nodes.push(`<p class="config" data-tab="parallels">${set.oddsTable.length ? `Odds are ${esc(poss(set.maker))} published pack odds${set.channels.length > 1 ? ' by box type' : ''}${set.runsFrom ? `. The odds sheet gives no print runs, so those are ${esc(poss(set.runsFrom))}.` : `; print runs where the odds sheet prints them, 1/1 for SuperFractors, printing plates and the one-of-ones ${esc(set.maker)} names.`}` : 'The versions each base card comes in.'}</p>`);
     nodes.push(lad);
   }
   for (const kind of ['base', 'auto', 'relic', 'insert']) {
@@ -536,10 +556,10 @@ function spBody(set, m, chars) {
   nodes.push(`<section class="smk" data-tab="market" aria-labelledby="smk-h"><div class="sec-h"><h2 id="smk-h">The market</h2><a class="more" href="/#sales">Sales archive &rarr;</a></div>` +
     `<p class="smk-lede">What cards from this set have actually sold for: verified sales from Goldin, eBay, Fanatics and more, Goldin\u2019s at the price the buyer paid. Each one opens its sale page on the Index.</p>` +
     `<div id="smkBody">${T.marketBody(m, setMeta(set), byId)}</div>` +
-    `<p class="note">A sale counts toward this set when its listing title starts with ${set.match.year ? 'the year and ' : ''}names the product${set.match.none.length ? ' \u2014 sister products that share the name, like ' + set.match.none.filter(w => !/\d/.test(w)).slice(0, 3).map(w => w.replace(/\b\w/g, c => c.toUpperCase())).join(', ') + ', are left out' : ''} \u2014 and it sold after the set came out.</p></section>`);
+    `<p class="note">A sale counts toward this set when its listing title ${set.match.year ? 'gives the year' + (Array.isArray(set.match.year) ? ' (' + set.match.year.join(' or ') + ')' : '') + ' and ' : ''}names the product${set.match.none.length ? ' \u2014 sister products that share the name, like ' + set.match.none.filter(w => !/\d/.test(w)).slice(0, 3).map(w => w.replace(/\b\w/g, c => c.toUpperCase())).join(', ') + ', are left out \u2014' : ''} and it sold after the set came out.${set.marketNote ? ' ' + esc(set.marketNote) : ''}</p></section>`);
   /* set info */
   const total = set.sections.reduce((a, s) => a + s.cards.length, 0);
-  const links = [set.checklist ? [set.checklist, set.checklistLabel || set.maker + ' checklist (PDF)'] : null, set.odds ? [set.odds, 'Odds (PDF)'] : null,
+  const links = [set.checklist ? [set.checklist, set.checklistLabel || set.maker + ' checklist (PDF)'] : null, set.odds ? [set.odds, set.oddsLabel || 'Odds (PDF)'] : null,
     set.page ? [set.page, set.pageLabel || set.maker + ' release page'] : null].filter(Boolean);
   nodes.push(`<h2 data-tab="info">About this release</h2>`);
   nodes.push(`<div class="card" data-tab="info"><dl class="info-dl"><div><dt>Maker</dt><dd>${esc(set.maker)}</dd></div><div><dt>${isUpcoming(set) ? 'Out' : 'Released'}</dt><dd>${esc(relLong(set))}</dd></div>` +
@@ -549,19 +569,19 @@ function spBody(set, m, chars) {
   if (set.sketch.artists) {
     nodes.push(`<section class="grp-sec" id="s-sketch-cards" data-grp="Sketch cards" data-tab="info"><h3 class="grp">Sketch cards <span class="d">One of one \u00b7 ${set.sketch.artists} artists</span></h3>` +
       (set.sketch.odds.length ? `<div class="pars">${set.sketch.odds.map(p => parChip(p, set.channels)).join('')}</div>` : '') +
-      `<p class="config">Hand-drawn one-of-ones from ${set.sketch.artists} artists. ${esc(set.maker)} lists the artists, not the characters they drew.</p></section>`);
+      `<p class="config">Hand-drawn one-of-ones from ${set.sketch.artists} artists. ${set.compiledFrom ? 'The checklist' : esc(set.maker)} lists the artists, not the characters they drew.</p></section>`);
   }
   if (set.oddsTable.length) {
     const hasRuns = set.sections.some(s => s.parallels.some(p => p.run && p.run > 1));
     nodes.push(`<h2 data-tab="info">Odds <span class="d">per pack \u00b7 ${esc(set.channels.join(', '))}</span></h2>`);
-    nodes.push(`<p class="config" data-tab="info">Odds are ${esc(poss(set.maker))} published pack odds. ${hasRuns ? 'Print runs are shown where the odds sheet prints them; ' : esc(set.maker) + ' doesn\u2019t publish print runs for this release, so '}only SuperFractors, printing plates and the one-of-ones ${esc(set.maker)} names are marked 1/1${hasRuns ? ' when no number is printed' : ''}. ${esc(set.maker)} notes that actual contents and odds may vary from the sheet.${set.oddsNote ? ' ' + esc(set.oddsNote) : ''}</p>`);
+    nodes.push(`<p class="config" data-tab="info">Odds are ${esc(poss(set.maker))} published pack odds. ${set.runsFrom ? `The sheet gives no print runs, so the ones shown are from ${esc(set.runsFrom)}, a third-party checklist site. ` : (hasRuns ? 'Print runs are shown where the odds sheet prints them; ' : esc(set.maker) + ' doesn\u2019t publish print runs for this release, so ') + `only SuperFractors, printing plates and the one-of-ones ${esc(set.maker)} names are marked 1/1${hasRuns ? ' when no number is printed' : ''}. `}${esc(set.oddsCaveat || set.maker + ' notes that actual contents and odds may vary from the sheet.')}${set.oddsNote ? ' ' + esc(set.oddsNote) : ''}</p>`);
     nodes.push(`<details class="panel" data-tab="info"><summary>Full odds sheet (${set.oddsTable.length} rows)</summary><div class="scroll"><table class="oddsx"><thead><tr><th>Card</th>${set.channels.map(c => '<th>' + esc(c) + '</th>').join('')}</tr></thead><tbody>` +
       set.oddsTable.map(r => '<tr><td>' + esc(r.name) + '</td>' + set.channels.map(c => '<td>' + esc(oddsFix(r.odds[c])) + '</td>').join('') + '</tr>').join('') + `</tbody></table></div></details>`);
   }
   nodes.push(`<p class="note" data-tab="info">${esc(set.sourceNote || ('Card list from ' + (set.checklistNote || poss(set.maker) + ' official checklist') + '.' + (set.oddsTable.length ? '' : ' No odds sheet is available to us for this release, so print runs and odds aren\u2019t listed.')))}</p>`);
   /* every tab */
   nodes.push(`<div data-nl-signup data-tab="all"></div>`);
-  nodes.push(`<p class="set-foot" data-tab="all">Checklist compiled by <a href="/">Pop Card Index</a> from ${esc(poss(set.maker))} published checklist${set.oddsTable.length ? ' and odds' : ''}; verify before you buy. Some links are eBay affiliate links \u2014 we may earn a commission at no extra cost to you.</p>`);
+  nodes.push(`<p class="set-foot" data-tab="all">Checklist compiled by <a href="/">Pop Card Index</a> from ${esc(set.compiledFrom || poss(set.maker) + ' published checklist' + (set.oddsTable.length ? ' and odds' : ''))}; verify before you buy. Some links are eBay affiliate links \u2014 we may earn a commission at no extra cost to you.</p>`);
 
   const present = new Set(nodes.map(h => (h.match(/^<[a-zA-Z][\w-]*\b[^>]*?\sdata-tab="([^"]+)"/) || [])[1]).filter(Boolean));
   const tabs = TABS.filter(([id]) => present.has(id)).map(([id, label]) => id === 'base' && allBase(set) ? [id, 'Cards', 'cards'] : [id, label]);
@@ -589,7 +609,7 @@ function setPage(set, mk) {
     (m.sales ? ` and ${num(m.sales)} verified sales.` : '.');
   return SHELL.open({
       title, desc, canonical, css: SETPAGE_CSS, current: '/sets', bodyAttrs: `data-set="${set.slug}"`,
-      crumbs: [['Set checklists', '/sets'], [set.short, '']],
+      crumbs: [['Set checklists', '/sets'], [set.short.length > 22 ? set.short.replace(/^(?:Star Wars|Lorcana) /, '') : set.short, '']],   /* a long one was cut before its year; the franchise is in the line below */
       jsonld: { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Pop Card Index', item: SITE + '/' },
         { '@type': 'ListItem', position: 2, name: 'Set checklists', item: SITE + '/sets' },
@@ -801,7 +821,7 @@ ${hero}
 ${grid}
 <div data-nl-signup></div>
 ${tracker}
-<p class="sx-note">How sets are counted: a sale belongs to a set when its listing title starts with the year and names the product (\u201c2025 Topps Chrome Disney \u2026\u201d) and it sold after the set came out; sister products that share the name, like Sapphire Edition, Chrome Black or Mint, are left out. Prices are as reported by the auction house or marketplace, with Goldin\u2019s buyer\u2019s premium included; hand-verified record sales are included. Release dates for upcoming sets are the maker\u2019s and can move. <a href="/#releases">Release calendar</a>.</p>
+<p class="sx-note">How sets are counted: a sale belongs to a set when its listing title gives the year and names the product (\u201c2025 Topps Chrome Disney \u2026\u201d) and it sold after the set came out; sister products that share the name, like Sapphire Edition, Chrome Black or Mint, are left out. Prices are as reported by the auction house or marketplace, with Goldin\u2019s buyer\u2019s premium included; hand-verified record sales are included. Release dates for upcoming sets are the maker\u2019s and can move. <a href="/#releases">Release calendar</a>.</p>
 ${jsonScript('setx', { sets: metaAll, x: Object.fromEntries(order.map(s => [s.slug, mk.bySet[s.slug].x])) })}`;
 
   const canonical = `${SITE}/sets`;
@@ -825,14 +845,14 @@ for (const set of sets) {
   if (!MATCH[set.slug]) throw new Error('tools/data/set-match.json has no rule for ' + set.slug);
   /* no sale from before a set came out is its sale ("2026 Masterwork" sold in July 2026 was last year's set) */
   const m = MATCH[set.slug], after = d => new Date(Date.parse(set.release + 'T12:00:00Z') + d * 864e5).toISOString().slice(0, 10);
-  set.match = Object.assign({ none: [] }, m, { from: after(m.older ? 0 : -30) }, m.older ? { graded: after(30) } : {});
+  set.match = Object.assign({ none: [] }, m, m.year ? { by: set.maker.toLowerCase() } : {}, { from: after(m.older ? 0 : -30) }, m.older ? { graded: after(30) } : {});
 }
 /* two sets that go by one name (sets/market.js: ofTwo): each rule gets both sets' card numbers, by character */
 const numbers = set => Object.fromEntries(charactersIn(set).map(x => [x.d.id, [...new Set(x.cards.map(y => T.noKey(y.c.no)))].join(' ')]));
 for (const [set, twin] of sets.filter(s => s.match.twin).map(s => [s, sets.find(x => x.slug === s.match.twin)])) {
   if (!twin) throw new Error('tools/data/set-match.json: ' + set.slug + ' has a twin that is not a set: ' + set.match.twin);
   set.match.nos = numbers(set);
-  set.match.twin = { slug: twin.slug, from: twin.match.from, named: twin.match.named, words: twin.match.words, nos: numbers(twin) };
+  set.match.twin = { slug: twin.slug, from: twin.match.from, graded: twin.match.graded, named: twin.match.named, words: twin.match.words, nos: numbers(twin) };
 }
 const mk = await MK.setMarket(sets);
 fs.mkdirSync(path.join(root, 'sets'), { recursive: true });

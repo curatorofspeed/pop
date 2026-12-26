@@ -29,7 +29,7 @@ window.POPCI_ROOM = function (H) {
     const name = who(id), bare = name.normalize('NFD').replace(/[\u0300-\u036f]/g, '');   /* a listing says Padme, the Index Padmé */
     let t = T.shortTitle(title, (H.byId[id] || {}).name, r.name).replace(/^(?:(?:Topps|Upper Deck|SkyBox|Kakawow)\s+)+/, '');
     if (bare !== name) t = t.replace(new RegExp(rx(bare), 'i'), '');
-    return t.replace(/ as (?=Auto)/i, ' ').replace(/ \/ (?=\()/, ' ').replace(/^\/\w+\s*\u2014\s*/, '').replace(/\s{2,}/g, ' ').replace(/^[\u2014\u00b7\s]+/, '').replace(/[\s\u00b7]+$/, '');
+    return t.replace(/ as (?=Auto)/i, ' ').replace(/ \/ (?=\()/, ' ').replace(/^\w*\/\w+\s*\u2014\s*/, '').replace(/\s{2,}/g, ' ').replace(/^[\u2014\u00b7\s]+/, '').replace(/[\s\u00b7]+$/, '');
   }
   /* the Index follows Lorcana cards by name and version ("Buzz Lightyear — Jungle Ranger"), so what's left to say is which printing */
   function lorcana(t) {
@@ -114,7 +114,7 @@ window.POPCI_ROOM = function (H) {
       if (r.st === 'quiet') p.push('Nothing from it has sold on file yet.');
     }
     const facts = [[r.cards, 'cards'], [r.signers, 'signers'], [r.artists, 'sketch artists']].filter(x => x[0]);
-    const shop = wrapEbay('https://www.ebay.com/sch/i.html?_nkw=' + encodeURIComponent(r.name.replace(' \u2014 ', ' ')) + '&_sacat=0&customid=releases-' + r.id);
+    const shop = wrapEbay('https://www.ebay.com/sch/i.html?_nkw=' + encodeURIComponent(r.name.replace(' \u2014 ', ' ').replace(/!$/, '')) + '&_sacat=0&customid=releases-' + r.id);
     return '<div class="rl-a"><h2 class="rl-h"><span class="a">' + esc(a) + '</span> <span class="vt-foil">' + esc(r.nick) + '</span></h2>' +
       '<p class="rl-when"><b>' + esc(when) + '</b> <span>' + esc(r.maker) + '</span></p>' +
       (r.st === 'soon' ? '<button type="button" class="rl-cal" data-ics="' + r.id + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>Add to calendar</button>' : '') + '</div><div class="rl-z">' +
@@ -254,7 +254,9 @@ window.POPCI_ROOM = function (H) {
   /* ---------- what each release did next ---------- */
   const SPAN = 500, LATE = 61;                                  /* the list runs to day 500; more than two months is past day 61 */
   let PRE = 0, line = 'All', drawn = '';
-  const listName = r => r.name.replace(/^Disney Lorcana \u2014 /, '').replace(/^20\d\d /, '').replace(/^(Topps(?! NOW)|Kakawow) /, '').replace(/ Star Wars \u2014 The Mandalorian and Grogu$/, ' Mando & Grogu').replace(/^Marvel Metal Universe Spider-Man$/, 'Metal Universe Spider-Man').replace(/ Edition$/, '').replace(/^Phantom Disney 100 Years of Wonder$/, 'Phantom Disney 100');
+  const plainName = r => r.name.replace(/^Disney Lorcana \u2014 /, '').replace(/^20\d\d /, '').replace(/^(Topps(?! NOW)|Kakawow) /, '').replace(/ Star Wars \u2014 The Mandalorian and Grogu$/, ' Mando & Grogu').replace(/^Marvel Metal Universe Spider-Man$/, 'Metal Universe Spider-Man').replace(/ Edition$/, '').replace(/^Phantom Disney 100 Years of Wonder$/, 'Phantom Disney 100');
+  /* two in one year under the same name (the 2025 and 2026 Masterwork): the set's own year goes in front */
+  const listName = r => { const n = plainName(r); return r.year && R.some(x => x !== r && x.date.slice(0, 4) === r.date.slice(0, 4) && plainName(x) === n) ? r.year + ' ' + n : n; };
   function note() {
     if (D.sales === 'off') return 'The sales didn’t load, so this list shows release days only. Reload the page to try again.';
     if (D.sales === 'wait') return sk('Some of these sets are out and have sales on file. In most of them, the highest sale came more than two months after release day.');

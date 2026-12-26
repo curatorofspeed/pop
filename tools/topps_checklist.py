@@ -67,7 +67,7 @@ SETS = {
     'sketch': [('STANDARD SKETCH CARDS', None, 'Sketch card'), ('DOOM SKETCH CARDS', None, 'Doom sketch card')],
   },
   '2026-topps-star-wars-masterwork': {
-    'name': '2026 Topps Star Wars Masterwork', 'short': 'Star Wars Masterwork', 'maker': 'Topps',
+    'name': '2026 Topps Star Wars Masterwork', 'short': 'Star Wars Masterwork 2026', 'maker': 'Topps',
     'franchise': 'starwars', 'release': '2026-12-30',
     'page': 'https://www.topps.com/pages/topps-masterwork-star-wars',
     'checklist': 'https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_26SWMW_VERSION3.0.pdf?v=1796156282',

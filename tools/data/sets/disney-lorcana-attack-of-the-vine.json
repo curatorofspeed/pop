@@ -1,0 +1,1862 @@
+{
+ "slug": "disney-lorcana-attack-of-the-vine",
+ "name": "Disney Lorcana — Attack of the Vine!",
+ "short": "Lorcana Attack of the Vine!",
+ "maker": "Ravensburger",
+ "franchise": "lorcana",
+ "franchises": [
+  "lorcana"
+ ],
+ "release": "2026-07-24",
+ "page": "https://lorcast.com/sets/13",
+ "pageLabel": "Card images on Lorcast",
+ "checklist": "",
+ "odds": "",
+ "channels": [
+  "Booster"
+ ],
+ "about": "The thirteenth main Disney Lorcana set: 247 cards — 72 Commons, 54 Uncommons, 51 Rares, 19 Super Rares, 13 Legendaries, 18 Epics, 18 Enchanted, 2 Iconic.",
+ "compiledFrom": "Lorcast’s card list",
+ "sourceNote": "Card list from Lorcast (lorcast.com), a community database of the official Disney Lorcana card data; Ravensburger does not publish a checklist file. Every Common to Legendary card also has a Cold Foil version; Epic, Enchanted and Iconic cards are foil-only alternate arts.",
+ "sections": [
+  {
+   "key": "Common",
+   "name": "Commons",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "3",
+     "name": "Isabela Madrigal — Kind Cultivator",
+     "sub": "Amber · Character",
+     "extra": "Linh Dang",
+     "debut": false
+    },
+    {
+     "no": "4",
+     "name": "Tyler Nguyen-Baker — 4*Town Fan",
+     "sub": "Amber · Character",
+     "extra": "Dev Madan / Leonardo Giammichele",
+     "debut": false
+    },
+    {
+     "no": "8",
+     "name": "Priya Mangal — Serious Music Lover",
+     "sub": "Amber · Character",
+     "extra": "Diego Machuca",
+     "debut": false
+    },
+    {
+     "no": "9",
+     "name": "Miriam Mendelsohn — Ticket Holder",
+     "sub": "Amber · Character",
+     "extra": "Diego Machuca",
+     "debut": false
+    },
+    {
+     "no": "10",
+     "name": "Lilo — Patient Weaver",
+     "sub": "Amber · Character",
+     "extra": "Patri Balanovsky",
+     "debut": false
+    },
+    {
+     "no": "11",
+     "name": "Kocoum — Defender of the Tribe",
+     "sub": "Amber · Character",
+     "extra": "Mel Milton",
+     "debut": false
+    },
+    {
+     "no": "13",
+     "name": "Woody — Town Sheriff",
+     "sub": "Amber · Character",
+     "extra": "Omar Lozano",
+     "debut": false
+    },
+    {
+     "no": "20",
+     "name": "Jasmine — Vine Expert",
+     "sub": "Amber · Character",
+     "extra": "Lauren Barger",
+     "debut": false
+    },
+    {
+     "no": "21",
+     "name": "Mike Wazowski — Well-Rounded Entertainer",
+     "sub": "Amber · Character",
+     "extra": "French Carlomagno",
+     "debut": false
+    },
+    {
+     "no": "23",
+     "name": "Kanga — Hunny Bard",
+     "sub": "Amber · Character",
+     "extra": "Cam Kendell",
+     "debut": false
+    },
+    {
+     "no": "32",
+     "name": "If I Didn't Have You",
+     "sub": "Amber · Action/Song",
+     "extra": "Saulo Nate",
+     "debut": false
+    },
+    {
+     "no": "34",
+     "name": "Besties, Assemble!",
+     "sub": "Amber · Action",
+     "extra": "Matt Chapman",
+     "debut": false
+    },
+    {
+     "no": "38",
+     "name": "Fflewddur Fflam — Luckless Bard",
+     "sub": "Amethyst · Character",
+     "extra": "Brian Kesinger",
+     "debut": false
+    },
+    {
+     "no": "39",
+     "name": "Maleficent — Exultant Spellcaster",
+     "sub": "Amethyst · Character",
+     "extra": "Ornella Savarese",
+     "debut": false
+    },
+    {
+     "no": "40",
+     "name": "Winnie the Pooh — Hunny Archmage",
+     "sub": "Amethyst · Character",
+     "extra": "Cam Kendell",
+     "debut": false
+    },
+    {
+     "no": "41",
+     "name": "Panic — Hammer Enthusiast",
+     "sub": "Amethyst · Character",
+     "extra": "Brianna Garcia",
+     "debut": false
+    },
+    {
+     "no": "44",
+     "name": "Meilin Lee — Superficially Obedient",
+     "sub": "Amethyst · Character",
+     "extra": "Oggy Christiansson",
+     "debut": false
+    },
+    {
+     "no": "47",
+     "name": "Meeko — Lucky Raccoon",
+     "sub": "Amethyst · Character",
+     "extra": "Heidi Neunhoffer",
+     "debut": false
+    },
+    {
+     "no": "48",
+     "name": "Pain — Running with Scissors",
+     "sub": "Amethyst · Character",
+     "extra": "Brianna Garcia",
+     "debut": false
+    },
+    {
+     "no": "52",
+     "name": "Pete — Created by the Vine",
+     "sub": "Amethyst · Character",
+     "extra": "Kamil Murzyn",
+     "debut": false
+    },
+    {
+     "no": "58",
+     "name": "Peter Pan — Playful Prankster",
+     "sub": "Amethyst · Character",
+     "extra": "Maria Dresden",
+     "debut": false
+    },
+    {
+     "no": "64",
+     "name": "You've Got Some Punch",
+     "sub": "Amethyst · Action/Song",
+     "extra": "Amanda Duarte",
+     "debut": false
+    },
+    {
+     "no": "66",
+     "name": "Petrify",
+     "sub": "Amethyst · Action",
+     "extra": "Geoffrey Boudout",
+     "debut": false
+    },
+    {
+     "no": "69",
+     "name": "Narrow Escape",
+     "sub": "Amethyst · Action",
+     "extra": "Matt Chapman",
+     "debut": false
+    },
+    {
+     "no": "75",
+     "name": "Ellie Fredricksen — Loving Wife",
+     "sub": "Emerald · Character",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "76",
+     "name": "Buzz Lightyear — Grounded",
+     "sub": "Emerald · Character",
+     "extra": "Omar Lozano",
+     "debut": false
+    },
+    {
+     "no": "80",
+     "name": "Rapunzel — Tower Defender",
+     "sub": "Emerald · Character",
+     "extra": "Alice Pisoni",
+     "debut": false
+    },
+    {
+     "no": "82",
+     "name": "Russell — Junior Wilderness Explorer",
+     "sub": "Emerald · Character",
+     "extra": "Kendall Hale",
+     "debut": false
+    },
+    {
+     "no": "84",
+     "name": "Winifred — Exasperated Elephant",
+     "sub": "Emerald · Character",
+     "extra": "Noukah",
+     "debut": false
+    },
+    {
+     "no": "85",
+     "name": "Aladdin — Doing His Part",
+     "sub": "Emerald · Character",
+     "extra": "Alejandro Hernandez",
+     "debut": false
+    },
+    {
+     "no": "87",
+     "name": "Minnie Mouse — Curious Adventurer",
+     "sub": "Emerald · Character",
+     "extra": "Rachel Elese",
+     "debut": false
+    },
+    {
+     "no": "93",
+     "name": "Mother Gothel — Evil as Ever",
+     "sub": "Emerald · Character",
+     "extra": "Yrgane Ramon",
+     "debut": false
+    },
+    {
+     "no": "96",
+     "name": "Cetus — Mighty Serpent",
+     "sub": "Emerald · Character",
+     "extra": "Celeste Jamneck",
+     "debut": false
+    },
+    {
+     "no": "102",
+     "name": "Piercing Attack",
+     "sub": "Emerald · Action",
+     "extra": "Andrew Theophilopoulos",
+     "debut": false
+    },
+    {
+     "no": "104",
+     "name": "Scout Ahead",
+     "sub": "Emerald · Action",
+     "extra": "Rachel Elese",
+     "debut": false
+    },
+    {
+     "no": "105",
+     "name": "Potato",
+     "sub": "Emerald · Item",
+     "extra": "Simone Giovanardi",
+     "debut": false
+    },
+    {
+     "no": "110",
+     "name": "Yzma — Choosy Customer",
+     "sub": "Ruby · Character",
+     "extra": "Lissette Carrera",
+     "debut": false
+    },
+    {
+     "no": "112",
+     "name": "The Bear — Territorial Animal",
+     "sub": "Ruby · Character",
+     "extra": "Alexandria Neonakis",
+     "debut": false
+    },
+    {
+     "no": "114",
+     "name": "Dash Parr — Dodgeball Dynamo",
+     "sub": "Ruby · Character",
+     "extra": "Mike Parker",
+     "debut": false
+    },
+    {
+     "no": "115",
+     "name": "Gaston — Created by the Vine",
+     "sub": "Ruby · Character",
+     "extra": "Eri Welli",
+     "debut": false
+    },
+    {
+     "no": "116",
+     "name": "Colonel Hathi — On the March",
+     "sub": "Ruby · Character",
+     "extra": "Michaela Martin",
+     "debut": false
+    },
+    {
+     "no": "117",
+     "name": "Splodyhead — Experiment 619",
+     "sub": "Ruby · Character",
+     "extra": "Heidi Neunhoffer",
+     "debut": false
+    },
+    {
+     "no": "121",
+     "name": "King Louie — King of Swing",
+     "sub": "Ruby · Character",
+     "extra": "Lauren Levering",
+     "debut": false
+    },
+    {
+     "no": "122",
+     "name": "Beast — Fierce Defender",
+     "sub": "Ruby · Character",
+     "extra": "Diogo Saito",
+     "debut": false
+    },
+    {
+     "no": "124",
+     "name": "Donald Duck — Vineling Rider",
+     "sub": "Ruby · Character",
+     "extra": "Lissette Carrera",
+     "debut": false
+    },
+    {
+     "no": "131",
+     "name": "Peter Pan — Vine Duelist",
+     "sub": "Ruby · Character",
+     "extra": "Clio Schaffner",
+     "debut": false
+    },
+    {
+     "no": "136",
+     "name": "RAHR!",
+     "sub": "Ruby · Action",
+     "extra": "Kevin Sidharta",
+     "debut": false
+    },
+    {
+     "no": "138",
+     "name": "It's Gonna Be Great!",
+     "sub": "Ruby · Action/Song",
+     "extra": "Serena Wade",
+     "debut": false
+    },
+    {
+     "no": "143",
+     "name": "Launchpad — Sky Patrol",
+     "sub": "Sapphire · Character",
+     "extra": "Lissette Carrera",
+     "debut": false
+    },
+    {
+     "no": "145",
+     "name": "Roz — Always Watching",
+     "sub": "Sapphire · Character",
+     "extra": "Matteo Marzocco",
+     "debut": false
+    },
+    {
+     "no": "148",
+     "name": "Belle — Always Reading",
+     "sub": "Sapphire · Character",
+     "extra": "Pauline Voss",
+     "debut": false
+    },
+    {
+     "no": "149",
+     "name": "Ellie Fredricksen — Adventure Partner",
+     "sub": "Sapphire · Character",
+     "extra": "Yrgane Ramon",
+     "debut": false
+    },
+    {
+     "no": "152",
+     "name": "Sulley — Strategic Scarer",
+     "sub": "Sapphire · Character",
+     "extra": "Jiahui Eva Gao",
+     "debut": false
+    },
+    {
+     "no": "154",
+     "name": "Piglet — Hunny Mage Apprentice",
+     "sub": "Sapphire · Character",
+     "extra": "Marta Andreeva",
+     "debut": false
+    },
+    {
+     "no": "155",
+     "name": "Mickey Mouse — Inquisitive Explorer",
+     "sub": "Sapphire · Character",
+     "extra": "David Otalora",
+     "debut": false
+    },
+    {
+     "no": "159",
+     "name": "Robin Hood — Created by the Vine",
+     "sub": "Sapphire · Character",
+     "extra": "Matteo Marzocco",
+     "debut": false
+    },
+    {
+     "no": "161",
+     "name": "Pluto — Suspicious Sentry",
+     "sub": "Sapphire · Character",
+     "extra": "Aurélie Lise-Anne",
+     "debut": false
+    },
+    {
+     "no": "167",
+     "name": "Focused Search",
+     "sub": "Sapphire · Action",
+     "extra": "Oggy Christiansson",
+     "debut": false
+    },
+    {
+     "no": "168",
+     "name": "We've Got a Lot to Do!",
+     "sub": "Sapphire · Action/Song",
+     "extra": "Brian Kesinger",
+     "debut": false
+    },
+    {
+     "no": "169",
+     "name": "Startle",
+     "sub": "Sapphire · Action",
+     "extra": "Matt Chapman",
+     "debut": false
+    },
+    {
+     "no": "180",
+     "name": "Stitch — Protector of Frogs",
+     "sub": "Steel · Character",
+     "extra": "Patri Balanovsky",
+     "debut": false
+    },
+    {
+     "no": "181",
+     "name": "Sheriff of Nottingham — Vine Slayer",
+     "sub": "Steel · Character",
+     "extra": "Federico Maria Cugliari",
+     "debut": false
+    },
+    {
+     "no": "182",
+     "name": "Mata — Meat Hut Waitress",
+     "sub": "Steel · Character",
+     "extra": "Celeste Jamneck",
+     "debut": false
+    },
+    {
+     "no": "183",
+     "name": "Violet Parr — Force Field Practice",
+     "sub": "Steel · Character",
+     "extra": "Javi Salas",
+     "debut": false
+    },
+    {
+     "no": "185",
+     "name": "Owl — Hunny Ranger",
+     "sub": "Steel · Character",
+     "extra": "Yu Nguyen",
+     "debut": false
+    },
+    {
+     "no": "187",
+     "name": "Darkwing Duck — Shadowy Superhero",
+     "sub": "Steel · Character",
+     "extra": "Louis Jones",
+     "debut": false
+    },
+    {
+     "no": "188",
+     "name": "Omnidroid — Scanning for Threats",
+     "sub": "Steel · Character",
+     "extra": "Carlos Ruiz",
+     "debut": false
+    },
+    {
+     "no": "189",
+     "name": "Flynn Rider — High-Climbing Rogue",
+     "sub": "Steel · Character",
+     "extra": "Luca Pinelli",
+     "debut": false
+    },
+    {
+     "no": "192",
+     "name": "Mulan — Created by the Vine",
+     "sub": "Steel · Character",
+     "extra": "Aubrey Archer",
+     "debut": false
+    },
+    {
+     "no": "193",
+     "name": "Diablo — Protecting His Mistress",
+     "sub": "Steel · Character",
+     "extra": "Liz Richards",
+     "debut": false
+    },
+    {
+     "no": "198",
+     "name": "Cower Before Me!",
+     "sub": "Steel · Action",
+     "extra": "Viv Tanner",
+     "debut": false
+    },
+    {
+     "no": "199",
+     "name": "We'll Save Our Village",
+     "sub": "Steel · Action/Song",
+     "extra": "Emily Abeydeera",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Uncommon",
+   "name": "Uncommons",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "5",
+     "name": "Rabbit — Hunny Paladin",
+     "sub": "Amber · Character",
+     "extra": "Kapik",
+     "debut": false
+    },
+    {
+     "no": "6",
+     "name": "Celia Mae — Friendly Receptionist",
+     "sub": "Amber · Character",
+     "extra": "Filipe Laurentino",
+     "debut": false
+    },
+    {
+     "no": "7",
+     "name": "Meilin Lee — Lead Vocalist",
+     "sub": "Amber · Character",
+     "extra": "Denny Minonne",
+     "debut": false
+    },
+    {
+     "no": "14",
+     "name": "Abby Park — Over the Top",
+     "sub": "Amber · Character",
+     "extra": "Jules Dubost",
+     "debut": false
+    },
+    {
+     "no": "15",
+     "name": "Gaston — Superior Archer",
+     "sub": "Amber · Character",
+     "extra": "Mané Kandalyan Manderson",
+     "debut": false
+    },
+    {
+     "no": "19",
+     "name": "Boo — In Disguise",
+     "sub": "Amber · Character",
+     "extra": "Jeanne Plounevez",
+     "debut": false
+    },
+    {
+     "no": "33",
+     "name": "I'm Never Not by Your Side",
+     "sub": "Amber · Action/Song",
+     "extra": "Koni",
+     "debut": false
+    },
+    {
+     "no": "36",
+     "name": "Powhatan's Staff",
+     "sub": "Amber · Item",
+     "extra": "Gwawi",
+     "debut": false
+    },
+    {
+     "no": "37",
+     "name": "Rapunzel's Tower — Taken by the Vine",
+     "sub": "Amber · Location",
+     "extra": "Ha Jung Song",
+     "debut": false
+    },
+    {
+     "no": "42",
+     "name": "Lumpy — Hunny Druid",
+     "sub": "Amethyst · Character",
+     "extra": "Kapik",
+     "debut": false
+    },
+    {
+     "no": "43",
+     "name": "Abu — Wise Sultan",
+     "sub": "Amethyst · Character",
+     "extra": "Oggy Christiansson",
+     "debut": false
+    },
+    {
+     "no": "45",
+     "name": "Genie — Hard to Grasp",
+     "sub": "Amethyst · Character",
+     "extra": "Hedvig H-S",
+     "debut": false
+    },
+    {
+     "no": "55",
+     "name": "Hera — Created by the Vine",
+     "sub": "Amethyst · Character",
+     "extra": "Julian del Rey",
+     "debut": false
+    },
+    {
+     "no": "56",
+     "name": "Tinker Bell — Finding a Way",
+     "sub": "Amethyst · Character",
+     "extra": "Giulia Riva",
+     "debut": false
+    },
+    {
+     "no": "57",
+     "name": "Morph — Little Imitator",
+     "sub": "Amethyst · Character",
+     "extra": "Brian Weisz",
+     "debut": false
+    },
+    {
+     "no": "67",
+     "name": "One and Only",
+     "sub": "Amethyst · Action",
+     "extra": "Saulo Nate",
+     "debut": false
+    },
+    {
+     "no": "68",
+     "name": "Protective Aura",
+     "sub": "Amethyst · Action",
+     "extra": "Lauren Levering",
+     "debut": false
+    },
+    {
+     "no": "70",
+     "name": "Broken Pod",
+     "sub": "Amethyst · Item",
+     "extra": "Alex Accorsi / Leonardo Giammichele",
+     "debut": false
+    },
+    {
+     "no": "74",
+     "name": "Carl Fredricksen — Loving Husband",
+     "sub": "Emerald · Character",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "81",
+     "name": "Tod — Clever Fox",
+     "sub": "Emerald · Character",
+     "extra": "Noukah",
+     "debut": false
+    },
+    {
+     "no": "83",
+     "name": "Roo — Hunny Rogue",
+     "sub": "Emerald · Character",
+     "extra": "Gonzalo Kenny",
+     "debut": false
+    },
+    {
+     "no": "86",
+     "name": "Madam Mim — Hummingbird",
+     "sub": "Emerald · Character",
+     "extra": "Luis Huerta",
+     "debut": false
+    },
+    {
+     "no": "88",
+     "name": "Kevin — Flightless Bird",
+     "sub": "Emerald · Character",
+     "extra": "Jiahui Eva Gao",
+     "debut": false
+    },
+    {
+     "no": "90",
+     "name": "Copper — Creative Storyteller",
+     "sub": "Emerald · Character",
+     "extra": "Brian Weisz",
+     "debut": false
+    },
+    {
+     "no": "91",
+     "name": "Posey — Vampire Potato",
+     "sub": "Emerald · Character",
+     "extra": "Carmine Pucci",
+     "debut": false
+    },
+    {
+     "no": "103",
+     "name": "Put That Thing Back",
+     "sub": "Emerald · Action/Song",
+     "extra": "Kevin Sidharta",
+     "debut": false
+    },
+    {
+     "no": "106",
+     "name": "My Adventure Book",
+     "sub": "Emerald · Item",
+     "extra": "McKay Anderson",
+     "debut": false
+    },
+    {
+     "no": "111",
+     "name": "Kuzco — Picky Customer",
+     "sub": "Ruby · Character",
+     "extra": "Lissette Carrera / Brett Owens",
+     "debut": false
+    },
+    {
+     "no": "118",
+     "name": "Pacha — Panicked Customer",
+     "sub": "Ruby · Character",
+     "extra": "Ha Jung Song",
+     "debut": false
+    },
+    {
+     "no": "119",
+     "name": "Sun Yee — Red Panda Spirit",
+     "sub": "Ruby · Character",
+     "extra": "Kapik",
+     "debut": false
+    },
+    {
+     "no": "128",
+     "name": "Sulley — Protective Monster",
+     "sub": "Ruby · Character",
+     "extra": "Simone Tentoni",
+     "debut": false
+    },
+    {
+     "no": "130",
+     "name": "Captain Hook — Conniving Pirate",
+     "sub": "Ruby · Character",
+     "extra": "Javi Salas",
+     "debut": false
+    },
+    {
+     "no": "134",
+     "name": "Red Moon Ritual",
+     "sub": "Ruby · Action/Song",
+     "extra": "Kasia Brzezinska",
+     "debut": false
+    },
+    {
+     "no": "135",
+     "name": "Red Alert",
+     "sub": "Ruby · Action",
+     "extra": "Ian MacDonald",
+     "debut": false
+    },
+    {
+     "no": "137",
+     "name": "Prophetic Vision",
+     "sub": "Ruby · Action",
+     "extra": "Jules Dubost",
+     "debut": false
+    },
+    {
+     "no": "139",
+     "name": "Scream Canister",
+     "sub": "Ruby · Item",
+     "extra": "Luis Huerta",
+     "debut": false
+    },
+    {
+     "no": "144",
+     "name": "Dug — Good Boy",
+     "sub": "Sapphire · Character",
+     "extra": "Kendall Hale",
+     "debut": false
+    },
+    {
+     "no": "150",
+     "name": "Mrs. Hasagawa — Fruit Vendor",
+     "sub": "Sapphire · Character",
+     "extra": "Svetlozara Nikolova",
+     "debut": false
+    },
+    {
+     "no": "156",
+     "name": "Hades — Meticulous Schemer",
+     "sub": "Sapphire · Character",
+     "extra": "Julian del Rey",
+     "debut": false
+    },
+    {
+     "no": "157",
+     "name": "Antonio Madrigal — Animal Doctor",
+     "sub": "Sapphire · Character",
+     "extra": "Marta Andreeva",
+     "debut": false
+    },
+    {
+     "no": "164",
+     "name": "Eeyore — Hunny Scholar",
+     "sub": "Sapphire · Character",
+     "extra": "Grace Tran",
+     "debut": false
+    },
+    {
+     "no": "166",
+     "name": "Power Surge",
+     "sub": "Sapphire · Action",
+     "extra": "Jaime Puga",
+     "debut": false
+    },
+    {
+     "no": "171",
+     "name": "Hana's Inkcaster",
+     "sub": "Sapphire · Item",
+     "extra": "Moniek Schilder",
+     "debut": false
+    },
+    {
+     "no": "174",
+     "name": "Big Book of Hunny",
+     "sub": "Sapphire · Item",
+     "extra": "Kaitlin Cuthbertson",
+     "debut": false
+    },
+    {
+     "no": "175",
+     "name": "Hundred Acre Wood — Hunny Campsite",
+     "sub": "Sapphire · Location",
+     "extra": "Jeremy Adams / Jaime Puga",
+     "debut": false
+    },
+    {
+     "no": "178",
+     "name": "Willie the Giant — Created by the Vine",
+     "sub": "Steel · Character",
+     "extra": "Caro Waro",
+     "debut": false
+    },
+    {
+     "no": "184",
+     "name": "Dr. Hamsterviel — Evil Observer",
+     "sub": "Steel · Character",
+     "extra": "Chemène de Heus",
+     "debut": false
+    },
+    {
+     "no": "186",
+     "name": "Megavolt — Electrical Menace",
+     "sub": "Steel · Character",
+     "extra": "Emily Abeydeera",
+     "debut": false
+    },
+    {
+     "no": "190",
+     "name": "The Irate Chef — Meat Hut Cook",
+     "sub": "Steel · Character",
+     "extra": "Matt Chapman",
+     "debut": false
+    },
+    {
+     "no": "200",
+     "name": "Look What You've Done",
+     "sub": "Steel · Action",
+     "extra": "Juan Diego León",
+     "debut": false
+    },
+    {
+     "no": "201",
+     "name": "You Broke My Smolder",
+     "sub": "Steel · Action",
+     "extra": "Emily Abeydeera",
+     "debut": false
+    },
+    {
+     "no": "204",
+     "name": "Discarded Armor",
+     "sub": "Steel · Item",
+     "extra": "Kaitlin Cuthbertson",
+     "debut": false
+    },
+    {
+     "no": "205",
+     "name": "The Weedwhacker",
+     "sub": "Steel · Item",
+     "extra": "Lissette Carrera",
+     "debut": false
+    },
+    {
+     "no": "206",
+     "name": "Absorbing Bloom",
+     "sub": "Steel · Item",
+     "extra": "Andrew Peña / Sergio Mancinelli",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Rare",
+   "name": "Rares",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "1",
+     "name": "Woody — Helping a Friend",
+     "sub": "Amber · Character",
+     "extra": "Marcel Berg",
+     "debut": false
+    },
+    {
+     "no": "2",
+     "name": "Ming Lee — Proud Parent",
+     "sub": "Amber · Character",
+     "extra": "Maria Dresden",
+     "debut": false
+    },
+    {
+     "no": "12",
+     "name": "Pocahontas — Guiding the Tribe",
+     "sub": "Amber · Character",
+     "extra": "Kendall Hale",
+     "debut": false
+    },
+    {
+     "no": "16",
+     "name": "Meilin Lee — Losing Control",
+     "sub": "Amber · Character",
+     "extra": "Malia Ewart",
+     "debut": false
+    },
+    {
+     "no": "17",
+     "name": "4*Town — Hottest Band of the Year",
+     "sub": "Amber · Character",
+     "extra": "Koni",
+     "debut": false
+    },
+    {
+     "no": "25",
+     "name": "Mirabel Madrigal — Family Guardian",
+     "sub": "Amber · Character",
+     "extra": "Veronica Di Lorenzo / Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "26",
+     "name": "Ursula — Created by the Vine",
+     "sub": "Amber · Character",
+     "extra": "Pauline Voss",
+     "debut": false
+    },
+    {
+     "no": "30",
+     "name": "The Madrigal Family — Every Generation",
+     "sub": "Amber · Character",
+     "extra": "LadyShalirin",
+     "debut": false
+    },
+    {
+     "no": "35",
+     "name": "Nobody Like U",
+     "sub": "Amber · Action/Song",
+     "extra": "Javi Salas",
+     "debut": false
+    },
+    {
+     "no": "46",
+     "name": "Vixey — Expert Fisher",
+     "sub": "Amethyst · Character",
+     "extra": "Oggy Christiansson",
+     "debut": false
+    },
+    {
+     "no": "49",
+     "name": "Ming Lee — Overprotective Parent",
+     "sub": "Amethyst · Character",
+     "extra": "Leonardo Giammichele",
+     "debut": false
+    },
+    {
+     "no": "51",
+     "name": "Mrs. Incredible — Created by the Vine",
+     "sub": "Amethyst · Character",
+     "extra": "Valerio Buonfantino",
+     "debut": false
+    },
+    {
+     "no": "53",
+     "name": "Grandma Wu — Wise Grandmother",
+     "sub": "Amethyst · Character",
+     "extra": "Pauline Voss",
+     "debut": false
+    },
+    {
+     "no": "54",
+     "name": "Heihei — Created by the Vine",
+     "sub": "Amethyst · Character",
+     "extra": "Oggy Christiansson",
+     "debut": false
+    },
+    {
+     "no": "63",
+     "name": "Maleficent & Diablo — Evil Incarnate",
+     "sub": "Amethyst · Character",
+     "extra": "Eri Welli",
+     "debut": false
+    },
+    {
+     "no": "65",
+     "name": "With a Few Good Friends",
+     "sub": "Amethyst · Action/Song",
+     "extra": "Cam Kendell",
+     "debut": false
+    },
+    {
+     "no": "71",
+     "name": "Magical Hunny Staff",
+     "sub": "Amethyst · Item",
+     "extra": "Kaitlin Cuthbertson",
+     "debut": false
+    },
+    {
+     "no": "73",
+     "name": "Ring of Stones — Taken by the Vine",
+     "sub": "Amethyst · Location",
+     "extra": "Jeremy Adams",
+     "debut": false
+    },
+    {
+     "no": "77",
+     "name": "Buzz Lightyear — Providing Cover",
+     "sub": "Emerald · Character",
+     "extra": "Marcel Berg",
+     "debut": false
+    },
+    {
+     "no": "78",
+     "name": "Gopher — Hunny Cook",
+     "sub": "Emerald · Character",
+     "extra": "French Carlomagno",
+     "debut": false
+    },
+    {
+     "no": "89",
+     "name": "Peter Pan — Created by the Vine",
+     "sub": "Emerald · Character",
+     "extra": "Simone Giovanardi",
+     "debut": false
+    },
+    {
+     "no": "92",
+     "name": "Dr. Bushroot — Evil Botanist",
+     "sub": "Emerald · Character",
+     "extra": "Kamil Murzyn",
+     "debut": false
+    },
+    {
+     "no": "94",
+     "name": "Tod & Copper — Best of Friends",
+     "sub": "Emerald · Character",
+     "extra": "Sandara Tang",
+     "debut": false
+    },
+    {
+     "no": "98",
+     "name": "Carl Fredricksen & Russell — Intrepid Explorers",
+     "sub": "Emerald · Character",
+     "extra": "Natalie Dombois",
+     "debut": false
+    },
+    {
+     "no": "101",
+     "name": "To Wither a Flower",
+     "sub": "Emerald · Action/Song",
+     "extra": "Kasia Brzezinska",
+     "debut": false
+    },
+    {
+     "no": "107",
+     "name": "Vine Pod",
+     "sub": "Emerald · Item",
+     "extra": "Sarah Schmidt",
+     "debut": false
+    },
+    {
+     "no": "108",
+     "name": "Paradise Falls — Exotic Destination",
+     "sub": "Emerald · Location",
+     "extra": "Jaime Puga",
+     "debut": false
+    },
+    {
+     "no": "109",
+     "name": "Dash Parr — Super Fast",
+     "sub": "Ruby · Character",
+     "extra": "Mike Parker",
+     "debut": false
+    },
+    {
+     "no": "120",
+     "name": "Grandma Wu — Fierce Red Panda",
+     "sub": "Ruby · Character",
+     "extra": "Malia Ewart",
+     "debut": false
+    },
+    {
+     "no": "123",
+     "name": "Randall Boggs — Envious Coworker",
+     "sub": "Ruby · Character",
+     "extra": "Edu Francisco",
+     "debut": false
+    },
+    {
+     "no": "126",
+     "name": "Tigger — Hunny Barbarian",
+     "sub": "Ruby · Character",
+     "extra": "Simone Giovanardi",
+     "debut": false
+    },
+    {
+     "no": "127",
+     "name": "Boo — Energetic Child",
+     "sub": "Ruby · Character",
+     "extra": "Malia Ewart",
+     "debut": false
+    },
+    {
+     "no": "140",
+     "name": "Bunch of Balloons",
+     "sub": "Ruby · Item",
+     "extra": "Wietse Treurniet",
+     "debut": false
+    },
+    {
+     "no": "141",
+     "name": "Beast's Castle — Overrun by the Vine",
+     "sub": "Ruby · Location",
+     "extra": "Jimmy Lo",
+     "debut": false
+    },
+    {
+     "no": "142",
+     "name": "Carl's House — Flying High",
+     "sub": "Ruby · Location",
+     "extra": "Wietse Treurniet",
+     "debut": false
+    },
+    {
+     "no": "146",
+     "name": "Merlin — Envisioning the Future",
+     "sub": "Sapphire · Character",
+     "extra": "Carmine Pucci",
+     "debut": false
+    },
+    {
+     "no": "151",
+     "name": "Alpha — Pack Leader",
+     "sub": "Sapphire · Character",
+     "extra": "Carmine Pucci",
+     "debut": false
+    },
+    {
+     "no": "153",
+     "name": "Randall Boggs — Scary Smart",
+     "sub": "Sapphire · Character",
+     "extra": "Kendall Hale",
+     "debut": false
+    },
+    {
+     "no": "158",
+     "name": "Maid Marian — Created by the Vine",
+     "sub": "Sapphire · Character",
+     "extra": "Matteo Marzocco",
+     "debut": false
+    },
+    {
+     "no": "160",
+     "name": "Boo — Human Child",
+     "sub": "Sapphire · Character",
+     "extra": "Eri Welli",
+     "debut": false
+    },
+    {
+     "no": "163",
+     "name": "Henry J. Waternoose III — Chief Executive Officer",
+     "sub": "Sapphire · Character",
+     "extra": "Edu Francisco",
+     "debut": false
+    },
+    {
+     "no": "172",
+     "name": "Laugh Canister",
+     "sub": "Sapphire · Item",
+     "extra": "Rudy Hill",
+     "debut": false
+    },
+    {
+     "no": "173",
+     "name": "Translation Collar",
+     "sub": "Sapphire · Item",
+     "extra": "Peter Brockhammer",
+     "debut": false
+    },
+    {
+     "no": "177",
+     "name": "Aladdin — Created by the Vine",
+     "sub": "Steel · Character",
+     "extra": "Alejandro Hernandez",
+     "debut": false
+    },
+    {
+     "no": "179",
+     "name": "Sprout — Experiment 509",
+     "sub": "Steel · Character",
+     "extra": "Chemène de Heus",
+     "debut": false
+    },
+    {
+     "no": "191",
+     "name": "Kronk — Meat Hut Cook",
+     "sub": "Steel · Character",
+     "extra": "Diego Machuca",
+     "debut": false
+    },
+    {
+     "no": "195",
+     "name": "Maximus — Relentless Stallion",
+     "sub": "Steel · Character",
+     "extra": "Therese Vildefall",
+     "debut": false
+    },
+    {
+     "no": "196",
+     "name": "Omnidroid — Ultimate Iteration",
+     "sub": "Steel · Character",
+     "extra": "Sam Nielson",
+     "debut": false
+    },
+    {
+     "no": "202",
+     "name": "Attack of the Vine!",
+     "sub": "Steel · Action",
+     "extra": "Max Ulichney",
+     "debut": false
+    },
+    {
+     "no": "203",
+     "name": "Windstorm",
+     "sub": "Steel · Action",
+     "extra": "Andreas Rocha",
+     "debut": false
+    },
+    {
+     "no": "207",
+     "name": "Vine Entrance — Ominous Passageway",
+     "sub": "Steel · Location",
+     "extra": "Douglas De La Hoz",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Super_rare",
+   "name": "Super Rares",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "18",
+     "name": "Mike Wazowski — Heroic Climber",
+     "sub": "Amber · Character",
+     "extra": "Eva Widermann",
+     "debut": false
+    },
+    {
+     "no": "24",
+     "name": "Sulley — The New Boss",
+     "sub": "Amber · Character",
+     "extra": "Anna Stosik",
+     "debut": false
+    },
+    {
+     "no": "29",
+     "name": "Sulley & Boo — Scare Buddies",
+     "sub": "Amber · Character",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "31",
+     "name": "Lilo & Stitch — Fun-Loving Friends",
+     "sub": "Amber · Character",
+     "extra": "Serena Wade",
+     "debut": false
+    },
+    {
+     "no": "59",
+     "name": "Aladdin & Genie — Mischievous Pals",
+     "sub": "Amethyst · Character",
+     "extra": "Natalia Trykowska",
+     "debut": false
+    },
+    {
+     "no": "60",
+     "name": "Peter Pan & Tinker Bell — Fast Friends",
+     "sub": "Amethyst · Character",
+     "extra": "Alice Pisoni",
+     "debut": false
+    },
+    {
+     "no": "62",
+     "name": "Winnie the Pooh & Piglet — Hunny Mages",
+     "sub": "Amethyst · Character",
+     "extra": "Valerio Buonfantino",
+     "debut": false
+    },
+    {
+     "no": "72",
+     "name": "Source of the Vine",
+     "sub": "Amethyst · Item",
+     "extra": "Andrew Theophilopoulos",
+     "debut": false
+    },
+    {
+     "no": "79",
+     "name": "Russell — Senior Wilderness Explorer",
+     "sub": "Emerald · Character",
+     "extra": "João Moura",
+     "debut": false
+    },
+    {
+     "no": "95",
+     "name": "Rapunzel — Escaping the Tower",
+     "sub": "Emerald · Character",
+     "extra": "Emily Abeydeera",
+     "debut": false
+    },
+    {
+     "no": "113",
+     "name": "Carl Fredricksen — On the Move",
+     "sub": "Ruby · Character",
+     "extra": "Rodrigo Camilo",
+     "debut": false
+    },
+    {
+     "no": "129",
+     "name": "Ming Lee — Giant Red Panda",
+     "sub": "Ruby · Character",
+     "extra": "Grace Tran",
+     "debut": false
+    },
+    {
+     "no": "132",
+     "name": "Belle & Beast — Certain as the Sun",
+     "sub": "Sapphire · Character",
+     "extra": "Ian MacDonald",
+     "debut": false
+    },
+    {
+     "no": "162",
+     "name": "Charles Muntz — Obsessive Explorer",
+     "sub": "Sapphire · Character",
+     "extra": "Cristian Romero",
+     "debut": false
+    },
+    {
+     "no": "165",
+     "name": "Darkwing Duck & Launchpad — St. Canard's Finest",
+     "sub": "Sapphire · Character",
+     "extra": "Carlos Luzzi",
+     "debut": false
+    },
+    {
+     "no": "170",
+     "name": "Closet Door Portal",
+     "sub": "Sapphire · Item",
+     "extra": "Jaime Puga",
+     "debut": false
+    },
+    {
+     "no": "176",
+     "name": "Violet Parr — Super Resilient",
+     "sub": "Steel · Character",
+     "extra": "Mike Parker",
+     "debut": false
+    },
+    {
+     "no": "197",
+     "name": "The Vine — Towering Stalk",
+     "sub": "Steel · Character",
+     "extra": "Nicholas Kole",
+     "debut": false
+    },
+    {
+     "no": "247",
+     "name": "Violet Parr — Super Resilient",
+     "sub": "Steel · Character",
+     "extra": "Mike Parker",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Legendary",
+   "name": "Legendaries",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "22",
+     "name": "The Horned King — Merciless Master",
+     "sub": "Amber · Character",
+     "extra": "Denny Minonne",
+     "debut": false
+    },
+    {
+     "no": "27",
+     "name": "Pocahontas & Meeko — Adventurous Friends",
+     "sub": "Amber · Character",
+     "extra": "Amber Kommavongsa",
+     "debut": false
+    },
+    {
+     "no": "28",
+     "name": "Woody & Buzz Lightyear — Best Buddies",
+     "sub": "Amber · Character",
+     "extra": "Marcel Berg",
+     "debut": false
+    },
+    {
+     "no": "50",
+     "name": "Merida — Wisp Conjurer",
+     "sub": "Amethyst · Character",
+     "extra": "Javi Salas",
+     "debut": false
+    },
+    {
+     "no": "61",
+     "name": "Christopher Robin — Hunny Sage",
+     "sub": "Amethyst · Character",
+     "extra": "Kapik",
+     "debut": false
+    },
+    {
+     "no": "97",
+     "name": "Mushu — Stealthy Dragon",
+     "sub": "Emerald · Character",
+     "extra": "Tom Bancroft / Kristen Breshears",
+     "debut": false
+    },
+    {
+     "no": "99",
+     "name": "Mickey Mouse & Minnie Mouse — Adventuring Duo",
+     "sub": "Emerald · Character",
+     "extra": "Rachel Elese",
+     "debut": false
+    },
+    {
+     "no": "100",
+     "name": "Rapunzel & Flynn Rider — Unlikely Pair",
+     "sub": "Emerald · Character",
+     "extra": "Shannon Hallstein",
+     "debut": false
+    },
+    {
+     "no": "125",
+     "name": "Meilin Lee — Popular Red Panda",
+     "sub": "Ruby · Character",
+     "extra": "Koni",
+     "debut": false
+    },
+    {
+     "no": "133",
+     "name": "Dash Parr & Violet Parr — Super Siblings",
+     "sub": "Ruby · Character",
+     "extra": "Mike Parker",
+     "debut": false
+    },
+    {
+     "no": "147",
+     "name": "Quackerjack — Loony Toymaker",
+     "sub": "Sapphire · Character",
+     "extra": "Simone Giovanardi",
+     "debut": false
+    },
+    {
+     "no": "194",
+     "name": "Scar — Created by the Vine",
+     "sub": "Steel · Character",
+     "extra": "Therese Vildefall",
+     "debut": false
+    },
+    {
+     "no": "246",
+     "name": "Christopher Robin — Hunny Sage",
+     "sub": "Amethyst · Character",
+     "extra": "Kapik",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Epic",
+   "name": "Epics",
+   "kind": "base",
+   "parallels": [],
+   "cards": [
+    {
+     "no": "208",
+     "name": "Jasmine — Vine Expert",
+     "sub": "Amber · Character",
+     "extra": "Lauren Barger",
+     "debut": false
+    },
+    {
+     "no": "209",
+     "name": "Boo — In Disguise",
+     "sub": "Amber · Character",
+     "extra": "Jeanne Plounevez",
+     "debut": false
+    },
+    {
+     "no": "210",
+     "name": "Meilin Lee — Losing Control",
+     "sub": "Amber · Character",
+     "extra": "Malia Ewart",
+     "debut": false
+    },
+    {
+     "no": "211",
+     "name": "Heihei — Created by the Vine",
+     "sub": "Amethyst · Character",
+     "extra": "Oggy Christiansson",
+     "debut": false
+    },
+    {
+     "no": "212",
+     "name": "Winnie the Pooh — Hunny Archmage",
+     "sub": "Amethyst · Character",
+     "extra": "Cam Kendell",
+     "debut": false
+    },
+    {
+     "no": "213",
+     "name": "Mrs. Incredible — Created by the Vine",
+     "sub": "Amethyst · Character",
+     "extra": "Valerio Buonfantino",
+     "debut": false
+    },
+    {
+     "no": "214",
+     "name": "Mother Gothel — Evil as Ever",
+     "sub": "Emerald · Character",
+     "extra": "Yrgane Ramon",
+     "debut": false
+    },
+    {
+     "no": "215",
+     "name": "Kevin — Flightless Bird",
+     "sub": "Emerald · Character",
+     "extra": "Jiahui Eva Gao",
+     "debut": false
+    },
+    {
+     "no": "216",
+     "name": "Peter Pan — Created by the Vine",
+     "sub": "Emerald · Character",
+     "extra": "Simone Giovanardi",
+     "debut": false
+    },
+    {
+     "no": "217",
+     "name": "Randall Boggs — Envious Coworker",
+     "sub": "Ruby · Character",
+     "extra": "Edu Francisco",
+     "debut": false
+    },
+    {
+     "no": "218",
+     "name": "Sun Yee — Red Panda Spirit",
+     "sub": "Ruby · Character",
+     "extra": "Kapik",
+     "debut": false
+    },
+    {
+     "no": "219",
+     "name": "Dash Parr — Dodgeball Dynamo",
+     "sub": "Ruby · Character",
+     "extra": "Mike Parker",
+     "debut": false
+    },
+    {
+     "no": "220",
+     "name": "Henry J. Waternoose III — Chief Executive Officer",
+     "sub": "Sapphire · Character",
+     "extra": "Edu Francisco",
+     "debut": false
+    },
+    {
+     "no": "221",
+     "name": "Roz — Always Watching",
+     "sub": "Sapphire · Character",
+     "extra": "Matteo Marzocco",
+     "debut": false
+    },
+    {
+     "no": "222",
+     "name": "Hundred Acre Wood — Hunny Campsite",
+     "sub": "Sapphire · Location",
+     "extra": "Jeremy Adams / Jaime Puga",
+     "debut": false
+    },
+    {
+     "no": "223",
+     "name": "Kronk — Meat Hut Cook",
+     "sub": "Steel · Character",
+     "extra": "Diego Machuca",
+     "debut": false
+    },
+    {
+     "no": "224",
+     "name": "Mulan — Created by the Vine",
+     "sub": "Steel · Character",
+     "extra": "Aubrey Archer",
+     "debut": false
+    },
+    {
+     "no": "225",
+     "name": "Megavolt — Electrical Menace",
+     "sub": "Steel · Character",
+     "extra": "Emily Abeydeera",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Enchanted",
+   "name": "Enchanted",
+   "kind": "base",
+   "parallels": [],
+   "cards": [
+    {
+     "no": "226",
+     "name": "Mike Wazowski — Heroic Climber",
+     "sub": "Amber · Character",
+     "extra": "Lyle Cruse",
+     "debut": false
+    },
+    {
+     "no": "227",
+     "name": "Pocahontas & Meeko — Adventurous Friends",
+     "sub": "Amber · Character",
+     "extra": "Clio Schaffner",
+     "debut": false
+    },
+    {
+     "no": "228",
+     "name": "Woody & Buzz Lightyear — Best Buddies",
+     "sub": "Amber · Character",
+     "extra": "Giacomo Boni",
+     "debut": false
+    },
+    {
+     "no": "229",
+     "name": "Sulley & Boo — Scare Buddies",
+     "sub": "Amber · Character",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "230",
+     "name": "The Madrigal Family — Every Generation",
+     "sub": "Amber · Character",
+     "extra": "Maxine Vee",
+     "debut": false
+    },
+    {
+     "no": "231",
+     "name": "Merida — Wisp Conjurer",
+     "sub": "Amethyst · Character",
+     "extra": "Kendall Hale",
+     "debut": false
+    },
+    {
+     "no": "232",
+     "name": "Aladdin & Genie — Mischievous Pals",
+     "sub": "Amethyst · Character",
+     "extra": "Nuel Salinas / Palo Graglia",
+     "debut": false
+    },
+    {
+     "no": "233",
+     "name": "Peter Pan & Tinker Bell — Fast Friends",
+     "sub": "Amethyst · Character",
+     "extra": "Alice Pisoni",
+     "debut": false
+    },
+    {
+     "no": "234",
+     "name": "Winnie the Pooh & Piglet — Hunny Mages",
+     "sub": "Amethyst · Character",
+     "extra": "Koni",
+     "debut": false
+    },
+    {
+     "no": "235",
+     "name": "Maleficent & Diablo — Evil Incarnate",
+     "sub": "Amethyst · Character",
+     "extra": "Erica D’urso",
+     "debut": false
+    },
+    {
+     "no": "236",
+     "name": "Tod & Copper — Best of Friends",
+     "sub": "Emerald · Character",
+     "extra": "Rob Di Salvo",
+     "debut": false
+    },
+    {
+     "no": "237",
+     "name": "Carl Fredricksen & Russell — Intrepid Explorers",
+     "sub": "Emerald · Character",
+     "extra": "Natalie Dombois",
+     "debut": false
+    },
+    {
+     "no": "238",
+     "name": "Mickey Mouse & Minnie Mouse — Adventuring Duo",
+     "sub": "Emerald · Character",
+     "extra": "Kenneth Anderson",
+     "debut": false
+    },
+    {
+     "no": "239",
+     "name": "Rapunzel & Flynn Rider — Unlikely Pair",
+     "sub": "Emerald · Character",
+     "extra": "Jane Pica",
+     "debut": false
+    },
+    {
+     "no": "240",
+     "name": "Meilin Lee — Popular Red Panda",
+     "sub": "Ruby · Character",
+     "extra": "Eric Tan",
+     "debut": false
+    },
+    {
+     "no": "241",
+     "name": "Dash Parr & Violet Parr — Super Siblings",
+     "sub": "Ruby · Character",
+     "extra": "Rob Di Salvo",
+     "debut": false
+    },
+    {
+     "no": "242",
+     "name": "Darkwing Duck & Launchpad — St. Canard's Finest",
+     "sub": "Sapphire · Character",
+     "extra": "Lyle Cruse",
+     "debut": false
+    },
+    {
+     "no": "243",
+     "name": "Scar — Created by the Vine",
+     "sub": "Steel · Character",
+     "extra": "Tom Whalen",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Iconic",
+   "name": "Iconic",
+   "kind": "base",
+   "parallels": [],
+   "cards": [
+    {
+     "no": "244",
+     "name": "Lilo & Stitch — Fun-Loving Friends",
+     "sub": "Amber · Character",
+     "extra": "Brett Owens",
+     "debut": false
+    },
+    {
+     "no": "245",
+     "name": "Belle & Beast — Certain as the Sun",
+     "sub": "Ruby · Character",
+     "extra": "Milica Celikovic",
+     "debut": false
+    }
+   ]
+  }
+ ],
+ "sketch": {
+  "artists": 0,
+  "odds": []
+ },
+ "oddsTable": [],
+ "matchExact": true
+}

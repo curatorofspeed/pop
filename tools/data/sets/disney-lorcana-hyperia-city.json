@@ -1,0 +1,1827 @@
+{
+ "slug": "disney-lorcana-hyperia-city",
+ "name": "Disney Lorcana — Hyperia City",
+ "short": "Lorcana Hyperia City",
+ "maker": "Ravensburger",
+ "franchise": "lorcana",
+ "franchises": [
+  "lorcana"
+ ],
+ "release": "2026-10-23",
+ "page": "https://lorcast.com/sets/14",
+ "pageLabel": "Card images on Lorcast",
+ "checklist": "",
+ "odds": "",
+ "channels": [
+  "Booster"
+ ],
+ "about": "The fourteenth main Disney Lorcana set: 242 cards — 72 Commons, 54 Uncommons, 48 Rares, 18 Super Rares, 12 Legendaries, 18 Epics, 18 Enchanted, 2 Iconic.",
+ "compiledFrom": "Lorcast’s card list",
+ "sourceNote": "Card list from Lorcast (lorcast.com), a community database of the official Disney Lorcana card data; Ravensburger does not publish a checklist file. Every Common to Legendary card also has a Cold Foil version; Epic, Enchanted and Iconic cards are foil-only alternate arts.",
+ "sections": [
+  {
+   "key": "Common",
+   "name": "Commons",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "1",
+     "name": "Fru Fru — VIP Guest",
+     "sub": "Amber · Character",
+     "extra": "Hana Augustine",
+     "debut": false
+    },
+    {
+     "no": "2",
+     "name": "Abuelita — Loving Grandmother",
+     "sub": "Amber · Character",
+     "extra": "Pepe Delgado Navarro",
+     "debut": false
+    },
+    {
+     "no": "4",
+     "name": "Gazelle — Pop Diva",
+     "sub": "Amber · Character",
+     "extra": "Antoine Couttolenc",
+     "debut": false
+    },
+    {
+     "no": "5",
+     "name": "Pete — Suave Showoff",
+     "sub": "Amber · Character",
+     "extra": "Lee Rowan",
+     "debut": false
+    },
+    {
+     "no": "7",
+     "name": "Priya Mangal — Immovable Fan",
+     "sub": "Amber · Character",
+     "extra": "Alibeth Zermeno",
+     "debut": false
+    },
+    {
+     "no": "9",
+     "name": "Judy Hopps — Helpful Officer",
+     "sub": "Amber · Character",
+     "extra": "Jennifer Park",
+     "debut": false
+    },
+    {
+     "no": "10",
+     "name": "Miguel Rivera — Promising Musician",
+     "sub": "Amber · Character",
+     "extra": "Juan Pablo Velaquez",
+     "debut": false
+    },
+    {
+     "no": "12",
+     "name": "P.J. Pete — Devoted Fan",
+     "sub": "Amber · Character",
+     "extra": "Filipe Laurentino",
+     "debut": false
+    },
+    {
+     "no": "13",
+     "name": "Mr. Manchas — Service with a Smile",
+     "sub": "Amber · Character",
+     "extra": "Dev Madan / Eri Welli",
+     "debut": false
+    },
+    {
+     "no": "31",
+     "name": "Ancestral Guitar",
+     "sub": "Amber · Item",
+     "extra": "Carlos Sallas",
+     "debut": false
+    },
+    {
+     "no": "32",
+     "name": "Speaker Stack",
+     "sub": "Amber · Item",
+     "extra": "Brittney Hackett",
+     "debut": false
+    },
+    {
+     "no": "33",
+     "name": "Mamá Imelda's Blessing",
+     "sub": "Amber · Item",
+     "extra": "Julian del Rey",
+     "debut": false
+    },
+    {
+     "no": "35",
+     "name": "Owen Burnett — Xanatos's Assistant",
+     "sub": "Amethyst · Character",
+     "extra": "French Carlomagno",
+     "debut": false
+    },
+    {
+     "no": "37",
+     "name": "David Xanatos — Arcane Industrialist",
+     "sub": "Amethyst · Character",
+     "extra": "Edu Francisco",
+     "debut": false
+    },
+    {
+     "no": "38",
+     "name": "Lexington — Fearless Flier",
+     "sub": "Amethyst · Character",
+     "extra": "Simone Buonfantino",
+     "debut": false
+    },
+    {
+     "no": "39",
+     "name": "Merlin — Bauble Expert",
+     "sub": "Amethyst · Character",
+     "extra": "Laura De Pascale",
+     "debut": false
+    },
+    {
+     "no": "41",
+     "name": "Archimedes — Has Had Enough",
+     "sub": "Amethyst · Character",
+     "extra": "Jules Dubost",
+     "debut": false
+    },
+    {
+     "no": "42",
+     "name": "Tia Victoria — Disapproving Ancestor",
+     "sub": "Amethyst · Character",
+     "extra": "Alibeth Zermeno",
+     "debut": false
+    },
+    {
+     "no": "43",
+     "name": "Dante — Enthusiastic Stray",
+     "sub": "Amethyst · Character",
+     "extra": "Angel Moonlight",
+     "debut": false
+    },
+    {
+     "no": "45",
+     "name": "Tinker Bell — Curious Fairy",
+     "sub": "Amethyst · Character",
+     "extra": "Victor Yano Covarrubias",
+     "debut": false
+    },
+    {
+     "no": "46",
+     "name": "Madam Mim — Bauble Chaser",
+     "sub": "Amethyst · Character",
+     "extra": "Luca Pinelli",
+     "debut": false
+    },
+    {
+     "no": "60",
+     "name": "Everyone Knows Juanita",
+     "sub": "Amethyst · Action/Song",
+     "extra": "Julian del Rey",
+     "debut": false
+    },
+    {
+     "no": "61",
+     "name": "Mim's Malice",
+     "sub": "Amethyst · Action",
+     "extra": "Rosa la Barbera / Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "62",
+     "name": "Higitus Figitus",
+     "sub": "Amethyst · Action/Song",
+     "extra": "Julie Vu",
+     "debut": false
+    },
+    {
+     "no": "69",
+     "name": "Trusty — Along for the Ride",
+     "sub": "Emerald · Character",
+     "extra": "Mario Oscar Gabriele",
+     "debut": false
+    },
+    {
+     "no": "70",
+     "name": "Don Karnage — Khan's Courier",
+     "sub": "Emerald · Character",
+     "extra": "Dev Madan",
+     "debut": false
+    },
+    {
+     "no": "72",
+     "name": "Go Go Tomago — Extreme Tester",
+     "sub": "Emerald · Character",
+     "extra": "Lauren Barger",
+     "debut": false
+    },
+    {
+     "no": "74",
+     "name": "Kit Cloudkicker — Irrepressible Bear",
+     "sub": "Emerald · Character",
+     "extra": "Grace Tran",
+     "debut": false
+    },
+    {
+     "no": "78",
+     "name": "Jock — Enjoying the Sights",
+     "sub": "Emerald · Character",
+     "extra": "Lauren Barger",
+     "debut": false
+    },
+    {
+     "no": "80",
+     "name": "Rebecca Cunningham — Savvy Manager",
+     "sub": "Emerald · Character",
+     "extra": "Raquel Villanueva",
+     "debut": false
+    },
+    {
+     "no": "82",
+     "name": "Horace — Clumsy Clod",
+     "sub": "Emerald · Character",
+     "extra": "Kevin Sidharta",
+     "debut": false
+    },
+    {
+     "no": "91",
+     "name": "Fred — Big Stomper",
+     "sub": "Emerald · Character",
+     "extra": "Matteo Marzocco",
+     "debut": false
+    },
+    {
+     "no": "92",
+     "name": "Minnie Mouse — Busy Go-Getter",
+     "sub": "Emerald · Character",
+     "extra": "Emily Abeydeera",
+     "debut": false
+    },
+    {
+     "no": "94",
+     "name": "Air Drop",
+     "sub": "Emerald · Action",
+     "extra": "Stefano Spagnuolo",
+     "debut": false
+    },
+    {
+     "no": "96",
+     "name": "Another Tale to Spin",
+     "sub": "Emerald · Action/Song",
+     "extra": "David Otalora",
+     "debut": false
+    },
+    {
+     "no": "98",
+     "name": "Flippant Taunt",
+     "sub": "Emerald · Action",
+     "extra": "Len Simon / Hayley Evans",
+     "debut": false
+    },
+    {
+     "no": "103",
+     "name": "Heihei — At the Crosswalk",
+     "sub": "Ruby · Character",
+     "extra": "Brian Kesinger",
+     "debut": false
+    },
+    {
+     "no": "104",
+     "name": "Abby Park — Intense Fan",
+     "sub": "Ruby · Character",
+     "extra": "Carolina Álvarez",
+     "debut": false
+    },
+    {
+     "no": "108",
+     "name": "Abigail Callaghan — Seasoned Test Pilot",
+     "sub": "Ruby · Character",
+     "extra": "Isabella Ceravolo / Paloma Sauvage",
+     "debut": false
+    },
+    {
+     "no": "109",
+     "name": "Pepita — Sweet Kitty",
+     "sub": "Ruby · Character",
+     "extra": "Alejandro Hernandez",
+     "debut": false
+    },
+    {
+     "no": "110",
+     "name": "Donald Duck — Taxi Driver",
+     "sub": "Ruby · Character",
+     "extra": "Federico Maria Cugliari",
+     "debut": false
+    },
+    {
+     "no": "111",
+     "name": "Goofy — Enthusiastic Tourist",
+     "sub": "Ruby · Character",
+     "extra": "Amanda Duarte",
+     "debut": false
+    },
+    {
+     "no": "113",
+     "name": "Cruella De Vil — Dodging Traffic",
+     "sub": "Ruby · Character",
+     "extra": "Jochem Van Gool",
+     "debut": false
+    },
+    {
+     "no": "115",
+     "name": "Peg — Late-Night Vocalist",
+     "sub": "Ruby · Character",
+     "extra": "Raquel Villanueva",
+     "debut": false
+    },
+    {
+     "no": "118",
+     "name": "Ernesto de la Cruz — Idol of Millions",
+     "sub": "Ruby · Character",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "123",
+     "name": "Meilin Lee — Ecstatic Fan",
+     "sub": "Ruby · Character",
+     "extra": "Francesca Risoldi",
+     "debut": false
+    },
+    {
+     "no": "132",
+     "name": "Rivera Family Photo",
+     "sub": "Ruby · Item",
+     "extra": "Andy Estrada / Greg Shrader",
+     "debut": false
+    },
+    {
+     "no": "136",
+     "name": "Khan Stadium — State of the Art",
+     "sub": "Ruby · Location",
+     "extra": "Gabriela Galván",
+     "debut": false
+    },
+    {
+     "no": "137",
+     "name": "Carl Fredricksen — Wilderness Guide",
+     "sub": "Sapphire · Character",
+     "extra": "McKay Anderson / Theonidas",
+     "debut": false
+    },
+    {
+     "no": "138",
+     "name": "Cinderella — Homespun Dressmaker",
+     "sub": "Sapphire · Character",
+     "extra": "Aubrey Archer",
+     "debut": false
+    },
+    {
+     "no": "140",
+     "name": "Baymax — Qualified Physician",
+     "sub": "Sapphire · Character",
+     "extra": "Leonardo Giammichele",
+     "debut": false
+    },
+    {
+     "no": "141",
+     "name": "King Louie — Ice Cream Virtuoso",
+     "sub": "Sapphire · Character",
+     "extra": "Justin Runfola",
+     "debut": false
+    },
+    {
+     "no": "143",
+     "name": "Abigail & Amelia — Gossiping Geese",
+     "sub": "Sapphire · Character",
+     "extra": "Laura Pauselli",
+     "debut": false
+    },
+    {
+     "no": "146",
+     "name": "Madam Mim — Nosy Neighbor",
+     "sub": "Sapphire · Character",
+     "extra": "Gwawi",
+     "debut": false
+    },
+    {
+     "no": "149",
+     "name": "Daisy Duck — Savvy Investor",
+     "sub": "Sapphire · Character",
+     "extra": "Amanda Duarte",
+     "debut": false
+    },
+    {
+     "no": "150",
+     "name": "Hiro Hamada — Pioneering Inventor",
+     "sub": "Sapphire · Character",
+     "extra": "Simone Giovanardi",
+     "debut": false
+    },
+    {
+     "no": "151",
+     "name": "Honey Lemon — Endlessly Curious",
+     "sub": "Sapphire · Character",
+     "extra": "Tania Soler",
+     "debut": false
+    },
+    {
+     "no": "161",
+     "name": "Doug — Lying in Wait",
+     "sub": "Sapphire · Character",
+     "extra": "Veronica Di Lorenzo / Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "163",
+     "name": "Everything Else Is Obsolete",
+     "sub": "Sapphire · Action/Song",
+     "extra": "Geoffrey Boudout",
+     "debut": false
+    },
+    {
+     "no": "167",
+     "name": "Prototype Chem Ball",
+     "sub": "Sapphire · Item",
+     "extra": "Grzegorz Krysiński",
+     "debut": false
+    },
+    {
+     "no": "173",
+     "name": "Edgar Balthazar — Long-Suffering Butler",
+     "sub": "Steel · Character",
+     "extra": "Matteo Marzocco",
+     "debut": false
+    },
+    {
+     "no": "174",
+     "name": "Kit Cloudkicker — Unpredictable Courier",
+     "sub": "Steel · Character",
+     "extra": "Lissette Carrera",
+     "debut": false
+    },
+    {
+     "no": "176",
+     "name": "Tiana — Restauranteur",
+     "sub": "Steel · Character",
+     "extra": "Javi Salas",
+     "debut": false
+    },
+    {
+     "no": "179",
+     "name": "Napoleon — Patient Watchdog",
+     "sub": "Steel · Character",
+     "extra": "Filipe Laurentino",
+     "debut": false
+    },
+    {
+     "no": "180",
+     "name": "Wildcat — Unconventional Mechanic",
+     "sub": "Steel · Character",
+     "extra": "Greez",
+     "debut": false
+    },
+    {
+     "no": "181",
+     "name": "Sir Kay — Determined to Win",
+     "sub": "Steel · Character",
+     "extra": "Sebastian Lozano",
+     "debut": false
+    },
+    {
+     "no": "185",
+     "name": "Arthur — Novice Blacksmith",
+     "sub": "Steel · Character",
+     "extra": "Leonardo Giammichele",
+     "debut": false
+    },
+    {
+     "no": "189",
+     "name": "Koslov — Imposing Enforcer",
+     "sub": "Steel · Character",
+     "extra": "Otto Paredes",
+     "debut": false
+    },
+    {
+     "no": "191",
+     "name": "Baloo — Freight Pilot",
+     "sub": "Steel · Character",
+     "extra": "Cam Kendell",
+     "debut": false
+    },
+    {
+     "no": "198",
+     "name": "Ink Explosion",
+     "sub": "Steel · Action",
+     "extra": "Kaluba",
+     "debut": false
+    },
+    {
+     "no": "199",
+     "name": "Khan Transport Delivery",
+     "sub": "Steel · Action",
+     "extra": "Eva Widermann",
+     "debut": false
+    },
+    {
+     "no": "203",
+     "name": "Central Station — Transportation Hub",
+     "sub": "Steel · Location",
+     "extra": "Etienne Savoie",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Uncommon",
+   "name": "Uncommons",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "3",
+     "name": "Max Goof — Music Lover",
+     "sub": "Amber · Character",
+     "extra": "Cristian Romero",
+     "debut": false
+    },
+    {
+     "no": "6",
+     "name": "Miriam Mendelsohn — Front-Row Fan",
+     "sub": "Amber · Character",
+     "extra": "Casey Jo Ocean",
+     "debut": false
+    },
+    {
+     "no": "8",
+     "name": "Yax — Concert Goer",
+     "sub": "Amber · Character",
+     "extra": "Jochem Van Gool",
+     "debut": false
+    },
+    {
+     "no": "15",
+     "name": "Clawhauser — Safety Officer",
+     "sub": "Amber · Character",
+     "extra": "Josep Sole",
+     "debut": false
+    },
+    {
+     "no": "16",
+     "name": "Elisa Maza — Hardworking Detective",
+     "sub": "Amber · Character",
+     "extra": "Anna Stosik",
+     "debut": false
+    },
+    {
+     "no": "25",
+     "name": "Nick Wilde — Providing Backup",
+     "sub": "Amber · Character",
+     "extra": "Otto Paredes",
+     "debut": false
+    },
+    {
+     "no": "26",
+     "name": "Miguel Rivera — Accomplished Musician",
+     "sub": "Amber · Character",
+     "extra": "Valerio Buonfantino / Amanda Duarte",
+     "debut": false
+    },
+    {
+     "no": "30",
+     "name": "Never Gonna Let You Cry",
+     "sub": "Amber · Action/Song",
+     "extra": "Maxine Vee",
+     "debut": false
+    },
+    {
+     "no": "34",
+     "name": "Port Authority — Center Hub",
+     "sub": "Amber · Location",
+     "extra": "Matthew Oates",
+     "debut": false
+    },
+    {
+     "no": "36",
+     "name": "Scuttle — Directing Traffic",
+     "sub": "Amethyst · Character",
+     "extra": "Justin Runfola",
+     "debut": false
+    },
+    {
+     "no": "40",
+     "name": "Pepita — Watchful Alebrije",
+     "sub": "Amethyst · Character",
+     "extra": "Luis Huerta / Lynn's Magic Worlds",
+     "debut": false
+    },
+    {
+     "no": "47",
+     "name": "Peter Pan's Shadow — Elusive Prankster",
+     "sub": "Amethyst · Character",
+     "extra": "Otto Paredes",
+     "debut": false
+    },
+    {
+     "no": "48",
+     "name": "Dante — Strange and Endearing",
+     "sub": "Amethyst · Character",
+     "extra": "James Rey Sanchez",
+     "debut": false
+    },
+    {
+     "no": "49",
+     "name": "Fox Xanatos — Charismatic Outlaw",
+     "sub": "Amethyst · Character",
+     "extra": "Celeste Jamneck",
+     "debut": false
+    },
+    {
+     "no": "50",
+     "name": "Brooklyn — Full Throttle",
+     "sub": "Amethyst · Character",
+     "extra": "Devin Yang",
+     "debut": false
+    },
+    {
+     "no": "64",
+     "name": "Magnificent, Marvelous",
+     "sub": "Amethyst · Action/Song",
+     "extra": "Carmine Pucci",
+     "debut": false
+    },
+    {
+     "no": "66",
+     "name": "Merlin's Wand",
+     "sub": "Amethyst · Item",
+     "extra": "Rudy Hill / Mike Parker",
+     "debut": false
+    },
+    {
+     "no": "68",
+     "name": "Merlin's Shop and Smithy — Magical Market",
+     "sub": "Amethyst · Location",
+     "extra": "Maryam Sefati",
+     "debut": false
+    },
+    {
+     "no": "71",
+     "name": "Hiro Hamada — Versatile Inventor",
+     "sub": "Emerald · Character",
+     "extra": "Gaku Kumatori",
+     "debut": false
+    },
+    {
+     "no": "73",
+     "name": "Molly Cunningham — Remembers to Share",
+     "sub": "Emerald · Character",
+     "extra": "Anne Neyens",
+     "debut": false
+    },
+    {
+     "no": "75",
+     "name": "Belle — Reflective Writer",
+     "sub": "Emerald · Character",
+     "extra": "Maria Dresden",
+     "debut": false
+    },
+    {
+     "no": "76",
+     "name": "Fred — Assembling the Team",
+     "sub": "Emerald · Character",
+     "extra": "Valerio Buonfantino",
+     "debut": false
+    },
+    {
+     "no": "77",
+     "name": "Captain Hook — Concerned Captain",
+     "sub": "Emerald · Character",
+     "extra": "Valerio Buonfantino",
+     "debut": false
+    },
+    {
+     "no": "79",
+     "name": "Lady — Relaxed and Rested",
+     "sub": "Emerald · Character",
+     "extra": "Alexandria Neonakis",
+     "debut": false
+    },
+    {
+     "no": "81",
+     "name": "Shere Khan — Opportunistic Tycoon",
+     "sub": "Emerald · Character",
+     "extra": "David Forrest",
+     "debut": false
+    },
+    {
+     "no": "87",
+     "name": "Lester the Possum — Park Mascot",
+     "sub": "Emerald · Character",
+     "extra": "Jules Dubost",
+     "debut": false
+    },
+    {
+     "no": "99",
+     "name": "Chemical Reaction",
+     "sub": "Emerald · Action",
+     "extra": "Clio Schaffner",
+     "debut": false
+    },
+    {
+     "no": "107",
+     "name": "Yama — Notorious Criminal",
+     "sub": "Ruby · Character",
+     "extra": "Ha Jung Song",
+     "debut": false
+    },
+    {
+     "no": "112",
+     "name": "Tadashi Hamada — Making Waves",
+     "sub": "Ruby · Character",
+     "extra": "Simone Giovanardi",
+     "debut": false
+    },
+    {
+     "no": "114",
+     "name": "Jasper — Dodgy Boater",
+     "sub": "Ruby · Character",
+     "extra": "Kevin Sidharta",
+     "debut": false
+    },
+    {
+     "no": "116",
+     "name": "Stacey — Powerline Superfan",
+     "sub": "Ruby · Character",
+     "extra": "Victor Yano Covarrubias",
+     "debut": false
+    },
+    {
+     "no": "117",
+     "name": "Héctor Rivera — Street Musician",
+     "sub": "Ruby · Character",
+     "extra": "Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "128",
+     "name": "Intimidation Tactics",
+     "sub": "Ruby · Action",
+     "extra": "Leonardo Giammichele",
+     "debut": false
+    },
+    {
+     "no": "129",
+     "name": "Pushing Boundaries",
+     "sub": "Ruby · Action",
+     "extra": "Domenico Russo",
+     "debut": false
+    },
+    {
+     "no": "130",
+     "name": "If She Doesn't Scare You",
+     "sub": "Ruby · Action/Song",
+     "extra": "Emily Abeydeera",
+     "debut": false
+    },
+    {
+     "no": "135",
+     "name": "Land of the Dead — Marigold Bridge",
+     "sub": "Ruby · Location",
+     "extra": "Jaime Puga",
+     "debut": false
+    },
+    {
+     "no": "139",
+     "name": "Wasabi — Future Thinker",
+     "sub": "Sapphire · Character",
+     "extra": "French Carlomagno",
+     "debut": false
+    },
+    {
+     "no": "142",
+     "name": "Lafayette — All Ears",
+     "sub": "Sapphire · Character",
+     "extra": "Sandy Lee",
+     "debut": false
+    },
+    {
+     "no": "144",
+     "name": "Honey Lemon — Ingenious Researcher",
+     "sub": "Sapphire · Character",
+     "extra": "Fahed Alrajil",
+     "debut": false
+    },
+    {
+     "no": "145",
+     "name": "Go Go Tomago — Working Late",
+     "sub": "Sapphire · Character",
+     "extra": "Alberto Besi",
+     "debut": false
+    },
+    {
+     "no": "147",
+     "name": "Lionheart — Cleaning Up the City",
+     "sub": "Sapphire · Character",
+     "extra": "Alice Pisoni",
+     "debut": false
+    },
+    {
+     "no": "160",
+     "name": "Clarabelle — Out for a Stroll",
+     "sub": "Sapphire · Character",
+     "extra": "Kendall Hale / Aubrey Archer",
+     "debut": false
+    },
+    {
+     "no": "165",
+     "name": "Scram!",
+     "sub": "Sapphire · Action",
+     "extra": "Mario Oscar Gabriele",
+     "debut": false
+    },
+    {
+     "no": "166",
+     "name": "Blinding Chem Ball",
+     "sub": "Sapphire · Item",
+     "extra": "Grzegorz Krysiński",
+     "debut": false
+    },
+    {
+     "no": "170",
+     "name": "Institute of Technology — Honey Lemon's Lab",
+     "sub": "Sapphire · Location",
+     "extra": "Douglas De La Hoz",
+     "debut": false
+    },
+    {
+     "no": "175",
+     "name": "Tick-Tock — Canal Croc",
+     "sub": "Steel · Character",
+     "extra": "Mike Parker",
+     "debut": false
+    },
+    {
+     "no": "178",
+     "name": "Woolter & Jesse — Bellwether's Henchmen",
+     "sub": "Steel · Character",
+     "extra": "Juan Diego León",
+     "debut": false
+    },
+    {
+     "no": "182",
+     "name": "Toulouse — Rough and Tumble",
+     "sub": "Steel · Character",
+     "extra": "Federico Maria Cugliari",
+     "debut": false
+    },
+    {
+     "no": "183",
+     "name": "Chief Bogo — Police Commissioner",
+     "sub": "Steel · Character",
+     "extra": "Veronica Di Lorenzo / Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "184",
+     "name": "Sir Pellinore — Tougher Than He Looks",
+     "sub": "Steel · Character",
+     "extra": "Josep Solé",
+     "debut": false
+    },
+    {
+     "no": "188",
+     "name": "Baloo — Delivery Pilot",
+     "sub": "Steel · Character",
+     "extra": "Kendall Hale",
+     "debut": false
+    },
+    {
+     "no": "190",
+     "name": "Sir Ector — Blustery Knight",
+     "sub": "Steel · Character",
+     "extra": "Ha Jung Song",
+     "debut": false
+    },
+    {
+     "no": "201",
+     "name": "Hyperia City Express",
+     "sub": "Steel · Item",
+     "extra": "Crosby Guerrero",
+     "debut": false
+    },
+    {
+     "no": "202",
+     "name": "Pirate Plane",
+     "sub": "Steel · Item",
+     "extra": "Luca Pinelli",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Rare",
+   "name": "Rares",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "11",
+     "name": "Nick Wilde — Inquisitive Harbormaster",
+     "sub": "Amber · Character",
+     "extra": "Gianluca Barone",
+     "debut": false
+    },
+    {
+     "no": "18",
+     "name": "Lionheart — Incumbent Mayor",
+     "sub": "Amber · Character",
+     "extra": "Saulo Nate",
+     "debut": false
+    },
+    {
+     "no": "20",
+     "name": "Russel — Finding Adventure",
+     "sub": "Amber · Character",
+     "extra": "Marcel Berg",
+     "debut": false
+    },
+    {
+     "no": "21",
+     "name": "Miguel Rivera — Street Musician",
+     "sub": "Amber · Character",
+     "extra": "Carlos Luzzi",
+     "debut": false
+    },
+    {
+     "no": "22",
+     "name": "Goofy — Knows the Band",
+     "sub": "Amber · Character",
+     "extra": "Joao Moura",
+     "debut": false
+    },
+    {
+     "no": "24",
+     "name": "Judy Hopps — Always Vigilant",
+     "sub": "Amber · Character",
+     "extra": "Noukah",
+     "debut": false
+    },
+    {
+     "no": "27",
+     "name": "Shed Your Weary Load",
+     "sub": "Amber · Action/Song",
+     "extra": "Alan Batson",
+     "debut": false
+    },
+    {
+     "no": "28",
+     "name": "Never Too Far Apart",
+     "sub": "Amber · Action/Song",
+     "extra": "Paloma Sauvage",
+     "debut": false
+    },
+    {
+     "no": "44",
+     "name": "Mamá Coco — Visiting the Park",
+     "sub": "Amethyst · Character",
+     "extra": "Diana Diz",
+     "debut": false
+    },
+    {
+     "no": "51",
+     "name": "Mama Imelda — No-Nonsense Ancestor",
+     "sub": "Amethyst · Character",
+     "extra": "Mariana Moreno",
+     "debut": false
+    },
+    {
+     "no": "52",
+     "name": "Merlin — Ink Drop Tinkerer",
+     "sub": "Amethyst · Character",
+     "extra": "Kiersten Hale",
+     "debut": false
+    },
+    {
+     "no": "53",
+     "name": "Goliath — Transformed Warrior",
+     "sub": "Amethyst · Character",
+     "extra": "Rafal Wojtunik",
+     "debut": false
+    },
+    {
+     "no": "58",
+     "name": "Archimedes — Messenger Owl",
+     "sub": "Amethyst · Character",
+     "extra": "Greg Shrader",
+     "debut": false
+    },
+    {
+     "no": "63",
+     "name": "Un Poco Loco",
+     "sub": "Amethyst · Action/Song",
+     "extra": "Boli Nolasco / Cesar Vergara",
+     "debut": false
+    },
+    {
+     "no": "65",
+     "name": "Creative Inspiration",
+     "sub": "Amethyst · Action",
+     "extra": "Jaryclea",
+     "debut": false
+    },
+    {
+     "no": "67",
+     "name": "Inkcaster Skates",
+     "sub": "Amethyst · Item",
+     "extra": "Giuseppe di Maio",
+     "debut": false
+    },
+    {
+     "no": "85",
+     "name": "Baymax — Lab Assistant",
+     "sub": "Emerald · Character",
+     "extra": "Cam Kendell",
+     "debut": false
+    },
+    {
+     "no": "86",
+     "name": "Fred — Awesome Boss",
+     "sub": "Emerald · Character",
+     "extra": "Ricardo Caria",
+     "debut": false
+    },
+    {
+     "no": "93",
+     "name": "Honey Lemon — Testing the Limits",
+     "sub": "Emerald · Character",
+     "extra": "Caelys",
+     "debut": false
+    },
+    {
+     "no": "95",
+     "name": "Above the Crowd",
+     "sub": "Emerald · Action/Song",
+     "extra": "Raquel Villanueva",
+     "debut": false
+    },
+    {
+     "no": "97",
+     "name": "This Is Business",
+     "sub": "Emerald · Action",
+     "extra": "Giulia Riva",
+     "debut": false
+    },
+    {
+     "no": "100",
+     "name": "Belle's City Guide",
+     "sub": "Emerald · Item",
+     "extra": "Rudy Hill",
+     "debut": false
+    },
+    {
+     "no": "101",
+     "name": "Leaning Tower of Cheese-a",
+     "sub": "Emerald · Item",
+     "extra": "Valentina Graziuso",
+     "debut": false
+    },
+    {
+     "no": "102",
+     "name": "The Beanstalk — Onward and Upward",
+     "sub": "Emerald · Location",
+     "extra": "Alyssa Lee",
+     "debut": false
+    },
+    {
+     "no": "105",
+     "name": "Goofy — Dancing Superstar",
+     "sub": "Ruby · Character",
+     "extra": "Koni",
+     "debut": false
+    },
+    {
+     "no": "120",
+     "name": "Ernesto de la Cruz — Ruthless Musician",
+     "sub": "Ruby · Character",
+     "extra": "Alejandro Hernandez",
+     "debut": false
+    },
+    {
+     "no": "121",
+     "name": "Héctor Rivera — Gone to Pieces",
+     "sub": "Ruby · Character",
+     "extra": "César Vergara",
+     "debut": false
+    },
+    {
+     "no": "122",
+     "name": "Tramp — Quick on His Feet",
+     "sub": "Ruby · Character",
+     "extra": "Dani Fdez / Greg Shrader",
+     "debut": false
+    },
+    {
+     "no": "124",
+     "name": "Roxanne — Concert Lover",
+     "sub": "Ruby · Character",
+     "extra": "Carmine Pucci",
+     "debut": false
+    },
+    {
+     "no": "131",
+     "name": "Though I Have to Say Goodbye",
+     "sub": "Ruby · Action/Song",
+     "extra": "Artie Rodriguez",
+     "debut": false
+    },
+    {
+     "no": "133",
+     "name": "The Torn Corner",
+     "sub": "Ruby · Item",
+     "extra": "Kyeri",
+     "debut": false
+    },
+    {
+     "no": "134",
+     "name": "Jukebox",
+     "sub": "Ruby · Item",
+     "extra": "Jeremy Adams",
+     "debut": false
+    },
+    {
+     "no": "148",
+     "name": "Priscilla — Efficient Clerk",
+     "sub": "Sapphire · Character",
+     "extra": "Mario Oscar Gabriele",
+     "debut": false
+    },
+    {
+     "no": "153",
+     "name": "Duchess — Cosmopolitan Cat",
+     "sub": "Sapphire · Character",
+     "extra": "Valentina Graziuso",
+     "debut": false
+    },
+    {
+     "no": "154",
+     "name": "Judy Hopps — Day Camp Instructor",
+     "sub": "Sapphire · Character",
+     "extra": "Jared Mathews / Amber Kommavongsa",
+     "debut": false
+    },
+    {
+     "no": "159",
+     "name": "Bellwether — Highly Qualified",
+     "sub": "Sapphire · Character",
+     "extra": "Brian Kesinger",
+     "debut": false
+    },
+    {
+     "no": "162",
+     "name": "A Dark Age No More",
+     "sub": "Sapphire · Action",
+     "extra": "Monica Catalano / Kristen Breshears",
+     "debut": false
+    },
+    {
+     "no": "164",
+     "name": "Intense Research",
+     "sub": "Sapphire · Action",
+     "extra": "Omar Lozano",
+     "debut": false
+    },
+    {
+     "no": "168",
+     "name": "Spyglass Hat",
+     "sub": "Sapphire · Item",
+     "extra": "Xavi Planas Torrents",
+     "debut": false
+    },
+    {
+     "no": "169",
+     "name": "Upgraded Chem Purse",
+     "sub": "Sapphire · Item",
+     "extra": "Alyssa Lee",
+     "debut": false
+    },
+    {
+     "no": "171",
+     "name": "Flash — Efficient Clerk",
+     "sub": "Steel · Character",
+     "extra": "Mario Oscar Gabriele",
+     "debut": false
+    },
+    {
+     "no": "172",
+     "name": "Arthur — Merlin's Assistant",
+     "sub": "Steel · Character",
+     "extra": "Laura De Pascale",
+     "debut": false
+    },
+    {
+     "no": "177",
+     "name": "Raya — Determined Explorer",
+     "sub": "Steel · Character",
+     "extra": "Raquel Villanueva / Grace Tran",
+     "debut": false
+    },
+    {
+     "no": "186",
+     "name": "Berlioz — Tiny Rascal",
+     "sub": "Steel · Character",
+     "extra": "Brian Weisz",
+     "debut": false
+    },
+    {
+     "no": "187",
+     "name": "Marie — Caught in the Act",
+     "sub": "Steel · Character",
+     "extra": "Defne Tözüm / Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "197",
+     "name": "Jousting Match",
+     "sub": "Steel · Action",
+     "extra": "Rosa la Barbera / Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "200",
+     "name": "People Gonna Come Here",
+     "sub": "Steel · Action/Song",
+     "extra": "Gianluca Barone",
+     "debut": false
+    },
+    {
+     "no": "204",
+     "name": "Khan Industries — Greenway Landmark",
+     "sub": "Steel · Location",
+     "extra": "Douglas De La Hoz",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Super_rare",
+   "name": "Super Rares",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "14",
+     "name": "Nick Wilde — Toy Drive Officer",
+     "sub": "Amber · Character",
+     "extra": "Simone Giovanardi",
+     "debut": false
+    },
+    {
+     "no": "23",
+     "name": "Mickey Mouse — Best in Town",
+     "sub": "Amber · Character",
+     "extra": "Gonzalo Kenny",
+     "debut": false
+    },
+    {
+     "no": "29",
+     "name": "Remember Me",
+     "sub": "Amber · Action/Song",
+     "extra": "César Vergara",
+     "debut": false
+    },
+    {
+     "no": "54",
+     "name": "Dante — Loyal Alebrije",
+     "sub": "Amethyst · Character",
+     "extra": "Melissa Ballesteros / Alejandro Hernandez",
+     "debut": false
+    },
+    {
+     "no": "56",
+     "name": "Demona — Imperious Spellcaster",
+     "sub": "Amethyst · Character",
+     "extra": "Maria Dresden",
+     "debut": false
+    },
+    {
+     "no": "57",
+     "name": "Merlin — Profoundly Curious",
+     "sub": "Amethyst · Character",
+     "extra": "Gwawi",
+     "debut": false
+    },
+    {
+     "no": "83",
+     "name": "Shere Khan — Ruthless Entrepreneur",
+     "sub": "Emerald · Character",
+     "extra": "Casey Jo Ocean",
+     "debut": false
+    },
+    {
+     "no": "84",
+     "name": "Bobby Zimuruski — Soundboard Whiz",
+     "sub": "Emerald · Character",
+     "extra": "Brookes Eggleston",
+     "debut": false
+    },
+    {
+     "no": "88",
+     "name": "Don Karnage — Debonair Pirate",
+     "sub": "Emerald · Character",
+     "extra": "Brian Weisz",
+     "debut": false
+    },
+    {
+     "no": "119",
+     "name": "Pepita — Imelda's Right Hand",
+     "sub": "Ruby · Character",
+     "extra": "Vanessa Morales",
+     "debut": false
+    },
+    {
+     "no": "125",
+     "name": "Wasabi — Called into Battle",
+     "sub": "Ruby · Character",
+     "extra": "Alberto Besi",
+     "debut": false
+    },
+    {
+     "no": "126",
+     "name": "Lady Tremaine — Scornful Snob",
+     "sub": "Ruby · Character",
+     "extra": "Chemène de Heus",
+     "debut": false
+    },
+    {
+     "no": "152",
+     "name": "Thomas O'Malley — Savvy Vagabond",
+     "sub": "Sapphire · Character",
+     "extra": "Ada Devecchi",
+     "debut": false
+    },
+    {
+     "no": "155",
+     "name": "Minnie Mouse — Urban Visionary",
+     "sub": "Sapphire · Character",
+     "extra": "Federico Maria Cugliari",
+     "debut": false
+    },
+    {
+     "no": "157",
+     "name": "Cinderella — Unintentional Icon",
+     "sub": "Sapphire · Character",
+     "extra": "Maxine Vee",
+     "debut": false
+    },
+    {
+     "no": "192",
+     "name": "Kit Cloudkicker — Sure Shot",
+     "sub": "Steel · Character",
+     "extra": "Sandra Rios",
+     "debut": false
+    },
+    {
+     "no": "193",
+     "name": "Arthur — Jousting Knight",
+     "sub": "Steel · Character",
+     "extra": "Ricardo Caria",
+     "debut": false
+    },
+    {
+     "no": "194",
+     "name": "Mr. Big — Distribution Magnate",
+     "sub": "Steel · Character",
+     "extra": "Luis Huerta",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Legendary",
+   "name": "Legendaries",
+   "kind": "base",
+   "parallels": [
+    {
+     "name": "Cold Foil",
+     "odds": {},
+     "only": "",
+     "run": null,
+     "oneOfOne": false
+    }
+   ],
+   "cards": [
+    {
+     "no": "17",
+     "name": "Powerline — Megastar",
+     "sub": "Amber · Character",
+     "extra": "Kenneth Anderson",
+     "debut": false
+    },
+    {
+     "no": "19",
+     "name": "Aurora — Delightful Musician",
+     "sub": "Amber · Character",
+     "extra": "Clio Schaffner",
+     "debut": false
+    },
+    {
+     "no": "55",
+     "name": "Rapunzel — Outgoing Artist",
+     "sub": "Amethyst · Character",
+     "extra": "Fahed Alrajil",
+     "debut": false
+    },
+    {
+     "no": "59",
+     "name": "Madam Mim — Resourceful Trickster",
+     "sub": "Amethyst · Character",
+     "extra": "Marcel Berg",
+     "debut": false
+    },
+    {
+     "no": "89",
+     "name": "Max Goof — Karaoke Star",
+     "sub": "Emerald · Character",
+     "extra": "Kendall Hale",
+     "debut": false
+    },
+    {
+     "no": "90",
+     "name": "Belle — Exceptional Writer",
+     "sub": "Emerald · Character",
+     "extra": "Grace Tran",
+     "debut": false
+    },
+    {
+     "no": "106",
+     "name": "Héctor Rivera — Worldwide Sensation",
+     "sub": "Ruby · Character",
+     "extra": "Cristian Romero",
+     "debut": false
+    },
+    {
+     "no": "127",
+     "name": "Mulan — Martial Arts Master",
+     "sub": "Ruby · Character",
+     "extra": "Arianna Rea",
+     "debut": false
+    },
+    {
+     "no": "156",
+     "name": "Ariel — Collector of Oddities",
+     "sub": "Sapphire · Character",
+     "extra": "Stefano Spagnuolo / Adam Ford",
+     "debut": false
+    },
+    {
+     "no": "158",
+     "name": "Baymax — Amped Up",
+     "sub": "Sapphire · Character",
+     "extra": "Gaku Kumatori",
+     "debut": false
+    },
+    {
+     "no": "195",
+     "name": "Shere Khan — Khan Industries CEO",
+     "sub": "Steel · Character",
+     "extra": "Aitor Sebastián",
+     "debut": false
+    },
+    {
+     "no": "196",
+     "name": "Tiana — Party Hostess",
+     "sub": "Steel · Character",
+     "extra": "Aristeidis Zentelis",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Epic",
+   "name": "Epics",
+   "kind": "base",
+   "parallels": [],
+   "cards": [
+    {
+     "no": "205",
+     "name": "Nick Wilde — Providing Backup",
+     "sub": "Amber · Character",
+     "extra": "Otto Paredes",
+     "debut": false
+    },
+    {
+     "no": "206",
+     "name": "Judy Hopps — Always Vigilant",
+     "sub": "Amber · Character",
+     "extra": "Noukah",
+     "debut": false
+    },
+    {
+     "no": "207",
+     "name": "Ancestral Guitar",
+     "sub": "Amber · Item",
+     "extra": "Carlos Sallas",
+     "debut": false
+    },
+    {
+     "no": "208",
+     "name": "Dante — Enthusiastic Stray",
+     "sub": "Amethyst · Character",
+     "extra": "Angel Moonlight",
+     "debut": false
+    },
+    {
+     "no": "209",
+     "name": "Tinker Bell — Curious Fairy",
+     "sub": "Amethyst · Character",
+     "extra": "Victor Yano Covarrubias",
+     "debut": false
+    },
+    {
+     "no": "210",
+     "name": "Archimedes — Messenger Owl",
+     "sub": "Amethyst · Character",
+     "extra": "Greg Shrader",
+     "debut": false
+    },
+    {
+     "no": "211",
+     "name": "Go Go Tomago — Extreme Tester",
+     "sub": "Emerald · Character",
+     "extra": "Lauren Barger",
+     "debut": false
+    },
+    {
+     "no": "212",
+     "name": "Belle — Reflective Writer",
+     "sub": "Emerald · Character",
+     "extra": "Maria Dresden",
+     "debut": false
+    },
+    {
+     "no": "213",
+     "name": "Baymax — Lab Assistant",
+     "sub": "Emerald · Character",
+     "extra": "Cam Kendell",
+     "debut": false
+    },
+    {
+     "no": "214",
+     "name": "Meilin Lee — Ecstatic Fan",
+     "sub": "Ruby · Character",
+     "extra": "Francesca Risoldi",
+     "debut": false
+    },
+    {
+     "no": "215",
+     "name": "Héctor Rivera — Street Musician",
+     "sub": "Ruby · Character",
+     "extra": "Livio Cacciatore",
+     "debut": false
+    },
+    {
+     "no": "216",
+     "name": "Though I Have to Say Goodbye",
+     "sub": "Ruby · Action/Song",
+     "extra": "Artie Rodriguez",
+     "debut": false
+    },
+    {
+     "no": "217",
+     "name": "Daisy Duck — Savvy Investor",
+     "sub": "Sapphire · Character",
+     "extra": "Amanda Duarte",
+     "debut": false
+    },
+    {
+     "no": "218",
+     "name": "Wasabi — Future Thinker",
+     "sub": "Sapphire · Character",
+     "extra": "French Carlomagno",
+     "debut": false
+    },
+    {
+     "no": "219",
+     "name": "Priscilla — Efficient Clerk",
+     "sub": "Sapphire · Character",
+     "extra": "Mario Oscar Gabriele",
+     "debut": false
+    },
+    {
+     "no": "220",
+     "name": "Tiana — Restauranteur",
+     "sub": "Steel · Character",
+     "extra": "Javi Salas",
+     "debut": false
+    },
+    {
+     "no": "221",
+     "name": "Toulouse — Rough and Tumble",
+     "sub": "Steel · Character",
+     "extra": "Federico Maria Cugliari",
+     "debut": false
+    },
+    {
+     "no": "222",
+     "name": "Flash — Efficient Clerk",
+     "sub": "Steel · Character",
+     "extra": "Mario Oscar Gabriele",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Enchanted",
+   "name": "Enchanted",
+   "kind": "base",
+   "parallels": [],
+   "cards": [
+    {
+     "no": "223",
+     "name": "Aurora — Delightful Musician",
+     "sub": "Amber · Character",
+     "extra": "Aristeidis Zentelis",
+     "debut": false
+    },
+    {
+     "no": "224",
+     "name": "Miguel Rivera — Street Musician",
+     "sub": "Amber · Character",
+     "extra": "Omar Lozano",
+     "debut": false
+    },
+    {
+     "no": "225",
+     "name": "Remember Me",
+     "sub": "Amber · Action/Song",
+     "extra": "Pauline Voss",
+     "debut": false
+    },
+    {
+     "no": "226",
+     "name": "Rapunzel — Outgoing Artist",
+     "sub": "Amethyst · Character",
+     "extra": "Javi Salas",
+     "debut": false
+    },
+    {
+     "no": "227",
+     "name": "Merlin — Profoundly Curious",
+     "sub": "Amethyst · Character",
+     "extra": "Gaku Kumatori",
+     "debut": false
+    },
+    {
+     "no": "228",
+     "name": "Un Poco Loco",
+     "sub": "Amethyst · Action/Song",
+     "extra": "Elodie Mondoloni",
+     "debut": false
+    },
+    {
+     "no": "229",
+     "name": "Max Goof — Karaoke Star",
+     "sub": "Emerald · Character",
+     "extra": "Kendall Hale",
+     "debut": false
+    },
+    {
+     "no": "230",
+     "name": "Belle — Exceptional Writer",
+     "sub": "Emerald · Character",
+     "extra": "Brianna Garcia",
+     "debut": false
+    },
+    {
+     "no": "231",
+     "name": "Shere Khan — Ruthless Entrepreneur",
+     "sub": "Emerald · Character",
+     "extra": "Wouter Bruneel",
+     "debut": false
+    },
+    {
+     "no": "232",
+     "name": "Héctor Rivera — Worldwide Sensation",
+     "sub": "Ruby · Character",
+     "extra": "Bill Robinson",
+     "debut": false
+    },
+    {
+     "no": "233",
+     "name": "Pepita — Imelda's Right Hand",
+     "sub": "Ruby · Character",
+     "extra": "Alice Pisoni",
+     "debut": false
+    },
+    {
+     "no": "234",
+     "name": "Mulan — Martial Arts Master",
+     "sub": "Ruby · Character",
+     "extra": "LadyShalirin / Eri Welli",
+     "debut": false
+    },
+    {
+     "no": "235",
+     "name": "Thomas O'Malley — Savvy Vagabond",
+     "sub": "Sapphire · Character",
+     "extra": "Saulo Nate",
+     "debut": false
+    },
+    {
+     "no": "236",
+     "name": "Ariel — Collector of Oddities",
+     "sub": "Sapphire · Character",
+     "extra": "Malia Ewart",
+     "debut": false
+    },
+    {
+     "no": "237",
+     "name": "Baymax — Amped Up",
+     "sub": "Sapphire · Character",
+     "extra": "Randy Bishop",
+     "debut": false
+    },
+    {
+     "no": "238",
+     "name": "Marie — Caught in the Act",
+     "sub": "Steel · Character",
+     "extra": "Brian Weisz",
+     "debut": false
+    },
+    {
+     "no": "239",
+     "name": "Tiana — Party Hostess",
+     "sub": "Steel · Character",
+     "extra": "Pernille Orum",
+     "debut": false
+    },
+    {
+     "no": "240",
+     "name": "Raya — Determined Explorer",
+     "sub": "Steel · Character",
+     "extra": "Lisanne Koeteeuw",
+     "debut": false
+    }
+   ]
+  },
+  {
+   "key": "Iconic",
+   "name": "Iconic",
+   "kind": "base",
+   "parallels": [],
+   "cards": [
+    {
+     "no": "241",
+     "name": "Mickey Mouse — Best in Town",
+     "sub": "Amber · Character",
+     "extra": "Jochem Van Gool",
+     "debut": false
+    },
+    {
+     "no": "242",
+     "name": "Cinderella — Unintentional Icon",
+     "sub": "Sapphire · Character",
+     "extra": "Clio Schaffner",
+     "debut": false
+    }
+   ]
+  }
+ ],
+ "sketch": {
+  "artists": 0,
+  "odds": []
+ },
+ "oddsTable": [],
+ "matchExact": true
+}
