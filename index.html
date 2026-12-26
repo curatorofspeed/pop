@@ -2692,15 +2692,15 @@ function watchChips(r){
   const w=(r.watch||[]).map(id=>byId[id]).filter(Boolean);
   return w.length?'<div class="rel-watch"><span class="label">Watch</span><div class="chips" role="list" aria-label="Characters to watch">'+w.map(d=>'<a class="chip" role="listitem" href="'+boardHref(d.id)+'" style="'+tcv(d.color)+'"><span class="dot"></span>'+esc(lastName(d.name))+'</a>').join('')+'</div></div>':'';
 }
-/* a release with a set page has box art (img/sets/<slug>.webp, tools/data/set-boxes.js) */
+/* box art is img/sets/<slug>.webp (tools/data/set-boxes.js); a release without a set page can name its own picture, RACES' "art" */
 const SET_SLUGS=new Set(Array.isArray(D.setPages)?D.setPages:Object.keys(D.setPages||{}));
 function renderRace(){
   const box=$('#raceCard'), next=relNext(), r=next||REL[REL.length-1];
   $('#raceShop').hidden=!r;
   if(!r)return;
-  const n=daysTo(r.date), art=!!(r.set&&SET_SLUGS.has(r.set));
+  const n=daysTo(r.date), art=r.set&&SET_SLUGS.has(r.set)?r.set:r.art||'';
   box.className='card rel-next'+(art?' has-art':'');
-  box.innerHTML=(art?'<a class="rel-art" href="/sets/'+esc(r.set)+'" tabindex="-1" aria-hidden="true"><img src="/img/sets/'+esc(r.set)+'.webp" alt="" decoding="async" onerror="var c=this.closest(\'.rel-next\');if(c)c.classList.remove(\'has-art\');this.parentNode.remove()"></a>':'')+
+  box.innerHTML=(art?'<a class="rel-art" href="'+(r.set?'/sets/'+esc(r.set):'#releases')+'" tabindex="-1" aria-hidden="true"><img src="/img/sets/'+esc(art)+'.webp" alt="" decoding="async" onerror="var c=this.closest(\'.rel-next\');if(c)c.classList.remove(\'has-art\');this.parentNode.remove()"></a>':'')+
     '<div class="rel-main"><p class="rel-top"><span class="label">'+(next?'Next release':'Latest release')+'</span><span class="count-up">'+(next?(n<=0?'Out today':'In '+n+' day'+(n===1?'':'s')):n>-60?'Out now':'Released')+'</span></p>'+
     '<h2 class="race-name" id="h-race">'+esc(r.name)+'</h2>'+
     '<p class="race-meta">'+esc([r.maker,r.range].filter(Boolean).join(' · '))+'</p>'+

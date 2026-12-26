@@ -59,6 +59,7 @@ if (races.some((r, i) => i && r.date < races[i - 1].date)) throw new Error('RACE
 
 const ids = new Set(state.drivers.map(d => d.id));
 for (const r of races) for (const id of r.watch || []) if (!ids.has(id)) throw new Error('RACES ' + r.id + ' watches unknown character ' + id);
+for (const r of races) if (r.art && !fs.existsSync(path.join(root, 'img', 'sets', r.art + '.webp'))) throw new Error('RACES ' + r.id + ': there is no picture img/sets/' + r.art + '.webp');
 for (const id of Object.keys(checklistPages)) if (!ids.has(id)) throw new Error('CHECKLIST_PAGES has unknown character ' + id);
 
 // photos and links for curated sales, found on Goldin / Fanatics by tools/find_images.py: the same sale. An entry
@@ -125,7 +126,8 @@ const out = {
       id: r.id, name: r.name, short: r.short, maker: r.circuit, flag: r.flag || '', date: r.date, range: r.range,
       // with a checklist, the characters to watch are the Index characters actually in it; without one, hub.html's picks
       watch: set && setChars[set] ? setChars[set].slice(0, 6).map(x => x.id) : (r.watch || []),   // the six with the most cards
-      set
+      set,
+      ...(!set && r.art ? { art: r.art } : {})   // no set page, but a picture of its own: img/sets/<art>.webp
     };
   }),
   // the set checklists each character is in (from tools/build_sets.js), newest set first, for the character boards

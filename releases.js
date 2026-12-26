@@ -93,7 +93,7 @@ window.POPCI_ROOM = function (H) {
       '<path d="M6 46h168v150H6z" fill="none" stroke="#fff" stroke-opacity=".14"/><path d="M20 62h140M20 180h140" stroke="' + r.light + '" stroke-opacity=".75" stroke-width="1.5"/>' +
       L.map((t, i) => '<text x="90" y="' + (y0 + i * 34) + '" text-anchor="middle" fill="#faf2e1" style="font:800 ' + Math.min(34, Math.floor(276 / t.length)) + 'px var(--disp);text-transform:uppercase">' + esc(t) + '</text>').join('') + '</svg>';
   }
-  const pic = r => r.box ? '<img src="/img/sets/' + esc(r.set) + '.webp" alt="" decoding="async" draggable="false">' : plain(r);
+  const pic = r => r.box ? '<img src="/img/sets/' + esc(r.set || r.art) + '.webp" alt="" decoding="async" draggable="false">' : plain(r);
   const photo = s => '<span class="rl-ph">' + (s.img ? '<img src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : '') + '</span>';
   const boxW = (r, w, h) => Math.round(Math.min(w, h * r.ar));
   const sk = t => '<span class="sk">' + t + '</span>';
@@ -156,7 +156,7 @@ window.POPCI_ROOM = function (H) {
     if (r.rarity) { const mx = Math.max(...r.rarity.map(x => x[1])); return '<p class="label">What’s in it</p><p class="rl-sub">' + num(r.cards) + ' cards, by rarity.</p><ul class="rl-rar">' + r.rarity.slice().reverse().map((x, i, l) => '<li style="--w:' + (x[1] / mx * 100).toFixed(1) + ';--g:' + Math.round((1 - i / (l.length - 1)) * 100) + '%"><span>' + esc(x[0]) + '</span><i></i><b>' + x[1] + '</b></li>').join('') + '</ul>' + off; }
     const fam = r.line === 'Lorcana' ? family() : [];
     if (fam.length) return '<p class="label">' + (r.st === 'soon' ? 'The cards to beat' : 'The highest in Lorcana') + '</p><p class="rl-sub">There’s no checklist ' + (r.st === 'soon' ? 'yet. Until it’s out, these' : 'for this one here yet. These') + ' are the highest Lorcana sales on file, one per card.</p><ol class="rl-pod">' + fam.map(s => row(s, money(s.p), date(s.dt), card(s))).join('') + '</ol>';
-    return '<p class="label">' + (r.st === 'soon' ? 'What you could pull' : 'On the calendar') + '</p><p class="rl-sub">' + (/print-on-demand/.test(r.maker) ? 'These cards were printed to order, so there’s no box and no checklist to show.' : r.set ? 'The full checklist is on its own page.' : r.st === 'soon' ? 'The checklist isn’t out yet. Check back closer to release day.' : 'There’s no checklist for this one here yet.') + '</p>' + off;
+    return '<p class="label">' + (r.st === 'soon' ? 'What you could pull' : 'On the calendar') + '</p><p class="rl-sub">' + (/print-on-demand/.test(r.maker) ? 'These cards were printed to order, so there’s no box and no checklist to show.' + (r.box ? ' This is the card itself, sealed in its Topps NOW case.' : '') : r.set ? 'The full checklist is on its own page.' : r.st === 'soon' ? 'The checklist isn’t out yet. Check back closer to release day.' : 'There’s no checklist for this one here yet.') + '</p>' + off;
   }
 
   /* ---------- the stand ---------- */

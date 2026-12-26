@@ -8,6 +8,12 @@
    Added Dec 25 2026: disneylorcana.com's product pages for Winterspell, Wilds Unknown (a loose card stood
    in front of the box and was cut away), Attack of the Vine! and Hyperia City; The Awesome Card Shop's
    photos for Masterwork 2025 and Chrome Disney 2026.
+   Five releases have a picture but no set page, so no entry below: hub.html's RACES names the file in
+   "art", for the calendar and the homepage's Next release card. Also Dec 25 2026: The Awesome Card Shop
+   for Finest Fantastic Four and Chrome Disney Sapphire 2026, Giant Sports Cards for Chrome Star Wars
+   2026, Midwest Cards for Into the Inkdark. Topps NOW's Mandalorian and Grogu never had a box: its
+   picture is the card itself in its sealed case, squared up from the seller's photo on eBay listing
+   236904525104. If one of them gets a set page, give it an entry here.
    Each entry places the box on its colour panel, as on F1 Card Index:
      size  — height as a share of the panel's height
      ox/oy — the box's centre within the panel

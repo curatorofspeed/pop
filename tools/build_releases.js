@@ -54,7 +54,7 @@ for (const r of D.releases) {
   if (set && w.match) throw new Error('releases.json: ' + r.id + ' has a set page, so its sales rule belongs in set-match.json');
   o.match = set ? RULES[r.set] : w.match ? Object.assign({}, w.match, { from: new Date(Date.parse(r.date + 'T12:00:00Z') - 30 * 864e5).toISOString().slice(0, 10) }) : null;
   if (!o.match) console.warn('releases: ' + r.id + ' has no sales rule, so no sale or lot will count for it');
-  const art = r.set && at('img', 'sets', r.set + '.webp');
+  const art = (r.set || r.art) && at('img', 'sets', (r.set || r.art) + '.webp');   // its set page's picture, or RACES' "art" without one
   if (art && fs.existsSync(art)) o.box = webp(art);
   else o.letters = w.letters || o.nick.split(' ');
   if (set) {
